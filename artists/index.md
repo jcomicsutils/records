@@ -291,6 +291,7 @@
 - [He-BanShee](He-BanShee/He-BanShee.md)
 - [Headed](Headed/Headed.md)
 - [Heksemøte](Heksemøte/Heksemøte.md)
+- [Hentai](Hentai/Hentai.md)
 - [Hermanos Gutiérrez](Hermanos-Gutiérrez/Hermanos-Gutiérrez.md)
 - [Heáfodbán](Heáfodbán/Heáfodbán.md)
 - [His Haunted Humming](His-Haunted-Humming/His-Haunted-Humming.md)
