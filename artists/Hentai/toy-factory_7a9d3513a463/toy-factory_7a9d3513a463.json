@@ -1,0 +1,39 @@
+{
+  "id": "toy-factory_7a9d3513a463",
+  "fingerprint": "7a9d3513a4633d990d5cb523d2d3fcf169a29f4ce8109153bd8d3b000906b6c8",
+  "archived_at": "2026-11-29T02:30:31Z",
+  "metadata": {
+    "title": "Toy Factory",
+    "artist": "Hentai",
+    "creators": [
+      "Hentai"
+    ],
+    "year": "2005",
+    "codec": "Opus",
+    "num_tracks": 10,
+    "duration_seconds": 2663,
+    "duration_human": "00:44:23",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Hentai - Playhouse Crematorium",
+      "02 Hentai - Rusted Whirligig Room",
+      "03 Hentai - Chatterbox Cell",
+      "04 Hentai - Claustrophobia Pandemonium",
+      "05 Hentai - Tin Toy Carcass Elevator",
+      "06 Hentai - Rag Doll Reanimation Corridor",
+      "07 Hentai - Decomposing Toy Shop",
+      "08 Hentai - Dead Teddybear Dormitory",
+      "09 Hentai - Insane Puppet Asylum",
+      "10 Hentai - Bonus Track"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/aioviytc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/toy-factory_7a9d3513a463"
+    }
+  }
+}
