@@ -1,0 +1,28 @@
+{
+  "id": "hallucinate-children_21c29b07b200",
+  "fingerprint": "21c29b07b200af5385119e7d6b384b47cc159bf39194206d6dce30f34ee46746",
+  "archived_at": "2026-12-02T18:53:37Z",
+  "metadata": {
+    "title": "Hallucinate, Children",
+    "artist": "Current 93",
+    "creators": [
+      "Current 93"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2154,
+    "duration_human": "00:35:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Current 93 - Hallucinate",
+      "02 Current 93 - Children"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tdsdz0q5.tar"
+    }
+  }
+}
