@@ -1,5 +1,7 @@
 # Current 93 — Hallucinate, Children (2026)
 
+![Cover](https://archive.org/download/hallucinate-children_21c29b07b200/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/tdsdz0q5.tar)
+- [Archive.org](https://archive.org/details/hallucinate-children_21c29b07b200)
 
 ## Tracklist
 
