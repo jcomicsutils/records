@@ -1,0 +1,31 @@
+{
+  "id": "church-of-ammunition_e86f28cf7c24",
+  "fingerprint": "e86f28cf7c24b93dd9c7e1c10b56df363a36d44075f8e2b913067acabc69a8c1",
+  "archived_at": "2026-12-07T21:48:51Z",
+  "metadata": {
+    "title": "Church of Ammunition",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 430,
+    "duration_human": "00:07:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Asphalt Lilacs",
+      "02 Prurient - Cement Lilies"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7jwafz5y.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/church-of-ammunition_e86f28cf7c24"
+    }
+  }
+}
