@@ -1,0 +1,33 @@
+{
+  "id": "electronic-city_0de239f23f57",
+  "fingerprint": "0de239f23f57c754dea3da637efd66c71cb76bfdde48faa82ea8584ee0e8c247",
+  "archived_at": "2026-12-07T23:45:31Z",
+  "metadata": {
+    "title": "Electronic City",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1044,
+    "duration_human": "00:17:24",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Prurient - Called Upon to Help",
+      "02 Prurient - Ruined Makeup",
+      "03 Prurient - Objects of the Grim Reaper",
+      "04 Prurient - Electronic City (Evil Like Me)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ox9h5ftr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/electronic-city_0de239f23f57"
+    }
+  }
+}
