@@ -1,0 +1,31 @@
+{
+  "id": "african-division_8243a1fdef15",
+  "fingerprint": "8243a1fdef15427e68e2d6fb89206655683e6fb7a793048b72071a71bc6f31cd",
+  "archived_at": "2026-12-07T19:26:35Z",
+  "metadata": {
+    "title": "African Division",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 587,
+    "duration_human": "00:09:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Origin of Genocide",
+      "02 Prurient - Hell Is Real"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/61alwfhc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/african-division_8243a1fdef15"
+    }
+  }
+}
