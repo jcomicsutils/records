@@ -1,0 +1,28 @@
+{
+  "id": "death-ace-objectification_a94994d53a42",
+  "fingerprint": "a94994d53a42c235176df3f849951415a16ee15a17f3f119db09850b4d7984c9",
+  "archived_at": "2026-12-07T22:41:39Z",
+  "metadata": {
+    "title": "Death Ace Objectification",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2026",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 653,
+    "duration_human": "00:10:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - The Things They Carried",
+      "02 Prurient - Serial Killer of Couples"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y1pojo4g.tar"
+    }
+  }
+}
