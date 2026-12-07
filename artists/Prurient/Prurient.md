@@ -14,3 +14,4 @@
 | [And Still, Wanting](and-still-wanting_95d03472ed6f/and-still-wanting_95d03472ed6f.md) | 2008 | FLAC | 00:40:31 | [Pomf](https://pomf2.lain.la/f/2l4fgdh8.tar) [IA](https://archive.org/details/and-still-wanting_95d03472ed6f) |
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
 | [Annihilationism *(with Masonna)*](annihilationism_5cc004151e16/annihilationism_5cc004151e16.md) | 2022 | FLAC | 00:30:45 | [Pomf](https://pomf2.lain.la/f/niosmq4c.tar) [IA](https://archive.org/details/annihilationism_5cc004151e16) |
+| [BBQ Grave *(with Agonal Lust)*](bbq-grave_56392459974d/bbq-grave_56392459974d.md) | 2024 | FLAC | 00:25:20 | [Pomf](https://pomf2.lain.la/f/01g7zlmg.tar) [IA](https://archive.org/details/bbq-grave_56392459974d) |

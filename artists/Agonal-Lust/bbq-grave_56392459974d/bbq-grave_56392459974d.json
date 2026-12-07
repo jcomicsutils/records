@@ -1,0 +1,34 @@
+{
+  "id": "bbq-grave_56392459974d",
+  "fingerprint": "56392459974d1e3720fd22035504c48627220e1337e76989b39345498d4ae8e8",
+  "archived_at": "2026-12-07T20:01:23Z",
+  "metadata": {
+    "title": "BBQ Grave",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Agonal Lust"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1520,
+    "duration_human": "00:25:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient, Agonal Lust - BBQ Grave",
+      "02 Prurient, Agonal Lust - Impulse Disturbance",
+      "03 Prurient, Agonal Lust - Relegated to the Shadows",
+      "04 Prurient, Agonal Lust - Positional Asphyxiation"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/01g7zlmg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/bbq-grave_56392459974d"
+    }
+  }
+}
