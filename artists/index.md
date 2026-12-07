@@ -545,6 +545,7 @@
 - [S. Arianne](S.-Arianne/S.-Arianne.md)
 - [Sacer](Sacer/Sacer.md)
 - [Sad Black Goat](Sad-Black-Goat/Sad-Black-Goat.md)
+- [Sadio](Sadio/Sadio.md)
 - [Sado Rituals](Sado-Rituals/Sado-Rituals.md)
 - [Saint Elisabeth](Saint-Elisabeth/Saint-Elisabeth.md)
 - [Salt & Vitriol](Salt-&-Vitriol/Salt-&-Vitriol.md)
