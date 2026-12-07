@@ -1,0 +1,28 @@
+{
+  "id": "crossbow_6a90fb76e352",
+  "fingerprint": "6a90fb76e3520b1d8ddadb52d23791dfd90a8e20ebd7b99a335ff0733cad16a6",
+  "archived_at": "2026-12-07T22:41:15Z",
+  "metadata": {
+    "title": "Crossbow",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 383,
+    "duration_human": "00:06:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Aluminum Armor",
+      "02 Prurient - Yellow Helmet Plume"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ya29bawa.tar"
+    }
+  }
+}
