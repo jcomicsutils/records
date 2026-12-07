@@ -1,0 +1,32 @@
+{
+  "id": "black-crows-cyborg_8b39bdfbfccd",
+  "fingerprint": "8b39bdfbfccd8a9e271a04fd58bdfa921ba1bceaf4c46d08407fa4375f0f7614",
+  "archived_at": "2026-12-07T20:07:17Z",
+  "metadata": {
+    "title": "Black Crows Cyborg",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Merzbow"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1808,
+    "duration_human": "00:30:08",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Merzbow, Prurient - Part I: City Barbarism Melancholy",
+      "02 Merzbow, Prurient - Part II: Cylinders Raven"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7ldgaf3a.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/black-crows-cyborg_8b39bdfbfccd"
+    }
+  }
+}
