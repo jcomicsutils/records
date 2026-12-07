@@ -1,0 +1,33 @@
+{
+  "id": "collaboration_8babc383f8e2",
+  "fingerprint": "8babc383f8e2e2509493c927330e1df2d32d12e2bf1391fbcb24994ac776c02e",
+  "archived_at": "2026-12-07T22:10:56Z",
+  "metadata": {
+    "title": "Collaboration",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Diagram A + Prurient + Furisubi",
+      "Diagram A"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3184,
+    "duration_human": "00:53:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Diagram A + Prurient + Furisubi - Untitled (Live)",
+      "02 Diagram A + Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y1mlt1w8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/collaboration_8babc383f8e2"
+    }
+  }
+}

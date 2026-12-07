@@ -193,6 +193,8 @@
 - [Deprivationn](Deprivationn/Deprivationn.md)
 - [Derelict Saturn](Derelict-Saturn/Derelict-Saturn.md)
 - [DHNW](DHNW/DHNW.md)
+- [Diagram A](Diagram-A/Diagram-A.md)
+- [Diagram A + Prurient + Furisubi](Diagram-A-+-Prurient-+-Furisubi/Diagram-A-+-Prurient-+-Furisubi.md)
 - [Dirty Three](Dirty-Three/Dirty-Three.md)
 - [Dis och Dimma](Dis-och-Dimma/Dis-och-Dimma.md)
 - [Dissociate](Dissociate/Dissociate.md)
