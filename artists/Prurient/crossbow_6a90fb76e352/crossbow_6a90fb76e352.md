@@ -1,5 +1,7 @@
 # Prurient — Crossbow (2009)
 
+![Cover](https://archive.org/download/crossbow_6a90fb76e352/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/ya29bawa.tar)
+- [Archive.org](https://archive.org/details/crossbow_6a90fb76e352)
 
 ## Tracklist
 

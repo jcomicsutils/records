@@ -23,6 +23,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/ya29bawa.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/crossbow_6a90fb76e352"
     }
   }
 }
