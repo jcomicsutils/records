@@ -1,0 +1,33 @@
+{
+  "id": "and-still-wanting_95d03472ed6f",
+  "fingerprint": "95d03472ed6f6178e489ce1e823568f7215f8d96c94f5af03c7e655dce8e2f4c",
+  "archived_at": "2026-12-07T19:36:22Z",
+  "metadata": {
+    "title": "And Still, Wanting",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2431,
+    "duration_human": "00:40:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Memory Repeating",
+      "02 Prurient - Returning Truth",
+      "03 Prurient - Subject",
+      "04 Prurient - Lust End",
+      "05 Prurient - Total Terrorism",
+      "06 Prurient - Strict Ideas",
+      "07 Prurient - Incense and Rubber"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2l4fgdh8.tar"
+    }
+  }
+}
