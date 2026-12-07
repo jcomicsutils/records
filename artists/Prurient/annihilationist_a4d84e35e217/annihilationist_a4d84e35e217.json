@@ -1,0 +1,36 @@
+{
+  "id": "annihilationist_a4d84e35e217",
+  "fingerprint": "a4d84e35e2173de384b285914d1956c2167dd625fb196f6754db4ae0b7245cac",
+  "archived_at": "2026-12-07T19:45:52Z",
+  "metadata": {
+    "title": "Annihilationist",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3599,
+    "duration_human": "00:59:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Fallen Shrines",
+      "02 Prurient - Figures Stand Out From the Background",
+      "03 Prurient - After-Life Pyre",
+      "04 Prurient - Personification of Eternity",
+      "05 Prurient - Subordinates Erected in Niches",
+      "06 Prurient - Vines Grow Through Columns Atop Successors Ashes",
+      "07 Prurient - Emperors Corpse Enclosed in the Plaster Wall"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ftwnt6wn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/annihilationist_a4d84e35e217"
+    }
+  }
+}
