@@ -28,6 +28,7 @@
 | [Blood of the Lamb *(with Wilt)*](blood-of-the-lamb_5c50043b09d6/blood-of-the-lamb_5c50043b09d6.md) | 2009 | MP3 | 00:37:54 | [Pomf](https://pomf2.lain.la/f/s1xy5kaa.tar) [IA](https://archive.org/details/blood-of-the-lamb_5c50043b09d6) |
 | [Crossbow](crossbow_6a90fb76e352/crossbow_6a90fb76e352.md) | 2009 | MP3 | 00:06:23 | [Pomf](https://pomf2.lain.la/f/ya29bawa.tar) |
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
+| [Despiritualized](despiritualized_ceaab8c604ce/despiritualized_ceaab8c604ce.md) | 2011 | FLAC | 00:20:35 | [Pomf](https://pomf2.lain.la/f/if17uydu.tar) [IA](https://archive.org/details/despiritualized_ceaab8c604ce) |
 | [Bermuda Drain](bermuda-drain_ece3d2c95910/bermuda-drain_ece3d2c95910.md) | 2011 | FLAC | 00:35:32 | [Pomf](https://pomf2.lain.la/f/fz3fnuks.tar) [IA](https://archive.org/details/bermuda-drain_ece3d2c95910) |
 | [Cocaine Daughter](cocaine-daughter_9434fa1203aa/cocaine-daughter_9434fa1203aa.md) | 2015 | FLAC | 01:13:23 | [Pomf](https://pomf2.lain.la/f/tgwlyjjo.tar) |
 | [BDSM Atlantic Partnership *(with Sadio)*](bdsm-atlantic-partnership_379bdc32b4cd/bdsm-atlantic-partnership_379bdc32b4cd.md) | 2016 | MP3 | 00:32:28 | [Pomf](https://pomf2.lain.la/f/zk0sbvm8.tar) [IA](https://archive.org/details/bdsm-atlantic-partnership_379bdc32b4cd) |

@@ -1,0 +1,33 @@
+{
+  "id": "despiritualized_ceaab8c604ce",
+  "fingerprint": "ceaab8c604ce67c049b93177556e02bed198d3389df0513019d4101282744e78",
+  "archived_at": "2026-12-07T22:42:43Z",
+  "metadata": {
+    "title": "Despiritualized",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1235,
+    "duration_human": "00:20:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - The Other World",
+      "02 Prurient - A.K.A.",
+      "03 Prurient - When Different Worlds Collide",
+      "04 Prurient - Closing Arguments"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/if17uydu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/despiritualized_ceaab8c604ce"
+    }
+  }
+}
