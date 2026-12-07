@@ -1,0 +1,37 @@
+{
+  "id": "destroyed-electricity_e830af0812bf",
+  "fingerprint": "e830af0812bf0e2658fb421ca1c1024a12fb70c29e5cbcbca659f4276d81febd",
+  "archived_at": "2026-12-07T23:23:32Z",
+  "metadata": {
+    "title": "Destroyed Electricity",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 3572,
+    "duration_human": "00:59:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - December '78",
+      "02 Prurient - Dark Flower Bloomed at Night",
+      "03 Prurient - Return to Necrophilia",
+      "04 Prurient - Smoky Bridge Between Men and Boys",
+      "05 Prurient - Books to Stimulate Victims",
+      "06 Prurient - Slay the Handcuff Dragon Inside You",
+      "07 Prurient - Tollway",
+      "08 Prurient - Des Plaines Confidence"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0ltb9rv7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/destroyed-electricity_e830af0812bf"
+    }
+  }
+}
