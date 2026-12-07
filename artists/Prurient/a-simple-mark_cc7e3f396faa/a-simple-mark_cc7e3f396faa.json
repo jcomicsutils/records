@@ -1,0 +1,37 @@
+{
+  "id": "a-simple-mark_cc7e3f396faa",
+  "fingerprint": "cc7e3f396faaf87ff016f2679e53587550020427859dd8afe96b00b839477bdd",
+  "archived_at": "2026-12-07T19:19:26Z",
+  "metadata": {
+    "title": "A Simple Mark",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1998",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 3273,
+    "duration_human": "00:54:33",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Exertion",
+      "02 Prurient - Generous Offerings",
+      "03 Prurient - When Warfield Calls",
+      "04 Prurient - Physical Fitness",
+      "05 Prurient - Serious Enough to Be God",
+      "06 Prurient - Are You There",
+      "07 Prurient - Symbols Bonebreak Voices",
+      "08 Prurient - One Giant Setup"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/c63dyug8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-simple-mark_cc7e3f396faa"
+    }
+  }
+}
