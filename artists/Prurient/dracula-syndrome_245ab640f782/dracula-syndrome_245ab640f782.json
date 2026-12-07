@@ -1,0 +1,33 @@
+{
+  "id": "dracula-syndrome_245ab640f782",
+  "fingerprint": "245ab640f7823ca2255c8f0f99d2b6aa84ce8393958a0cdc371f8a9ba0a14653",
+  "archived_at": "2026-12-07T23:38:07Z",
+  "metadata": {
+    "title": "Dracula Syndrome",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 4677,
+    "duration_human": "01:17:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Untitled 1",
+      "02 Prurient - Untitled 2",
+      "03 Prurient - Untitled 3",
+      "04 Prurient - Untitled 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7gmi33cr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dracula-syndrome_245ab640f782"
+    }
+  }
+}
