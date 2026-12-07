@@ -1,0 +1,31 @@
+{
+  "id": "entrepreneur_8ff5353c230a",
+  "fingerprint": "8ff5353c230ad195a7ec55973a670af381fddf00a78919de1b1da522053d02a3",
+  "archived_at": "2026-12-07T23:55:32Z",
+  "metadata": {
+    "title": "Entrepreneur",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1999",
+    "codec": "ALAC",
+    "num_tracks": 2,
+    "duration_seconds": 3806,
+    "duration_human": "01:03:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - I Manage",
+      "02 Prurient - Changes"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kvb2g15s.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/entrepreneur_8ff5353c230a"
+    }
+  }
+}
