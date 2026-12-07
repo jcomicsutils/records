@@ -1,0 +1,38 @@
+{
+  "id": "bermuda-drain_ece3d2c95910",
+  "fingerprint": "ece3d2c95910315d921cd63cdb14ddb94470c2d2c16047bca2af8f8ea24c3477",
+  "archived_at": "2026-12-07T20:03:37Z",
+  "metadata": {
+    "title": "Bermuda Drain",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2132,
+    "duration_human": "00:35:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Many Jewels Surround the Crown",
+      "02 Prurient - A Meal Can Be Made",
+      "03 Prurient - Bermuda Drain",
+      "04 Prurient - Watch Silently",
+      "05 Prurient - Palm Tree Corpse",
+      "06 Prurient - There Are Still Secrets",
+      "07 Prurient - Let's Make a Slave",
+      "08 Prurient - Myth of Sex",
+      "09 Prurient - Sugar Cane Chapel"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/fz3fnuks.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/bermuda-drain_ece3d2c95910"
+    }
+  }
+}
