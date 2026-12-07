@@ -1,0 +1,33 @@
+{
+  "id": "central-park-jogger_921cdbb4f985",
+  "fingerprint": "921cdbb4f985f6dd0c5a5f3bc06f4e627d415bb4a603d53efa3ab17de02a03b2",
+  "archived_at": "2026-12-07T21:44:49Z",
+  "metadata": {
+    "title": "Central Park Jogger",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "FFH"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1319,
+    "duration_human": "00:21:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 FFH / Prurient - Reveal the Identity",
+      "02 FFH / Prurient - AM. KR. RS. YS. KW.",
+      "03 FFH / Prurient - Abyssinian Baptist Church"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9uwtf4ta.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/central-park-jogger_921cdbb4f985"
+    }
+  }
+}
