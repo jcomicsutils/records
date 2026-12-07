@@ -1,0 +1,33 @@
+{
+  "id": "captivity-dig-through-the-wall_8c25e95093a8",
+  "fingerprint": "8c25e95093a86d052fd589f525326cc23a08dd9b390b60863001e35ca173d9ae",
+  "archived_at": "2026-12-07T21:20:12Z",
+  "metadata": {
+    "title": "Captivity; Dig Through the Wall",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 10948,
+    "duration_human": "03:02:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - I Hate Myself",
+      "02 Prurient - Empty Nest",
+      "03 Prurient - Corners, Nooks, Crannies",
+      "04 Prurient - Pinch Through Skin"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hhtp0gal.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/captivity-dig-through-the-wall_8c25e95093a8"
+    }
+  }
+}
