@@ -1,5 +1,7 @@
 # Prurient — And Still, Wanting (2008)
 
+![Cover](https://archive.org/download/and-still-wanting_95d03472ed6f/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/2l4fgdh8.tar)
+- [Archive.org](https://archive.org/details/and-still-wanting_95d03472ed6f)
 
 ## Tracklist
 

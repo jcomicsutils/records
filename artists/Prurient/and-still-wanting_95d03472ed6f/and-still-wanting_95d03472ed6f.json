@@ -28,6 +28,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/2l4fgdh8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/and-still-wanting_95d03472ed6f"
     }
   }
 }
