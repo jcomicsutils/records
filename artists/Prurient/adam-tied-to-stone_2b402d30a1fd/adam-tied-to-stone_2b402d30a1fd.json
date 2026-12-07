@@ -1,0 +1,32 @@
+{
+  "id": "adam-tied-to-stone_2b402d30a1fd",
+  "fingerprint": "2b402d30a1fdb32cb8196b1bb7d138d1e1a2345243c1aaed8bed061ba9afe159",
+  "archived_at": "2026-12-07T19:23:55Z",
+  "metadata": {
+    "title": "Adam Tied to Stone",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1739,
+    "duration_human": "00:28:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Adam",
+      "02 Prurient - Returning Rape",
+      "03 Prurient - Tied to Stone"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/p8fgxzks.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/adam-tied-to-stone_2b402d30a1fd"
+    }
+  }
+}
