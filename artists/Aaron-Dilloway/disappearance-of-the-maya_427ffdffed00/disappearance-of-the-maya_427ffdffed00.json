@@ -1,0 +1,38 @@
+{
+  "id": "disappearance-of-the-maya_427ffdffed00",
+  "fingerprint": "427ffdffed00b4e70a46b991ce4b387e883f5554a734e6b8a5eff047420afc5e",
+  "archived_at": "2026-12-07T23:33:19Z",
+  "metadata": {
+    "title": "Disappearance of the Maya",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Aaron Dilloway"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 2400,
+    "duration_human": "00:40:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Aaron Dilloway & Prurient - Disappearance of the Maya (Side A)",
+      "02 Aaron Dilloway & Prurient - Disappearance of the Maya (Side B)",
+      "03 Aaron Dilloway & Prurient - Disappearance of the Maya (Side C)",
+      "04 Aaron Dilloway & Prurient - Disappearance of the Maya (Side D)",
+      "05 Aaron Dilloway & Prurient - Disappearance of the Maya (Side E)",
+      "06 Aaron Dilloway & Prurient - Disappearance of the Maya (Side F)",
+      "07 Aaron Dilloway & Prurient - Disappearance of the Maya (Side G)",
+      "08 Aaron Dilloway & Prurient - Disappearance of the Maya (Side H)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mtvpm9st.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/disappearance-of-the-maya_427ffdffed00"
+    }
+  }
+}
