@@ -336,6 +336,7 @@
 - [Jessica Ekomane](Jessica-Ekomane/Jessica-Ekomane.md)
 - [Jim Mckenna](Jim-Mckenna/Jim-Mckenna.md)
 - [Jo David Meyer Lysne](Jo-David-Meyer-Lysne/Jo-David-Meyer-Lysne.md)
+- [John Wiese](John-Wiese/John-Wiese.md)
 - [Jord Eitur](Jord-Eitur/Jord-Eitur.md)
 - [juanito\)\)\)](juanito%29%29%29/juanito%29%29%29.md)
 - [Kaatayra](Kaatayra/Kaatayra.md)

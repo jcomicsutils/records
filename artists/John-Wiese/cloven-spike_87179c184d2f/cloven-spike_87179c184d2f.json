@@ -1,0 +1,31 @@
+{
+  "id": "cloven-spike_87179c184d2f",
+  "fingerprint": "87179c184d2fc51781eb68ad5b881484ae022cfed349fcd46623e2e8dbd0667f",
+  "archived_at": "2026-12-07T22:03:10Z",
+  "metadata": {
+    "title": "Cloven Spike",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "John Wiese"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 295,
+    "duration_human": "00:04:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient / John Wiese - Cloven Spike"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/axdmgeyr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/cloven-spike_87179c184d2f"
+    }
+  }
+}
