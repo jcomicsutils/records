@@ -1,0 +1,31 @@
+{
+  "id": "electronic-storms_5442d19bc27f",
+  "fingerprint": "5442d19bc27f0d8baef50b1088531ee4648ecc4348fe0937fdb935df13f2fa53",
+  "archived_at": "2026-12-07T23:49:05Z",
+  "metadata": {
+    "title": "Electronic Storms",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2903,
+    "duration_human": "00:48:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Electronic Storms 1 - Rumors",
+      "02 Prurient - Electronic Storms 2 - Buckets of Paint"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3wexqd7q.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/electronic-storms_5442d19bc27f"
+    }
+  }
+}
