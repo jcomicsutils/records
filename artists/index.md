@@ -28,6 +28,7 @@
 - [Agriculture](Agriculture/Agriculture.md)
 - [Ak'chamel](Ak'chamel/Ak'chamel.md)
 - [Akira Rabelais](Akira-Rabelais/Akira-Rabelais.md)
+- [Akitsa](Akitsa/Akitsa.md)
 - [Akkajee](Akkajee/Akkajee.md)
 - [Akusmi](Akusmi/Akusmi.md)
 - [Alcest](Alcest/Alcest.md)

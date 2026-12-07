@@ -1,0 +1,33 @@
+{
+  "id": "akitsa-prurient_acf8be76d619",
+  "fingerprint": "acf8be76d6190adab067290404043bb95187f97dacb4f22e17cf87a05326847a",
+  "archived_at": "2026-12-07T19:28:16Z",
+  "metadata": {
+    "title": "Akitsa / Prurient",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Akitsa"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 3037,
+    "duration_human": "00:50:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Akitsa - Terre Éternelle",
+      "02 Akitsa - Goétie",
+      "03 Prurient - Fossil"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/41fv45vf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/akitsa-prurient_acf8be76d619"
+    }
+  }
+}
