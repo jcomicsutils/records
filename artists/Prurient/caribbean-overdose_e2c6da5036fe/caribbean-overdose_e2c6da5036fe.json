@@ -1,0 +1,31 @@
+{
+  "id": "caribbean-overdose_e2c6da5036fe",
+  "fingerprint": "e2c6da5036fec64ccd128c81e0c5f34875ef9b963f3028341a64c72e6913e83a",
+  "archived_at": "2026-12-07T21:26:29Z",
+  "metadata": {
+    "title": "Caribbean Overdose",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 548,
+    "duration_human": "00:09:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Lay by Son",
+      "02 Prurient - Garden of Tranquility"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9y1xs5ff.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/caribbean-overdose_e2c6da5036fe"
+    }
+  }
+}
