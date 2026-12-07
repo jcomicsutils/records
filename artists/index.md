@@ -345,6 +345,7 @@
 - [Karjalan Sissit](Karjalan-Sissit/Karjalan-Sissit.md)
 - [Kashshapu](Kashshapu/Kashshapu.md)
 - [Keith Rowe](Keith-Rowe/Keith-Rowe.md)
+- [Kelly Moran](Kelly-Moran/Kelly-Moran.md)
 - [Kept Woman](Kept-Woman/Kept-Woman.md)
 - [Kevin Drumm](Kevin-Drumm/Kevin-Drumm.md)
 - [Kevin Perry](Kevin-Perry/Kevin-Perry.md)

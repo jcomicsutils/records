@@ -1,0 +1,35 @@
+{
+  "id": "chain-reaction-at-dusk_295f2e9aa1e7",
+  "fingerprint": "295f2e9aa1e7c495b0b9de96d0cafc034d2be35c08e05626a11f651e75344fbb",
+  "archived_at": "2026-12-07T21:47:00Z",
+  "metadata": {
+    "title": "Chain Reaction at Dusk",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Kelly Moran"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1681,
+    "duration_human": "00:28:01",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Kelly Moran, Prurient - Red Storm",
+      "02 Kelly Moran, Prurient - Helix III",
+      "03 Kelly Moran, Prurient - Hymn",
+      "04 Kelly Moran, Prurient - Tokyo Exorcist",
+      "05 Kelly Moran, Prurient - Help if I May Ask"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lr7x9689.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/chain-reaction-at-dusk_295f2e9aa1e7"
+    }
+  }
+}
