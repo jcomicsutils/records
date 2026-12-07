@@ -1,0 +1,32 @@
+{
+  "id": "buddha-strangled-in-vines-1997_36cd483570b9",
+  "fingerprint": "36cd483570b9af685412c137d766ccf99816b569c75b46111457400e264e9b54",
+  "archived_at": "2026-12-07T21:09:24Z",
+  "metadata": {
+    "title": "Buddha Strangled in Vines (1997)",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1917,
+    "duration_human": "00:31:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Rainbow Mirror",
+      "02 Prurient - Buddha Strangled in Vines (1997)",
+      "03 Prurient - What Will Be Our Ruin?"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ri0eykyo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/buddha-strangled-in-vines-1997_36cd483570b9"
+    }
+  }
+}
