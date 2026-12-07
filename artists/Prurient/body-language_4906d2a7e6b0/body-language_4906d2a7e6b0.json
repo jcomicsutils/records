@@ -1,0 +1,31 @@
+{
+  "id": "body-language_4906d2a7e6b0",
+  "fingerprint": "4906d2a7e6b0a16cc3c7a039735350295489303a99b13be341c654cce0f7a3d1",
+  "archived_at": "2026-12-07T21:01:08Z",
+  "metadata": {
+    "title": "Body Language",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2314,
+    "duration_human": "00:38:34",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - [untitled]",
+      "02 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lf2jt4fb.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/body-language_4906d2a7e6b0"
+    }
+  }
+}
