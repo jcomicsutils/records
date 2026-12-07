@@ -341,6 +341,7 @@
 - [Kashshapu](Kashshapu/Kashshapu.md)
 - [Keith Rowe](Keith-Rowe/Keith-Rowe.md)
 - [Kept Woman](Kept-Woman/Kept-Woman.md)
+- [Kevin Drumm](Kevin-Drumm/Kevin-Drumm.md)
 - [Kevin Perry](Kevin-Perry/Kevin-Perry.md)
 - [KG](KG/KG.md)
 - [Khanate](Khanate/Khanate.md)

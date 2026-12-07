@@ -1,0 +1,36 @@
+{
+  "id": "all-are-guests-in-the-house-of-the-lord_0ba491e831a8",
+  "fingerprint": "0ba491e831a83028a77e6d0fab4abdbb7137d84798512651490b62ad703e221d",
+  "archived_at": "2026-12-07T19:32:26Z",
+  "metadata": {
+    "title": "All Are Guests in the House of the Lord",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Kevin Drumm"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2291,
+    "duration_human": "00:38:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient & Kevin Drumm - First Memory of Pain",
+      "02 Prurient & Kevin Drumm - On This Slab",
+      "03 Prurient & Kevin Drumm - There Died Venus",
+      "04 Prurient & Kevin Drumm - Though the Apple Is Rotten",
+      "05 Prurient & Kevin Drumm - In Long Rows",
+      "06 Prurient & Kevin Drumm - Comes Another Brood"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lqwe88vs.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/all-are-guests-in-the-house-of-the-lord_0ba491e831a8"
+    }
+  }
+}
