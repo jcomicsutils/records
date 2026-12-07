@@ -1,0 +1,32 @@
+{
+  "id": "by-the-river-turbo-boost_012b3b8fbaa2",
+  "fingerprint": "012b3b8fbaa2b6bd1eac0ae6fe72d6f34f7954085fc6326ae6ed072b96ef0ef8",
+  "archived_at": "2026-12-07T21:12:49Z",
+  "metadata": {
+    "title": "By the River / Turbo Boost",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Mindflayer"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 452,
+    "duration_human": "00:07:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - By the River",
+      "02 Mindflayer - Turbo Boost"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/63hrwz92.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/by-the-river-turbo-boost_012b3b8fbaa2"
+    }
+  }
+}

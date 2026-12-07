@@ -429,6 +429,7 @@
 - [Midori Hirano](Midori-Hirano/Midori-Hirano.md)
 - [MILITANT LITURGY](MILITANT-LITURGY/MILITANT-LITURGY.md)
 - [Militia Dei](Militia-Dei/Militia-Dei.md)
+- [Mindflayer](Mindflayer/Mindflayer.md)
 - [Miniature Garden](Miniature-Garden/Miniature-Garden.md)
 - [Minimalist](Minimalist/Minimalist.md)
 - [Minimalistic Sweden](Minimalistic-Sweden/Minimalistic-Sweden.md)
