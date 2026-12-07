@@ -1,0 +1,33 @@
+{
+  "id": "blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a",
+  "fingerprint": "3ada1ee6cd1ab2d4698d2342e89a413d57beec477ad2a50ddea30e91f35134eb",
+  "archived_at": "2026-12-07T20:43:32Z",
+  "metadata": {
+    "title": "Blades Steam Red Sweat, Inside the Things I Dread",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1998",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 4195,
+    "duration_human": "01:09:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Serenity",
+      "02 Prurient - Drum Noise (Warfield Bleeds for the First Time)",
+      "03 Prurient - Are You Alright?",
+      "04 Prurient - Whats Left in Me"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r6wh0qn5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a"
+    }
+  }
+}
