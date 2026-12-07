@@ -1,0 +1,32 @@
+{
+  "id": "blizzard_22a2d0c6da2b",
+  "fingerprint": "22a2d0c6da2b108b826c38ab9a260ca8fe6bef88ee6e6e9f50d8c1fd037156a3",
+  "archived_at": "2026-12-07T20:47:27Z",
+  "metadata": {
+    "title": "Blizzard",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Autoerotichrist"
+    ],
+    "year": "2018",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 405,
+    "duration_human": "00:06:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Autoerotichrist - Benediction",
+      "02 Prurient - Beheading of St. John the Baptist"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cr5yvzoy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/blizzard_22a2d0c6da2b"
+    }
+  }
+}

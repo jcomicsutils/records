@@ -71,6 +71,7 @@
 - [Auntsoot](Auntsoot/Auntsoot.md)
 - [Auntsoot \[curated by LOUDsilence\]](Auntsoot-[curated-by-LOUDsilence]/Auntsoot-[curated-by-LOUDsilence].md)
 - [Austere](Austere/Austere.md)
+- [Autoerotichrist](Autoerotichrist/Autoerotichrist.md)
 - [AVNOUX](AVNOUX/AVNOUX.md)
 - [Banda do Casaco](Banda-do-Casaco/Banda-do-Casaco.md)
 - [Bardo Todol](Bardo-Todol/Bardo-Todol.md)
