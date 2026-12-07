@@ -1,0 +1,46 @@
+{
+  "id": "black-table-with-the-two-griffins-attacking_992c3893bea5",
+  "fingerprint": "992c3893bea548053f569e92e4fecb7af5ef0304c587a673679827162feb0182",
+  "archived_at": "2026-12-07T20:18:01Z",
+  "metadata": {
+    "title": "Black Table With the Two Griffins Attacking",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 7746,
+    "duration_human": "02:09:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Without Fear",
+      "02 Prurient - The Shrine Suspicion",
+      "03 Prurient - Satisfied People",
+      "04 Prurient - Inside the Ballpoint Pen",
+      "05 Prurient - He Painted the Skulls Grey",
+      "06 Prurient - The Temple Attraction",
+      "07 Prurient - What Gives Men an Erection",
+      "08 Prurient - Power Incense",
+      "09 Prurient - Creation (Black Table With the Two Griffins Attacking)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/11o3q51u.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/ssz3c1vk.tar"
+        }
+      ]
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/black-table-with-the-two-griffins-attacking_992c3893bea5"
+    }
+  }
+}
