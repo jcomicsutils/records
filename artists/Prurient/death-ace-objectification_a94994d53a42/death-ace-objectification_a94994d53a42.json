@@ -23,6 +23,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/y1pojo4g.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/death-ace-objectification_a94994d53a42"
     }
   }
 }

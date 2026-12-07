@@ -1,5 +1,7 @@
 # Prurient — Death Ace Objectification (2026)
 
+![Cover](https://archive.org/download/death-ace-objectification_a94994d53a42/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/y1pojo4g.tar)
+- [Archive.org](https://archive.org/details/death-ace-objectification_a94994d53a42)
 
 ## Tracklist
 
