@@ -1,0 +1,34 @@
+{
+  "id": "dial-b-for-beauty_a2bcb32fc3af",
+  "fingerprint": "a2bcb32fc3afcf701a215135dedf988306172386959c12bfe14a19b5bb24d3d9",
+  "archived_at": "2026-12-07T23:28:57Z",
+  "metadata": {
+    "title": "Dial B for Beauty",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Ugandan Methods"
+    ],
+    "year": "2014",
+    "codec": "ALAC",
+    "num_tracks": 4,
+    "duration_seconds": 1402,
+    "duration_human": "00:23:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ugandan Methods & Prurient - Call 1",
+      "02 Ugandan Methods & Prurient - Call 2",
+      "03 Ugandan Methods & Prurient - Call 3",
+      "04 Ugandan Methods & Prurient - Call 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0kla9kkw.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dial-b-for-beauty_a2bcb32fc3af"
+    }
+  }
+}

@@ -711,6 +711,7 @@
 - [Twelve Cubic Feet](Twelve-Cubic-Feet/Twelve-Cubic-Feet.md)
 - [TXRRXRXSM](TXRRXRXSM/TXRRXRXSM.md)
 - [Tyrannosaurus Kant](Tyrannosaurus-Kant/Tyrannosaurus-Kant.md)
+- [Ugandan Methods](Ugandan-Methods/Ugandan-Methods.md)
 - [UgUrGkuliktavikt](UgUrGkuliktavikt/UgUrGkuliktavikt.md)
 - [Uitgeschakeld](Uitgeschakeld/Uitgeschakeld.md)
 - [Undead Soldier](Undead-Soldier/Undead-Soldier.md)
