@@ -1,0 +1,34 @@
+{
+  "id": "cocaine-daughter_9434fa1203aa",
+  "fingerprint": "9434fa1203aa5d2dd0539bd168ebfd98d8ded31b00047c49d1fa25ef3abffc86",
+  "archived_at": "2026-12-07T22:35:28Z",
+  "metadata": {
+    "title": "Cocaine Daughter",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 4403,
+    "duration_human": "01:13:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Prurient - BTK Machine Sugar",
+      "1-02 Prurient - Dayglow Bandage",
+      "1-03 Prurient - Nylon Fluorescent Insect Bound",
+      "2-01 Prurient - World Nail",
+      "2-02 Prurient - Quartz Blood Lens",
+      "2-03 Prurient - Appearing Townsman",
+      "2-04 Prurient - Transparent Child",
+      "2-05 Prurient - White Phosphorus Baths"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tgwlyjjo.tar"
+    }
+  }
+}
