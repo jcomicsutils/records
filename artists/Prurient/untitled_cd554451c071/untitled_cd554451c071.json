@@ -1,0 +1,33 @@
+{
+  "id": "untitled_cd554451c071",
+  "fingerprint": "cd554451c0714967da0e12af383bc0917103d26d43a52e477ecb5e6eee710617",
+  "archived_at": "2026-12-07T19:17:34Z",
+  "metadata": {
+    "title": "[untitled]",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Richard Ramirez",
+      "Flatline Construct"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3695,
+    "duration_human": "01:01:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Richard Ramirez / Flatline Construct / Prurient - [untitled]",
+      "02 Richard Ramirez / Flatline Construct / Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/85b2cq9i.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/untitled_cd554451c071"
+    }
+  }
+}
