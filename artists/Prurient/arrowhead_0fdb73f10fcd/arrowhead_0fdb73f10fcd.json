@@ -1,0 +1,32 @@
+{
+  "id": "arrowhead_0fdb73f10fcd",
+  "fingerprint": "0fdb73f10fcd1db9114b869a5150378aa74f60ff83df8809403a008453a12e90",
+  "archived_at": "2026-12-07T19:58:15Z",
+  "metadata": {
+    "title": "Arrowhead",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1844,
+    "duration_human": "00:30:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Sternum",
+      "02 Prurient - Rib Cage",
+      "03 Prurient - Lungs"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4y6zlcuu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/arrowhead_0fdb73f10fcd"
+    }
+  }
+}
