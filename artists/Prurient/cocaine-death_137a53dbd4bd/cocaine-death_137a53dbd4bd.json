@@ -1,0 +1,37 @@
+{
+  "id": "cocaine-death_137a53dbd4bd",
+  "fingerprint": "137a53dbd4bdebd9bf56351f18cbfc82d58a1ccc7939a861d73bd8dc73f509e9",
+  "archived_at": "2026-12-07T22:05:27Z",
+  "metadata": {
+    "title": "Cocaine Death",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2255,
+    "duration_human": "00:37:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Pretext",
+      "02 Prurient - Cocaine Death",
+      "03 Prurient - Dog of Addiction",
+      "04 Prurient - Lay by Son",
+      "05 Prurient - Garden of Tranquility",
+      "06 Prurient - Eve of Adam",
+      "07 Prurient - Historically, Women Use Poison to Kill",
+      "08 Prurient - Postscript"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zdvbmn56.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/cocaine-death_137a53dbd4bd"
+    }
+  }
+}

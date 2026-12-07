@@ -21,6 +21,7 @@
 | [Answer to God](answer-to-god_0f85d055e636/answer-to-god_0f85d055e636.md) | 2007 | FLAC | 00:11:35 | [Pomf](https://pomf2.lain.la/f/u67kgbro.tar) [IA](https://archive.org/details/answer-to-god_0f85d055e636) |
 | [Arrowhead](arrowhead_0fdb73f10fcd/arrowhead_0fdb73f10fcd.md) | 2008 | FLAC | 00:30:44 | [Pomf](https://pomf2.lain.la/f/4y6zlcuu.tar) [IA](https://archive.org/details/arrowhead_0fdb73f10fcd) |
 | [And Still, Wanting](and-still-wanting_95d03472ed6f/and-still-wanting_95d03472ed6f.md) | 2008 | FLAC | 00:40:31 | [Pomf](https://pomf2.lain.la/f/2l4fgdh8.tar) [IA](https://archive.org/details/and-still-wanting_95d03472ed6f) |
+| [Cocaine Death](cocaine-death_137a53dbd4bd/cocaine-death_137a53dbd4bd.md) | 2008 | FLAC | 00:37:35 | [Pomf](https://pomf2.lain.la/f/zdvbmn56.tar) [IA](https://archive.org/details/cocaine-death_137a53dbd4bd) |
 | [Central Park Jogger *(with FFH)*](central-park-jogger_921cdbb4f985/central-park-jogger_921cdbb4f985.md) | 2009 | FLAC | 00:21:59 | [Pomf](https://pomf2.lain.la/f/9uwtf4ta.tar) [IA](https://archive.org/details/central-park-jogger_921cdbb4f985) |
 | [Blood of the Lamb *(with Wilt)*](blood-of-the-lamb_5c50043b09d6/blood-of-the-lamb_5c50043b09d6.md) | 2009 | MP3 | 00:37:54 | [Pomf](https://pomf2.lain.la/f/s1xy5kaa.tar) [IA](https://archive.org/details/blood-of-the-lamb_5c50043b09d6) |
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
