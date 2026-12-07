@@ -32,6 +32,7 @@
 - [Akitsa](Akitsa/Akitsa.md)
 - [Akkajee](Akkajee/Akkajee.md)
 - [Akusmi](Akusmi/Akusmi.md)
+- [Alberich](Alberich/Alberich.md)
 - [Alcest](Alcest/Alcest.md)
 - [Alexander Gregory Kent](Alexander-Gregory-Kent/Alexander-Gregory-Kent.md)
 - [Alexander Panos](Alexander-Panos/Alexander-Panos.md)

@@ -1,0 +1,37 @@
+{
+  "id": "blood-brothers_76d90262aa8a",
+  "fingerprint": "76d90262aa8a6711b98ca8a772b072130a75f87c1d5a818d5230921609135520",
+  "archived_at": "2026-12-07T20:50:56Z",
+  "metadata": {
+    "title": "Blood Brothers",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Alberich"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3402,
+    "duration_human": "00:56:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Prurient / Alberich - Beating Brass Plated Steel Red Plastic Death Masks",
+      "02 Prurient / Alberich - Young Athlete (Round-Mouthed Jug)",
+      "03 Prurient / Alberich - Porn Companies",
+      "04 Prurient / Alberich - Decaying Linoleum Headquarters",
+      "05 Prurient / Alberich - Human Shield",
+      "06 Prurient / Alberich - Prison Blue Uniforms",
+      "07 Prurient / Alberich - Bomb Repeat Bomb"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4pgqirw1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/blood-brothers_76d90262aa8a"
+    }
+  }
+}
