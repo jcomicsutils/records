@@ -736,6 +736,7 @@
 - [Vértice](Vértice/Vértice.md)
 - [Warrior Priest](Warrior-Priest/Warrior-Priest.md)
 - [Whore’s Breath](Whore’s-Breath/Whore’s-Breath.md)
+- [Wilt](Wilt/Wilt.md)
 - [Wiosna97](Wiosna97/Wiosna97.md)
 - [Wizard Moth](Wizard-Moth/Wizard-Moth.md)
 - [Workerbee](Workerbee/Workerbee.md)
