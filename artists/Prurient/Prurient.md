@@ -33,7 +33,7 @@
 | [Black Crows Cyborg *(with Merzbow)*](black-crows-cyborg_8b39bdfbfccd/black-crows-cyborg_8b39bdfbfccd.md) | 2021 | FLAC | 00:30:08 | [Pomf](https://pomf2.lain.la/f/7ldgaf3a.tar) [IA](https://archive.org/details/black-crows-cyborg_8b39bdfbfccd) |
 | [Annihilationism *(with Masonna)*](annihilationism_5cc004151e16/annihilationism_5cc004151e16.md) | 2022 | FLAC | 00:30:45 | [Pomf](https://pomf2.lain.la/f/niosmq4c.tar) [IA](https://archive.org/details/annihilationism_5cc004151e16) |
 | [Cain and Abel S/M](cain-and-abel-sm_e38c07afd393/cain-and-abel-sm_e38c07afd393.md) | 2023 | FLAC | 01:12:04 | [Pomf](https://pomf2.lain.la/f/5uqazibq.tar) [IA](https://archive.org/details/cain-and-abel-sm_e38c07afd393) |
-| [Carte Blanche *(with Genocide Organ)*](carte-blanche_fb307c7ba8d7/carte-blanche_fb307c7ba8d7.md) | 2023 | FLAC | 00:41:20 | [Pomf](https://pomf2.lain.la/f/3p0y1fu8.tar) |
+| [Carte Blanche *(with Genocide Organ)*](carte-blanche_fb307c7ba8d7/carte-blanche_fb307c7ba8d7.md) | 2023 | FLAC | 00:41:20 | [Pomf](https://pomf2.lain.la/f/3p0y1fu8.tar) [IA](https://archive.org/details/carte-blanche_fb307c7ba8d7) |
 | [Class Ring](class-ring_0e92687e5763/class-ring_0e92687e5763.md) | 2024 | FLAC | 02:33:55 | [Pomf](https://pomf2.lain.la/f/eikn8740.tar) [IA](https://archive.org/details/class-ring_0e92687e5763) |
 | [Blood Brothers *(with Alberich)*](blood-brothers_76d90262aa8a/blood-brothers_76d90262aa8a.md) | 2024 | FLAC | 00:56:42 | [Pomf](https://pomf2.lain.la/f/4pgqirw1.tar) [IA](https://archive.org/details/blood-brothers_76d90262aa8a) |
 | [BBQ Grave *(with Agonal Lust)*](bbq-grave_56392459974d/bbq-grave_56392459974d.md) | 2024 | FLAC | 00:25:20 | [Pomf](https://pomf2.lain.la/f/01g7zlmg.tar) [IA](https://archive.org/details/bbq-grave_56392459974d) |

@@ -30,6 +30,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/3p0y1fu8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/carte-blanche_fb307c7ba8d7"
     }
   }
 }

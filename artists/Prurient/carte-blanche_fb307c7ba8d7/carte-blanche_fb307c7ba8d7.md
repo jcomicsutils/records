@@ -1,5 +1,7 @@
 # Prurient, Genocide Organ — Carte Blanche (2023)
 
+![Cover](https://archive.org/download/carte-blanche_fb307c7ba8d7/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Prurient, Genocide Organ |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/3p0y1fu8.tar)
+- [Archive.org](https://archive.org/details/carte-blanche_fb307c7ba8d7)
 
 ## Tracklist
 
