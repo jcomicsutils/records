@@ -1,0 +1,33 @@
+{
+  "id": "arbitrary-witness_115714b2c6ab",
+  "fingerprint": "115714b2c6abd2d40a499c61dbb4a014e53d8b4a0dcdd193458f576720740feb",
+  "archived_at": "2026-12-07T19:52:01Z",
+  "metadata": {
+    "title": "Arbitrary Witness",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 6786,
+    "duration_human": "01:53:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Side A",
+      "02 Prurient - Side B",
+      "03 Prurient - Side C",
+      "04 Prurient - Side D"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/wo4wrocr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/arbitrary-witness_115714b2c6ab"
+    }
+  }
+}
