@@ -1,0 +1,31 @@
+{
+  "id": "answer-to-god_0f85d055e636",
+  "fingerprint": "0f85d055e63637d9b398188d9f3f6e523fa7add7be698351d5817d975fc92f0b",
+  "archived_at": "2026-12-07T19:49:54Z",
+  "metadata": {
+    "title": "Answer to God",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 695,
+    "duration_human": "00:11:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Is the Heart Beating?",
+      "02 Prurient - The Kiss of Life"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u67kgbro.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/answer-to-god_0f85d055e636"
+    }
+  }
+}
