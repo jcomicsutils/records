@@ -1,0 +1,29 @@
+{
+  "id": "gasolineman-prurient_c0b61fcc643a",
+  "fingerprint": "c0b61fcc643a309b8fd52f1b2d5321849977470923ecda7d3e89f00bcfb13b18",
+  "archived_at": "2026-12-08T00:34:02Z",
+  "metadata": {
+    "title": "Gasolineman / Prurient",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Gasolineman"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 406,
+    "duration_human": "00:06:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Gasolineman - [untitled]",
+      "02 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gkwluetx.tar"
+    }
+  }
+}
