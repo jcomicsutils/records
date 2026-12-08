@@ -1,0 +1,31 @@
+{
+  "id": "outside-the-world_e50544c055ee",
+  "fingerprint": "e50544c055ee2b560a7d31446f235a3397a8915e7a3692c06319b8fc43471d05",
+  "archived_at": "2026-12-08T05:01:45Z",
+  "metadata": {
+    "title": "Outside the World",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 608,
+    "duration_human": "00:10:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Forever",
+      "02 Prurient - Orange Flames Ravage the Apartment"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u7ee5mgo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/outside-the-world_e50544c055ee"
+    }
+  }
+}
