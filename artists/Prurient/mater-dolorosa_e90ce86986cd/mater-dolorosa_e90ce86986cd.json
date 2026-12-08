@@ -1,0 +1,45 @@
+{
+  "id": "mater-dolorosa_e90ce86986cd",
+  "fingerprint": "e90ce86986cd575b4c632d6be7c01a5a4499d618dce7808fe3f16be1db09c095",
+  "archived_at": "2026-12-08T04:42:10Z",
+  "metadata": {
+    "title": "Mater Dolorosa",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 16,
+    "duration_seconds": 1225,
+    "duration_human": "00:20:25",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Steam Iron",
+      "02 Prurient - Rusty Ladel",
+      "03 Prurient - Rubber Glove",
+      "04 Prurient - Darning Needle",
+      "05 Prurient - Doeskin Hands",
+      "06 Prurient - Stitch-in-Time",
+      "07 Prurient - Seamless Stocking",
+      "08 Prurient - Ivory Tower",
+      "09 Prurient - Vapor Trail",
+      "10 Prurient - Face Veil",
+      "11 Prurient - Flashgun",
+      "12 Prurient - Silver Bullet",
+      "13 Prurient - Loose Cannon",
+      "14 Prurient - Shining Path",
+      "15 Prurient - Vacuum Cleaner",
+      "16 Prurient - Third Rail"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ox9ro4nj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mater-dolorosa_e90ce86986cd"
+    }
+  }
+}
