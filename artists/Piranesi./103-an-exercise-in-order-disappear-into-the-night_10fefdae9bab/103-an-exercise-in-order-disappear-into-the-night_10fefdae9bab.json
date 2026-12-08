@@ -1,0 +1,30 @@
+{
+  "id": "103-an-exercise-in-order-disappear-into-the-night_10fefdae9bab",
+  "fingerprint": "10fefdae9bab22742a254023a1fd93574939797b9d1037aa14d3a93c02089de2",
+  "archived_at": "2026-12-08T21:35:40Z",
+  "metadata": {
+    "title": "103. An Exercise in Order: Disappear Into the Night.",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1934,
+    "duration_human": "00:32:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - An Exercise in Order: Disappear Into the Night."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gsjhgaek.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/103-an-exercise-in-order-disappear-into-the-night_10fefdae9bab"
+    }
+  }
+}
