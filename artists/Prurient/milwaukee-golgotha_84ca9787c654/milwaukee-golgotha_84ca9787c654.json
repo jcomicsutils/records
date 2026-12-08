@@ -1,0 +1,31 @@
+{
+  "id": "milwaukee-golgotha_84ca9787c654",
+  "fingerprint": "84ca9787c654e3ee6451ef84d2b6b411ae0ac8f837d0242073d74a5d3ed6ac17",
+  "archived_at": "2026-12-08T04:12:17Z",
+  "metadata": {
+    "title": "Milwaukee Golgotha",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 546,
+    "duration_human": "00:09:06",
+    "sampling_rate": "96kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Kill by the Barbell, Die by the Barbell",
+      "02 Prurient - If Jesus Lives Till 34"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4e9fvblf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/milwaukee-golgotha_84ca9787c654"
+    }
+  }
+}
