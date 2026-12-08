@@ -1,0 +1,34 @@
+{
+  "id": "jesus_d9a9deb22124",
+  "fingerprint": "d9a9deb22124e2d61676cfcc023a90287ffbfe580a9a02804e15349cb53897d8",
+  "archived_at": "2026-12-08T03:25:19Z",
+  "metadata": {
+    "title": "Jesus",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2013",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 3293,
+    "duration_human": "00:54:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Untitled Jesus I",
+      "02 Prurient - Untitled Jesus II",
+      "03 Prurient - Untitled Jesus III",
+      "04 Prurient - Untitled Jesus IV",
+      "05 Prurient - End of Jesus"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3e46lcga.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/jesus_d9a9deb22124"
+    }
+  }
+}
