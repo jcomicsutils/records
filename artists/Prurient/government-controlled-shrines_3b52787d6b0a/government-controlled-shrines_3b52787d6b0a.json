@@ -1,0 +1,36 @@
+{
+  "id": "government-controlled-shrines_3b52787d6b0a",
+  "fingerprint": "3b52787d6b0a304160f841b1702af551ae1b5057b060e5b70ec1ce69ad150978",
+  "archived_at": "2026-12-08T00:53:55Z",
+  "metadata": {
+    "title": "Government Controlled Shrines",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Linekraft"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 1518,
+    "duration_human": "00:25:18",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Linekraft, Prurient - Why World Do Not Crumble?",
+      "02 Linekraft, Prurient - The Night Before Shatter to Pieces",
+      "03 Linekraft, Prurient - Container of Souls",
+      "04 Linekraft, Prurient - Zero Fighter (Metal on Metal)",
+      "05 Linekraft, Prurient - His Majesty the Emperor Is Dead",
+      "06 Linekraft, Prurient - Arson at Shrine"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lwezl2d9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/government-controlled-shrines_3b52787d6b0a"
+    }
+  }
+}
