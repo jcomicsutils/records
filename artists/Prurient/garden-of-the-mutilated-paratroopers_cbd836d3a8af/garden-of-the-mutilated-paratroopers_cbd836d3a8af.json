@@ -41,6 +41,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/y4qt076f.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/garden-of-the-mutilated-paratroopers_cbd836d3a8af"
     }
   }
 }

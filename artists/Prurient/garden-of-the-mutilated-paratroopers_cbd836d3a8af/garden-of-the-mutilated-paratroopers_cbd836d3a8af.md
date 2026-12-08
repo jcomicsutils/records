@@ -1,5 +1,7 @@
 # Prurient — Garden of the Mutilated Paratroopers (2019)
 
+![Cover](https://archive.org/download/garden-of-the-mutilated-paratroopers_cbd836d3a8af/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/y4qt076f.tar)
+- [Archive.org](https://archive.org/details/garden-of-the-mutilated-paratroopers_cbd836d3a8af)
 
 ## Tracklist
 
