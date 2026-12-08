@@ -1,0 +1,30 @@
+{
+  "id": "roughly-amplified-feelings_da20562d1a0e",
+  "fingerprint": "da20562d1a0e83d9b1dc27d03a6318661a44a65032858b97b5d4f3421ecf9853",
+  "archived_at": "2026-12-08T06:00:06Z",
+  "metadata": {
+    "title": "Roughly Amplified Feelings",
+    "artist": "Burial Garden",
+    "creators": [
+      "Burial Garden"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2368,
+    "duration_human": "00:39:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Burial Garden - Not Everything Is Solved By A Warm Hug"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/l5roll27.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/roughly-amplified-feelings_da20562d1a0e"
+    }
+  }
+}
