@@ -1,0 +1,30 @@
+{
+  "id": "gotham-steel-gardens_751c62a4dca8",
+  "fingerprint": "751c62a4dca84b261e7f644a012d1564d31fbf76730fd012ac1af97a4b633a94",
+  "archived_at": "2026-12-08T00:43:26Z",
+  "metadata": {
+    "title": "Gotham Steel Gardens",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1189,
+    "duration_human": "00:19:49",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Gotham Steel Gardens"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/01aq5g06.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/gotham-steel-gardens_751c62a4dca8"
+    }
+  }
+}
