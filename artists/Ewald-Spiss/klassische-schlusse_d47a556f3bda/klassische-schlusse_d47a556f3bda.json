@@ -1,0 +1,33 @@
+{
+  "id": "klassische-schlusse_d47a556f3bda",
+  "fingerprint": "d47a556f3bda7dba22df8002139fc2d26767f65f3d573b5e70560912929a5eb9",
+  "archived_at": "2026-12-08T23:55:46Z",
+  "metadata": {
+    "title": "Klassische Schlüsse",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1989",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 3226,
+    "duration_human": "00:53:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Klassische Schlüsse 1",
+      "02 Ewald Spiss - Klassische Schlüsse 2",
+      "03 Ewald Spiss - Klassische Schlüsse - Remake 1",
+      "04 Ewald Spiss - Klassische Schlüsse - Remake 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/t5d5e86x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/klassische-schlusse_d47a556f3bda"
+    }
+  }
+}
