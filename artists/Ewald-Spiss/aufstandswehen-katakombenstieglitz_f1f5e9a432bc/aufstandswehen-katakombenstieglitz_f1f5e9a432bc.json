@@ -1,0 +1,31 @@
+{
+  "id": "aufstandswehen-katakombenstieglitz_f1f5e9a432bc",
+  "fingerprint": "f1f5e9a432bce09d49f6a2634325697f211cec28b3306b7c57e71fa731d83285",
+  "archived_at": "2026-12-08T23:27:42Z",
+  "metadata": {
+    "title": "Aufstandswehen / Katakombenstieglitz",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1985",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3655,
+    "duration_human": "01:00:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Aufstandswehen",
+      "02 Ewald Spiss - Katakombenstieglitz"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mvzsqkc8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/aufstandswehen-katakombenstieglitz_f1f5e9a432bc"
+    }
+  }
+}
