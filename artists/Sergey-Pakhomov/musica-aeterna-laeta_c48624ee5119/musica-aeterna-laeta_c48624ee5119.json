@@ -1,0 +1,40 @@
+{
+  "id": "musica-aeterna-laeta_c48624ee5119",
+  "fingerprint": "c48624ee511938153a097cb6ad4ff734c9427e07af17d4e55fc94a02d23e4795",
+  "archived_at": "2026-12-08T06:30:24Z",
+  "metadata": {
+    "title": "Musica Aeterna Laeta",
+    "artist": "Sergey Pakhomov",
+    "creators": [
+      "Sergey Pakhomov"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 14402,
+    "duration_human": "04:00:02",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Sergey Pakhomov - Musica Aeterna Laeta Pt.I",
+      "02 Sergey Pakhomov - Musica Aeterna Laeta Pt.II",
+      "03 Sergey Pakhomov - Musica Aeterna Laeta Pt.III"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/aqpbi8pv.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/2osdpzyy.tar"
+        }
+      ]
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/musica-aeterna-laeta_c48624ee5119"
+    }
+  }
+}

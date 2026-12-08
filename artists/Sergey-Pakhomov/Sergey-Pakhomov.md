@@ -118,6 +118,7 @@
 | [Scope](scope_6582bc88dd2c/scope_6582bc88dd2c.md) | 2026 | FLAC | 00:50:00 | [Pomf ×2](scope_6582bc88dd2c/scope_6582bc88dd2c.md) [IA](https://archive.org/details/scope_6582bc88dd2c) |
 | [Echoes of Existence](echoes-of-existence_b5256e5ed14c/echoes-of-existence_b5256e5ed14c.md) | 2026 | FLAC | 00:40:00 | [IA](https://archive.org/details/echoes-of-existence_b5256e5ed14c) |
 | [Simplex](simplex_9bca5954e881/simplex_9bca5954e881.md) | 2026 | FLAC | 00:40:00 | [IA](https://archive.org/details/simplex_9bca5954e881) |
+| [Musica Aeterna Laeta](musica-aeterna-laeta_c48624ee5119/musica-aeterna-laeta_c48624ee5119.md) | 2026 | FLAC | 04:00:02 | [Pomf ×2](musica-aeterna-laeta_c48624ee5119/musica-aeterna-laeta_c48624ee5119.md) [IA](https://archive.org/details/musica-aeterna-laeta_c48624ee5119) |
 | [Sound Nerd](sound-nerd_6b4171ee0ab1/sound-nerd_6b4171ee0ab1.md) | 2026 | FLAC | 00:45:10 | [IA](https://archive.org/details/sound-nerd_6b4171ee0ab1) |
 | [Morbus Mentis](morbus-mentis_81e5f81f8cea/morbus-mentis_81e5f81f8cea.md) | 2026 | FLAC | 01:12:19 | [IA](https://archive.org/details/morbus-mentis_81e5f81f8cea) |
 | [Walldrone](walldrone_ce82bb843cef/walldrone_ce82bb843cef.md) | 2026 | FLAC | 02:00:00 | [IA](https://archive.org/details/walldrone_ce82bb843cef) |
