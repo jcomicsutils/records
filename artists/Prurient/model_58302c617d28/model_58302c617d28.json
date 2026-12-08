@@ -1,0 +1,31 @@
+{
+  "id": "model_58302c617d28",
+  "fingerprint": "58302c617d2830b8061507b9559caedc22831f422ee3eae70a644d37d7eacc95",
+  "archived_at": "2026-12-08T04:17:49Z",
+  "metadata": {
+    "title": "Model",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3658,
+    "duration_human": "01:00:58",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Romantics",
+      "02 Prurient - Confidence"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/dfq60n6u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/model_58302c617d28"
+    }
+  }
+}
