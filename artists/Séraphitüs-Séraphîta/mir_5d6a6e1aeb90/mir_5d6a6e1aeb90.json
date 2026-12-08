@@ -1,0 +1,33 @@
+{
+  "id": "mir_5d6a6e1aeb90",
+  "fingerprint": "5d6a6e1aeb90821ede30df1e6c51d96d9738bf03ccb30cda53e8b8aaed93fc93",
+  "archived_at": "2026-12-08T05:34:18Z",
+  "metadata": {
+    "title": "Mir",
+    "artist": "Séraphitüs-Séraphîta",
+    "creators": [
+      "Séraphitüs-Séraphîta"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1391,
+    "duration_human": "00:23:11",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Séraphitüs-Séraphîta - 🛰️",
+      "02 Séraphitüs-Séraphîta - 🛰️",
+      "03 Séraphitüs-Séraphîta - 🛰️",
+      "04 Séraphitüs-Séraphîta - 🛰️"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ub5d1tpm.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mir_5d6a6e1aeb90"
+    }
+  }
+}
