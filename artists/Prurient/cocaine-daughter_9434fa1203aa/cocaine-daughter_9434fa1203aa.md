@@ -1,5 +1,7 @@
 # Prurient — Cocaine Daughter (2015)
 
+![Cover](https://archive.org/download/cocaine-daughter_9434fa1203aa/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/tgwlyjjo.tar)
+- [Archive.org](https://archive.org/details/cocaine-daughter_9434fa1203aa)
 
 ## Tracklist
 
