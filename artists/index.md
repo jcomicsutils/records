@@ -494,6 +494,7 @@
 - [O.d.p.a.d.](O.d.p.a.d./O.d.p.a.d..md)
 - [Oathbreaker](Oathbreaker/Oathbreaker.md)
 - [Oavette](Oavette/Oavette.md)
+- [Okha](Okha/Okha.md)
 - [Okonfo Sound System](Okonfo-Sound-System/Okonfo-Sound-System.md)
 - [Olhava](Olhava/Olhava.md)
 - [Olion](Olion/Olion.md)
