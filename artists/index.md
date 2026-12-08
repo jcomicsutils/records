@@ -13,6 +13,7 @@
 - [A Small Good Thing](A-Small-Good-Thing/A-Small-Good-Thing.md)
 - [A Sunny Day in Glasgow](A-Sunny-Day-in-Glasgow/A-Sunny-Day-in-Glasgow.md)
 - [A. Yólotl](A.-Yólotl/A.-Yólotl.md)
+- [A.S.D.](A.S.D./A.S.D..md)
 - [Aaron Dilloway](Aaron-Dilloway/Aaron-Dilloway.md)
 - [Abriction](Abriction/Abriction.md)
 - [abriction](abriction/abriction.md)

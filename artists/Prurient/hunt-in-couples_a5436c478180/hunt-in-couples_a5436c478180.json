@@ -1,0 +1,32 @@
+{
+  "id": "hunt-in-couples_a5436c478180",
+  "fingerprint": "a5436c4781809ab50c2332f7c8e1be6940f3653a550962d9da509bb33d4f07d7",
+  "archived_at": "2026-12-08T01:12:42Z",
+  "metadata": {
+    "title": "Hunt in Couples",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "A.S.D."
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 822,
+    "duration_human": "00:13:42",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 A.S.D. - Findings + Ruins Of... + Turn Me Off + A Tyrant's Mother + Acceptacons",
+      "02 Prurient - All-in-Good-Time"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3ng1cl9s.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/hunt-in-couples_a5436c478180"
+    }
+  }
+}
