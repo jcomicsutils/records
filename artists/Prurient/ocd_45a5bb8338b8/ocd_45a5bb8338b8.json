@@ -1,0 +1,28 @@
+{
+  "id": "ocd_45a5bb8338b8",
+  "fingerprint": "45a5bb8338b8d44de3fcebd8e5ca77039bb8d31745c5637d2a423cb433953290",
+  "archived_at": "2026-12-08T04:47:35Z",
+  "metadata": {
+    "title": "O.C.D.",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1999",
+    "codec": "ALAC",
+    "num_tracks": 2,
+    "duration_seconds": 3906,
+    "duration_human": "01:05:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Pen",
+      "02 Prurient - Dryer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/knilte90.tar"
+    }
+  }
+}
