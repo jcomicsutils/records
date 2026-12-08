@@ -119,3 +119,4 @@
 | [field notes | 062426](field-notes-062426_d6516a987f18/field-notes-062426_d6516a987f18.md) | 2026 | FLAC | 00:18:02 | [Pomf](https://pomf2.lain.la/f/afduczkh.tar) [IA](https://archive.org/details/field-notes-062426_d6516a987f18) |
 | [REFLECTIX](reflectix_2ae32eb3bd2a/reflectix_2ae32eb3bd2a.md) | 2026 | FLAC | 00:14:59 | [Pomf](https://pomf2.lain.la/f/mcq7vzme.tar) [IA](https://archive.org/details/reflectix_2ae32eb3bd2a) |
 | [Four Improvisations](four-improvisations_d9080aa5a41d/four-improvisations_d9080aa5a41d.md) | 2026 | FLAC | 00:13:50 | [Pomf](https://pomf2.lain.la/f/hcvip9vh.tar) [IA](https://archive.org/details/four-improvisations_d9080aa5a41d) |
+| [Burnt Orange: Hiroshima — Autumn 1945](burnt-orange-hiroshima-autumn-1945_245d43e067dd/burnt-orange-hiroshima-autumn-1945_245d43e067dd.md) | 2026 | FLAC | 00:52:27 | [Pomf](https://pomf2.lain.la/f/f6qaieeg.tar) [IA](https://archive.org/details/burnt-orange-hiroshima-autumn-1945_245d43e067dd) |

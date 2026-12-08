@@ -1,0 +1,33 @@
+{
+  "id": "burnt-orange-hiroshima-autumn-1945_245d43e067dd",
+  "fingerprint": "245d43e067dd4051bf9bfb59e1a15bbf1f377a4a816eb4291ca446df4cd8dcae",
+  "archived_at": "2026-12-08T05:31:15Z",
+  "metadata": {
+    "title": "Burnt Orange: Hiroshima — Autumn 1945",
+    "artist": "Séraphitüs-Séraphîta",
+    "creators": [
+      "Séraphitüs-Séraphîta"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 3147,
+    "duration_human": "00:52:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Séraphitüs-Séraphîta - 1.1",
+      "02 Séraphitüs-Séraphîta - 2.1",
+      "03 Séraphitüs-Séraphîta - 1.2",
+      "04 Séraphitüs-Séraphîta - 2.2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/f6qaieeg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/burnt-orange-hiroshima-autumn-1945_245d43e067dd"
+    }
+  }
+}
