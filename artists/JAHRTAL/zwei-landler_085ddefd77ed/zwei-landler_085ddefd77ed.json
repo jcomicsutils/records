@@ -1,0 +1,31 @@
+{
+  "id": "zwei-landler_085ddefd77ed",
+  "fingerprint": "085ddefd77edc743ce55f617cbeb9d0dc2e9c9d155c01c2acbc4693638c405fe",
+  "archived_at": "2026-12-08T23:10:54Z",
+  "metadata": {
+    "title": "Zwei Landler",
+    "artist": "JAHRTAL",
+    "creators": [
+      "JAHRTAL"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 646,
+    "duration_human": "00:10:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 JAHRTAL - Der Kugelete",
+      "02 JAHRTAL - Der Stricker Landler"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vwe8iefz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/zwei-landler_085ddefd77ed"
+    }
+  }
+}
