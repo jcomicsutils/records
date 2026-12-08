@@ -1,0 +1,50 @@
+{
+  "id": "magnified-healing_7fc0e5b76348",
+  "fingerprint": "7fc0e5b7634825a4393f51a562e4a8f15f89e7bf3b0bf4806a15b415edbb43f5",
+  "archived_at": "2026-12-08T03:54:10Z",
+  "metadata": {
+    "title": "Magnified Healing",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "T.E.F.",
+      "Richard Ramirez",
+      "ze'rØ-sum"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 18,
+    "duration_seconds": 3945,
+    "duration_human": "01:05:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 T.E.F. - Entropic (Cold Comfort)",
+      "02 T.E.F. - Contested Sidereal Influence",
+      "03 T.E.F. - Headlong Rush Towards the Infinite",
+      "04 T.E.F. - _ _ _ - _ _ _ _ -",
+      "05 Prurient - Saint Francis",
+      "06 Prurient - Chicken Little",
+      "07 Prurient - Inebriation",
+      "08 Prurient - Clammy Brow",
+      "09 Prurient - Time Heals All Wounds",
+      "10 Prurient - Ghost Snuff",
+      "11 Prurient - Snuff Lore",
+      "12 Prurient - Babayaga",
+      "13 Prurient - Abayaya",
+      "14 Prurient - Ignominy",
+      "15 Prurient - Iodine",
+      "16 Richard Ramirez & ze'rØ-sum - Begin the Revelation",
+      "17 Richard Ramirez - In Red & Black",
+      "18 Richard Ramirez - Still/Capricorn"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hxdtzpnc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/magnified-healing_7fc0e5b76348"
+    }
+  }
+}
