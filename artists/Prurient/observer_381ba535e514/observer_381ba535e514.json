@@ -1,0 +1,33 @@
+{
+  "id": "observer_381ba535e514",
+  "fingerprint": "381ba535e51415a8d9894b7268e40b35230717e2e9caf62410afc00907110fa1",
+  "archived_at": "2026-12-08T04:51:11Z",
+  "metadata": {
+    "title": "Observer",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 3516,
+    "duration_human": "00:58:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - I Want to Kiss You While I'm Burning",
+      "02 Prurient - Trivial Matters",
+      "03 Prurient - Next Door It's Quiet",
+      "04 Prurient - Beauty"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qx5ohe27.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/observer_381ba535e514"
+    }
+  }
+}
