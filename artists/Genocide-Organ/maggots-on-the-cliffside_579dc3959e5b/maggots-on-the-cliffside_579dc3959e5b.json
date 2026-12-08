@@ -1,0 +1,34 @@
+{
+  "id": "maggots-on-the-cliffside_579dc3959e5b",
+  "fingerprint": "579dc3959e5b4406e16118833b6ae7f1dc087fbda85cbd22d7bd3e241fba599d",
+  "archived_at": "2026-12-08T03:40:20Z",
+  "metadata": {
+    "title": "Maggots on the Cliffside",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Genocide Organ"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2135,
+    "duration_human": "00:35:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Genocide Organ, Prurient - Maggots on the Cliffside",
+      "02 Genocide Organ, Prurient - John Wayne",
+      "03 Genocide Organ, Prurient - The Holy Lance",
+      "04 Genocide Organ, Prurient - Ear Necklace"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ja71eum7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/maggots-on-the-cliffside_579dc3959e5b"
+    }
+  }
+}
