@@ -33,6 +33,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/io9kv9ld.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lichtbuch-2_acd3e5143a8f"
     }
   }
 }

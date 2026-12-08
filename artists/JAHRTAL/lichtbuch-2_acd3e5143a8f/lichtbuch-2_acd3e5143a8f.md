@@ -1,5 +1,7 @@
 # JAHRTAL, RDYG — Lichtbuch 2 (2020)
 
+![Cover](https://archive.org/download/lichtbuch-2_acd3e5143a8f/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | JAHRTAL, RDYG |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/io9kv9ld.tar)
+- [Archive.org](https://archive.org/details/lichtbuch-2_acd3e5143a8f)
 
 ## Tracklist
 
