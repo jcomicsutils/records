@@ -575,6 +575,7 @@
 - [Samira Arianne](Samira-Arianne/Samira-Arianne.md)
 - [Sarin](Sarin/Sarin.md)
 - [Satanic Affliction](Satanic-Affliction/Satanic-Affliction.md)
+- [Sbarro](Sbarro/Sbarro.md)
 - [Scattered Castles](Scattered-Castles/Scattered-Castles.md)
 - [Schwarzer Tag](Schwarzer-Tag/Schwarzer-Tag.md)
 - [Sebastian Tomb](Sebastian-Tomb/Sebastian-Tomb.md)

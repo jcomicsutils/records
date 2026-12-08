@@ -1,0 +1,31 @@
+{
+  "id": "floating_bb4e45130214",
+  "fingerprint": "bb4e4513021469f074ae213a483b9a8bf85775066b75d2abac79f0af1ca32d79",
+  "archived_at": "2026-12-08T22:11:24Z",
+  "metadata": {
+    "title": "Floating",
+    "artist": "Sbarro",
+    "creators": [
+      "Sbarro"
+    ],
+    "year": "2008",
+    "codec": "Opus",
+    "num_tracks": 2,
+    "duration_seconds": 1156,
+    "duration_human": "00:19:16",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Sbarro - Floating",
+      "02 Sbarro - Tundra Babe"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/fc1ins4d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/floating_bb4e45130214"
+    }
+  }
+}
