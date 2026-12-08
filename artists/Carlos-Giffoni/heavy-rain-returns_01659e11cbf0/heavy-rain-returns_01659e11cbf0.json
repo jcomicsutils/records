@@ -1,0 +1,32 @@
+{
+  "id": "heavy-rain-returns_01659e11cbf0",
+  "fingerprint": "01659e11cbf0c2de6c64679a035cccf442aac1f14fb9621cacccbc40df6d4166",
+  "archived_at": "2026-12-08T01:03:01Z",
+  "metadata": {
+    "title": "Heavy Rain Returns",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Carlos Giffoni"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2017,
+    "duration_human": "00:33:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Carlos Giffoni & Prurient - [untitled]",
+      "02 Carlos Giffoni & Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mae1o9ry.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/heavy-rain-returns_01659e11cbf0"
+    }
+  }
+}
