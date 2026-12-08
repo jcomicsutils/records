@@ -1,0 +1,39 @@
+{
+  "id": "auf-horchposten_070de68c5ca0",
+  "fingerprint": "070de68c5ca008def1b5f8b069d55ef5486edaefbfddbc85c9ad50175429a678",
+  "archived_at": "2026-12-08T23:22:58Z",
+  "metadata": {
+    "title": "Auf Horchposten",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1988",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 3703,
+    "duration_human": "01:01:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Geschabe",
+      "02 Ewald Spiss - Abruf",
+      "03 Ewald Spiss - Schnalzen",
+      "04 Ewald Spiss - Störung",
+      "05 Ewald Spiss - Teichposten",
+      "06 Ewald Spiss - Walz zu",
+      "07 Ewald Spiss - Beckenschleifen",
+      "08 Ewald Spiss - Schwingpuls",
+      "09 Ewald Spiss - Rezitativ",
+      "10 Ewald Spiss - Wiederkunft"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zue6tcg1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/auf-horchposten_070de68c5ca0"
+    }
+  }
+}
