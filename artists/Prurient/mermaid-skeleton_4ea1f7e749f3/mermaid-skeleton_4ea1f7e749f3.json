@@ -1,0 +1,31 @@
+{
+  "id": "mermaid-skeleton_4ea1f7e749f3",
+  "fingerprint": "4ea1f7e749f3c13d4a19d1a62e06d8cfa135d96146364aee446f2fa2f3d52230",
+  "archived_at": "2026-12-08T04:09:15Z",
+  "metadata": {
+    "title": "Mermaid Skeleton",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1819,
+    "duration_human": "00:30:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Body Fluids Are Unclean / Waking Meals",
+      "02 Prurient - Strangite Animal Sacrifices / Churching of Women"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o2bd0nak.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mermaid-skeleton_4ea1f7e749f3"
+    }
+  }
+}
