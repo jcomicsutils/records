@@ -541,6 +541,7 @@
 - [Rave Exorcist](Rave-Exorcist/Rave-Exorcist.md)
 - [Raw Sun Of Endless Dust Valley](Raw-Sun-Of-Endless-Dust-Valley/Raw-Sun-Of-Endless-Dust-Valley.md)
 - [RDKPL](RDKPL/RDKPL.md)
+- [RDYG](RDYG/RDYG.md)
 - [Red Brick Stasis](Red-Brick-Stasis/Red-Brick-Stasis.md)
 - [RED KOSMOS](RED-KOSMOS/RED-KOSMOS.md)
 - [REKOLLEKTOR](REKOLLEKTOR/REKOLLEKTOR.md)
