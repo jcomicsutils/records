@@ -1,0 +1,33 @@
+{
+  "id": "guide-to-grooming_dd40224a9e08",
+  "fingerprint": "dd40224a9e08a3e97ad2cc7bcdc3a0df7861bfe717536b3e3657d70420f6b541",
+  "archived_at": "2026-12-08T01:01:19Z",
+  "metadata": {
+    "title": "Guide to Grooming",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 1176,
+    "duration_human": "00:19:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Have Mercy, Lord Have Mercy",
+      "02 Prurient - Maji",
+      "03 Prurient - Arson: Band-Aid",
+      "04 Prurient - Fire Alarm (The Language of the Body)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/20s25ucl.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/guide-to-grooming_dd40224a9e08"
+    }
+  }
+}
