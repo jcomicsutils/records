@@ -22,6 +22,9 @@
   "hosts": {
     "archive_org": {
       "url": "https://archive.org/details/102-under-the-control-of-a-loving-disposition_95c530d977ee"
+    },
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/249wqdet.tar"
     }
   }
 }
