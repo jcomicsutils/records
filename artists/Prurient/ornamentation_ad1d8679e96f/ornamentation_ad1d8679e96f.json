@@ -1,0 +1,33 @@
+{
+  "id": "ornamentation_ad1d8679e96f",
+  "fingerprint": "ad1d8679e96f32dde991ab7903552e3f8e1deb1ff52f0190060ce05da4c60a6d",
+  "archived_at": "2026-12-08T04:59:30Z",
+  "metadata": {
+    "title": "Ornamentation",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Goose"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 4175,
+    "duration_human": "01:09:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Sight for Sore Eyes",
+      "02 Goose - Beauty Is in the Eye of the Beholder",
+      "03 Prurient & Goose - A Marriage of Equals"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kqawi6ec.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ornamentation_ad1d8679e96f"
+    }
+  }
+}

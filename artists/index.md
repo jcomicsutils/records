@@ -282,6 +282,7 @@
 - [Gnarled Fingers](Gnarled-Fingers/Gnarled-Fingers.md)
 - [González & Steenkiste](González-&-Steenkiste/González-&-Steenkiste.md)
 - [Gonçalo Almeida & Rutger Zuydervelt](Gonçalo-Almeida-&-Rutger-Zuydervelt/Gonçalo-Almeida-&-Rutger-Zuydervelt.md)
+- [Goose](Goose/Goose.md)
 - [Gordon Buss](Gordon-Buss/Gordon-Buss.md)
 - [Gougar](Gougar/Gougar.md)
 - [Grand Goat Glorification](Grand-Goat-Glorification/Grand-Goat-Glorification.md)
