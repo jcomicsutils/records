@@ -1,0 +1,33 @@
+{
+  "id": "lily-of-the-valley-return-of-happiness_111568048de3",
+  "fingerprint": "111568048de333ac880e711c5f3929fbf573236824d6b50bd29db2a3bf8795ce",
+  "archived_at": "2026-12-08T03:34:19Z",
+  "metadata": {
+    "title": "Lily of the Valley / Return of Happiness",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1120,
+    "duration_human": "00:18:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Pipes and Water",
+      "02 Prurient - Whom Youth Makes So Fair",
+      "03 Prurient - Seductress of the Nightingale",
+      "04 Prurient - I Have a Message for You"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pqaktwxw.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lily-of-the-valley-return-of-happiness_111568048de3"
+    }
+  }
+}
