@@ -1,0 +1,35 @@
+{
+  "id": "palm-tree-corpse_b140f032fc55",
+  "fingerprint": "b140f032fc55d12b3610e5ee2933f0b7d16fc9a82bc4c5aa448f4e32a02397f1",
+  "archived_at": "2026-12-08T05:18:49Z",
+  "metadata": {
+    "title": "Palm Tree Corpse",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 1830,
+    "duration_human": "00:30:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - People Dressed in Disguises",
+      "02 Prurient - People Wear Masks",
+      "03 Prurient - Decorated With Roses",
+      "04 Prurient - Taken to the Brook and Washed",
+      "05 Prurient - Severed Penises Beaten Against Her Statue",
+      "06 Prurient - Music and Dancing Ensued"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/uzcml32l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/palm-tree-corpse_b140f032fc55"
+    }
+  }
+}
