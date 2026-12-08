@@ -1,0 +1,31 @@
+{
+  "id": "zwei-lieder_37ff4c15e309",
+  "fingerprint": "37ff4c15e309c1c74ed955a0d97af7720077f295c3e39ad78792009217dddfb9",
+  "archived_at": "2026-12-08T23:16:31Z",
+  "metadata": {
+    "title": "Zwei Lieder",
+    "artist": "JAHRTAL",
+    "creators": [
+      "JAHRTAL"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 846,
+    "duration_human": "00:14:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 JAHRTAL - Klein wild Vögelein",
+      "02 JAHRTAL - Abschied"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gha8bb2d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/zwei-lieder_37ff4c15e309"
+    }
+  }
+}

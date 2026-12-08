@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Zwei Lieder](zwei-lieder_37ff4c15e309/zwei-lieder_37ff4c15e309.md) | 2007 | FLAC | 00:14:06 | [Pomf](https://pomf2.lain.la/f/gha8bb2d.tar) [IA](https://archive.org/details/zwei-lieder_37ff4c15e309) |
 | [Lichtbuch](lichtbuch_17bbfaa59e86/lichtbuch_17bbfaa59e86.md) | 2007 | FLAC | 01:15:48 | [Pomf](https://pomf2.lain.la/f/f698y5av.tar) [IA](https://archive.org/details/lichtbuch_17bbfaa59e86) |
 | [William Blake - Lieder von Unschuld und Widerfahren](william-blake-lieder-von-unschuld-und-widerfahren_0520e910353d/william-blake-lieder-von-unschuld-und-widerfahren_0520e910353d.md) | 2009 | FLAC | 01:06:52 | [Pomf](https://pomf2.lain.la/f/rdsngs0r.tar) [IA](https://archive.org/details/william-blake-lieder-von-unschuld-und-widerfahren_0520e910353d) |
 | [Reprisen und Instrumentalstuecke](reprisen-und-instrumentalstuecke_b0c6d6bc8f73/reprisen-und-instrumentalstuecke_b0c6d6bc8f73.md) | 2011 | FLAC | 00:52:44 | [Pomf](https://pomf2.lain.la/f/f7ustpla.tar) [IA](https://archive.org/details/reprisen-und-instrumentalstuecke_b0c6d6bc8f73) |
