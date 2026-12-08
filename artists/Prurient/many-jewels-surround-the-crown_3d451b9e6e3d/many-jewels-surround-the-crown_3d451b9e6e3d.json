@@ -1,0 +1,31 @@
+{
+  "id": "many-jewels-surround-the-crown_3d451b9e6e3d",
+  "fingerprint": "3d451b9e6e3d0d4771de5b4c6002f099e06aa769b9661ac9e8972bcd8960e158",
+  "archived_at": "2026-12-08T04:02:07Z",
+  "metadata": {
+    "title": "Many Jewels Surround the Crown",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 434,
+    "duration_human": "00:07:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Many Jewels Surround the Crown (The District)",
+      "02 Prurient - Many Jewels Surround the Crown (Instrumental)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pnij42nc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/many-jewels-surround-the-crown_3d451b9e6e3d"
+    }
+  }
+}
