@@ -1,0 +1,31 @@
+{
+  "id": "fossil_f0fbaa50fedc",
+  "fingerprint": "f0fbaa50fedc4f3ec619b9e26f7c41901c20a8ce3c4bd099380d845c0f48f2a7",
+  "archived_at": "2026-12-08T00:00:00Z",
+  "metadata": {
+    "title": "Fossil",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3496,
+    "duration_human": "00:58:16",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - With You",
+      "02 Prurient - Waiting"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vrpuxc2x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/fossil_f0fbaa50fedc"
+    }
+  }
+}
