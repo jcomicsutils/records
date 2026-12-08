@@ -1,0 +1,30 @@
+{
+  "id": "of-the-memories-of-friends_a6f3a922666e",
+  "fingerprint": "a6f3a922666eea7024196002360287e3dfd7408c58ed79b47eccbc8c1e70a3da",
+  "archived_at": "2026-12-08T04:54:12Z",
+  "metadata": {
+    "title": "Of the Memories of Friends",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 3040,
+    "duration_human": "00:50:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - You Weren't Worth the Paper You Were Printed on (The Sun)",
+      "02 Prurient - They Found You Shattered on the Concrete (The Moon)",
+      "03 Prurient - Two Golden Stick Webs (The Day)",
+      "04 Prurient - Annihilation of the Vagina (The Night)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/99ejr6ma.tar"
+    }
+  }
+}
