@@ -1,0 +1,33 @@
+{
+  "id": "mummification-and-prayer_81ec5902a02a",
+  "fingerprint": "81ec5902a02af44e3a90a77c92b35d4166c03cec64a48c5c0d832f0c83a6a5ab",
+  "archived_at": "2026-12-08T04:20:49Z",
+  "metadata": {
+    "title": "Mummification and Prayer",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 3547,
+    "duration_human": "00:59:07",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Untitled 1",
+      "02 Prurient - Untitled 2",
+      "03 Prurient - Untitled 3",
+      "04 Prurient - Untitled 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tegnb5ca.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mummification-and-prayer_81ec5902a02a"
+    }
+  }
+}
