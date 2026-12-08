@@ -1,0 +1,34 @@
+{
+  "id": "raw_3686464ab4fc",
+  "fingerprint": "3686464ab4fc592e2545d660c2bc7c675f4ec43962115b74cb1df54ae7c28712",
+  "archived_at": "2026-12-08T06:17:13Z",
+  "metadata": {
+    "title": "Raw!",
+    "artist": "Putrefactive Winter / Angel B.",
+    "creators": [
+      "Putrefactive Winter / Angel B.",
+      "Putrefactive Winter",
+      "Angel B."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2494,
+    "duration_human": "00:41:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Putrefactive Winter - Propulseur pour l'âme",
+      "02 Putrefactive Winter - Engraving eternity onto a human",
+      "03 Angel B. - Alamance Standard"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/brtll4yd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/raw_3686464ab4fc"
+    }
+  }
+}

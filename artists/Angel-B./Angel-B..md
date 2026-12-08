@@ -44,3 +44,4 @@
 | [Hate *(with Angel Brügger, Sado Rituals, Olion, Silver Dove)*](hate_1794595424/hate_1794595424.md) | 2026 | FLAC | 01:04:49 | [Pomf](https://pomf2.lain.la/f/6f8q7xe7.tar) [IA](https://archive.org/details/hate_af38061825bb) |
 | [In Love With Victimhood](in-love-with-victimhood_9501b743a4c9/in-love-with-victimhood_9501b743a4c9.md) | 2026 | FLAC | 00:22:30 | [Pomf](https://pomf2.lain.la/f/rfujreo6.tar) [IA](https://archive.org/details/in-love-with-victimhood_9501b743a4c9) |
 | [Hate *(with Angel Brügger, Sado Rituals, Olion, Silver Dove)*](hate_af38061825bb/hate_af38061825bb.md) | 2026 | FLAC | 01:04:49 | [Pomf](https://pomf2.lain.la/f/6f8q7xe7.tar) [IA](https://archive.org/details/hate_af38061825bb) |
+| [Raw! *(with Putrefactive Winter / Angel B., Putrefactive Winter)*](raw_3686464ab4fc/raw_3686464ab4fc.md) | 2026 | FLAC | 00:41:34 | [Pomf](https://pomf2.lain.la/f/brtll4yd.tar) [IA](https://archive.org/details/raw_3686464ab4fc) |

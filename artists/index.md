@@ -530,6 +530,8 @@
 - [Protomit](Protomit/Protomit.md)
 - [Prurient](Prurient/Prurient.md)
 - [Psycodrama](Psycodrama/Psycodrama.md)
+- [Putrefactive Winter](Putrefactive-Winter/Putrefactive-Winter.md)
+- [Putrefactive Winter / Angel B.](Putrefactive-Winter-Angel-B./Putrefactive-Winter-Angel-B..md)
 - [P~R~Z](P~R~Z/P~R~Z.md)
 - [Quad Sax](Quad-Sax/Quad-Sax.md)
 - [R](R/R.md)
