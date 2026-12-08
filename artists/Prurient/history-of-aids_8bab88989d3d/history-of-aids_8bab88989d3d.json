@@ -1,0 +1,44 @@
+{
+  "id": "history-of-aids_8bab88989d3d",
+  "fingerprint": "8bab88989d3dba613b0c8394d0e91de43f01daeab4c1b716e33a07e6cacbb0d4",
+  "archived_at": "2026-12-08T01:06:00Z",
+  "metadata": {
+    "title": "History of Aids",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2002",
+    "codec": "FLAC",
+    "num_tracks": 15,
+    "duration_seconds": 2728,
+    "duration_human": "00:45:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Precious Love",
+      "02 Prurient - Thorns",
+      "03 Prurient - Worries",
+      "04 Prurient - Surrender",
+      "05 Prurient - Diziness",
+      "06 Prurient - Hallucination",
+      "07 Prurient - Vertigo",
+      "08 Prurient - Bittersweet",
+      "09 Prurient - Shawl",
+      "10 Prurient - Garden",
+      "11 Prurient - Spinning Wheel",
+      "12 Prurient - Nourish",
+      "13 Prurient - Trap",
+      "14 Prurient - Wine",
+      "15 Prurient - Secret"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xl0mkyx6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/history-of-aids_8bab88989d3d"
+    }
+  }
+}
