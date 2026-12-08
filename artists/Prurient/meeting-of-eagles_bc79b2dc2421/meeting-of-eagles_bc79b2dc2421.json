@@ -1,0 +1,41 @@
+{
+  "id": "meeting-of-eagles_bc79b2dc2421",
+  "fingerprint": "bc79b2dc24218a4e9466eac82a24061cd83888e143d23841e05fdf4c07f5db31",
+  "archived_at": "2026-12-08T04:04:57Z",
+  "metadata": {
+    "title": "Meeting of Eagles",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 12,
+    "duration_seconds": 892,
+    "duration_human": "00:14:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Tied Backwards in the Chair",
+      "02 Prurient - Save Skin",
+      "03 Prurient - Criminal Energy",
+      "04 Prurient - Wine Bag",
+      "05 Prurient - Corpse Behind Bars",
+      "06 Prurient - Working Towards Him",
+      "07 Prurient - Generations of Adam",
+      "08 Prurient - Marsh of the Missing Paratroopers",
+      "09 Prurient - Station Mutilation",
+      "10 Prurient - Screaming Eagle Radio",
+      "11 Prurient - Eclipse of the Wearer",
+      "12 Prurient - Marriage Crown"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sxx143ea.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/meeting-of-eagles_bc79b2dc2421"
+    }
+  }
+}
