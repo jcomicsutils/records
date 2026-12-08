@@ -33,6 +33,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/mu7emxvf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/allerscheinheiligenblumchen_292af25449aa"
     }
   }
 }
