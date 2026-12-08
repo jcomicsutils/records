@@ -1,0 +1,30 @@
+{
+  "id": "live-at-the-bulb-clubhouse_3e8d33ce75de",
+  "fingerprint": "3e8d33ce75deaf193f82403cd70f658d5537c7323429bed1cd560a023eb0c01e",
+  "archived_at": "2026-12-08T03:36:54Z",
+  "metadata": {
+    "title": "Live at the Bulb Clubhouse",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2001",
+    "codec": "ALAC",
+    "num_tracks": 1,
+    "duration_seconds": 554,
+    "duration_human": "00:09:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Live at the Bulb Clubhouse"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/i9oujc2b.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-at-the-bulb-clubhouse_3e8d33ce75de"
+    }
+  }
+}
