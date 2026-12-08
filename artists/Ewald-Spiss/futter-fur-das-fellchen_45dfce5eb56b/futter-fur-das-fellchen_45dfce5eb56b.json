@@ -1,0 +1,34 @@
+{
+  "id": "futter-fur-das-fellchen_45dfce5eb56b",
+  "fingerprint": "45dfce5eb56b63d3a46ff28aba105a6b847faefbe65a9fe6aa8a3e3136bc8559",
+  "archived_at": "2026-12-08T23:38:41Z",
+  "metadata": {
+    "title": "Futter für das Fellchen",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1989",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3723,
+    "duration_human": "01:02:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Lachen und Stäbe",
+      "02 Ewald Spiss - Tanz auf schwerem Wasser",
+      "03 Ewald Spiss - Zusehends Mehr",
+      "04 Ewald Spiss - Dritte Übung",
+      "05 Ewald Spiss - Futter für das Fellchen"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jg1dovhc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/futter-fur-das-fellchen_45dfce5eb56b"
+    }
+  }
+}
