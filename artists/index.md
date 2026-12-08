@@ -248,6 +248,7 @@
 - [Eyes Of The Future Past](Eyes-Of-The-Future-Past/Eyes-Of-The-Future-Past.md)
 - [Fabio Keiner](Fabio-Keiner/Fabio-Keiner.md)
 - [Fail & Signalstoerung](Fail-&-Signalstoerung/Fail-&-Signalstoerung.md)
+- [Failing Lights](Failing-Lights/Failing-Lights.md)
 - [Father Noark](Father-Noark/Father-Noark.md)
 - [FEAN](FEAN/FEAN.md)
 - [Federico Durand](Federico-Durand/Federico-Durand.md)
