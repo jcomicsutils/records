@@ -111,6 +111,7 @@
 - [Brìghde Chaimbeul](Brìghde-Chaimbeul/Brìghde-Chaimbeul.md)
 - [Burial Garden](Burial-Garden/Burial-Garden.md)
 - [burning air](burning-air/burning-air.md)
+- [Burning Star Core](Burning-Star-Core/Burning-Star-Core.md)
 - [Burning Witch](Burning-Witch/Burning-Witch.md)
 - [C. Ward](C.-Ward/C.-Ward.md)
 - [Cadu Tenório](Cadu-Tenório/Cadu-Tenório.md)
