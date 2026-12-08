@@ -1,0 +1,39 @@
+{
+  "id": "noise-for-halloween-night_2ca0d014da9a",
+  "fingerprint": "2ca0d014da9a06d0bcccb07d5f01f1fc054925ecfdb51d6ec3da48a4e89ab3c6",
+  "archived_at": "2026-12-08T04:34:54Z",
+  "metadata": {
+    "title": "Noise for Halloween Night",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 2854,
+    "duration_human": "00:47:34",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Celebration of Mortality (Halloween)",
+      "02 Prurient - Home Invasion (October 31st)",
+      "03 Prurient - Hellraiser Electronics",
+      "04 Prurient - Transylvanian Annihilation",
+      "05 Prurient - Incomplete Resurrection (Mary Shelley's Frankenstein)",
+      "06 Prurient - Choir of Vampires",
+      "07 Prurient - Obituary Bright Moon",
+      "08 Prurient - Graveyard Voyeurism (Dedicated to Phantasm)",
+      "09 Prurient - Poison Apple",
+      "10 Prurient - Victims of Eternal Doom"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zsvf6udg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/noise-for-halloween-night_2ca0d014da9a"
+    }
+  }
+}
