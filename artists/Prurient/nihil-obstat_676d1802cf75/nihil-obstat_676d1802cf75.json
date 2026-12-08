@@ -1,0 +1,31 @@
+{
+  "id": "nihil-obstat_676d1802cf75",
+  "fingerprint": "676d1802cf75dc0b9cb416a10eb3ff0f71ee4accb2b63c39c385f0014dd2e8fa",
+  "archived_at": "2026-12-08T04:31:43Z",
+  "metadata": {
+    "title": "Nihil Obstat",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 287,
+    "duration_human": "00:04:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - I Give Myself to Mary",
+      "02 Prurient - I Promise Mary"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e3r6zlo8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nihil-obstat_676d1802cf75"
+    }
+  }
+}
