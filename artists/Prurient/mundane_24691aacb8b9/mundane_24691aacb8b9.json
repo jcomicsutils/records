@@ -1,0 +1,32 @@
+{
+  "id": "mundane_24691aacb8b9",
+  "fingerprint": "24691aacb8b95ffbedfc6e96f9edf88831a5aded2f60119c9b62233068c0b1f4",
+  "archived_at": "2026-12-08T04:30:30Z",
+  "metadata": {
+    "title": "Mundane",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Sickness"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1197,
+    "duration_human": "00:19:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Sickness - What Is Left Still Burns",
+      "02 Prurient - Pasture"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nylwceuf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mundane_24691aacb8b9"
+    }
+  }
+}
