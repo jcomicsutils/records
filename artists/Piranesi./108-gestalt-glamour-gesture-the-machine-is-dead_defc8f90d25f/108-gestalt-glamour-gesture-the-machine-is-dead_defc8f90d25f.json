@@ -1,0 +1,30 @@
+{
+  "id": "108-gestalt-glamour-gesture-the-machine-is-dead_defc8f90d25f",
+  "fingerprint": "defc8f90d25fcb1914c971a0059327e2e70a70ebb204c04eab412e4da9306df7",
+  "archived_at": "2026-12-08T22:07:09Z",
+  "metadata": {
+    "title": "108. Gestalt Glamour Gesture. (The Machine Is Dead)",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 3180,
+    "duration_human": "00:53:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - Gestalt Glamour Gesture. (The Machine Is Dead)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3g0a8019.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/108-gestalt-glamour-gesture-the-machine-is-dead_defc8f90d25f"
+    }
+  }
+}
