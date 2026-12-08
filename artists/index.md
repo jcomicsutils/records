@@ -340,6 +340,7 @@
 - [Jack O' the Clock](Jack-O'-the-Clock/Jack-O'-the-Clock.md)
 - [Jack Rose](Jack-Rose/Jack-Rose.md)
 - [Jacken Elswyth](Jacken-Elswyth/Jacken-Elswyth.md)
+- [JAHRTAL](JAHRTAL/JAHRTAL.md)
 - [James Shearman](James-Shearman/James-Shearman.md)
 - [Jason Campbell](Jason-Campbell/Jason-Campbell.md)
 - [JEAN ALBA](JEAN-ALBA/JEAN-ALBA.md)
