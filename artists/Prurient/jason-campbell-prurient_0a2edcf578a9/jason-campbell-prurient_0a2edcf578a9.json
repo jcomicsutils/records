@@ -1,0 +1,35 @@
+{
+  "id": "jason-campbell-prurient_0a2edcf578a9",
+  "fingerprint": "0a2edcf578a93e5ead78d36875992dd27a8e0dd376912225fdcd41c3faaf765c",
+  "archived_at": "2026-12-08T03:16:18Z",
+  "metadata": {
+    "title": "Jason Campbell / Prurient",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Jason Campbell"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 3537,
+    "duration_human": "00:58:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Jason Campbell - World Domination",
+      "02 Jason Campbell - Cannibal Cats",
+      "03 Jason Campbell - Moist and Meaty",
+      "04 Jason Campbell - The Dread",
+      "05 Prurient - Quary"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lxwhsuqn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/jason-campbell-prurient_0a2edcf578a9"
+    }
+  }
+}
