@@ -238,6 +238,7 @@
 - [EVE](EVE/EVE.md)
 - [Eve Tera](Eve-Tera/Eve-Tera.md)
 - [Ever Present Orchestra](Ever-Present-Orchestra/Ever-Present-Orchestra.md)
+- [Ewald Spiss](Ewald-Spiss/Ewald-Spiss.md)
 - [Ex Spiritist](Ex-Spiritist/Ex-Spiritist.md)
 - [Exhibit A](Exhibit-A/Exhibit-A.md)
 - [existent/nonexistent](existentnonexistent/existentnonexistent.md)
