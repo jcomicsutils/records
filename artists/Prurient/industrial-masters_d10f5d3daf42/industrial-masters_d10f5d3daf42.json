@@ -1,0 +1,33 @@
+{
+  "id": "industrial-masters_d10f5d3daf42",
+  "fingerprint": "d10f5d3daf42ab0b0a664b8121ba6c49c7cc2f2d4bf7ed12cd20da2a46606f3d",
+  "archived_at": "2026-12-08T03:11:44Z",
+  "metadata": {
+    "title": "Industrial Masters",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1454,
+    "duration_human": "00:24:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Viet Cong Industrial Massacre",
+      "02 Prurient - Fire-Matter Sticking to Things",
+      "03 Prurient - On the River Styx",
+      "04 Prurient - The Dust of My Father"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rjf5cqo7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/industrial-masters_d10f5d3daf42"
+    }
+  }
+}
