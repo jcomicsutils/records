@@ -1,0 +1,32 @@
+{
+  "id": "hardenberg-zitate_415e30dff6ed",
+  "fingerprint": "415e30dff6ed14ffc2280d4d3c9906df06a66a951d5e91daac2d13f622d18e83",
+  "archived_at": "2026-12-08T23:48:21Z",
+  "metadata": {
+    "title": "Hardenberg-Zitate",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1991",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2117,
+    "duration_human": "00:35:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Zitat 1",
+      "02 Ewald Spiss - Zitat 2",
+      "03 Ewald Spiss - Zitat 3"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cb4kxx4m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/hardenberg-zitate_415e30dff6ed"
+    }
+  }
+}
