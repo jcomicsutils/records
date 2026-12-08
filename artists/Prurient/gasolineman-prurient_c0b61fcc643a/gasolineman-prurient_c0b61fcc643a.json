@@ -24,6 +24,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/gkwluetx.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/gasolineman-prurient_c0b61fcc643a"
     }
   }
 }
