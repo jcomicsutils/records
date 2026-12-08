@@ -1,0 +1,30 @@
+{
+  "id": "ken-erdedy_c45343a0d765",
+  "fingerprint": "c45343a0d765ca612e090fe56e62a886420c2abb36931f09cae6734b2c194a2e",
+  "archived_at": "2026-12-08T06:06:21Z",
+  "metadata": {
+    "title": "Ken Erdedy",
+    "artist": "Angel B.",
+    "creators": [
+      "Angel B."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1800,
+    "duration_human": "00:30:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Angel B. - Ken Erdedy"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jjgiamig.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ken-erdedy_c45343a0d765"
+    }
+  }
+}
