@@ -1,0 +1,38 @@
+{
+  "id": "die-augen-sind-nur-perlen-einer-kette_e662d89b6343",
+  "fingerprint": "e662d89b6343b21efbf74c343a979937bd4668579e8343342346f4b47991d730",
+  "archived_at": "2026-12-08T23:33:00Z",
+  "metadata": {
+    "title": "Die Augen sind nur Perlen einer Kette",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1988",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 3736,
+    "duration_human": "01:02:16",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Viermetall IV - vier Jahre später",
+      "02 Ewald Spiss - Blindflug",
+      "03 Ewald Spiss - Glocklings",
+      "04 Ewald Spiss - Schuttraum",
+      "05 Ewald Spiss - Zur Lawine Gehen",
+      "06 Ewald Spiss - Gestrichen und Gekrochen",
+      "07 Ewald Spiss - Tromglok",
+      "08 Ewald Spiss - Fluperk",
+      "09 Ewald Spiss - Abgang 1 + 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ajrgl64h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/die-augen-sind-nur-perlen-einer-kette_e662d89b6343"
+    }
+  }
+}
