@@ -1,0 +1,37 @@
+{
+  "id": "i-xiii_8e1db3b38e12",
+  "fingerprint": "8e1db3b38e122b5263078546b58ece4ee6b6be8811b62e1a54dc4c11042b8992",
+  "archived_at": "2026-12-08T23:51:27Z",
+  "metadata": {
+    "title": "I - XIII",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1982",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2434,
+    "duration_human": "00:40:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Eröffnung",
+      "02 Ewald Spiss - Zwischen Atmung Vogelschlagen",
+      "03 Ewald Spiss - Maultrommelstörung",
+      "04 Ewald Spiss - Weder unten noch drüber",
+      "05 Ewald Spiss - Oktavian",
+      "06 Ewald Spiss - Handrückenpulsen",
+      "07 Ewald Spiss - Wimmerstimmenfund",
+      "08 Ewald Spiss - Reprise"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/26ya1bhp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/i-xiii_8e1db3b38e12"
+    }
+  }
+}
