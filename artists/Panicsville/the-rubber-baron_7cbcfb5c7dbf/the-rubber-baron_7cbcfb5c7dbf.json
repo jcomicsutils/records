@@ -1,0 +1,32 @@
+{
+  "id": "the-rubber-baron_7cbcfb5c7dbf",
+  "fingerprint": "7cbcfb5c7dbf61d74f6d56a5dba3064d64bf5e55e4ea3842a04b392ed12b2897",
+  "archived_at": "2026-12-09T05:12:36Z",
+  "metadata": {
+    "title": "The Rubber Baron",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Panicsville"
+    ],
+    "year": "2007",
+    "codec": "ALAC",
+    "num_tracks": 2,
+    "duration_seconds": 914,
+    "duration_human": "00:15:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Panicsville + Prurient - [untitled]",
+      "02 Panicsville + Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s583bk0r.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-rubber-baron_7cbcfb5c7dbf"
+    }
+  }
+}
