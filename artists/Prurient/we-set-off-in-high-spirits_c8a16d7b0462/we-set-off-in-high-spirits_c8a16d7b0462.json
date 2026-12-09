@@ -1,0 +1,31 @@
+{
+  "id": "we-set-off-in-high-spirits_c8a16d7b0462",
+  "fingerprint": "c8a16d7b04628242e9076ac7895df08129773441058611e45782be5c5b70a9b3",
+  "archived_at": "2026-12-09T06:02:21Z",
+  "metadata": {
+    "title": "We Set Off in High Spirits",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1200,
+    "duration_human": "00:20:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Tension",
+      "02 Prurient - Signals"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0aii7nk1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/we-set-off-in-high-spirits_c8a16d7b0462"
+    }
+  }
+}

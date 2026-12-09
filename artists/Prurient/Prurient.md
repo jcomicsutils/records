@@ -30,6 +30,7 @@
 | [Troubled Sleep](troubled-sleep_e8df54c13da1/troubled-sleep_e8df54c13da1.md) | 2003 | FLAC | 00:28:48 | [Pomf](https://pomf2.lain.la/f/s8jqgs5u.tar) [IA](https://archive.org/details/troubled-sleep_e8df54c13da1) |
 | [Recycled](recycled_3a232dc7e7b1/recycled_3a232dc7e7b1.md) | 2003 | MP3 | 00:08:45 | [Pomf](https://pomf2.lain.la/f/3ccwrgfn.tar) [IA](https://archive.org/details/recycled_3a232dc7e7b1) |
 | [Shipwrecker's Diary](shipwreckers-diary_002f8d142355/shipwreckers-diary_002f8d142355.md) | 2003 | FLAC | 00:33:16 | [Pomf](https://pomf2.lain.la/f/8ew0lc4u.tar) [IA](https://archive.org/details/shipwreckers-diary_002f8d142355) |
+| [We Set Off in High Spirits](we-set-off-in-high-spirits_c8a16d7b0462/we-set-off-in-high-spirits_c8a16d7b0462.md) | 2003 | FLAC | 00:20:00 | [Pomf](https://pomf2.lain.la/f/0aii7nk1.tar) [IA](https://archive.org/details/we-set-off-in-high-spirits_c8a16d7b0462) |
 | [Sexual Magic](sexual-magic_c844106de212/sexual-magic_c844106de212.md) | 2004 | FLAC | 00:20:07 | [Pomf](https://pomf2.lain.la/f/3dml9xxn.tar) [IA](https://archive.org/details/sexual-magic_c844106de212) |
 | [Red Head *(with Pedestrian Deposit)*](red-head_884e04e3bed7/red-head_884e04e3bed7.md) | 2004 | MP3 | 00:25:44 | [Pomf](https://pomf2.lain.la/f/sciofkow.tar) |
 | [Fossil](fossil_f0fbaa50fedc/fossil_f0fbaa50fedc.md) | 2004 | FLAC | 00:58:16 | [Pomf](https://pomf2.lain.la/f/vrpuxc2x.tar) [IA](https://archive.org/details/fossil_f0fbaa50fedc) |
