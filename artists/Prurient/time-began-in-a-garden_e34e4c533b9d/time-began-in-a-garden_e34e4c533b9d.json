@@ -1,0 +1,33 @@
+{
+  "id": "time-began-in-a-garden_e34e4c533b9d",
+  "fingerprint": "e34e4c533b9d45c549b1710de4bfa4f683dc759f39dcc9e18437e0d5499bdd5c",
+  "archived_at": "2026-12-09T05:33:30Z",
+  "metadata": {
+    "title": "Time Began in a Garden",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1122,
+    "duration_human": "00:18:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Stun Gun Theory",
+      "02 Prurient - December Man",
+      "03 Prurient - The Wine Cellar",
+      "04 Prurient - Spider Spins a Child"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/a9ybyt4g.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/time-began-in-a-garden_e34e4c533b9d"
+    }
+  }
+}
