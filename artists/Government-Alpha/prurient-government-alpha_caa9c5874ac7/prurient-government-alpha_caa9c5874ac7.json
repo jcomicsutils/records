@@ -1,0 +1,33 @@
+{
+  "id": "prurient-government-alpha_caa9c5874ac7",
+  "fingerprint": "caa9c5874ac7de8987ee9166900c2a221b4e9627b11b8b988cdf695193d9b9cb",
+  "archived_at": "2026-12-09T03:27:51Z",
+  "metadata": {
+    "title": "Prurient / Government Alpha",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Government Alpha"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 1668,
+    "duration_human": "00:27:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Government Alpha - Thrombosis",
+      "02 Government Alpha - Bloody Phlegm Beats",
+      "03 Prurient - Adjunct"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3zm8h0fc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prurient-government-alpha_caa9c5874ac7"
+    }
+  }
+}
