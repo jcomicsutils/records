@@ -1,0 +1,31 @@
+{
+  "id": "shrimp-crescent_5db879b03dfd",
+  "fingerprint": "5db879b03dfd65de6f01c71bbed90088e84f544af1996098b1dc2e74734cd19f",
+  "archived_at": "2026-12-09T04:07:42Z",
+  "metadata": {
+    "title": "Shrimp Crescent",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 603,
+    "duration_human": "00:10:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - External Anatomy",
+      "02 Prurient - Under Mother's Watchful Eye"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/uoyft26m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shrimp-crescent_5db879b03dfd"
+    }
+  }
+}
