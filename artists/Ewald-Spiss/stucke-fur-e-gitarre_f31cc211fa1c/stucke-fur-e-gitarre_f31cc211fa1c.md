@@ -1,5 +1,7 @@
 # Ewald Spiss — Stücke für E-Gitarre (1982)
 
+![Cover](https://archive.org/download/stucke-fur-e-gitarre_f31cc211fa1c/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/6jsq2jtg.tar)
+- [Archive.org](https://archive.org/details/stucke-fur-e-gitarre_f31cc211fa1c)
 
 ## Tracklist
 

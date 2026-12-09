@@ -29,6 +29,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/6jsq2jtg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/stucke-fur-e-gitarre_f31cc211fa1c"
     }
   }
 }
