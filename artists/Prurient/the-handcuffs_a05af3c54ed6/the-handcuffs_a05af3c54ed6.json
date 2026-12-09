@@ -1,0 +1,30 @@
+{
+  "id": "the-handcuffs_a05af3c54ed6",
+  "fingerprint": "a05af3c54ed6dea80bfb4574bfccf27bc320c6dd903114a06234cf90386a297a",
+  "archived_at": "2026-12-09T05:06:16Z",
+  "metadata": {
+    "title": "The Handcuffs",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 187,
+    "duration_human": "00:03:07",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - The Handcuffs"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gdnuoo0v.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-handcuffs_a05af3c54ed6"
+    }
+  }
+}
