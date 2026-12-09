@@ -1,0 +1,38 @@
+{
+  "id": "uberwiegend-klavierstucke_97ca9b5b1933",
+  "fingerprint": "97ca9b5b1933babcf3fd343f7300350ae871a5aeb4d188d545da1c75a19bc04a",
+  "archived_at": "2026-12-09T01:09:10Z",
+  "metadata": {
+    "title": "Überwiegend Klavierstücke",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2079,
+    "duration_human": "00:34:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Stück für Klavier und Streicher",
+      "02 Ewald Spiss - Klavierstück 1",
+      "03 Ewald Spiss - Klavierstück 2",
+      "04 Ewald Spiss - Klavierstück 3",
+      "05 Ewald Spiss - Klavierstück 4",
+      "06 Ewald Spiss - Stück für Klavier und Streicher (Version 2, Synth)",
+      "07 Ewald Spiss - Saschipöki (Harmonium)",
+      "08 Ewald Spiss - Saschipöki (Orgel)",
+      "09 Ewald Spiss - Saschipöki (Koto)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gka3m12x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/uberwiegend-klavierstucke_97ca9b5b1933"
+    }
+  }
+}
