@@ -1,0 +1,52 @@
+{
+  "id": "rainbow-mirror_aef50b008d43",
+  "fingerprint": "aef50b008d437538c299a0a9b73505e48599a1a0c3a17145fc653975eda9be68",
+  "archived_at": "2026-12-09T03:33:09Z",
+  "metadata": {
+    "title": "Rainbow Mirror",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 15,
+    "duration_seconds": 12023,
+    "duration_human": "03:20:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Barefoot God",
+      "02 Prurient - Walking on Dehydrated Coral",
+      "03 Prurient - Midnight Kabar",
+      "04 Prurient - Chaos-Sex",
+      "05 Prurient - Falling in the Water",
+      "06 Prurient - Okinawan Burial Vaults",
+      "07 Prurient - April Fool's Day Aspect Sinister",
+      "08 Prurient - Cruel Worlds",
+      "09 Prurient - Naturecum",
+      "10 Prurient - Blue Kimono Over Corpse",
+      "11 Prurient - Path Is Short",
+      "12 Prurient - Buddha Strangled in Vines (Part One)",
+      "13 Prurient - Buddha Strangled in Vines (Part Two)",
+      "14 Prurient - Lazarus Flamethrower Sleepwalk",
+      "15 Prurient - Buddhist State"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/we3p9d0d.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/rz9aj4gr.tar"
+        }
+      ]
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rainbow-mirror_aef50b008d43"
+    }
+  }
+}
