@@ -1,0 +1,34 @@
+{
+  "id": "stucke-fur-e-gitarre_f31cc211fa1c",
+  "fingerprint": "f31cc211fa1c32a66864ab2919622d3f44d148a5f621b8bc81cf76494c74fe35",
+  "archived_at": "2026-12-09T00:52:00Z",
+  "metadata": {
+    "title": "Stücke für E-Gitarre",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1982",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2566,
+    "duration_human": "00:42:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Stück 1",
+      "02 Ewald Spiss - Stück 2",
+      "03 Ewald Spiss - Stück 3",
+      "04 Ewald Spiss - Stück 4",
+      "05 Ewald Spiss - Stück 5",
+      "06 Ewald Spiss - Stück 6",
+      "07 Ewald Spiss - Stück 7",
+      "08 Ewald Spiss - Stück 8"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6jsq2jtg.tar"
+    }
+  }
+}
