@@ -1,0 +1,31 @@
+{
+  "id": "trapdoor_68288772d67e",
+  "fingerprint": "68288772d67ed05fdce2e87b3578b18db76a1dab634356b3514fcf3ae6fbe539",
+  "archived_at": "2026-12-09T05:38:59Z",
+  "metadata": {
+    "title": "Trapdoor",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1195,
+    "duration_human": "00:19:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Witchhazel",
+      "02 Prurient - Disposable Gloves"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/dwxq8f16.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/trapdoor_68288772d67e"
+    }
+  }
+}
