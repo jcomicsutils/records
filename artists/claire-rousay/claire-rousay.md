@@ -45,6 +45,7 @@
 | [Twin Bed EP](twin-bed-ep_1791855899/twin-bed-ep_1791855899.md) | 2021 | ALAC | 00:22:05 | [IA](https://archive.org/details/twin-bed-ep_33bd0e35ac4a) |
 | [An Afternoon Whine](an-afternoon-whine_1791855772/an-afternoon-whine_1791855772.md) | 2021 | FLAC | 00:30:14 | [IA](https://archive.org/details/an-afternoon-whine_923488cfe1e1) |
 | [Demos, Experiments, Extras](demos-experiments-extras_1791855794/demos-experiments-extras_1791855794.md) | 2022 | MP3 | 00:24:17 | [IA](https://archive.org/details/demos-experiments-extras_90dcf551957e) |
+| [For Snare Drum](for-snare-drum_bc5b8779529f/for-snare-drum_bc5b8779529f.md) | 2022 | AAC | 00:24:30 | [Pomf](https://pomf2.lain.la/f/ley7crh0.tar) [IA](https://archive.org/details/for-snare-drum_bc5b8779529f) |
 | [Never Stop Texting Me](never-stop-texting-me_1791855850/never-stop-texting-me_1791855850.md) | 2022 | FLAC | 00:30:29 | [IA](https://archive.org/details/never-stop-texting-me_3205874c30c2) |
 | [Everything Perfect Is Already Here](everything-perfect-is-already-here_1791855802/everything-perfect-is-already-here_1791855802.md) | 2022 | FLAC | 00:30:16 | [IA](https://archive.org/details/everything-perfect-is-already-here_5b79a9921d85) |
 | [17 Roles \(All Mapped Out\)](17-roles-all-mapped-out_1792434793/17-roles-all-mapped-out_1792434793.md) | 2022 | FLAC | 00:24:24 | [IA](https://archive.org/details/17-roles-all-mapped-out_0bb6bda018e1) |

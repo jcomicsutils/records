@@ -1,0 +1,30 @@
+{
+  "id": "for-snare-drum_bc5b8779529f",
+  "fingerprint": "bc5b8779529f9c40bda26ec5667187cf638b3b60dd3770f3cd23567be1384b02",
+  "archived_at": "2026-12-09T20:06:03Z",
+  "metadata": {
+    "title": "For Snare Drum",
+    "artist": "claire rousay",
+    "creators": [
+      "claire rousay"
+    ],
+    "year": "2022",
+    "codec": "AAC",
+    "num_tracks": 1,
+    "duration_seconds": 1470,
+    "duration_human": "00:24:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "00 claire rousay - For Snare Drum"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ley7crh0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/for-snare-drum_bc5b8779529f"
+    }
+  }
+}
