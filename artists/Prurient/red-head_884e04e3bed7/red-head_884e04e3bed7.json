@@ -1,0 +1,31 @@
+{
+  "id": "red-head_884e04e3bed7",
+  "fingerprint": "884e04e3bed7aa7e627415416d88195b9d04cdbd3d6facfb2d6ea8a8e687e0aa",
+  "archived_at": "2026-12-09T03:43:29Z",
+  "metadata": {
+    "title": "Red Head",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Pedestrian Deposit"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 1544,
+    "duration_human": "00:25:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Pedestrian Deposit + Prurient - Sap",
+      "02 Pedestrian Deposit + Prurient - Collar",
+      "03 Pedestrian Deposit + Prurient - Apple Core",
+      "04 Pedestrian Deposit + Prurient - Streaks"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sciofkow.tar"
+    }
+  }
+}
