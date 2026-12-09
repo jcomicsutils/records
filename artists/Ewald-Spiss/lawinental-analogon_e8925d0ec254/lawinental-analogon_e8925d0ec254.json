@@ -1,0 +1,40 @@
+{
+  "id": "lawinental-analogon_e8925d0ec254",
+  "fingerprint": "e8925d0ec25481789bd5b3824fb9a4c979cd11333085c0e56b54a469cdbdece0",
+  "archived_at": "2026-12-09T00:02:57Z",
+  "metadata": {
+    "title": "Lawinental / Analogon",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1984",
+    "codec": "FLAC",
+    "num_tracks": 11,
+    "duration_seconds": 3702,
+    "duration_human": "01:01:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Lawinental - Einstieg",
+      "02 Ewald Spiss - Lawinental - Schlagen im Wasserschloss",
+      "03 Ewald Spiss - Lawinental - Geächz im Holz",
+      "04 Ewald Spiss - Lawinental - Wasser weiter unten",
+      "05 Ewald Spiss - Lawinental - Wasser ist aus Blumen gemacht",
+      "06 Ewald Spiss - Lawinental - Das eiserne Tor zum Stein",
+      "07 Ewald Spiss - Lawinental - Geborgenes Erz",
+      "08 Ewald Spiss - Analogon - Viermetall I",
+      "09 Ewald Spiss - Analogon - VIAD",
+      "10 Ewald Spiss - Analogon - Viermetall II (Interpretation von Chria)",
+      "11 Ewald Spiss - Analogon - Viermetall III und ferne Frömmigkeit"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0rah0m31.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lawinental-analogon_e8925d0ec254"
+    }
+  }
+}

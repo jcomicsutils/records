@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [I - XIII](i-xiii_8e1db3b38e12/i-xiii_8e1db3b38e12.md) | 1982 | FLAC | 00:40:34 | [Pomf](https://pomf2.lain.la/f/26ya1bhp.tar) [IA](https://archive.org/details/i-xiii_8e1db3b38e12) |
 | [Kubus / Ceto](kubus-ceto_2c29bb0b28e1/kubus-ceto_2c29bb0b28e1.md) | 1984 | FLAC | 00:59:23 | [Pomf](https://pomf2.lain.la/f/n6547lge.tar) [IA](https://archive.org/details/kubus-ceto_2c29bb0b28e1) |
+| [Lawinental / Analogon](lawinental-analogon_e8925d0ec254/lawinental-analogon_e8925d0ec254.md) | 1984 | FLAC | 01:01:42 | [Pomf](https://pomf2.lain.la/f/0rah0m31.tar) [IA](https://archive.org/details/lawinental-analogon_e8925d0ec254) |
 | [Allerscheinheiligenblümchen](allerscheinheiligenblumchen_292af25449aa/allerscheinheiligenblumchen_292af25449aa.md) | 1984 | FLAC | 00:54:56 | [Pomf](https://pomf2.lain.la/f/mu7emxvf.tar) [IA](https://archive.org/details/allerscheinheiligenblumchen_292af25449aa) |
 | [Aufstandswehen / Katakombenstieglitz](aufstandswehen-katakombenstieglitz_f1f5e9a432bc/aufstandswehen-katakombenstieglitz_f1f5e9a432bc.md) | 1985 | FLAC | 01:00:55 | [Pomf](https://pomf2.lain.la/f/mvzsqkc8.tar) [IA](https://archive.org/details/aufstandswehen-katakombenstieglitz_f1f5e9a432bc) |
 | [Auf Horchposten](auf-horchposten_070de68c5ca0/auf-horchposten_070de68c5ca0.md) | 1988 | FLAC | 01:01:43 | [Pomf](https://pomf2.lain.la/f/zue6tcg1.tar) [IA](https://archive.org/details/auf-horchposten_070de68c5ca0) |
