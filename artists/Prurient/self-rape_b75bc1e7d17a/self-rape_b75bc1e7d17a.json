@@ -1,0 +1,31 @@
+{
+  "id": "self-rape_b75bc1e7d17a",
+  "fingerprint": "b75bc1e7d17ad9bc1ab1a0fe1dab1922cae98ab684e5c113789aec68baaefe5f",
+  "archived_at": "2026-12-09T03:56:27Z",
+  "metadata": {
+    "title": "Self Rape",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 599,
+    "duration_human": "00:09:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Live Eastbourne UK 8/29/05",
+      "02 Prurient - Live Nottingham UK 8/24/05"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sg4aohjh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/self-rape_b75bc1e7d17a"
+    }
+  }
+}

@@ -31,6 +31,7 @@
 | [Red Head *(with Pedestrian Deposit)*](red-head_884e04e3bed7/red-head_884e04e3bed7.md) | 2004 | MP3 | 00:25:44 | [Pomf](https://pomf2.lain.la/f/sciofkow.tar) |
 | [Fossil](fossil_f0fbaa50fedc/fossil_f0fbaa50fedc.md) | 2004 | FLAC | 00:58:16 | [Pomf](https://pomf2.lain.la/f/vrpuxc2x.tar) [IA](https://archive.org/details/fossil_f0fbaa50fedc) |
 | [Disappearance of the Maya *(with Aaron Dilloway)*](disappearance-of-the-maya_427ffdffed00/disappearance-of-the-maya_427ffdffed00.md) | 2005 | MP3 | 00:40:00 | [Pomf](https://pomf2.lain.la/f/mtvpm9st.tar) [IA](https://archive.org/details/disappearance-of-the-maya_427ffdffed00) |
+| [Self Rape](self-rape_b75bc1e7d17a/self-rape_b75bc1e7d17a.md) | 2005 | FLAC | 00:09:59 | [Pomf](https://pomf2.lain.la/f/sg4aohjh.tar) [IA](https://archive.org/details/self-rape_b75bc1e7d17a) |
 | [Rubber Bullets](rubber-bullets_773cb23b42b8/rubber-bullets_773cb23b42b8.md) | 2005 | FLAC | 00:19:54 | [Pomf](https://pomf2.lain.la/f/5oax6y21.tar) [IA](https://archive.org/details/rubber-bullets_773cb23b42b8) |
 | [King and Crown *(with Macronympha)*](king-and-crown_4d57a8ba1f0c/king-and-crown_4d57a8ba1f0c.md) | 2005 | MP3 | 00:09:16 | [Pomf](https://pomf2.lain.la/f/3w4kw5jw.tar) [IA](https://archive.org/details/king-and-crown_4d57a8ba1f0c) |
 | [African Division](african-division_8243a1fdef15/african-division_8243a1fdef15.md) | 2005 | FLAC | 00:09:47 | [Pomf](https://pomf2.lain.la/f/61alwfhc.tar) [IA](https://archive.org/details/african-division_8243a1fdef15) |
