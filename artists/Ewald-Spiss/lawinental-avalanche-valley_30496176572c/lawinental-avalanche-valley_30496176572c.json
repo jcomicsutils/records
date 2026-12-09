@@ -1,0 +1,36 @@
+{
+  "id": "lawinental-avalanche-valley_30496176572c",
+  "fingerprint": "30496176572c68a6e680729a2dbde2f1e922ecee8eaf3dbdfbb9b456a04cbd23",
+  "archived_at": "2026-12-09T00:07:43Z",
+  "metadata": {
+    "title": "Lawinental - Avalanche Valley",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 2951,
+    "duration_human": "00:49:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Einstieg - Entry",
+      "02 Ewald Spiss - Beim Wasserschloss - Water Castle",
+      "03 Ewald Spiss - Ächzen in Den Bäumen - Groans in the Trees",
+      "04 Ewald Spiss - Wasser weiter unten - Water Further Down",
+      "05 Ewald Spiss - Von Blumen im Wasser - Flowers in the Water",
+      "06 Ewald Spiss - Von Eisen und Stein - Iron and Stone",
+      "07 Ewald Spiss - (Geborgenes) Erz - (Salvaged) Ore",
+      "08 Ewald Spiss - Viermetall, Version 1 - Four Metals, Version 1",
+      "09 Ewald Spiss - Fiat: Es Geschehe - Fiat: It Happens",
+      "10 Ewald Spiss - Viermetall, Version 2 - Four Metals, Version 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/157e4g94.tar"
+    }
+  }
+}

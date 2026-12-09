@@ -12,3 +12,4 @@
 | [Futter für das Fellchen](futter-fur-das-fellchen_45dfce5eb56b/futter-fur-das-fellchen_45dfce5eb56b.md) | 1989 | FLAC | 01:02:03 | [Pomf](https://pomf2.lain.la/f/jg1dovhc.tar) [IA](https://archive.org/details/futter-fur-das-fellchen_45dfce5eb56b) |
 | [Klassische Schlüsse](klassische-schlusse_d47a556f3bda/klassische-schlusse_d47a556f3bda.md) | 1989 | FLAC | 00:53:46 | [Pomf](https://pomf2.lain.la/f/t5d5e86x.tar) [IA](https://archive.org/details/klassische-schlusse_d47a556f3bda) |
 | [Hardenberg-Zitate](hardenberg-zitate_415e30dff6ed/hardenberg-zitate_415e30dff6ed.md) | 1991 | FLAC | 00:35:17 | [Pomf](https://pomf2.lain.la/f/cb4kxx4m.tar) [IA](https://archive.org/details/hardenberg-zitate_415e30dff6ed) |
+| [Lawinental - Avalanche Valley](lawinental-avalanche-valley_30496176572c/lawinental-avalanche-valley_30496176572c.md) | 2021 | FLAC | 00:49:11 | [Pomf](https://pomf2.lain.la/f/157e4g94.tar) |
