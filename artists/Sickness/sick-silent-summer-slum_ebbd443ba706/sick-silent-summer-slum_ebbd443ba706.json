@@ -1,0 +1,32 @@
+{
+  "id": "sick-silent-summer-slum_ebbd443ba706",
+  "fingerprint": "ebbd443ba7068de0520f7238a779780fb5f20913f30680fc06e58ba0f89c8035",
+  "archived_at": "2026-12-09T04:08:57Z",
+  "metadata": {
+    "title": "Sick Silent Summer Slum",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Sickness"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 683,
+    "duration_human": "00:11:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient & Sickness - Pure Pestilence",
+      "02 Prurient & Sickness - I'll Miss You When You're Gone"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e0mkapu3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/sick-silent-summer-slum_ebbd443ba706"
+    }
+  }
+}
