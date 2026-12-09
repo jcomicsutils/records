@@ -1,5 +1,7 @@
 # Prurient, Pedestrian Deposit — Red Head (2004)
 
+![Cover](https://archive.org/download/red-head_884e04e3bed7/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Prurient, Pedestrian Deposit |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/sciofkow.tar)
+- [Archive.org](https://archive.org/details/red-head_884e04e3bed7)
 
 ## Tracklist
 
