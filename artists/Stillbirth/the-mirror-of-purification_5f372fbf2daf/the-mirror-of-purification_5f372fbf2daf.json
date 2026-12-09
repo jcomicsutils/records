@@ -1,0 +1,32 @@
+{
+  "id": "the-mirror-of-purification_5f372fbf2daf",
+  "fingerprint": "5f372fbf2daff6c25ed737302c0f213329e01824cf0e5212122af63c6aaa4858",
+  "archived_at": "2026-12-09T05:10:37Z",
+  "metadata": {
+    "title": "The Mirror of Purification",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Stillbirth"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 340,
+    "duration_human": "00:05:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Stillbirth - The View Untangled",
+      "02 Prurient - Where Secrets Are Guarded"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3yrsjt8k.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-mirror-of-purification_5f372fbf2daf"
+    }
+  }
+}
