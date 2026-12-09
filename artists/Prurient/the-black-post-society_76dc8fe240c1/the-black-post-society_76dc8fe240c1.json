@@ -1,0 +1,37 @@
+{
+  "id": "the-black-post-society_76dc8fe240c1",
+  "fingerprint": "76dc8fe240c10f33a8ae98d2da073a2ae16576fe068f7d0553fb09ce0e0b3d49",
+  "archived_at": "2026-12-09T04:44:56Z",
+  "metadata": {
+    "title": "The Black Post Society",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2799,
+    "duration_human": "00:46:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Specter of a Child",
+      "02 Prurient - Forever Hate",
+      "03 Prurient - Domina Milking",
+      "04 Prurient - Egyptian Bondage",
+      "05 Prurient - Rose Comet",
+      "06 Prurient - Wooden Weapons",
+      "07 Prurient - Mask of the Boys",
+      "08 Prurient - Months Lengthening Into Years"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rel280rc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-black-post-society_76dc8fe240c1"
+    }
+  }
+}
