@@ -1,0 +1,36 @@
+{
+  "id": "persistence_97aee16ceb78",
+  "fingerprint": "97aee16ceb78a1f48c8e38d792904b56991ad01c806e7f1254d74d3959933914",
+  "archived_at": "2026-12-09T03:03:07Z",
+  "metadata": {
+    "title": "Persistence",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Potassium Cyanide Dogbane Sentiment"
+    ],
+    "year": "1998",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 3048,
+    "duration_human": "00:50:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Wishes but What Noises",
+      "02 Prurient - Painting #1",
+      "03 Prurient - Anguish in a Silence of Sorts (Warfield)",
+      "04 Prurient - Inside All These Things Inside",
+      "05 Prurient - Where Ends Meet (Warfield)",
+      "06 Potassium Cyanide Dogbane Sentiment - Photocopecho 500"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xdc8igf4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/persistence_97aee16ceb78"
+    }
+  }
+}

@@ -529,6 +529,7 @@
 - [Polarlicht](Polarlicht/Polarlicht.md)
 - [Portalll](Portalll/Portalll.md)
 - [Postman Lomu](Postman-Lomu/Postman-Lomu.md)
+- [Potassium Cyanide Dogbane Sentiment](Potassium-Cyanide-Dogbane-Sentiment/Potassium-Cyanide-Dogbane-Sentiment.md)
 - [Protomit](Protomit/Protomit.md)
 - [Prurient](Prurient/Prurient.md)
 - [Psycodrama](Psycodrama/Psycodrama.md)

@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Persistence *(with Potassium Cyanide Dogbane Sentiment)*](persistence_97aee16ceb78/persistence_97aee16ceb78.md) | 1998 | MP3 | 00:50:48 | [Pomf](https://pomf2.lain.la/f/xdc8igf4.tar) [IA](https://archive.org/details/persistence_97aee16ceb78) |
 | [Blades Steam Red Sweat, Inside the Things I Dread](blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a/blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a.md) | 1998 | FLAC | 01:09:55 | [Pomf](https://pomf2.lain.la/f/r6wh0qn5.tar) [IA](https://archive.org/details/blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a) |
 | [A Simple Mark](a-simple-mark_cc7e3f396faa/a-simple-mark_cc7e3f396faa.md) | 1998 | MP3 | 00:54:33 | [Pomf](https://pomf2.lain.la/f/c63dyug8.tar) [IA](https://archive.org/details/a-simple-mark_cc7e3f396faa) |
 | [Captivity; Dig Through the Wall](captivity-dig-through-the-wall_8c25e95093a8/captivity-dig-through-the-wall_8c25e95093a8.md) | 1999 | MP3 | 03:02:28 | [Pomf](https://pomf2.lain.la/f/hhtp0gal.tar) [IA](https://archive.org/details/captivity-dig-through-the-wall_8c25e95093a8) |
