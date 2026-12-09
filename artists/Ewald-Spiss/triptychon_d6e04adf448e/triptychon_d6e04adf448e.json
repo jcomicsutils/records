@@ -1,0 +1,38 @@
+{
+  "id": "triptychon_d6e04adf448e",
+  "fingerprint": "d6e04adf448ed4b666667c5af047d62562906f7149c6d6596ab20224cd7674c6",
+  "archived_at": "2026-12-09T01:05:18Z",
+  "metadata": {
+    "title": "Triptychon",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1990",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 1470,
+    "duration_human": "00:24:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Skizze eines Gefäßes, Teil 1",
+      "02 Ewald Spiss - Zwischenteil 1",
+      "03 Ewald Spiss - Erstes Bild von Wasser - Brechen der Eisschicht",
+      "04 Ewald Spiss - Zwischenteil 2",
+      "05 Ewald Spiss - Zweites Bild von Wasser - Zur Lawine gehen",
+      "06 Ewald Spiss - Zwischenteil 3",
+      "07 Ewald Spiss - Drittes Bild von Wasser - Wasserschalen füllen",
+      "08 Ewald Spiss - Zwischenteil 4",
+      "09 Ewald Spiss - Skizze eines Gefäßes, Teil 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3miq4nmi.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/triptychon_d6e04adf448e"
+    }
+  }
+}
