@@ -28,6 +28,7 @@
 | [Live at the Bulb Clubhouse](live-at-the-bulb-clubhouse_3e8d33ce75de/live-at-the-bulb-clubhouse_3e8d33ce75de.md) | 2001 | ALAC | 00:09:14 | [Pomf](https://pomf2.lain.la/f/i9oujc2b.tar) [IA](https://archive.org/details/live-at-the-bulb-clubhouse_3e8d33ce75de) |
 | [History of Aids](history-of-aids_8bab88989d3d/history-of-aids_8bab88989d3d.md) | 2002 | FLAC | 00:45:28 | [Pomf](https://pomf2.lain.la/f/xl0mkyx6.tar) [IA](https://archive.org/details/history-of-aids_8bab88989d3d) |
 | [Recycled](recycled_3a232dc7e7b1/recycled_3a232dc7e7b1.md) | 2003 | MP3 | 00:08:45 | [Pomf](https://pomf2.lain.la/f/3ccwrgfn.tar) [IA](https://archive.org/details/recycled_3a232dc7e7b1) |
+| [Sexual Magic](sexual-magic_c844106de212/sexual-magic_c844106de212.md) | 2004 | FLAC | 00:20:07 | [Pomf](https://pomf2.lain.la/f/3dml9xxn.tar) [IA](https://archive.org/details/sexual-magic_c844106de212) |
 | [Red Head *(with Pedestrian Deposit)*](red-head_884e04e3bed7/red-head_884e04e3bed7.md) | 2004 | MP3 | 00:25:44 | [Pomf](https://pomf2.lain.la/f/sciofkow.tar) |
 | [Fossil](fossil_f0fbaa50fedc/fossil_f0fbaa50fedc.md) | 2004 | FLAC | 00:58:16 | [Pomf](https://pomf2.lain.la/f/vrpuxc2x.tar) [IA](https://archive.org/details/fossil_f0fbaa50fedc) |
 | [Disappearance of the Maya *(with Aaron Dilloway)*](disappearance-of-the-maya_427ffdffed00/disappearance-of-the-maya_427ffdffed00.md) | 2005 | MP3 | 00:40:00 | [Pomf](https://pomf2.lain.la/f/mtvpm9st.tar) [IA](https://archive.org/details/disappearance-of-the-maya_427ffdffed00) |
