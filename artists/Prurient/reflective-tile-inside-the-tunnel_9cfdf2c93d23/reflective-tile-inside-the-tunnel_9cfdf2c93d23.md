@@ -1,5 +1,7 @@
 # Prurient — Reflective Tile Inside the Tunnel (2013)
 
+![Cover](https://archive.org/download/reflective-tile-inside-the-tunnel_9cfdf2c93d23/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/98p15g9c.tar)
+- [Archive.org](https://archive.org/details/reflective-tile-inside-the-tunnel_9cfdf2c93d23)
 
 ## Tracklist
 

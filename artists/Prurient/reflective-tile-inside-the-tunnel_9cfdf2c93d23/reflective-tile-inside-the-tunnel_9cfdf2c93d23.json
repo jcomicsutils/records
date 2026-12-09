@@ -26,6 +26,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/98p15g9c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/reflective-tile-inside-the-tunnel_9cfdf2c93d23"
     }
   }
 }
