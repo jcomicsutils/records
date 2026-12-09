@@ -1,0 +1,30 @@
+{
+  "id": "the-barons-chamber_bfe3e88e65fc",
+  "fingerprint": "bfe3e88e65fc87a67a1f46e69a9909e6da8e7052deaed744758be6b4193a9e82",
+  "archived_at": "2026-12-09T04:40:42Z",
+  "metadata": {
+    "title": "The Baron's Chamber",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1800,
+    "duration_human": "00:30:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - The Baron's Chamber"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pudchhxt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-barons-chamber_bfe3e88e65fc"
+    }
+  }
+}
