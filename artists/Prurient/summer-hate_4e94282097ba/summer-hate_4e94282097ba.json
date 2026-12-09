@@ -1,0 +1,34 @@
+{
+  "id": "summer-hate_4e94282097ba",
+  "fingerprint": "4e94282097bacc4c220fb232a4ecd29a297903ca4779d3c4d2fba902fe775f3f",
+  "archived_at": "2026-12-09T04:29:47Z",
+  "metadata": {
+    "title": "Summer Hate",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Withdrawal Method"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 1676,
+    "duration_human": "00:27:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Withdrawal Method / Prurient - [untitled]",
+      "02 Withdrawal Method / Prurient - [untitled]",
+      "03 Withdrawal Method / Prurient - [untitled]",
+      "04 Withdrawal Method / Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/h3i215oh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/summer-hate_4e94282097ba"
+    }
+  }
+}

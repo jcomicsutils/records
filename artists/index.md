@@ -773,6 +773,7 @@
 - [Whore’s Breath](Whore’s-Breath/Whore’s-Breath.md)
 - [Wilt](Wilt/Wilt.md)
 - [Wiosna97](Wiosna97/Wiosna97.md)
+- [Withdrawal Method](Withdrawal-Method/Withdrawal-Method.md)
 - [Wizard Moth](Wizard-Moth/Wizard-Moth.md)
 - [Wolf Eyes](Wolf-Eyes/Wolf-Eyes.md)
 - [Workerbee](Workerbee/Workerbee.md)
