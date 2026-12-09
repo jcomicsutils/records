@@ -1,5 +1,7 @@
 # Ewald Spiss — Zerreibversuche (1985)
 
+![Cover](https://archive.org/download/zerreibversuche_6343be572d8a/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/9ifaizqu.tar)
+- [Archive.org](https://archive.org/details/zerreibversuche_6343be572d8a)
 
 ## Tracklist
 
