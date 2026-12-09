@@ -28,6 +28,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/nla3brpg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/retaliation_8bc2d7adc338"
     }
   }
 }

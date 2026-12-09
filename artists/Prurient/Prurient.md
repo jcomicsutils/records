@@ -143,7 +143,7 @@
 | [Cain and Abel S/M](cain-and-abel-sm_e38c07afd393/cain-and-abel-sm_e38c07afd393.md) | 2023 | FLAC | 01:12:04 | [Pomf](https://pomf2.lain.la/f/5uqazibq.tar) [IA](https://archive.org/details/cain-and-abel-sm_e38c07afd393) |
 | [Carte Blanche *(with Genocide Organ)*](carte-blanche_fb307c7ba8d7/carte-blanche_fb307c7ba8d7.md) | 2023 | FLAC | 00:41:20 | [Pomf](https://pomf2.lain.la/f/3p0y1fu8.tar) [IA](https://archive.org/details/carte-blanche_fb307c7ba8d7) |
 | [The Handcuffs](the-handcuffs_a05af3c54ed6/the-handcuffs_a05af3c54ed6.md) | 2024 | FLAC | 00:03:07 | [Pomf](https://pomf2.lain.la/f/gdnuoo0v.tar) [IA](https://archive.org/details/the-handcuffs_a05af3c54ed6) |
-| [Retaliation](retaliation_8bc2d7adc338/retaliation_8bc2d7adc338.md) | 2024 | FLAC | 00:48:17 | [Pomf](https://pomf2.lain.la/f/nla3brpg.tar) |
+| [Retaliation](retaliation_8bc2d7adc338/retaliation_8bc2d7adc338.md) | 2024 | FLAC | 00:48:17 | [Pomf](https://pomf2.lain.la/f/nla3brpg.tar) [IA](https://archive.org/details/retaliation_8bc2d7adc338) |
 | [Class Ring](class-ring_0e92687e5763/class-ring_0e92687e5763.md) | 2024 | FLAC | 02:33:55 | [Pomf](https://pomf2.lain.la/f/eikn8740.tar) [IA](https://archive.org/details/class-ring_0e92687e5763) |
 | [Smokestacks *(with Abfall)*](smokestacks_d8706c05fc33/smokestacks_d8706c05fc33.md) | 2024 | FLAC | 00:12:14 | [Pomf](https://pomf2.lain.la/f/gskzlgtm.tar) [IA](https://archive.org/details/smokestacks_d8706c05fc33) |
 | [Electronic Storms](electronic-storms_5442d19bc27f/electronic-storms_5442d19bc27f.md) | 2024 | FLAC | 00:48:23 | [Pomf](https://pomf2.lain.la/f/3wexqd7q.tar) [IA](https://archive.org/details/electronic-storms_5442d19bc27f) |

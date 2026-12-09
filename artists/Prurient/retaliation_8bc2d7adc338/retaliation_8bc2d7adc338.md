@@ -1,5 +1,7 @@
 # Prurient — Retaliation (2024)
 
+![Cover](https://archive.org/download/retaliation_8bc2d7adc338/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/nla3brpg.tar)
+- [Archive.org](https://archive.org/details/retaliation_8bc2d7adc338)
 
 ## Tracklist
 
