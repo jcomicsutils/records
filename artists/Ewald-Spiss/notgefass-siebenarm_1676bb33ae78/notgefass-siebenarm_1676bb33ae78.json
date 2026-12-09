@@ -1,0 +1,34 @@
+{
+  "id": "notgefass-siebenarm_1676bb33ae78",
+  "fingerprint": "1676bb33ae7887e1b48ef82b6fa605c16d2aac0b7245b7c5b42088af306ceb65",
+  "archived_at": "2026-12-09T00:10:40Z",
+  "metadata": {
+    "title": "Notgefäß / Siebenarm",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1985",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3647,
+    "duration_human": "01:00:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Notgefäß - Gefäß 1",
+      "02 Ewald Spiss - Notgefäß - Gefäß 2",
+      "03 Ewald Spiss - Notgefäß - Gefäß 3",
+      "04 Ewald Spiss - Notgefäß - Gefäß 4",
+      "05 Ewald Spiss - Siebenarm"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0attl8zp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/notgefass-siebenarm_1676bb33ae78"
+    }
+  }
+}
