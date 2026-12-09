@@ -1,0 +1,31 @@
+{
+  "id": "reflective-tile-inside-the-tunnel_9cfdf2c93d23",
+  "fingerprint": "9cfdf2c93d237cfbfea981575947500b24d9cb981c0c624b3747a4566d3af633",
+  "archived_at": "2026-12-09T03:45:47Z",
+  "metadata": {
+    "title": "Reflective Tile Inside the Tunnel",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2013",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1148,
+    "duration_human": "00:19:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Rough Leaf Blades (Instrumental)",
+      "02 Prurient - There Are Still Secrets",
+      "03 Prurient - Watch Silently",
+      "04 Prurient - A Meal Can Be Made",
+      "05 Prurient - Slavery in the Bahamas (Instrumental)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/98p15g9c.tar"
+    }
+  }
+}
