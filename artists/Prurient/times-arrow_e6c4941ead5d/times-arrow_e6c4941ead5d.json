@@ -1,0 +1,34 @@
+{
+  "id": "times-arrow_e6c4941ead5d",
+  "fingerprint": "e6c4941ead5d2f02b061f1f613a94f3bf2642f2737c4f955468dd49f64148bf1",
+  "archived_at": "2026-12-09T05:35:48Z",
+  "metadata": {
+    "title": "Time's Arrow",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1399,
+    "duration_human": "00:23:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Time's Arrow",
+      "02 Prurient - Time's Arrow (Unsolved)",
+      "03 Prurient - Let's Make a Slave (De-Shelled)",
+      "04 Prurient - Maskless Face",
+      "05 Prurient - Slavery in the Bahamas (Instrumental)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/52wervp5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/times-arrow_e6c4941ead5d"
+    }
+  }
+}
