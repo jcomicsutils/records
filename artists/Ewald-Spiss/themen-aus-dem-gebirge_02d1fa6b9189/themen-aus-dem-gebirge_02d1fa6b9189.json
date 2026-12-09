@@ -1,0 +1,31 @@
+{
+  "id": "themen-aus-dem-gebirge_02d1fa6b9189",
+  "fingerprint": "02d1fa6b9189c6eb9a077d7296888d1d07efe4c5a155faa35f03a267c103cad0",
+  "archived_at": "2026-12-09T00:54:58Z",
+  "metadata": {
+    "title": "Themen aus dem Gebirge",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1989",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2655,
+    "duration_human": "00:44:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Samstag Mittag",
+      "02 Ewald Spiss - Volksliedstück"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4j13mthk.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/themen-aus-dem-gebirge_02d1fa6b9189"
+    }
+  }
+}
