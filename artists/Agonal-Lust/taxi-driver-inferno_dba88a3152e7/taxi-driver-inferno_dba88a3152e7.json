@@ -1,0 +1,38 @@
+{
+  "id": "taxi-driver-inferno_dba88a3152e7",
+  "fingerprint": "dba88a3152e7ed276955581a8d6a3cd3b119911e8fa106cf9de9471c63b094bd",
+  "archived_at": "2026-12-09T04:33:45Z",
+  "metadata": {
+    "title": "Taxi Driver Inferno",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Agonal Lust"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 1951,
+    "duration_human": "00:32:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Agonal Lust, Prurient - Blackout",
+      "02 Agonal Lust, Prurient - Occult Battle Cry",
+      "03 Agonal Lust, Prurient - Fatal Ultra",
+      "04 Agonal Lust, Prurient - Lead Fumes",
+      "05 Agonal Lust, Prurient - Motivation for Malice",
+      "06 Agonal Lust, Prurient - Whore Messiah",
+      "07 Agonal Lust, Prurient - Green Summer Roads",
+      "08 Agonal Lust, Prurient - Precious Stones"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/z2uuup9d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/taxi-driver-inferno_dba88a3152e7"
+    }
+  }
+}
