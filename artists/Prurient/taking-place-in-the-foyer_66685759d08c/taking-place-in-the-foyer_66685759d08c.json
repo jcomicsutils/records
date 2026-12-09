@@ -1,0 +1,33 @@
+{
+  "id": "taking-place-in-the-foyer_66685759d08c",
+  "fingerprint": "66685759d08cafb8f9a769b4b63b8042f17b2e3e92b5a81ba00388f55a8df23a",
+  "archived_at": "2026-12-09T04:31:27Z",
+  "metadata": {
+    "title": "Taking Place in the Foyer",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1206,
+    "duration_human": "00:20:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Spot a Witch by Changes in the Persons Behavior",
+      "02 Prurient - In New Guinea Police Don't Have the Petrol Money to Search for the Witch Murderers",
+      "03 Prurient - Bodies of Suspected Witchs Are Dumped in the River or Buried in Toilet Pits",
+      "04 Prurient - Sorcery Killings"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ddub39r3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/taking-place-in-the-foyer_66685759d08c"
+    }
+  }
+}
