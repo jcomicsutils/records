@@ -1,0 +1,32 @@
+{
+  "id": "through-the-window_6f4f089082fc",
+  "fingerprint": "6f4f089082fc50c00f69e10ef60d9fcd85a791fb53c2920b039da7f17fd04f5b",
+  "archived_at": "2026-12-09T05:20:21Z",
+  "metadata": {
+    "title": "Through the Window",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1903,
+    "duration_human": "00:31:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Through the Window",
+      "02 Prurient - Terracotta Spine",
+      "03 Prurient - You Show Great Spirit"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2lf5eid0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/through-the-window_6f4f089082fc"
+    }
+  }
+}
