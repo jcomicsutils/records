@@ -1,0 +1,36 @@
+{
+  "id": "vezdekhod_3a5b80e16e71",
+  "fingerprint": "3a5b80e16e718098fc79c4d6d6b96f6e2e92ca8b2b55249495706f74e8726a8c",
+  "archived_at": "2026-12-09T05:57:16Z",
+  "metadata": {
+    "title": "Vezdekhod",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Carlos Casas"
+    ],
+    "year": "2010",
+    "codec": "AAC",
+    "num_tracks": 6,
+    "duration_seconds": 1846,
+    "duration_human": "00:30:46",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient / Carlos Casas - Target",
+      "02 Prurient / Carlos Casas - Awaken the Soil",
+      "03 Prurient / Carlos Casas - Industrial Tank Tread & Grinding",
+      "04 Prurient / Carlos Casas - Acoustic Dead Torture",
+      "05 Prurient / Carlos Casas - Wash and Surge",
+      "06 Prurient / Carlos Casas - Tank Soul"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9zejfqwc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/vezdekhod_3a5b80e16e71"
+    }
+  }
+}

@@ -87,6 +87,7 @@
 | [Roman](roman_89ad4028aa10/roman_89ad4028aa10.md) | 2009 | MP3 | 00:27:31 | [Pomf](https://pomf2.lain.la/f/zs42j5sv.tar) |
 | [Stars Explode *(with Cold Cave)*](stars-explode_29b06fe76171/stars-explode_29b06fe76171.md) | 2010 | FLAC | 00:22:29 | [Pomf](https://pomf2.lain.la/f/eo7k4hc3.tar) [IA](https://archive.org/details/stars-explode_29b06fe76171) |
 | [Red Veil / Milled Sickness *(with Wolf Eyes)*](red-veil-milled-sickness_64b5e0ece63c/red-veil-milled-sickness_64b5e0ece63c.md) | 2010 | MP3 | 00:08:29 | [Pomf](https://pomf2.lain.la/f/frugfgdc.tar) |
+| [Vezdekhod *(with Carlos Casas)*](vezdekhod_3a5b80e16e71/vezdekhod_3a5b80e16e71.md) | 2010 | AAC | 00:30:46 | [Pomf](https://pomf2.lain.la/f/9zejfqwc.tar) [IA](https://archive.org/details/vezdekhod_3a5b80e16e71) |
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
 | [Point and Void](point-and-void_37311d227936/point-and-void_37311d227936.md) | 2011 | FLAC | 00:39:40 | [Pomf](https://pomf2.lain.la/f/3ifn3gvv.tar) [IA](https://archive.org/details/point-and-void_37311d227936) |
 | [Palm Tree Corpse](palm-tree-corpse_b140f032fc55/palm-tree-corpse_b140f032fc55.md) | 2011 | FLAC | 00:30:30 | [Pomf](https://pomf2.lain.la/f/uzcml32l.tar) [IA](https://archive.org/details/palm-tree-corpse_b140f032fc55) |
