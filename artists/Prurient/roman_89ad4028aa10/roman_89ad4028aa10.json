@@ -26,6 +26,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/zs42j5sv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/roman_89ad4028aa10"
     }
   }
 }

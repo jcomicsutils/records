@@ -1,5 +1,7 @@
 # Prurient — Roman (2009)
 
+![Cover](https://archive.org/download/roman_89ad4028aa10/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/zs42j5sv.tar)
+- [Archive.org](https://archive.org/details/roman_89ad4028aa10)
 
 ## Tracklist
 
