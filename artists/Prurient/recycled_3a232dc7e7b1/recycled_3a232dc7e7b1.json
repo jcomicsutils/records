@@ -1,0 +1,31 @@
+{
+  "id": "recycled_3a232dc7e7b1",
+  "fingerprint": "3a232dc7e7b1d92e6a34e860e7122a3a1adbff1a44d729a413f0dcfe51dc1dff",
+  "archived_at": "2026-12-09T03:42:19Z",
+  "metadata": {
+    "title": "Recycled",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 525,
+    "duration_human": "00:08:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - [untitled]",
+      "02 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3ccwrgfn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/recycled_3a232dc7e7b1"
+    }
+  }
+}
