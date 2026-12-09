@@ -1,0 +1,34 @@
+{
+  "id": "prurient_b5922239cd6f",
+  "fingerprint": "b5922239cd6fd6206065edb6a1a1cf12d28fba0b93f1e8393c5a617d1c174fc4",
+  "archived_at": "2026-12-09T03:17:03Z",
+  "metadata": {
+    "title": "Prurient",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1952,
+    "duration_human": "00:32:32",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Superstition / Nymph",
+      "02 Prurient - Smoke / I",
+      "03 Prurient - Scrap / Me",
+      "04 Prurient - Stranger / You",
+      "05 Prurient - Stranglehold / Baptism"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tdz6kllf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prurient_b5922239cd6f"
+    }
+  }
+}
