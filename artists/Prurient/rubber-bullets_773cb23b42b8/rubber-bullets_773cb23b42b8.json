@@ -1,0 +1,31 @@
+{
+  "id": "rubber-bullets_773cb23b42b8",
+  "fingerprint": "773cb23b42b812d32696340fc6dee713817ef8c894aa9986f6ca0d3698d809ac",
+  "archived_at": "2026-12-09T03:54:49Z",
+  "metadata": {
+    "title": "Rubber Bullets",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1194,
+    "duration_human": "00:19:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Stone Steps",
+      "02 Prurient - Fetid Lily"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5oax6y21.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rubber-bullets_773cb23b42b8"
+    }
+  }
+}
