@@ -1,0 +1,31 @@
+{
+  "id": "washed-against-the-rocks_fa5c01a5fd0f",
+  "fingerprint": "fa5c01a5fd0f8799d27f97c6897181c8926022447b9d2066c1b346313d70b7ec",
+  "archived_at": "2026-12-09T06:00:47Z",
+  "metadata": {
+    "title": "Washed Against the Rocks",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 618,
+    "duration_human": "00:10:18",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Doors Closed in Secrecy",
+      "02 Prurient - Washed Against the Rocks"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hl5ss6bt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/washed-against-the-rocks_fa5c01a5fd0f"
+    }
+  }
+}
