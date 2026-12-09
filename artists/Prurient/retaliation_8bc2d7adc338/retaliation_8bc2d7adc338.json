@@ -1,0 +1,33 @@
+{
+  "id": "retaliation_8bc2d7adc338",
+  "fingerprint": "8bc2d7adc338636ff298ff0b26313c088564ed34f22861afb8523128a53e5028",
+  "archived_at": "2026-12-09T03:47:28Z",
+  "metadata": {
+    "title": "Retaliation",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2897,
+    "duration_human": "00:48:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Interred as Paupers",
+      "02 Prurient - Sex Without Feeling",
+      "03 Prurient - Looking in the Wrong River",
+      "04 Prurient - Some Pain Has to Be Endured",
+      "05 Prurient - Deep Freeze '79",
+      "06 Prurient - Retaliation",
+      "07 Prurient - Cat and Mouse Control"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nla3brpg.tar"
+    }
+  }
+}
