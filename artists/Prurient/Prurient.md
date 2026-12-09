@@ -70,6 +70,7 @@
 | [Rose Pillar](rose-pillar_de5e411a13b7/rose-pillar_de5e411a13b7.md) | 2009 | FLAC | 00:34:28 | [Pomf](https://pomf2.lain.la/f/yk1afw5q.tar) [IA](https://archive.org/details/rose-pillar_de5e411a13b7) |
 | [Crossbow](crossbow_6a90fb76e352/crossbow_6a90fb76e352.md) | 2009 | MP3 | 00:06:23 | [Pomf](https://pomf2.lain.la/f/ya29bawa.tar) [IA](https://archive.org/details/crossbow_6a90fb76e352) |
 | [Roman](roman_89ad4028aa10/roman_89ad4028aa10.md) | 2009 | MP3 | 00:27:31 | [Pomf](https://pomf2.lain.la/f/zs42j5sv.tar) |
+| [Stars Explode *(with Cold Cave)*](stars-explode_29b06fe76171/stars-explode_29b06fe76171.md) | 2010 | FLAC | 00:22:29 | [Pomf](https://pomf2.lain.la/f/eo7k4hc3.tar) [IA](https://archive.org/details/stars-explode_29b06fe76171) |
 | [Red Veil / Milled Sickness *(with Wolf Eyes)*](red-veil-milled-sickness_64b5e0ece63c/red-veil-milled-sickness_64b5e0ece63c.md) | 2010 | MP3 | 00:08:29 | [Pomf](https://pomf2.lain.la/f/frugfgdc.tar) |
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
 | [Point and Void](point-and-void_37311d227936/point-and-void_37311d227936.md) | 2011 | FLAC | 00:39:40 | [Pomf](https://pomf2.lain.la/f/3ifn3gvv.tar) [IA](https://archive.org/details/point-and-void_37311d227936) |

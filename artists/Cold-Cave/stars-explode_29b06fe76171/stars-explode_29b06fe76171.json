@@ -1,0 +1,34 @@
+{
+  "id": "stars-explode_29b06fe76171",
+  "fingerprint": "29b06fe76171a55ee6351c6b30cbbbee173940038646d825106cb269ec099913",
+  "archived_at": "2026-12-09T04:24:05Z",
+  "metadata": {
+    "title": "Stars Explode",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Cold Cave"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1349,
+    "duration_human": "00:22:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Cold Cave / Prurient - Gravitys Victory",
+      "02 Cold Cave / Prurient - Presomnal",
+      "03 Cold Cave / Prurient - Injured in Sleep",
+      "04 Cold Cave / Prurient - Stars Explode"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/eo7k4hc3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/stars-explode_29b06fe76171"
+    }
+  }
+}
