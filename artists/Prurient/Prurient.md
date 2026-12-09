@@ -104,6 +104,7 @@
 | [Carte Blanche *(with Genocide Organ)*](carte-blanche_fb307c7ba8d7/carte-blanche_fb307c7ba8d7.md) | 2023 | FLAC | 00:41:20 | [Pomf](https://pomf2.lain.la/f/3p0y1fu8.tar) [IA](https://archive.org/details/carte-blanche_fb307c7ba8d7) |
 | [Retaliation](retaliation_8bc2d7adc338/retaliation_8bc2d7adc338.md) | 2024 | FLAC | 00:48:17 | [Pomf](https://pomf2.lain.la/f/nla3brpg.tar) |
 | [Class Ring](class-ring_0e92687e5763/class-ring_0e92687e5763.md) | 2024 | FLAC | 02:33:55 | [Pomf](https://pomf2.lain.la/f/eikn8740.tar) [IA](https://archive.org/details/class-ring_0e92687e5763) |
+| [Smokestacks *(with Abfall)*](smokestacks_d8706c05fc33/smokestacks_d8706c05fc33.md) | 2024 | FLAC | 00:12:14 | [Pomf](https://pomf2.lain.la/f/gskzlgtm.tar) [IA](https://archive.org/details/smokestacks_d8706c05fc33) |
 | [Electronic Storms](electronic-storms_5442d19bc27f/electronic-storms_5442d19bc27f.md) | 2024 | FLAC | 00:48:23 | [Pomf](https://pomf2.lain.la/f/3wexqd7q.tar) [IA](https://archive.org/details/electronic-storms_5442d19bc27f) |
 | [Blood Brothers *(with Alberich)*](blood-brothers_76d90262aa8a/blood-brothers_76d90262aa8a.md) | 2024 | FLAC | 00:56:42 | [Pomf](https://pomf2.lain.la/f/4pgqirw1.tar) [IA](https://archive.org/details/blood-brothers_76d90262aa8a) |
 | [Government Controlled Shrines *(with Linekraft)*](government-controlled-shrines_3b52787d6b0a/government-controlled-shrines_3b52787d6b0a.md) | 2024 | FLAC | 00:25:18 | [Pomf](https://pomf2.lain.la/f/lwezl2d9.tar) [IA](https://archive.org/details/government-controlled-shrines_3b52787d6b0a) |

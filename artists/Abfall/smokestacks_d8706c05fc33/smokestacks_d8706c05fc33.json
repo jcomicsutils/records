@@ -1,0 +1,32 @@
+{
+  "id": "smokestacks_d8706c05fc33",
+  "fingerprint": "d8706c05fc33d60b2319ddcbcfcd6e91e726a346b8733dbf6139e2d7c580f412",
+  "archived_at": "2026-12-09T04:10:42Z",
+  "metadata": {
+    "title": "Smokestacks",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Abfall"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 734,
+    "duration_human": "00:12:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Abfall, Prurient - The Descent Into Eternal Collapse",
+      "02 Abfall, Prurient - Smoke Blown Over Ice"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gskzlgtm.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/smokestacks_d8706c05fc33"
+    }
+  }
+}
