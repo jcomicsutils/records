@@ -25,6 +25,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/99ejr6ma.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/of-the-memories-of-friends_a6f3a922666e"
     }
   }
 }

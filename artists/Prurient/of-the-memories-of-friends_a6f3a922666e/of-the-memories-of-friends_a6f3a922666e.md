@@ -1,5 +1,7 @@
 # Prurient — Of the Memories of Friends (2012)
 
+![Cover](https://archive.org/download/of-the-memories-of-friends_a6f3a922666e/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/99ejr6ma.tar)
+- [Archive.org](https://archive.org/details/of-the-memories-of-friends_a6f3a922666e)
 
 ## Tracklist
 
