@@ -1,0 +1,31 @@
+{
+  "id": "stun-gun_a7db05bb8a25",
+  "fingerprint": "a7db05bb8a2557de380ec97eae87445f15096c83e735755113496dc430b6059d",
+  "archived_at": "2026-12-09T04:28:25Z",
+  "metadata": {
+    "title": "Stun Gun",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 425,
+    "duration_human": "00:07:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - He Scratches at the Window",
+      "02 Prurient - He Hides Under the Bed"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0wb1az4u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/stun-gun_a7db05bb8a25"
+    }
+  }
+}
