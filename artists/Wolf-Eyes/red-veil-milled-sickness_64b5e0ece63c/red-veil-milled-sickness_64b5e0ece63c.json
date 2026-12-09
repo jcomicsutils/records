@@ -1,0 +1,29 @@
+{
+  "id": "red-veil-milled-sickness_64b5e0ece63c",
+  "fingerprint": "64b5e0ece63c30647be106bcf506e6434cd13aa40bbac9bdbd481c5598b3511b",
+  "archived_at": "2026-12-09T03:45:02Z",
+  "metadata": {
+    "title": "Red Veil / Milled Sickness",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Wolf Eyes"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 509,
+    "duration_human": "00:08:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Red Veil",
+      "02 Wolf Eyes - Milled Sickness"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/frugfgdc.tar"
+    }
+  }
+}

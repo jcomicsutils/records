@@ -770,6 +770,7 @@
 - [Wilt](Wilt/Wilt.md)
 - [Wiosna97](Wiosna97/Wiosna97.md)
 - [Wizard Moth](Wizard-Moth/Wizard-Moth.md)
+- [Wolf Eyes](Wolf-Eyes/Wolf-Eyes.md)
 - [Workerbee](Workerbee/Workerbee.md)
 - [Wound Policy](Wound-Policy/Wound-Policy.md)
 - [Wurzn](Wurzn/Wurzn.md)
