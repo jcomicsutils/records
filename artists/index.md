@@ -360,6 +360,7 @@
 - [John Wiese](John-Wiese/John-Wiese.md)
 - [Jord Eitur](Jord-Eitur/Jord-Eitur.md)
 - [juanito\)\)\)](juanito%29%29%29/juanito%29%29%29.md)
+- [Justin Broadrick](Justin-Broadrick/Justin-Broadrick.md)
 - [Kaatayra](Kaatayra/Kaatayra.md)
 - [Kafka Semyavin](Kafka-Semyavin/Kafka-Semyavin.md)
 - [Kammerflimmer Kollektief](Kammerflimmer-Kollektief/Kammerflimmer-Kollektief.md)

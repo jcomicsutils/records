@@ -112,6 +112,7 @@
 | [Mermaid Skeleton](mermaid-skeleton_4ea1f7e749f3/mermaid-skeleton_4ea1f7e749f3.md) | 2012 | FLAC | 00:30:19 | [Pomf](https://pomf2.lain.la/f/o2bd0nak.tar) [IA](https://archive.org/details/mermaid-skeleton_4ea1f7e749f3) |
 | [Oxidation](oxidation_40fe7b23ddff/oxidation_40fe7b23ddff.md) | 2012 | FLAC | 01:55:19 | [Pomf](https://pomf2.lain.la/f/mm1ygfiv.tar) [IA](https://archive.org/details/oxidation_40fe7b23ddff) |
 | [Through the Window](through-the-window_6f4f089082fc/through-the-window_6f4f089082fc.md) | 2013 | FLAC | 00:31:43 | [Pomf](https://pomf2.lain.la/f/2lf5eid0.tar) [IA](https://archive.org/details/through-the-window_6f4f089082fc) |
+| [Worship Is the Cleansing of the Imagination *(with Justin Broadrick)*](worship-is-the-cleansing-of-the-imagination_0b6c45566ac2/worship-is-the-cleansing-of-the-imagination_0b6c45566ac2.md) | 2013 | FLAC | 00:54:24 | [Pomf](https://pomf2.lain.la/f/b3e9rdkr.tar) |
 | [Jesus](jesus_d9a9deb22124/jesus_d9a9deb22124.md) | 2013 | MP3 | 00:54:53 | [Pomf](https://pomf2.lain.la/f/3e46lcga.tar) [IA](https://archive.org/details/jesus_d9a9deb22124) |
 | [Women Pissing](women-pissing_8e300f830533/women-pissing_8e300f830533.md) | 2013 | FLAC | 00:08:07 | [Pomf](https://pomf2.lain.la/f/7p0cj9oq.tar) |
 | [Reflective Tile Inside the Tunnel](reflective-tile-inside-the-tunnel_9cfdf2c93d23/reflective-tile-inside-the-tunnel_9cfdf2c93d23.md) | 2013 | MP3 | 00:19:08 | [Pomf](https://pomf2.lain.la/f/98p15g9c.tar) |
