@@ -1,0 +1,37 @@
+{
+  "id": "pelikans-blut_0f327f72e8f8",
+  "fingerprint": "0f327f72e8f87c7b61d70e6fd9b02e8a017250f8d2304b379f39998a53e7caca",
+  "archived_at": "2026-12-09T00:23:47Z",
+  "metadata": {
+    "title": "Pelikans Blut",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1987",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 3680,
+    "duration_human": "01:01:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Edelwasser",
+      "02 Ewald Spiss - Abendstück II",
+      "03 Ewald Spiss - Wohin zu",
+      "04 Ewald Spiss - Schleifsang",
+      "05 Ewald Spiss - Spärentatanz",
+      "06 Ewald Spiss - Melanch",
+      "07 Ewald Spiss - Wandwärts",
+      "08 Ewald Spiss - Nervenmusik"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/31kjk07c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/pelikans-blut_0f327f72e8f8"
+    }
+  }
+}
