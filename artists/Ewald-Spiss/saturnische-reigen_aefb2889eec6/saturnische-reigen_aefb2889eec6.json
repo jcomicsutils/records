@@ -1,0 +1,36 @@
+{
+  "id": "saturnische-reigen_aefb2889eec6",
+  "fingerprint": "aefb2889eec66cab8c2755bb5e9c586b42c02a3c5c3b1f37e2f05275c01daa83",
+  "archived_at": "2026-12-09T00:33:56Z",
+  "metadata": {
+    "title": "Saturnische Reigen",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1986",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3664,
+    "duration_human": "01:01:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - MTNP",
+      "02 Ewald Spiss - Reigen",
+      "03 Ewald Spiss - Helles und Zähes",
+      "04 Ewald Spiss - Putrefakt",
+      "05 Ewald Spiss - Saturnakt",
+      "06 Ewald Spiss - Kaim",
+      "07 Ewald Spiss - Hydrox"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/urk1pqmh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/saturnische-reigen_aefb2889eec6"
+    }
+  }
+}
