@@ -1,0 +1,32 @@
+{
+  "id": "unknowns_68b54debd9f2",
+  "fingerprint": "68b54debd9f2fa6821e40c32a1e822c3004f58046ff76683138537ecbb639837",
+  "archived_at": "2026-12-09T05:50:44Z",
+  "metadata": {
+    "title": "Unknowns",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Hanged Mans Orgasm"
+    ],
+    "year": "2018",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1874,
+    "duration_human": "00:31:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient & Hanged Mans Orgasm - In the Ashes of Science We Fall",
+      "02 Prurient & Hanged Mans Orgasm - In the Peeling Birch We Remain"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/blxr3u72.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/unknowns_68b54debd9f2"
+    }
+  }
+}
