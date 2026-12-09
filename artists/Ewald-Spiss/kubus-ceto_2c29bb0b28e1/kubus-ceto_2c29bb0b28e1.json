@@ -1,0 +1,36 @@
+{
+  "id": "kubus-ceto_2c29bb0b28e1",
+  "fingerprint": "2c29bb0b28e17a4017a6c434eea598a50928161b96b5c712e2ef8a1af4f19b94",
+  "archived_at": "2026-12-08T23:59:26Z",
+  "metadata": {
+    "title": "Kubus / Ceto",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1984",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3563,
+    "duration_human": "00:59:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Kubus - Fünfgesägtes Blatt",
+      "02 Ewald Spiss - Kubus - Triangon",
+      "03 Ewald Spiss - Kubus - Thernas Rohr",
+      "04 Ewald Spiss - Kubus - Glaskörperschlag",
+      "05 Ewald Spiss - Kubus - Siebenglasfuss",
+      "06 Ewald Spiss - Kubus - Äol",
+      "07 Ewald Spiss - Ceto"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/n6547lge.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/kubus-ceto_2c29bb0b28e1"
+    }
+  }
+}
