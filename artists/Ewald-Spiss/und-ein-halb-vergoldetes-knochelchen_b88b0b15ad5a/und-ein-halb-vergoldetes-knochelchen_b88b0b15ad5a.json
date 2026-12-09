@@ -1,0 +1,34 @@
+{
+  "id": "und-ein-halb-vergoldetes-knochelchen_b88b0b15ad5a",
+  "fingerprint": "b88b0b15ad5adeeba8c17ee4f1a77bf3ddc949664d23966bab61332f9049ca04",
+  "archived_at": "2026-12-09T01:15:50Z",
+  "metadata": {
+    "title": "Und ein halb vergoldetes Knöchelchen",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1987",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3724,
+    "duration_human": "01:02:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Morgenstück",
+      "02 Ewald Spiss - Letzter Halt Elektrisch",
+      "03 Ewald Spiss - Abendstück",
+      "04 Ewald Spiss - Vierzehn Birken Fallen",
+      "05 Ewald Spiss - Holzlinks Glockwärts"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vcaq4i3c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/und-ein-halb-vergoldetes-knochelchen_b88b0b15ad5a"
+    }
+  }
+}
