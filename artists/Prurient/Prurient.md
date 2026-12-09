@@ -33,6 +33,7 @@
 | [Red Head *(with Pedestrian Deposit)*](red-head_884e04e3bed7/red-head_884e04e3bed7.md) | 2004 | MP3 | 00:25:44 | [Pomf](https://pomf2.lain.la/f/sciofkow.tar) |
 | [Fossil](fossil_f0fbaa50fedc/fossil_f0fbaa50fedc.md) | 2004 | FLAC | 00:58:16 | [Pomf](https://pomf2.lain.la/f/vrpuxc2x.tar) [IA](https://archive.org/details/fossil_f0fbaa50fedc) |
 | [Snail on a Razor *(with Hototogisu)*](snail-on-a-razor_a29af5a29bcb/snail-on-a-razor_a29af5a29bcb.md) | 2004 | FLAC | 01:09:53 | [Pomf](https://pomf2.lain.la/f/10pp9o3h.tar) [IA](https://archive.org/details/snail-on-a-razor_a29af5a29bcb) |
+| [The Hidden Family / +White+ *(with Kites, Young Lords)*](the-hidden-family-white_9f3c32d4042b/the-hidden-family-white_9f3c32d4042b.md) | 2004 | MP3 | 00:36:06 | [Pomf](https://pomf2.lain.la/f/u9cjwmkf.tar) [IA](https://archive.org/details/the-hidden-family-white_9f3c32d4042b) |
 | [Starvation](starvation_2fe6e9f03b51/starvation_2fe6e9f03b51.md) | 2004 | FLAC | 00:09:42 | [Pomf](https://pomf2.lain.la/f/9r63w9u4.tar) [IA](https://archive.org/details/starvation_2fe6e9f03b51) |
 | [Disappearance of the Maya *(with Aaron Dilloway)*](disappearance-of-the-maya_427ffdffed00/disappearance-of-the-maya_427ffdffed00.md) | 2005 | MP3 | 00:40:00 | [Pomf](https://pomf2.lain.la/f/mtvpm9st.tar) [IA](https://archive.org/details/disappearance-of-the-maya_427ffdffed00) |
 | [Shrimp Crescent](shrimp-crescent_5db879b03dfd/shrimp-crescent_5db879b03dfd.md) | 2005 | FLAC | 00:10:03 | [Pomf](https://pomf2.lain.la/f/uoyft26m.tar) [IA](https://archive.org/details/shrimp-crescent_5db879b03dfd) |

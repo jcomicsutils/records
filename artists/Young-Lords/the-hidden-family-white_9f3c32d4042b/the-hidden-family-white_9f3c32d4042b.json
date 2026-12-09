@@ -1,0 +1,39 @@
+{
+  "id": "the-hidden-family-white_9f3c32d4042b",
+  "fingerprint": "9f3c32d4042bf1dbb93428924bc1dd0c12b78e55b3164f5157119683c2d75021",
+  "archived_at": "2026-12-09T05:07:35Z",
+  "metadata": {
+    "title": "The Hidden Family / +White+",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Kites",
+      "Young Lords"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 2166,
+    "duration_human": "00:36:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Kites - The Hidden Family",
+      "02 Kites - Screw Style",
+      "03 Kites - All the Jesus Shit",
+      "04 Kites - Tears of the Youth",
+      "05 Kites - Footsteps on the Path, Animals in the Trees",
+      "06 Prurient - I Lay Down on the Ground in the Woods and Fell",
+      "07 Prurient - Spanish Moss",
+      "08 Young Lords - Young Lust"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u9cjwmkf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-hidden-family-white_9f3c32d4042b"
+    }
+  }
+}
