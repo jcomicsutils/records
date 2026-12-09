@@ -11,6 +11,7 @@
 - [A Cackle or a Coughing Fit](A-Cackle-or-a-Coughing-Fit/A-Cackle-or-a-Coughing-Fit.md)
 - [A Handful of Dust](A-Handful-of-Dust/A-Handful-of-Dust.md)
 - [A Small Good Thing](A-Small-Good-Thing/A-Small-Good-Thing.md)
+- [A Sonic Deterrent](A-Sonic-Deterrent/A-Sonic-Deterrent.md)
 - [A Sunny Day in Glasgow](A-Sunny-Day-in-Glasgow/A-Sunny-Day-in-Glasgow.md)
 - [A. Yólotl](A.-Yólotl/A.-Yólotl.md)
 - [A.S.D.](A.S.D./A.S.D..md)

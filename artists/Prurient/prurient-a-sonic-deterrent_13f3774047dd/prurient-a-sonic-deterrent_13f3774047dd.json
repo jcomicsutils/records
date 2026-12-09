@@ -1,0 +1,39 @@
+{
+  "id": "prurient-a-sonic-deterrent_13f3774047dd",
+  "fingerprint": "13f3774047ddebc0080ee701347e9f8cd98ee0eb9e99a76adb4c43aeeee1a452",
+  "archived_at": "2026-12-09T03:26:00Z",
+  "metadata": {
+    "title": "Prurient / A Sonic Deterrent",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "A Sonic Deterrent"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 9,
+    "duration_seconds": 3480,
+    "duration_human": "00:58:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 A Sonic Deterrent - Variations",
+      "02 A Sonic Deterrent - Variations II",
+      "03 A Sonic Deterrent - Variations III",
+      "04 A Sonic Deterrent - Variations IV",
+      "05 A Sonic Deterrent - Chronic Anti-Work (Pains)",
+      "06 A Sonic Deterrent - Fatigue Shuttle",
+      "07 A Sonic Deterrent - Undesirable Employee Relationship",
+      "08 A Sonic Deterrent - Untitled Again",
+      "09 Prurient - Museum"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bzek5guu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prurient-a-sonic-deterrent_13f3774047dd"
+    }
+  }
+}
