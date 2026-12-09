@@ -1,0 +1,31 @@
+{
+  "id": "white-magic-60-minutes-of-silence-memorial-for-lenka-orlikova_a269aa5a0c88",
+  "fingerprint": "a269aa5a0c88346645c81f961f324ac2395fdb85962f92c20a117a9b66d39270",
+  "archived_at": "2026-12-09T06:06:09Z",
+  "metadata": {
+    "title": "\"White Magic\" 60 Minutes of Silence: Memorial for Lenka Orlikova",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1210,
+    "duration_human": "00:20:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - [untitled]",
+      "02 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/abl3lg83.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/white-magic-60-minutes-of-silence-memorial-for-lenka-orlikova_a269aa5a0c88"
+    }
+  }
+}
