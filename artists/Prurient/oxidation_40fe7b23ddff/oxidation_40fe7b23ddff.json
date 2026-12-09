@@ -25,6 +25,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/mm1ygfiv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/oxidation_40fe7b23ddff"
     }
   }
 }

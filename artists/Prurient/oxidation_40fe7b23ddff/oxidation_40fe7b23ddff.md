@@ -1,5 +1,7 @@
 # Prurient — Oxidation (2012)
 
+![Cover](https://archive.org/download/oxidation_40fe7b23ddff/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/mm1ygfiv.tar)
+- [Archive.org](https://archive.org/details/oxidation_40fe7b23ddff)
 
 ## Tracklist
 
