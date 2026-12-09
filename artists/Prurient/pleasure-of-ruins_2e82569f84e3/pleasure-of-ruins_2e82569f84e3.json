@@ -1,0 +1,30 @@
+{
+  "id": "pleasure-of-ruins_2e82569f84e3",
+  "fingerprint": "2e82569f84e378c984298bec23dcc5fbc0c40881a4ccf4ec20084e1779a2fe84",
+  "archived_at": "2026-12-09T03:10:49Z",
+  "metadata": {
+    "title": "Pleasure of Ruins",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2012",
+    "codec": "ALAC",
+    "num_tracks": 1,
+    "duration_seconds": 909,
+    "duration_human": "00:15:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/05iyivtd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/pleasure-of-ruins_2e82569f84e3"
+    }
+  }
+}
