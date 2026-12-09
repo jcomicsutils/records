@@ -1,0 +1,34 @@
+{
+  "id": "zweite-ubung_f576758e40b1",
+  "fingerprint": "f576758e40b1950200b9ea29aceeaba4ce2bc41101542ba73b232fcda62506b0",
+  "archived_at": "2026-12-09T01:27:14Z",
+  "metadata": {
+    "title": "Zweite Übung",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1988",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1832,
+    "duration_human": "00:30:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Zweite Übung",
+      "02 Ewald Spiss - Klavierstück",
+      "03 Ewald Spiss - Versuch für Strings 1",
+      "04 Ewald Spiss - Versuch für Strings 2",
+      "05 Ewald Spiss - Versuch für Strings 3"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4ga2rjol.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/zweite-ubung_f576758e40b1"
+    }
+  }
+}
