@@ -1,0 +1,35 @@
+{
+  "id": "tiger-smells-a-corpse_067dca938352",
+  "fingerprint": "067dca938352f538777c85540aab6a98c6821b4f7d45bfb47a0a05b1f80db073",
+  "archived_at": "2026-12-09T05:24:41Z",
+  "metadata": {
+    "title": "Tiger Smells a Corpse",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 5715,
+    "duration_human": "01:35:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Different Ways of Seeing",
+      "02 Prurient - Awaiting Execution",
+      "03 Prurient - Yosemite Fulfillment",
+      "04 Prurient - Dungeon at Seringapatam",
+      "05 Prurient - The Tiger Is Peculiar to Asia",
+      "06 Prurient - Males Had Themselves Painted and Photographed With Their Feet Firmly Planted on the Skin or the Carcass of a Dead Tiger"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0cdenbae.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/tiger-smells-a-corpse_067dca938352"
+    }
+  }
+}
