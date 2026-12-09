@@ -24,6 +24,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/frugfgdc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/red-veil-milled-sickness_64b5e0ece63c"
     }
   }
 }

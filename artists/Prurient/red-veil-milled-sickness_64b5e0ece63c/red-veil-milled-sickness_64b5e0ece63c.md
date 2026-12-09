@@ -1,5 +1,7 @@
 # Prurient, Wolf Eyes — Red Veil / Milled Sickness (2010)
 
+![Cover](https://archive.org/download/red-veil-milled-sickness_64b5e0ece63c/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Prurient, Wolf Eyes |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/frugfgdc.tar)
+- [Archive.org](https://archive.org/details/red-veil-milled-sickness_64b5e0ece63c)
 
 ## Tracklist
 
