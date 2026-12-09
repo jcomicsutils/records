@@ -1,5 +1,7 @@
 # Prurient, Justin Broadrick — Worship Is the Cleansing of the Imagination (2013)
 
+![Cover](https://archive.org/download/worship-is-the-cleansing-of-the-imagination_0b6c45566ac2/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Prurient, Justin Broadrick |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/b3e9rdkr.tar)
+- [Archive.org](https://archive.org/details/worship-is-the-cleansing-of-the-imagination_0b6c45566ac2)
 
 ## Tracklist
 

@@ -31,6 +31,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/b3e9rdkr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/worship-is-the-cleansing-of-the-imagination_0b6c45566ac2"
     }
   }
 }
