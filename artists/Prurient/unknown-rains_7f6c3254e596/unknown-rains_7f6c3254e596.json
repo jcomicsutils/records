@@ -1,0 +1,33 @@
+{
+  "id": "unknown-rains_7f6c3254e596",
+  "fingerprint": "7f6c3254e59646c9e7a3f74d232126943723232c6c744596cd49a013536f1a8e",
+  "archived_at": "2026-12-09T05:47:56Z",
+  "metadata": {
+    "title": "Unknown Rains",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2018,
+    "duration_human": "00:33:38",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Let Your Mind Free (Whip the Corpse)",
+      "02 Prurient - Before Rain Becomes Snow",
+      "03 Prurient - In the Ruins of My Brother",
+      "04 Prurient - Red Poppy Laughter"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s1gs6mty.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/unknown-rains_7f6c3254e596"
+    }
+  }
+}
