@@ -296,6 +296,7 @@
 - [GREGORY ELIZABETH](GREGORY-ELIZABETH/GREGORY-ELIZABETH.md)
 - [Grey Is The New Black and White](Grey-Is-The-New-Black-and-White/Grey-Is-The-New-Black-and-White.md)
 - [Grim](Grim/Grim.md)
+- [Grunt](Grunt/Grunt.md)
 - [guizhou drainer](guizhou-drainer/guizhou-drainer.md)
 - [Gutter Carrion](Gutter-Carrion/Gutter-Carrion.md)
 - [H'sT](H'sT/H'sT.md)

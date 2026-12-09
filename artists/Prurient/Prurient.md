@@ -43,6 +43,7 @@
 | [Akitsa / Prurient *(with Akitsa)*](akitsa-prurient_acf8be76d619/akitsa-prurient_acf8be76d619.md) | 2005 | FLAC | 00:50:37 | [Pomf](https://pomf2.lain.la/f/41fv45vf.tar) [IA](https://archive.org/details/akitsa-prurient_acf8be76d619) |
 | [Black Vase](black-vase_56837ebf717d/black-vase_56837ebf717d.md) | 2005 | FLAC | 01:12:31 | [Pomf](https://pomf2.lain.la/f/eeycqvey.tar) [IA](https://archive.org/details/black-vase_56837ebf717d) |
 | [Okha / Macronympha / Prurient *(with Okha, Macronympha)*](okha-macronympha-prurient_83792e3f34a4/okha-macronympha-prurient_83792e3f34a4.md) | 2005 | MP3 | 00:16:40 | [Pomf](https://pomf2.lain.la/f/b9wqqsc6.tar) [IA](https://archive.org/details/okha-macronympha-prurient_83792e3f34a4) |
+| [Split *(with Grunt)*](split_fa423acf2ff2/split_fa423acf2ff2.md) | 2006 | MP3 | 00:39:47 | [Pomf](https://pomf2.lain.la/f/875qx4fb.tar) [IA](https://archive.org/details/split_fa423acf2ff2) |
 | [Penis Gag](penis-gag_9e63b308723e/penis-gag_9e63b308723e.md) | 2006 | MP3 | 00:12:03 | [Pomf](https://pomf2.lain.la/f/ttpnyzi5.tar) [IA](https://archive.org/details/penis-gag_9e63b308723e) |
 | [Cloven Spike *(with John Wiese)*](cloven-spike_87179c184d2f/cloven-spike_87179c184d2f.md) | 2006 | FLAC | 00:04:55 | [Pomf](https://pomf2.lain.la/f/axdmgeyr.tar) [IA](https://archive.org/details/cloven-spike_87179c184d2f) |
 | [Pleasure Ground](pleasure-ground_a2d225233719/pleasure-ground_a2d225233719.md) | 2006 | FLAC | 00:44:27 | [Pomf](https://pomf2.lain.la/f/c79ol92h.tar) [IA](https://archive.org/details/pleasure-ground_a2d225233719) |
