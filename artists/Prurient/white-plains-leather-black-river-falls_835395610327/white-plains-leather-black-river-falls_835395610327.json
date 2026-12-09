@@ -1,0 +1,31 @@
+{
+  "id": "white-plains-leather-black-river-falls_835395610327",
+  "fingerprint": "835395610327cce610fda69b8383569297d4281a2275fecbf1a5ffc42c7387b7",
+  "archived_at": "2026-12-09T06:07:25Z",
+  "metadata": {
+    "title": "White Plains Leather / Black River Falls",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1205,
+    "duration_human": "00:20:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - White Plains Leather",
+      "02 Prurient - Black River Falls"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6jd0gpzm.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/white-plains-leather-black-river-falls_835395610327"
+    }
+  }
+}
