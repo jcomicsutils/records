@@ -1,0 +1,31 @@
+{
+  "id": "starvation_2fe6e9f03b51",
+  "fingerprint": "2fe6e9f03b5184afda14f3a4a68b6db2687c7642eebf41c2dd8598c2189677ce",
+  "archived_at": "2026-12-09T04:25:33Z",
+  "metadata": {
+    "title": "Starvation",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 582,
+    "duration_human": "00:09:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - The Bones of a Saint",
+      "02 Prurient - A Very Small Person"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9r63w9u4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/starvation_2fe6e9f03b51"
+    }
+  }
+}
