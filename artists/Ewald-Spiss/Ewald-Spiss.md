@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [Stücke für E-Gitarre](stucke-fur-e-gitarre_f31cc211fa1c/stucke-fur-e-gitarre_f31cc211fa1c.md) | 1982 | FLAC | 00:42:46 | [Pomf](https://pomf2.lain.la/f/6jsq2jtg.tar) |
 | [I - XIII](i-xiii_8e1db3b38e12/i-xiii_8e1db3b38e12.md) | 1982 | FLAC | 00:40:34 | [Pomf](https://pomf2.lain.la/f/26ya1bhp.tar) [IA](https://archive.org/details/i-xiii_8e1db3b38e12) |
+| [Themen aus der Bebenfurche](themen-aus-der-bebenfurche_f7f545329687/themen-aus-der-bebenfurche_f7f545329687.md) | 1983 | FLAC | 01:01:37 | [Pomf](https://pomf2.lain.la/f/weqqre4p.tar) [IA](https://archive.org/details/themen-aus-der-bebenfurche_f7f545329687) |
 | [Kubus / Ceto](kubus-ceto_2c29bb0b28e1/kubus-ceto_2c29bb0b28e1.md) | 1984 | FLAC | 00:59:23 | [Pomf](https://pomf2.lain.la/f/n6547lge.tar) [IA](https://archive.org/details/kubus-ceto_2c29bb0b28e1) |
 | [Lawinental / Analogon](lawinental-analogon_e8925d0ec254/lawinental-analogon_e8925d0ec254.md) | 1984 | FLAC | 01:01:42 | [Pomf](https://pomf2.lain.la/f/0rah0m31.tar) [IA](https://archive.org/details/lawinental-analogon_e8925d0ec254) |
 | [Allerscheinheiligenblümchen](allerscheinheiligenblumchen_292af25449aa/allerscheinheiligenblumchen_292af25449aa.md) | 1984 | FLAC | 00:54:56 | [Pomf](https://pomf2.lain.la/f/mu7emxvf.tar) [IA](https://archive.org/details/allerscheinheiligenblumchen_292af25449aa) |
