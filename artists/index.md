@@ -190,6 +190,7 @@
 - [Deafheaven](Deafheaven/Deafheaven.md)
 - [Death Ambient](Death-Ambient/Death-Ambient.md)
 - [Death To Dynamics](Death-To-Dynamics/Death-To-Dynamics.md)
+- [Death Unit](Death-Unit/Death-Unit.md)
 - [Debopom Ghosh Must Be Killed](Debopom-Ghosh-Must-Be-Killed/Debopom-Ghosh-Must-Be-Killed.md)
 - [Deerhoof](Deerhoof/Deerhoof.md)
 - [Deerhunter](Deerhunter/Deerhunter.md)

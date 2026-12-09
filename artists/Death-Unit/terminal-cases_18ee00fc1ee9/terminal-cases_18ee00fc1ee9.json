@@ -1,0 +1,32 @@
+{
+  "id": "terminal-cases_18ee00fc1ee9",
+  "fingerprint": "18ee00fc1ee940d04302caef76f2f91e286e73309f28f17b30d57b759c11732d",
+  "archived_at": "2026-12-09T04:38:46Z",
+  "metadata": {
+    "title": "Terminal Cases",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Death Unit"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2315,
+    "duration_human": "00:38:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "1-01 Death Unit - [untitled]",
+      "2-01 Prurient - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cv26bhs2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/terminal-cases_18ee00fc1ee9"
+    }
+  }
+}
