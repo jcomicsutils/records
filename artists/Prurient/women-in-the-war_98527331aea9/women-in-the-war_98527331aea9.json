@@ -1,0 +1,36 @@
+{
+  "id": "women-in-the-war_98527331aea9",
+  "fingerprint": "98527331aea9b0d592bad9d8fd87186c0dee1b4e2e4445b5cefa0b6db4f39464",
+  "archived_at": "2026-12-09T17:40:40Z",
+  "metadata": {
+    "title": "Women in the War",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "FFH"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 1706,
+    "duration_human": "00:28:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 FFH / Prurient - Always Fresh Hay for the Barn's Hungry Mouth",
+      "02 FFH / Prurient - Mother From a Fortress",
+      "03 FFH / Prurient - Echo of Every Rumor",
+      "04 FFH / Prurient - Daughters of Eve",
+      "05 FFH / Prurient - A Close Prisoner",
+      "06 FFH / Prurient - Virginia's Dark Waters"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/99mfnip8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/women-in-the-war_98527331aea9"
+    }
+  }
+}
