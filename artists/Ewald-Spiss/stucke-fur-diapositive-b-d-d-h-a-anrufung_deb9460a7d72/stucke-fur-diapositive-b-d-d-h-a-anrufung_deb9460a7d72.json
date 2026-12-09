@@ -1,0 +1,49 @@
+{
+  "id": "stucke-fur-diapositive-b-d-d-h-a-anrufung_deb9460a7d72",
+  "fingerprint": "deb9460a7d7262600ce9a8474e4c7c2bc1737491c9d6352a3e27485251afc05e",
+  "archived_at": "2026-12-09T00:46:36Z",
+  "metadata": {
+    "title": "Stücke für Diapositive / B-D-D-H-A / Anrufung",
+    "artist": "Ewald Spiss",
+    "creators": [
+      "Ewald Spiss"
+    ],
+    "year": "1993",
+    "codec": "FLAC",
+    "num_tracks": 20,
+    "duration_seconds": 3183,
+    "duration_human": "00:53:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ewald Spiss - Dia 1",
+      "02 Ewald Spiss - Dia 2",
+      "03 Ewald Spiss - Dia 3",
+      "04 Ewald Spiss - Dia 4",
+      "05 Ewald Spiss - Dia 5",
+      "06 Ewald Spiss - Dia 6",
+      "07 Ewald Spiss - Dia 7",
+      "08 Ewald Spiss - Dia 8",
+      "09 Ewald Spiss - Dia 9",
+      "10 Ewald Spiss - Dia 10",
+      "11 Ewald Spiss - Dia 11",
+      "12 Ewald Spiss - Dia 12",
+      "13 Ewald Spiss - Dia 13",
+      "14 Ewald Spiss - Dia 14",
+      "15 Ewald Spiss - BDDHA für Klarinette",
+      "16 Ewald Spiss - BDDHA für Klavier 1",
+      "17 Ewald Spiss - BDDHA für Klavier 2",
+      "18 Ewald Spiss - BDDHA für Klavier 3",
+      "19 Ewald Spiss - BDDHA für Klavier 4",
+      "20 Ewald Spiss - Anrufung"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sudolgi8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/stucke-fur-diapositive-b-d-d-h-a-anrufung_deb9460a7d72"
+    }
+  }
+}
