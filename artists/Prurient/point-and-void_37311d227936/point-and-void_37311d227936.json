@@ -1,0 +1,33 @@
+{
+  "id": "point-and-void_37311d227936",
+  "fingerprint": "37311d227936ef346e55fa84892d1ef6e7a914638810582ba2165c7c78e5b078",
+  "archived_at": "2026-12-09T03:13:08Z",
+  "metadata": {
+    "title": "Point and Void",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2380,
+    "duration_human": "00:39:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Untitled 1",
+      "02 Prurient - Untitled 2",
+      "03 Prurient - Untitled 3",
+      "04 Prurient - Untitled 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3ifn3gvv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/point-and-void_37311d227936"
+    }
+  }
+}
