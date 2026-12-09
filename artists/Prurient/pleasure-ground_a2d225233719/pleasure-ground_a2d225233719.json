@@ -1,0 +1,33 @@
+{
+  "id": "pleasure-ground_a2d225233719",
+  "fingerprint": "a2d22523371980211a77dd6e71edd2706a77a5c8a12fbee3ff21ba66d1cf330b",
+  "archived_at": "2026-12-09T03:06:37Z",
+  "metadata": {
+    "title": "Pleasure Ground",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2667,
+    "duration_human": "00:44:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Military Road",
+      "02 Prurient - Earthworks / Buried in Secret",
+      "03 Prurient - Outdoorsman/Indestructible",
+      "04 Prurient - Apple Tree Victim"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/c79ol92h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/pleasure-ground_a2d225233719"
+    }
+  }
+}
