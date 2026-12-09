@@ -1,0 +1,33 @@
+{
+  "id": "snail-on-a-razor_a29af5a29bcb",
+  "fingerprint": "a29af5a29bcb87f1edb44faf55d725d270f08a3101f1fade4fd194f92893dd29",
+  "archived_at": "2026-12-09T04:14:47Z",
+  "metadata": {
+    "title": "Snail on a Razor",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient",
+      "Hototogisu"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 4193,
+    "duration_human": "01:09:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Hototogisu & Prurient - Flashing, Like the Wind",
+      "02 Hototogisu & Prurient - Snail on a Razor",
+      "03 Hototogisu & Prurient - This Is Now"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/10pp9o3h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/snail-on-a-razor_a29af5a29bcb"
+    }
+  }
+}

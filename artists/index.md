@@ -316,6 +316,7 @@
 - [Heáfodbán](Heáfodbán/Heáfodbán.md)
 - [His Haunted Humming](His-Haunted-Humming/His-Haunted-Humming.md)
 - [Holy Hermit Humming](Holy-Hermit-Humming/Holy-Hermit-Humming.md)
+- [Hototogisu](Hototogisu/Hototogisu.md)
 - [House of Low Culture](House-of-Low-Culture/House-of-Low-Culture.md)
 - [How I met Lauren](How-I-met-Lauren/How-I-met-Lauren.md)
 - [Hr.Drescher](Hr.Drescher/Hr.Drescher.md)
