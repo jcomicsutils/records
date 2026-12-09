@@ -1,0 +1,35 @@
+{
+  "id": "the-golden-chamber_9d4faac4756d",
+  "fingerprint": "9d4faac4756d9aaedd83d2168da93f5da1655ddf6c64ba026af2b9a236b1ba69",
+  "archived_at": "2026-12-09T04:48:12Z",
+  "metadata": {
+    "title": "The Golden Chamber",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2641,
+    "duration_human": "00:44:01",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Before I Leave This Place",
+      "02 Prurient - He Tied His Horse to a Tree",
+      "03 Prurient - Pricked by a Spindle",
+      "04 Prurient - ...Dying From the Wound",
+      "05 Prurient - While Out Hunting",
+      "06 Prurient - The Briary (Strange Place of Death)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e35qct8w.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-golden-chamber_9d4faac4756d"
+    }
+  }
+}
