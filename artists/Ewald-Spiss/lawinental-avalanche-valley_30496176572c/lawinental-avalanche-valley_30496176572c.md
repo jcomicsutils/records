@@ -1,5 +1,7 @@
 # Ewald Spiss — Lawinental - Avalanche Valley (2021)
 
+![Cover](https://archive.org/download/lawinental-avalanche-valley_30496176572c/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/157e4g94.tar)
+- [Archive.org](https://archive.org/details/lawinental-avalanche-valley_30496176572c)
 
 ## Tracklist
 

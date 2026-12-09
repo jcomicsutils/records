@@ -31,6 +31,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/157e4g94.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lawinental-avalanche-valley_30496176572c"
     }
   }
 }
