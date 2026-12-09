@@ -1,0 +1,31 @@
+{
+  "id": "victorian-photography_8ecd2031c313",
+  "fingerprint": "8ecd2031c31378c8dd0fcb8f350c1aae3264213aeb07e958ac66fd0ba010c74c",
+  "archived_at": "2026-12-09T05:59:35Z",
+  "metadata": {
+    "title": "Victorian Photography",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 514,
+    "duration_human": "00:08:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Plantation Promise",
+      "02 Prurient - Cottonwood Pledge"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kmkwwrah.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/victorian-photography_8ecd2031c313"
+    }
+  }
+}
