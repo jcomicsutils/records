@@ -1,0 +1,34 @@
+{
+  "id": "unmasking-the-insect_d70db1e61111",
+  "fingerprint": "d70db1e6111150fe065c1d58bbfc399812e2c5cad7ad599dc4931f10d58c5ddf",
+  "archived_at": "2026-12-09T05:55:15Z",
+  "metadata": {
+    "title": "Unmasking the Insect",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1614,
+    "duration_human": "00:26:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Prosecution Scepter",
+      "02 Prurient - Medicine Crawl",
+      "03 Prurient - Raped by the Dragon (Granite Columns)",
+      "04 Prurient - Private Tombs (Estate Liquidation)",
+      "05 Prurient - Like Reeds in the Winds (Corpus)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/wtbjubpf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/unmasking-the-insect_d70db1e61111"
+    }
+  }
+}
