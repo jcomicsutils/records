@@ -1,0 +1,37 @@
+{
+  "id": "troubled-sleep_e8df54c13da1",
+  "fingerprint": "e8df54c13da1126ebf0a7e5a03db7b7fa763819b0bab914f417bf5c237d330b1",
+  "archived_at": "2026-12-09T05:41:03Z",
+  "metadata": {
+    "title": "Troubled Sleep",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 1728,
+    "duration_human": "00:28:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Bolt",
+      "02 Prurient - Lock",
+      "03 Prurient - Shades",
+      "04 Prurient - Troubled Sleep",
+      "05 Prurient - Glass",
+      "06 Prurient - The Zealot",
+      "07 Prurient - Tambourine",
+      "08 Prurient - Tarantella"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s8jqgs5u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/troubled-sleep_e8df54c13da1"
+    }
+  }
+}
