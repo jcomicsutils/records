@@ -1,0 +1,31 @@
+{
+  "id": "son-of-sam-of-mice-and-men_99bdb215e405",
+  "fingerprint": "99bdb215e4058d9563f10306c037906eedcb3394d989e700b66d32f5408e249c",
+  "archived_at": "2026-12-09T04:19:36Z",
+  "metadata": {
+    "title": "Son of Sam of Mice and Men",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 533,
+    "duration_human": "00:08:53",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Prurient - Deer That Come to Drink in the Dark",
+      "02 Prurient - Mannequin in Bulletproof Car"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/z8nduzvr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/son-of-sam-of-mice-and-men_99bdb215e405"
+    }
+  }
+}
