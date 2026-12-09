@@ -28,6 +28,7 @@
 | [Live at the Bulb Clubhouse](live-at-the-bulb-clubhouse_3e8d33ce75de/live-at-the-bulb-clubhouse_3e8d33ce75de.md) | 2001 | ALAC | 00:09:14 | [Pomf](https://pomf2.lain.la/f/i9oujc2b.tar) [IA](https://archive.org/details/live-at-the-bulb-clubhouse_3e8d33ce75de) |
 | [History of Aids](history-of-aids_8bab88989d3d/history-of-aids_8bab88989d3d.md) | 2002 | FLAC | 00:45:28 | [Pomf](https://pomf2.lain.la/f/xl0mkyx6.tar) [IA](https://archive.org/details/history-of-aids_8bab88989d3d) |
 | [Recycled](recycled_3a232dc7e7b1/recycled_3a232dc7e7b1.md) | 2003 | MP3 | 00:08:45 | [Pomf](https://pomf2.lain.la/f/3ccwrgfn.tar) [IA](https://archive.org/details/recycled_3a232dc7e7b1) |
+| [Shipwrecker's Diary](shipwreckers-diary_002f8d142355/shipwreckers-diary_002f8d142355.md) | 2003 | FLAC | 00:33:16 | [Pomf](https://pomf2.lain.la/f/8ew0lc4u.tar) [IA](https://archive.org/details/shipwreckers-diary_002f8d142355) |
 | [Sexual Magic](sexual-magic_c844106de212/sexual-magic_c844106de212.md) | 2004 | FLAC | 00:20:07 | [Pomf](https://pomf2.lain.la/f/3dml9xxn.tar) [IA](https://archive.org/details/sexual-magic_c844106de212) |
 | [Red Head *(with Pedestrian Deposit)*](red-head_884e04e3bed7/red-head_884e04e3bed7.md) | 2004 | MP3 | 00:25:44 | [Pomf](https://pomf2.lain.la/f/sciofkow.tar) |
 | [Fossil](fossil_f0fbaa50fedc/fossil_f0fbaa50fedc.md) | 2004 | FLAC | 00:58:16 | [Pomf](https://pomf2.lain.la/f/vrpuxc2x.tar) [IA](https://archive.org/details/fossil_f0fbaa50fedc) |

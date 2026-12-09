@@ -1,0 +1,44 @@
+{
+  "id": "shipwreckers-diary_002f8d142355",
+  "fingerprint": "002f8d142355c02bcf74ffa28f67b4379801a7f1459560fa4ec5f726cb43c951",
+  "archived_at": "2026-12-09T04:01:44Z",
+  "metadata": {
+    "title": "Shipwrecker's Diary",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 15,
+    "duration_seconds": 1996,
+    "duration_human": "00:33:16",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Shoestring",
+      "02 Prurient - Shin",
+      "03 Prurient - Calf",
+      "04 Prurient - Belt",
+      "05 Prurient - Finger",
+      "06 Prurient - Palm",
+      "07 Prurient - Elbow",
+      "08 Prurient - Button",
+      "09 Prurient - June 19",
+      "10 Prurient - Shoulder",
+      "11 Prurient - Neck",
+      "12 Prurient - Jaw",
+      "13 Prurient - Earlobe",
+      "14 Prurient - Who Are You Anyway?",
+      "15 Prurient - I Wonder if I'll Be Able to Sleep?"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8ew0lc4u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shipwreckers-diary_002f8d142355"
+    }
+  }
+}
