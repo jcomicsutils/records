@@ -23,6 +23,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/knilte90.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ocd_45a5bb8338b8"
     }
   }
 }
