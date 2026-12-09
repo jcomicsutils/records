@@ -59,6 +59,7 @@
 | [Cocaine Death](cocaine-death_137a53dbd4bd/cocaine-death_137a53dbd4bd.md) | 2008 | FLAC | 00:37:35 | [Pomf](https://pomf2.lain.la/f/zdvbmn56.tar) [IA](https://archive.org/details/cocaine-death_137a53dbd4bd) |
 | [Central Park Jogger *(with FFH)*](central-park-jogger_921cdbb4f985/central-park-jogger_921cdbb4f985.md) | 2009 | FLAC | 00:21:59 | [Pomf](https://pomf2.lain.la/f/9uwtf4ta.tar) [IA](https://archive.org/details/central-park-jogger_921cdbb4f985) |
 | [Blood of the Lamb *(with Wilt)*](blood-of-the-lamb_5c50043b09d6/blood-of-the-lamb_5c50043b09d6.md) | 2009 | MP3 | 00:37:54 | [Pomf](https://pomf2.lain.la/f/s1xy5kaa.tar) [IA](https://archive.org/details/blood-of-the-lamb_5c50043b09d6) |
+| [Rose Pillar](rose-pillar_de5e411a13b7/rose-pillar_de5e411a13b7.md) | 2009 | FLAC | 00:34:28 | [Pomf](https://pomf2.lain.la/f/yk1afw5q.tar) [IA](https://archive.org/details/rose-pillar_de5e411a13b7) |
 | [Crossbow](crossbow_6a90fb76e352/crossbow_6a90fb76e352.md) | 2009 | MP3 | 00:06:23 | [Pomf](https://pomf2.lain.la/f/ya29bawa.tar) [IA](https://archive.org/details/crossbow_6a90fb76e352) |
 | [Roman](roman_89ad4028aa10/roman_89ad4028aa10.md) | 2009 | MP3 | 00:27:31 | [Pomf](https://pomf2.lain.la/f/zs42j5sv.tar) |
 | [Red Veil / Milled Sickness *(with Wolf Eyes)*](red-veil-milled-sickness_64b5e0ece63c/red-veil-milled-sickness_64b5e0ece63c.md) | 2010 | MP3 | 00:08:29 | [Pomf](https://pomf2.lain.la/f/frugfgdc.tar) |

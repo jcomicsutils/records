@@ -1,0 +1,35 @@
+{
+  "id": "rose-pillar_de5e411a13b7",
+  "fingerprint": "de5e411a13b723b3485ec6aa4e7f06a78c027fd70ee8f680adb134aaa8e08243",
+  "archived_at": "2026-12-09T03:51:37Z",
+  "metadata": {
+    "title": "Rose Pillar",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2068,
+    "duration_human": "00:34:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Custer Claims His Arrow",
+      "02 Prurient - Yellow Trumpets Grow in Darkness",
+      "03 Prurient - Gardener of the Broken Arm",
+      "04 Prurient - Hammer With Forty Names",
+      "05 Prurient - Spins the Worlds Wheel Again",
+      "06 Prurient - Tractor Replaces the Horse"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/yk1afw5q.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rose-pillar_de5e411a13b7"
+    }
+  }
+}
