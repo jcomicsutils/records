@@ -1,0 +1,31 @@
+{
+  "id": "whooping-cough_9d0289406ac0",
+  "fingerprint": "9d0289406ac0323b8ee4de1ce1981c3bae0c48d5b1bd85ee3b5ea7d7fd881d2e",
+  "archived_at": "2026-12-09T06:10:04Z",
+  "metadata": {
+    "title": "Whooping Cough",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1183,
+    "duration_human": "00:19:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Prurient - Chime",
+      "02 Prurient - Chisel"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e55mtbn0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/whooping-cough_9d0289406ac0"
+    }
+  }
+}

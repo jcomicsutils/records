@@ -96,6 +96,7 @@
 | [Annihilationist](annihilationist_a4d84e35e217/annihilationist_a4d84e35e217.md) | 2011 | FLAC | 00:59:59 | [Pomf](https://pomf2.lain.la/f/ftwnt6wn.tar) [IA](https://archive.org/details/annihilationist_a4d84e35e217) |
 | [Point and Void](point-and-void_37311d227936/point-and-void_37311d227936.md) | 2011 | FLAC | 00:39:40 | [Pomf](https://pomf2.lain.la/f/3ifn3gvv.tar) [IA](https://archive.org/details/point-and-void_37311d227936) |
 | [Palm Tree Corpse](palm-tree-corpse_b140f032fc55/palm-tree-corpse_b140f032fc55.md) | 2011 | FLAC | 00:30:30 | [Pomf](https://pomf2.lain.la/f/uzcml32l.tar) [IA](https://archive.org/details/palm-tree-corpse_b140f032fc55) |
+| [Whooping Cough](whooping-cough_9d0289406ac0/whooping-cough_9d0289406ac0.md) | 2011 | FLAC | 00:19:43 | [Pomf](https://pomf2.lain.la/f/e55mtbn0.tar) [IA](https://archive.org/details/whooping-cough_9d0289406ac0) |
 | [Despiritualized](despiritualized_ceaab8c604ce/despiritualized_ceaab8c604ce.md) | 2011 | FLAC | 00:20:35 | [Pomf](https://pomf2.lain.la/f/if17uydu.tar) [IA](https://archive.org/details/despiritualized_ceaab8c604ce) |
 | [Bermuda Drain](bermuda-drain_ece3d2c95910/bermuda-drain_ece3d2c95910.md) | 2011 | FLAC | 00:35:32 | [Pomf](https://pomf2.lain.la/f/fz3fnuks.tar) [IA](https://archive.org/details/bermuda-drain_ece3d2c95910) |
 | [Time's Arrow](times-arrow_e6c4941ead5d/times-arrow_e6c4941ead5d.md) | 2011 | FLAC | 00:23:19 | [Pomf](https://pomf2.lain.la/f/52wervp5.tar) [IA](https://archive.org/details/times-arrow_e6c4941ead5d) |
