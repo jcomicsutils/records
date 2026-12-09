@@ -1,0 +1,28 @@
+{
+  "id": "worm-in-the-apple_1353d529dcd4",
+  "fingerprint": "1353d529dcd4203da75d09778edda280cb386e16e7b9ae3c16e8cb986dd03bf6",
+  "archived_at": "2026-12-09T17:45:34Z",
+  "metadata": {
+    "title": "Worm in the Apple",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 369,
+    "duration_human": "00:06:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Autumn Taking",
+      "02 Prurient - Portion Behavior"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/aakpguwd.tar"
+    }
+  }
+}
