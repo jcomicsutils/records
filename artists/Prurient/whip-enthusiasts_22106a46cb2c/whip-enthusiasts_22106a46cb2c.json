@@ -1,0 +1,31 @@
+{
+  "id": "whip-enthusiasts_22106a46cb2c",
+  "fingerprint": "22106a46cb2c516fdfc32080a328f38b95825056c261642c600c16655f96a24c",
+  "archived_at": "2026-12-09T06:04:51Z",
+  "metadata": {
+    "title": "Whip Enthusiasts",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 562,
+    "duration_human": "00:09:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Garden of Eden Located",
+      "02 Prurient - The Judaic Palm Tree"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hbad8pd4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/whip-enthusiasts_22106a46cb2c"
+    }
+  }
+}
