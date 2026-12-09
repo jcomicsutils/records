@@ -1,0 +1,31 @@
+{
+  "id": "roman_89ad4028aa10",
+  "fingerprint": "89ad4028aa108dc1dcc09d2ce70fcf8d4c352b58955c2b87ef1cd89607bfa54d",
+  "archived_at": "2026-12-09T03:49:47Z",
+  "metadata": {
+    "title": "Roman",
+    "artist": "Prurient",
+    "creators": [
+      "Prurient"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1651,
+    "duration_human": "00:27:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Prurient - Dark Blue Woman",
+      "02 Prurient - Cold Bath / Red Helmet (Red Stones to the Fire...)",
+      "03 Prurient - To the Fire (Because I Have Begun to Turn Into a Pale & Bare Bridge...)",
+      "04 Prurient - Nothing Sprouts Quicker (Nothing Sprouts Quicker...)",
+      "05 Prurient - White Hell"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zs42j5sv.tar"
+    }
+  }
+}
