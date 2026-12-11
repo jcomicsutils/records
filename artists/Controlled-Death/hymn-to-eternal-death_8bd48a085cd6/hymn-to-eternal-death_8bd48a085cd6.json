@@ -1,0 +1,37 @@
+{
+  "id": "hymn-to-eternal-death_8bd48a085cd6",
+  "fingerprint": "8bd48a085cd61974da0250a7f8b7e5d02417cbe0290cc39242fceffe00fa6141",
+  "archived_at": "2026-12-11T19:54:52Z",
+  "metadata": {
+    "title": "Hymn to Eternal Death",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2021",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 3195,
+    "duration_human": "00:53:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]",
+      "03 Controlled Death - [untitled]",
+      "04 Controlled Death - [untitled]",
+      "05 Controlled Death - [untitled]",
+      "06 Controlled Death - [untitled]",
+      "07 Controlled Death - [untitled]",
+      "08 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/261ucvx7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/hymn-to-eternal-death_8bd48a085cd6"
+    }
+  }
+}
