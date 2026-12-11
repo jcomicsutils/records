@@ -1,0 +1,31 @@
+{
+  "id": "feasts-holy-slaughter_4004ce72db67",
+  "fingerprint": "4004ce72db67108b4d16507b64126d431811d94aaedf72d572e0d32c1edb0718",
+  "archived_at": "2026-12-11T19:35:34Z",
+  "metadata": {
+    "title": "Feasts & Holy Slaughter",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 543,
+    "duration_human": "00:09:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - Feasts",
+      "02 Controlled Death - Holy Slaughter"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/98lhulxt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/feasts-holy-slaughter_4004ce72db67"
+    }
+  }
+}
