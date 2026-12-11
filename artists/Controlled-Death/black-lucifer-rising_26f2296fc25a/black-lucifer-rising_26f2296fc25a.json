@@ -1,0 +1,31 @@
+{
+  "id": "black-lucifer-rising_26f2296fc25a",
+  "fingerprint": "26f2296fc25a5836b8b3e00818e1badf86975aa17d474d019faf9dbfcb70cbca",
+  "archived_at": "2026-12-11T16:41:35Z",
+  "metadata": {
+    "title": "Black Lucifer Rising",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1771,
+    "duration_human": "00:29:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - Black Lucifer Rising"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r4d0lutj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/black-lucifer-rising_26f2296fc25a"
+    }
+  }
+}
