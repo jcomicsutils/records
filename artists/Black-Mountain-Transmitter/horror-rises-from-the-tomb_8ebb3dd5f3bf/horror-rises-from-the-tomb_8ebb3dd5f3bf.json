@@ -1,0 +1,32 @@
+{
+  "id": "horror-rises-from-the-tomb_8ebb3dd5f3bf",
+  "fingerprint": "8ebb3dd5f3bf6ee9b15ede47f12afc8f235e1c9b640719dc5a02c428de9f663d",
+  "archived_at": "2026-12-11T19:43:28Z",
+  "metadata": {
+    "title": "Horror Rises From the Tomb",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death",
+      "Black Mountain Transmitter"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1794,
+    "duration_human": "00:29:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Black Mountain Transmitter - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rczwr429.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/horror-rises-from-the-tomb_8ebb3dd5f3bf"
+    }
+  }
+}
