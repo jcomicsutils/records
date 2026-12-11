@@ -1,0 +1,30 @@
+{
+  "id": "death-church-organ-tapes_80e8cc3095b8",
+  "fingerprint": "80e8cc3095b8aa49c9675eaad7811a9b5ff5220d04c2b516065db50fdba6bab2",
+  "archived_at": "2026-12-11T17:46:24Z",
+  "metadata": {
+    "title": "Death Church Organ Tapes",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2441,
+    "duration_human": "00:40:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rtwu83qg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/death-church-organ-tapes_80e8cc3095b8"
+    }
+  }
+}
