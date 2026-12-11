@@ -1,0 +1,35 @@
+{
+  "id": "black-scorpion-rising_83b2672eaf6f",
+  "fingerprint": "83b2672eaf6fd40639d88c0b346c6fca0b87fe1610e1ad5cc6ab5f7b85806aa8",
+  "archived_at": "2026-12-11T16:49:07Z",
+  "metadata": {
+    "title": "Black Scorpion Rising",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 5495,
+    "duration_human": "01:31:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - I",
+      "02 Controlled Death - II",
+      "03 Controlled Death - III",
+      "04 Controlled Death - Ejaculatory Initiation (Live)",
+      "05 Controlled Death - B.H.N. I",
+      "06 Controlled Death - B.H.N. II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lt8frvas.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/black-scorpion-rising_83b2672eaf6f"
+    }
+  }
+}
