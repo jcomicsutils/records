@@ -1,0 +1,31 @@
+{
+  "id": "per-tenebras-ad-mortem_01ebaede5e0a",
+  "fingerprint": "01ebaede5e0a7472276553cdb097cf05f3dcce26232906c3e0ce0fa8a4c14243",
+  "archived_at": "2026-12-11T20:58:51Z",
+  "metadata": {
+    "title": "Per tenebras, ad mortem",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2025",
+    "codec": "AAC",
+    "num_tracks": 2,
+    "duration_seconds": 1846,
+    "duration_human": "00:30:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - Black Harsh Death I",
+      "02 Controlled Death - Black Harsh Death II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/85g8quus.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/per-tenebras-ad-mortem_01ebaede5e0a"
+    }
+  }
+}
