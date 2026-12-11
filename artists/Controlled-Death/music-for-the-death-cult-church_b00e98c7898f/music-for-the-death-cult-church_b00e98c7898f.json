@@ -1,0 +1,31 @@
+{
+  "id": "music-for-the-death-cult-church_b00e98c7898f",
+  "fingerprint": "b00e98c7898fb21f393dbbbfb7fd5831109751df523ba192e9f0a0c48b31d2a1",
+  "archived_at": "2026-12-11T20:54:26Z",
+  "metadata": {
+    "title": "Music for the Death Cult Church",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2022",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2797,
+    "duration_human": "00:46:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9ejezfbb.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/music-for-the-death-cult-church_b00e98c7898f"
+    }
+  }
+}
