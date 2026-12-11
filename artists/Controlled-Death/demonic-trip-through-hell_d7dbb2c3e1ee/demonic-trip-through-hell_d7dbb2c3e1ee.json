@@ -1,0 +1,31 @@
+{
+  "id": "demonic-trip-through-hell_d7dbb2c3e1ee",
+  "fingerprint": "d7dbb2c3e1ee3ef9175cb1769cd645f81b0fb573383435508e04adee07b00cfa",
+  "archived_at": "2026-12-11T19:18:58Z",
+  "metadata": {
+    "title": "Demonic Trip Through Hell",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1850,
+    "duration_human": "00:30:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - I",
+      "02 Controlled Death - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/55rqqz9r.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/demonic-trip-through-hell_d7dbb2c3e1ee"
+    }
+  }
+}
