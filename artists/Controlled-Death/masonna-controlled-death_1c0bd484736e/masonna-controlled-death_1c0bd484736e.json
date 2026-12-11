@@ -1,0 +1,32 @@
+{
+  "id": "masonna-controlled-death_1c0bd484736e",
+  "fingerprint": "1c0bd484736e944c7683c1de87c63c1cf090359c0b474fad2a6562de178b8f97",
+  "archived_at": "2026-12-11T20:34:59Z",
+  "metadata": {
+    "title": "M.A.S.O.N.N.A. / Controlled Death",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death",
+      "Masonna"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1783,
+    "duration_human": "00:29:43",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Masonna - The Second Coming",
+      "02 Controlled Death - Prayer for a Holy Death"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kmfknjlp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/masonna-controlled-death_1c0bd484736e"
+    }
+  }
+}
