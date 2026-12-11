@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Journey Through a Dead Body / Deathwish Tapes 1-3](journey-through-a-dead-body-deathwish-tapes-1-3_3e3924b39a9e/journey-through-a-dead-body-deathwish-tapes-1-3_3e3924b39a9e.md) | 2019 | FLAC | 02:29:14 | [Pomf](https://pomf2.lain.la/f/wanby3iq.tar) [IA](https://archive.org/details/journey-through-a-dead-body-deathwish-tapes-1-3_3e3924b39a9e) |
 | [Evil Discharge](evil-discharge_550176552ffe/evil-discharge_550176552ffe.md) | 2019 | FLAC | 00:05:14 | [Pomf](https://pomf2.lain.la/f/4hrhxgar.tar) [IA](https://archive.org/details/evil-discharge_550176552ffe) |
 | [Death Entries 1](death-entries-1_a6b98f02b7d1/death-entries-1_a6b98f02b7d1.md) | 2020 | FLAC | 00:31:32 | [Pomf](https://pomf2.lain.la/f/z8p3epm6.tar) [IA](https://archive.org/details/death-entries-1_a6b98f02b7d1) |
 | [Death Entries 2](death-entries-2_545832ebb788/death-entries-2_545832ebb788.md) | 2020 | FLAC | 00:31:51 | [Pomf](https://pomf2.lain.la/f/uae2n3c9.tar) |
