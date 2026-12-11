@@ -1,0 +1,38 @@
+{
+  "id": "controlled-death-mayuko-hino_359055eb3432",
+  "fingerprint": "359055eb3432d8b6a0f538203de747fb921a1972d62a3e7112bafc78d0651ae8",
+  "archived_at": "2026-12-11T17:12:01Z",
+  "metadata": {
+    "title": "Controlled Death / Mayuko Hino",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death",
+      "Mayuko Hino"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2260,
+    "duration_human": "00:37:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - Devil's Sacrifice I",
+      "02 Controlled Death - Devil's Sacrifice II",
+      "03 Controlled Death - Devil's Sacrifice III",
+      "04 Controlled Death - Devil's Sacrifice IV",
+      "05 Controlled Death - Devil's Sacrifice V",
+      "06 Controlled Death - Devil's Sacrifice VI",
+      "07 Mayuko Hino - Metaphysis",
+      "08 Mayuko Hino - Bone Memory"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/duj86xkc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/controlled-death-mayuko-hino_359055eb3432"
+    }
+  }
+}

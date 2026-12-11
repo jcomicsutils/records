@@ -448,6 +448,7 @@
 - [Max Julian Eastman](Max-Julian-Eastman/Max-Julian-Eastman.md)
 - [Maximum Shame](Maximum-Shame/Maximum-Shame.md)
 - [maylan](maylan/maylan.md)
+- [Mayuko Hino](Mayuko-Hino/Mayuko-Hino.md)
 - [MCL](MCL/MCL.md)
 - [Medicine Finger](Medicine-Finger/Medicine-Finger.md)
 - [megalencephalic leukoencephalopathy with subcortical cysts](megalencephalic-leukoencephalopathy-with-subcortical-cysts/megalencephalic-leukoencephalopathy-with-subcortical-cysts.md)
