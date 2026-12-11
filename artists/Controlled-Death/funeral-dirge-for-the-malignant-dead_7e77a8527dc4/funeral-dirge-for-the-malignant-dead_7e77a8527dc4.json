@@ -1,0 +1,31 @@
+{
+  "id": "funeral-dirge-for-the-malignant-dead_7e77a8527dc4",
+  "fingerprint": "7e77a8527dc4d31a1978ad5ee2e14d32d9ee5fd740732872fba7af19362c4a0c",
+  "archived_at": "2026-12-11T19:38:03Z",
+  "metadata": {
+    "title": "Funeral Dirge for the Malignant Dead",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2025",
+    "codec": "AAC",
+    "num_tracks": 2,
+    "duration_seconds": 1781,
+    "duration_human": "00:29:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8s76qo3q.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/funeral-dirge-for-the-malignant-dead_7e77a8527dc4"
+    }
+  }
+}
