@@ -23,6 +23,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/ubueofys.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/death-entries-3_6fe7bb1882c2"
     }
   }
 }

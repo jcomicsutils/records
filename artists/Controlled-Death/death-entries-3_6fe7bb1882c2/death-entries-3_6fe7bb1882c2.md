@@ -1,5 +1,7 @@
 # Controlled Death — Death Entries 3 (2020)
 
+![Cover](https://archive.org/download/death-entries-3_6fe7bb1882c2/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/ubueofys.tar)
+- [Archive.org](https://archive.org/details/death-entries-3_6fe7bb1882c2)
 
 ## Tracklist
 
