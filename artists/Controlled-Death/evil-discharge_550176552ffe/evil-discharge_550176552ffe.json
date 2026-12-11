@@ -1,0 +1,30 @@
+{
+  "id": "evil-discharge_550176552ffe",
+  "fingerprint": "550176552ffe4da8c298fa2c4895ab1b2ef3ef4b683a43d3aaaf694c88d85544",
+  "archived_at": "2026-12-11T19:32:03Z",
+  "metadata": {
+    "title": "Evil Discharge",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 314,
+    "duration_human": "00:05:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - Evil Discharge"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4hrhxgar.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/evil-discharge_550176552ffe"
+    }
+  }
+}
