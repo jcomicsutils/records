@@ -1,0 +1,31 @@
+{
+  "id": "holy-evil-sister_ee1bb13f9235",
+  "fingerprint": "ee1bb13f923554dd8dc1a1412d5df58a0b57ef58ae05a94dff2a272ee2f9cc0c",
+  "archived_at": "2026-12-11T19:39:21Z",
+  "metadata": {
+    "title": "Holy Evil Sister",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2023",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1786,
+    "duration_human": "00:29:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5aevkino.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/holy-evil-sister_ee1bb13f9235"
+    }
+  }
+}
