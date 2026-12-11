@@ -158,6 +158,7 @@
 - [Condo Horro](Condo-Horro/Condo-Horro.md)
 - [Constellatia](Constellatia/Constellatia.md)
 - [Contrite Heart](Contrite-Heart/Contrite-Heart.md)
+- [Controlled Death](Controlled-Death/Controlled-Death.md)
 - [CORPSE HONEY](CORPSE-HONEY/CORPSE-HONEY.md)
 - [Corpseincinerating Furnace](Corpseincinerating-Furnace/Corpseincinerating-Furnace.md)
 - [corpselight](corpselight/corpselight.md)

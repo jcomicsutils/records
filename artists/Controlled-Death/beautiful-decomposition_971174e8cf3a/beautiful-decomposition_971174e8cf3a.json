@@ -1,0 +1,39 @@
+{
+  "id": "beautiful-decomposition_971174e8cf3a",
+  "fingerprint": "971174e8cf3a80912ffe382b88fda9843f8c48ee5e478518a59814f4fd1bdfa7",
+  "archived_at": "2026-12-11T16:37:15Z",
+  "metadata": {
+    "title": "Beautiful Decomposition",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 572,
+    "duration_human": "00:09:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]",
+      "03 Controlled Death - [untitled]",
+      "04 Controlled Death - [untitled]",
+      "05 Controlled Death - [untitled]",
+      "06 Controlled Death - [untitled]",
+      "07 Controlled Death - [untitled]",
+      "08 Controlled Death - [untitled]",
+      "09 Controlled Death - [untitled]",
+      "10 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vtsnha2w.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/beautiful-decomposition_971174e8cf3a"
+    }
+  }
+}
