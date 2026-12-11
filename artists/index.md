@@ -576,6 +576,7 @@
 - [RO-06](RO-06/RO-06.md)
 - [Roel Meelkop](Roel-Meelkop/Roel-Meelkop.md)
 - [Rudolf Eb.Er](Rudolf-Eb.Er/Rudolf-Eb.Er.md)
+- [Rudolf Eb.er](Rudolf-Eb.er/Rudolf-Eb.er.md)
 - [Ruf-Neck Piano](Ruf-Neck-Piano/Ruf-Neck-Piano.md)
 - [Rumonoise](Rumonoise/Rumonoise.md)
 - [Run To Sleep](Run-To-Sleep/Run-To-Sleep.md)

@@ -1,0 +1,32 @@
+{
+  "id": "serenita-per-i-morti-viventi_ef03ad703882",
+  "fingerprint": "ef03ad703882b209f38fd9aeb2efac6f1f9c0c61e3cce38eaa73ec5b3d7eb5a1",
+  "archived_at": "2026-12-11T21:13:35Z",
+  "metadata": {
+    "title": "Serenità per i morti viventi",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death",
+      "Rudolf Eb.er"
+    ],
+    "year": "2024",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1376,
+    "duration_human": "00:22:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Rudolf Eb.er + Controlled Death - Serenità per i morti viventi - I",
+      "02 Rudolf Eb.er + Controlled Death - Serenità per i morti viventi - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nxwin4ks.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/serenita-per-i-morti-viventi_ef03ad703882"
+    }
+  }
+}
