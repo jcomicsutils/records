@@ -1,0 +1,28 @@
+{
+  "id": "death-entries-3_6fe7bb1882c2",
+  "fingerprint": "6fe7bb1882c2284c80b3c8f866412fa8c30b7f9303bc49fe304eb027cf7cb80b",
+  "archived_at": "2026-12-11T18:18:18Z",
+  "metadata": {
+    "title": "Death Entries 3",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1957,
+    "duration_human": "00:32:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - Death Entries 3A",
+      "02 Controlled Death - Death Entries 3B"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ubueofys.tar"
+    }
+  }
+}

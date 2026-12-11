@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [Death Entries 1](death-entries-1_a6b98f02b7d1/death-entries-1_a6b98f02b7d1.md) | 2020 | FLAC | 00:31:32 | [Pomf](https://pomf2.lain.la/f/z8p3epm6.tar) [IA](https://archive.org/details/death-entries-1_a6b98f02b7d1) |
 | [Death Entries 2](death-entries-2_545832ebb788/death-entries-2_545832ebb788.md) | 2020 | FLAC | 00:31:51 | [Pomf](https://pomf2.lain.la/f/uae2n3c9.tar) |
+| [Death Entries 3](death-entries-3_6fe7bb1882c2/death-entries-3_6fe7bb1882c2.md) | 2020 | FLAC | 00:32:37 | [Pomf](https://pomf2.lain.la/f/ubueofys.tar) |
 | [Death Ceremonies *(with Rudolf Eb.Er)*](death-ceremonies_a04b07f420b8/death-ceremonies_a04b07f420b8.md) | 2020 | FLAC | 00:39:21 | [Pomf](https://pomf2.lain.la/f/uhgckibj.tar) [IA](https://archive.org/details/death-ceremonies_a04b07f420b8) |
 | [Beautiful Decomposition](beautiful-decomposition_971174e8cf3a/beautiful-decomposition_971174e8cf3a.md) | 2020 | FLAC | 00:09:32 | [Pomf](https://pomf2.lain.la/f/vtsnha2w.tar) [IA](https://archive.org/details/beautiful-decomposition_971174e8cf3a) |
 | [Black Lucifer Rising](black-lucifer-rising_26f2296fc25a/black-lucifer-rising_26f2296fc25a.md) | 2020 | FLAC | 00:29:31 | [Pomf](https://pomf2.lain.la/f/r4d0lutj.tar) [IA](https://archive.org/details/black-lucifer-rising_26f2296fc25a) |
