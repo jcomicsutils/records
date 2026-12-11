@@ -1,0 +1,33 @@
+{
+  "id": "lost-tapes-1_e73d443c23e0",
+  "fingerprint": "e73d443c23e0b28f5454b2a4abb69890ade450aee02333eb5f363f8122ad4830",
+  "archived_at": "2026-12-11T20:31:39Z",
+  "metadata": {
+    "title": "Lost Tapes 1",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2025",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 2429,
+    "duration_human": "00:40:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]",
+      "03 Controlled Death - [untitled]",
+      "04 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sgk3bgmu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lost-tapes-1_e73d443c23e0"
+    }
+  }
+}
