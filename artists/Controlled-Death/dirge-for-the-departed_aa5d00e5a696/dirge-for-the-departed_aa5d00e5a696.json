@@ -1,0 +1,31 @@
+{
+  "id": "dirge-for-the-departed_aa5d00e5a696",
+  "fingerprint": "aa5d00e5a6968782e119f553a484412f8a20c6f79dc6961d12c31bed8c54f09c",
+  "archived_at": "2026-12-11T19:26:16Z",
+  "metadata": {
+    "title": "Dirge for the Departed",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2022",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1811,
+    "duration_human": "00:30:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Controlled Death - [untitled]",
+      "02 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mehqrizx.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dirge-for-the-departed_aa5d00e5a696"
+    }
+  }
+}
