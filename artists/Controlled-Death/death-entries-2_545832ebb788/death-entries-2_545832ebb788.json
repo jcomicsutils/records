@@ -23,6 +23,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/uae2n3c9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/death-entries-2_545832ebb788"
     }
   }
 }

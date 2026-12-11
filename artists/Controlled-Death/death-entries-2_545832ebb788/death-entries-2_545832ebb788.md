@@ -1,5 +1,7 @@
 # Controlled Death — Death Entries 2 (2020)
 
+![Cover](https://archive.org/download/death-entries-2_545832ebb788/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/uae2n3c9.tar)
+- [Archive.org](https://archive.org/details/death-entries-2_545832ebb788)
 
 ## Tracklist
 
