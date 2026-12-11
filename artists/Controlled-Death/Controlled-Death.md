@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Death Entries 1](death-entries-1_a6b98f02b7d1/death-entries-1_a6b98f02b7d1.md) | 2020 | FLAC | 00:31:32 | [Pomf](https://pomf2.lain.la/f/z8p3epm6.tar) [IA](https://archive.org/details/death-entries-1_a6b98f02b7d1) |
 | [Death Ceremonies *(with Rudolf Eb.Er)*](death-ceremonies_a04b07f420b8/death-ceremonies_a04b07f420b8.md) | 2020 | FLAC | 00:39:21 | [Pomf](https://pomf2.lain.la/f/uhgckibj.tar) [IA](https://archive.org/details/death-ceremonies_a04b07f420b8) |
 | [Beautiful Decomposition](beautiful-decomposition_971174e8cf3a/beautiful-decomposition_971174e8cf3a.md) | 2020 | FLAC | 00:09:32 | [Pomf](https://pomf2.lain.la/f/vtsnha2w.tar) [IA](https://archive.org/details/beautiful-decomposition_971174e8cf3a) |
 | [Black Lucifer Rising](black-lucifer-rising_26f2296fc25a/black-lucifer-rising_26f2296fc25a.md) | 2020 | FLAC | 00:29:31 | [Pomf](https://pomf2.lain.la/f/r4d0lutj.tar) [IA](https://archive.org/details/black-lucifer-rising_26f2296fc25a) |
