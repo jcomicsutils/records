@@ -1,0 +1,47 @@
+{
+  "id": "death-synth-box_f806758f8a7a",
+  "fingerprint": "f806758f8a7a31881aa170025b1e17c214afb8cba6e0f3ba3441b14c4e6fc166",
+  "archived_at": "2026-12-11T18:36:28Z",
+  "metadata": {
+    "title": "Death Synth Box",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 18247,
+    "duration_human": "05:04:07",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Controlled Death - [untitled]",
+      "1-02 Controlled Death - [untitled]",
+      "2-01 Controlled Death - [untitled]",
+      "2-02 Controlled Death - [untitled]",
+      "3-01 Controlled Death - [untitled]",
+      "3-02 Controlled Death - [untitled]",
+      "4-01 Controlled Death - [untitled]",
+      "4-02 Controlled Death - [untitled]",
+      "5-01 Controlled Death - [untitled]",
+      "5-02 Controlled Death - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/4p1pc3te.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/g8gyivkx.tar"
+        }
+      ]
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/death-synth-box_f806758f8a7a"
+    }
+  }
+}
