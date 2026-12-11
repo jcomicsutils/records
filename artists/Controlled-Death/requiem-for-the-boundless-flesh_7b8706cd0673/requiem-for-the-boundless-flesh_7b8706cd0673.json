@@ -1,0 +1,39 @@
+{
+  "id": "requiem-for-the-boundless-flesh_7b8706cd0673",
+  "fingerprint": "7b8706cd06737977c812bae93487438e93c01d479e21c58e67c56d776afaaadc",
+  "archived_at": "2026-12-11T21:00:51Z",
+  "metadata": {
+    "title": "Requiem for the Boundless Flesh",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 3251,
+    "duration_human": "00:54:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - Rè-quiem Carnem I",
+      "02 Controlled Death - Rè-quiem Carnem II",
+      "03 Controlled Death - Rè-quiem Carnem III",
+      "04 Controlled Death - Rè-quiem Carnem IV",
+      "05 Controlled Death - Rè-quiem Carnem V",
+      "06 Controlled Death - Rè-quiem Carnem VI",
+      "07 Controlled Death - Rè-quiem Carnem VII",
+      "08 Controlled Death - Rè-quiem Carnem VIII",
+      "09 Controlled Death - Rè-quiem Carnem IX",
+      "10 Controlled Death - Rè-quiem Carnem X"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6q840bi4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/requiem-for-the-boundless-flesh_7b8706cd0673"
+    }
+  }
+}
