@@ -1,0 +1,31 @@
+{
+  "id": "black-harsh-noise_94fa367b4438",
+  "fingerprint": "94fa367b44380c664d0912beae487621a8ac35d6de5b45ad23c33cfa22d19d32",
+  "archived_at": "2026-12-12T05:38:26Z",
+  "metadata": {
+    "title": "Black Harsh Noise",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 776,
+    "duration_human": "00:12:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Controlled Death - B.H.N. I",
+      "02 Controlled Death - B.H.N. II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9hppibf9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/black-harsh-noise_94fa367b4438"
+    }
+  }
+}
