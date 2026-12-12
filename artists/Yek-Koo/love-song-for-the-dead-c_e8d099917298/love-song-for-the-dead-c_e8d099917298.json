@@ -1,0 +1,34 @@
+{
+  "id": "love-song-for-the-dead-c_e8d099917298",
+  "fingerprint": "e8d099917298a14d39da152773a07c0785f0c5d9b90b80fe301e496c8a102019",
+  "archived_at": "2026-12-12T23:52:15Z",
+  "metadata": {
+    "title": "Love Song for the Dead C",
+    "artist": "Yek Koo",
+    "creators": [
+      "Yek Koo"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2303,
+    "duration_human": "00:38:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Yek Koo - Soltane Ghalbam (King of My Heart)",
+      "02 Yek Koo - Bye Bye Blackbird",
+      "03 Yek Koo - Rose the Provider",
+      "04 Yek Koo - The Top Is the Bottom",
+      "05 Yek Koo - King of My Heart (Soltane Ghalbam)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kseu2hwj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/love-song-for-the-dead-c_e8d099917298"
+    }
+  }
+}
