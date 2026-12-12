@@ -1,0 +1,37 @@
+{
+  "id": "head_eb3b23476a8b",
+  "fingerprint": "eb3b23476a8b8fd5c07132c61d950b8b554d488f53ad262a72e3631bcf5170bc",
+  "archived_at": "2026-12-12T23:40:41Z",
+  "metadata": {
+    "title": "Head",
+    "artist": "Yek Koo",
+    "creators": [
+      "Yek Koo"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2430,
+    "duration_human": "00:40:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Yek Koo - Grosvenor, London UK, 04-15-14",
+      "02 Yek Koo - Audio Foundation, Auckland NZ, 11-26-15",
+      "03 Yek Koo - Spotty Dog Books and Ale, Hudson NY, 06-27-15",
+      "04 Yek Koo - The Auricle, Christchurch NZ, 11-29-15",
+      "05 Yek Koo - Deep Thoughts, Boston MA, 07-06-15",
+      "06 Yek Koo - Purple Rain Retro Bar, Dunedin NZ, 10-30-15",
+      "07 Yek Koo - Jon Doe Jr. Record Store, Greenfield MA, 07-07-15",
+      "08 Yek Koo - Upstate Artists Guild, Albany NY, 07-08-15"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m4qgu5fy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/head_eb3b23476a8b"
+    }
+  }
+}
