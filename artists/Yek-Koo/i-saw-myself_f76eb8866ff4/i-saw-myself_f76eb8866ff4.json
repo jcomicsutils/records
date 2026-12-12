@@ -1,0 +1,32 @@
+{
+  "id": "i-saw-myself_f76eb8866ff4",
+  "fingerprint": "f76eb8866ff40ae4f17d2ebd8c9f4dae9b3e26026e415cc832264b6cdc3354a8",
+  "archived_at": "2026-12-12T23:44:32Z",
+  "metadata": {
+    "title": "I Saw Myself",
+    "artist": "Yek Koo",
+    "creators": [
+      "Yek Koo"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1571,
+    "duration_human": "00:26:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Yek Koo - Ring of Bone",
+      "02 Yek Koo - Last Lust Lost",
+      "03 Yek Koo - Yellow Fever Dance"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0bj5kiv5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/i-saw-myself_f76eb8866ff4"
+    }
+  }
+}
