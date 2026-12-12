@@ -797,6 +797,7 @@
 - [XIU XIU](XIU-XIU/XIU-XIU.md)
 - [Xiu Xiu](Xiu-Xiu/Xiu-Xiu.md)
 - [XXL](XXL/XXL.md)
+- [Yek Koo](Yek-Koo/Yek-Koo.md)
 - [Yikii](Yikii/Yikii.md)
 - [yoMUERTE](yoMUERTE/yoMUERTE.md)
 - [Young Lords](Young-Lords/Young-Lords.md)

@@ -1,0 +1,35 @@
+{
+  "id": "a-plea-for-a-night-desert-blue-moon-storm_dc94f4105c48",
+  "fingerprint": "dc94f4105c48828809fb116fac250ee63749b119ad0c015bb1f25531f622e59e",
+  "archived_at": "2026-12-12T23:28:21Z",
+  "metadata": {
+    "title": "A Plea for a Night Desert Blue Moon Storm",
+    "artist": "Yek Koo",
+    "creators": [
+      "Yek Koo"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2600,
+    "duration_human": "00:43:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Yek Koo - East Hollywood Studio Apt., Glam Landlord Interrupts",
+      "02 Yek Koo - East Hollywood Studio Apt., Looking at My Feet (Night)",
+      "03 Yek Koo - Folks House in the Canyons, Looking at My Feet (Red Skies)",
+      "04 Yek Koo - East Hollywood Studio Apt., Looking at My Feet (Midnight)",
+      "05 Yek Koo - Folks Place, Looking at My Feet (There's a Backdrop of Mountains)",
+      "06 Yek Koo - Folks Place, Looking at a Rocket Test and a Chicken (Clear Skies)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/csh4xnky.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-plea-for-a-night-desert-blue-moon-storm_dc94f4105c48"
+    }
+  }
+}
