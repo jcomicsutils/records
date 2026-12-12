@@ -1,0 +1,34 @@
+{
+  "id": "thalamus_32a69db6cba5",
+  "fingerprint": "32a69db6cba5d7e3953ff612b992a1f459cd56dc058b44db12c1507e196a628d",
+  "archived_at": "2026-12-12T06:30:33Z",
+  "metadata": {
+    "title": "Thalamus",
+    "artist": "Kryptogen Rundfunk",
+    "creators": [
+      "Kryptogen Rundfunk",
+      "Ritualnaya Bioingeneria",
+      "Hladna"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1290,
+    "duration_human": "00:21:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Kryptogen Rundfunk - Травка зеленеет",
+      "02 Ritualnaya Bioingeneria - Лига освобождения Тибета",
+      "03 Hladna - Март"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8nsacsdr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/thalamus_32a69db6cba5"
+    }
+  }
+}
