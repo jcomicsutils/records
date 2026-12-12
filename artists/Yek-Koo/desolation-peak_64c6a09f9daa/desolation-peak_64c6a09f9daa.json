@@ -1,0 +1,38 @@
+{
+  "id": "desolation-peak_64c6a09f9daa",
+  "fingerprint": "64c6a09f9daa3cfd21f4faf8887e852e8a75c41b9058962e0b3ea550ef7660de",
+  "archived_at": "2026-12-12T23:38:08Z",
+  "metadata": {
+    "title": "Desolation Peak",
+    "artist": "Yek Koo",
+    "creators": [
+      "Yek Koo"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 1865,
+    "duration_human": "00:31:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Yek Koo - F-E-E-L",
+      "02 Yek Koo - I'm a Pure Wave",
+      "03 Yek Koo - Minor Characters",
+      "04 Yek Koo - BB Mountain",
+      "05 Yek Koo - Future Outlaw",
+      "06 Yek Koo - Sound Of",
+      "07 Yek Koo - Billy",
+      "08 Yek Koo - Dirty Earth",
+      "09 Yek Koo - No One's Land"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3l84edg9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/desolation-peak_64c6a09f9daa"
+    }
+  }
+}
