@@ -1,0 +1,32 @@
+{
+  "id": "ephemeroptera-01_f6be52860c0c",
+  "fingerprint": "f6be52860c0c5944f1a9d0c5a214c8814f885141d7fb7254f9c8e05862958342",
+  "archived_at": "2026-12-13T05:07:12Z",
+  "metadata": {
+    "title": "Ephemeroptera 01",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2592,
+    "duration_human": "00:43:12",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Nymph",
+      "02 Metal Rouge - Imago",
+      "03 Metal Rouge - Mayfly"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8mg9rpff.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ephemeroptera-01_f6be52860c0c"
+    }
+  }
+}
