@@ -1,0 +1,34 @@
+{
+  "id": "broke-in_9573990ca194",
+  "fingerprint": "9573990ca19429ffa6410bd4442b075fe2121639d0185fd30fb3c162e4c3d091",
+  "archived_at": "2026-12-13T03:55:15Z",
+  "metadata": {
+    "title": "Broke In",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1989,
+    "duration_human": "00:33:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Leo II",
+      "02 Metal Rouge - Make It Gold II",
+      "03 Metal Rouge - Hope for Nothing",
+      "04 Metal Rouge - Crystal",
+      "05 Metal Rouge - Nude II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pkrom51d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/broke-in_9573990ca194"
+    }
+  }
+}

@@ -460,6 +460,7 @@
 - [MEKETA Power Electronics](MEKETA-Power-Electronics/MEKETA-Power-Electronics.md)
 - [Merzbow](Merzbow/Merzbow.md)
 - [Metal Machine Ascension](Metal-Machine-Ascension/Metal-Machine-Ascension.md)
+- [Metal Rouge](Metal-Rouge/Metal-Rouge.md)
 - [Midori Hirano](Midori-Hirano/Midori-Hirano.md)
 - [MILITANT LITURGY](MILITANT-LITURGY/MILITANT-LITURGY.md)
 - [Militia Dei](Militia-Dei/Militia-Dei.md)
