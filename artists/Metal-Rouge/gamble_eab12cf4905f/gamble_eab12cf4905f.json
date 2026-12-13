@@ -1,0 +1,33 @@
+{
+  "id": "gamble_eab12cf4905f",
+  "fingerprint": "eab12cf4905fda9c36d964bceecfac9907b8faa09183c585aed356fc68677b9b",
+  "archived_at": "2026-12-13T07:04:06Z",
+  "metadata": {
+    "title": "Gamble",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2093,
+    "duration_human": "00:34:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Venus of Pleasure",
+      "02 Metal Rouge - Nude",
+      "03 Metal Rouge - More Love II",
+      "04 Metal Rouge - Make It Gold"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qt1ozw1c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/gamble_eab12cf4905f"
+    }
+  }
+}

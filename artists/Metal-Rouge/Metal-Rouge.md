@@ -10,5 +10,6 @@
 | [Ephemeroptera 04](ephemeroptera-04_c589e2186299/ephemeroptera-04_c589e2186299.md) | 2008 | FLAC | 00:40:42 | [Pomf](https://pomf2.lain.la/f/zx248zb3.tar) [IA](https://archive.org/details/ephemeroptera-04_c589e2186299) |
 | [Ephemeropetra III](ephemeropetra-iii_22fa4adffe63/ephemeropetra-iii_22fa4adffe63.md) | 2008 | FLAC | 00:40:00 | [Pomf](https://pomf2.lain.la/f/nbdl820d.tar) [IA](https://archive.org/details/ephemeropetra-iii_22fa4adffe63) |
 | [Ephemeroptera V](ephemeroptera-v_11ce9687c7bd/ephemeroptera-v_11ce9687c7bd.md) | 2009 | FLAC | 00:40:28 | [Pomf](https://pomf2.lain.la/f/qe5rapk3.tar) [IA](https://archive.org/details/ephemeroptera-v_11ce9687c7bd) |
+| [Gamble](gamble_eab12cf4905f/gamble_eab12cf4905f.md) | 2014 | FLAC | 00:34:53 | [Pomf](https://pomf2.lain.la/f/qt1ozw1c.tar) [IA](https://archive.org/details/gamble_eab12cf4905f) |
 | [Broke Out](broke-out_9f01d7121794/broke-out_9f01d7121794.md) | 2016 | FLAC | 00:37:26 | [Pomf](https://pomf2.lain.la/f/rx808nkn.tar) [IA](https://archive.org/details/broke-out_9f01d7121794) |
 | [Broke In](broke-in_9573990ca194/broke-in_9573990ca194.md) | 2016 | FLAC | 00:33:09 | [Pomf](https://pomf2.lain.la/f/pkrom51d.tar) [IA](https://archive.org/details/broke-in_9573990ca194) |
