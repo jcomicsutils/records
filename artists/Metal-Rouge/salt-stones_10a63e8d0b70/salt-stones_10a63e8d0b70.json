@@ -1,0 +1,32 @@
+{
+  "id": "salt-stones_10a63e8d0b70",
+  "fingerprint": "10a63e8d0b70caf011cb2a0c72b9fae2a01110f1a86dba183d0916f90dfe833d",
+  "archived_at": "2026-12-13T09:01:28Z",
+  "metadata": {
+    "title": "Salt Stones",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2839,
+    "duration_human": "00:47:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Aligning Mud With Salt",
+      "02 Metal Rouge - Embryonic Bird Zero",
+      "03 Metal Rouge - None People (Live in Milwaukee)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/c9cwtfmh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/salt-stones_10a63e8d0b70"
+    }
+  }
+}
