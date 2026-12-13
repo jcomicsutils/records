@@ -1,0 +1,30 @@
+{
+  "id": "ephemeropetra-iii_22fa4adffe63",
+  "fingerprint": "22fa4adffe63faa028cee5d131cd0d225c18fab83e4f6fd29b471b97573f6a6a",
+  "archived_at": "2026-12-13T04:50:59Z",
+  "metadata": {
+    "title": "Ephemeropetra III",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2400,
+    "duration_human": "00:40:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - A Birds Paradise I (For Sonny & Linda)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nbdl820d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ephemeropetra-iii_22fa4adffe63"
+    }
+  }
+}

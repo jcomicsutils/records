@@ -4,5 +4,6 @@
 |-------|------|-------|----------|-------|
 | [Calling Winter](calling-winter_d8b436f46706/calling-winter_d8b436f46706.md) | 2007 | FLAC | 00:47:52 | [Pomf](https://pomf2.lain.la/f/2qzhrqgh.tar) [IA](https://archive.org/details/calling-winter_d8b436f46706) |
 | [Ceremonial Junk](ceremonial-junk_9d2c62e97cea/ceremonial-junk_9d2c62e97cea.md) | 2008 | FLAC | 00:21:34 | [Pomf](https://pomf2.lain.la/f/4aql2f8e.tar) [IA](https://archive.org/details/ceremonial-junk_9d2c62e97cea) |
+| [Ephemeropetra III](ephemeropetra-iii_22fa4adffe63/ephemeropetra-iii_22fa4adffe63.md) | 2008 | FLAC | 00:40:00 | [Pomf](https://pomf2.lain.la/f/nbdl820d.tar) [IA](https://archive.org/details/ephemeropetra-iii_22fa4adffe63) |
 | [Broke Out](broke-out_9f01d7121794/broke-out_9f01d7121794.md) | 2016 | FLAC | 00:37:26 | [Pomf](https://pomf2.lain.la/f/rx808nkn.tar) [IA](https://archive.org/details/broke-out_9f01d7121794) |
 | [Broke In](broke-in_9573990ca194/broke-in_9573990ca194.md) | 2016 | FLAC | 00:33:09 | [Pomf](https://pomf2.lain.la/f/pkrom51d.tar) [IA](https://archive.org/details/broke-in_9573990ca194) |
