@@ -1,0 +1,31 @@
+{
+  "id": "live-dead-elk_8719029cd909",
+  "fingerprint": "8719029cd90915a2e61c9ba1f1cc98fe94d09869d444a111b8dab33b848d2422",
+  "archived_at": "2026-12-13T08:20:04Z",
+  "metadata": {
+    "title": "Live Dead Elk",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2602,
+    "duration_human": "00:43:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Dead Elk (Auckland)",
+      "02 Metal Rouge - Dead Elk (Wellington)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rib0q68t.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-dead-elk_8719029cd909"
+    }
+  }
+}
