@@ -1,0 +1,32 @@
+{
+  "id": "live_030a70e9c936",
+  "fingerprint": "030a70e9c936eec85a127b4509d613faabf26c98f810e45162a19ccd3f3c6118",
+  "archived_at": "2026-12-13T07:54:17Z",
+  "metadata": {
+    "title": "Live",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 3208,
+    "duration_human": "00:53:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Surveillance (Houston)",
+      "02 Metal Rouge - Surveillance (Austin)",
+      "03 Metal Rouge - Libation for the Gun God (Austin)",
+      "04 Metal Rouge - Surveillance (San Antonio)",
+      "05 Metal Rouge - Surveillance (Tempe)",
+      "06 Metal Rouge - Libation for the Gun God (Tempe)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ws9cer4y.tar"
+    }
+  }
+}
