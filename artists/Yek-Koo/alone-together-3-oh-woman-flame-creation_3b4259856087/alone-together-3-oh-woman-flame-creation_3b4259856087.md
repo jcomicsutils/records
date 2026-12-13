@@ -1,5 +1,7 @@
 # Yek Koo — Alone Together #3 – Oh Woman / Flame Creation (2011)
 
+![Cover](https://archive.org/download/alone-together-3-oh-woman-flame-creation_3b4259856087/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/k3zdfiq6.tar)
+- [Archive.org](https://archive.org/details/alone-together-3-oh-woman-flame-creation_3b4259856087)
 
 ## Tracklist
 
