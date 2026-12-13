@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Metal Rouge](metal-rouge_8d5bbbf4544e/metal-rouge_8d5bbbf4544e.md) | 2006 | FLAC | 00:20:27 | [Pomf](https://pomf2.lain.la/f/3tsp0s5x.tar) [IA](https://archive.org/details/metal-rouge_8d5bbbf4544e) |
 | [Ephemeroptera 01](ephemeroptera-01_f6be52860c0c/ephemeroptera-01_f6be52860c0c.md) | 2007 | FLAC | 00:43:12 | [Pomf](https://pomf2.lain.la/f/8mg9rpff.tar) [IA](https://archive.org/details/ephemeroptera-01_f6be52860c0c) |
 | [Calling Winter](calling-winter_d8b436f46706/calling-winter_d8b436f46706.md) | 2007 | FLAC | 00:47:52 | [Pomf](https://pomf2.lain.la/f/2qzhrqgh.tar) [IA](https://archive.org/details/calling-winter_d8b436f46706) |
 | [Eulogy for Keeler](eulogy-for-keeler_8f76947b56a7/eulogy-for-keeler_8f76947b56a7.md) | 2007 | FLAC | 00:47:06 | [Pomf](https://pomf2.lain.la/f/rkzcbra7.tar) [IA](https://archive.org/details/eulogy-for-keeler_8f76947b56a7) |

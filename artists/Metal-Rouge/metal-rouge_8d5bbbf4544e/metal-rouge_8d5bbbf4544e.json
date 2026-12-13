@@ -1,0 +1,33 @@
+{
+  "id": "metal-rouge_8d5bbbf4544e",
+  "fingerprint": "8d5bbbf4544edee4917bf235fd0cd65c0f84e14dedbfffd2dcf854ee99628b00",
+  "archived_at": "2026-12-13T08:37:38Z",
+  "metadata": {
+    "title": "Metal Rouge",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1227,
+    "duration_human": "00:20:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - [untitled]",
+      "02 Metal Rouge - [untitled]",
+      "03 Metal Rouge - [untitled]",
+      "04 Metal Rouge - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3tsp0s5x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/metal-rouge_8d5bbbf4544e"
+    }
+  }
+}
