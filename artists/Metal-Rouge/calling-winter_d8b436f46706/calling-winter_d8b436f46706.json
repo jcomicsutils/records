@@ -1,0 +1,37 @@
+{
+  "id": "calling-winter_d8b436f46706",
+  "fingerprint": "d8b436f46706499e48593d6b9420daacd0bce84621a3dd300547d2758b11e401",
+  "archived_at": "2026-12-13T04:37:22Z",
+  "metadata": {
+    "title": "Calling Winter",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2872,
+    "duration_human": "00:47:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Calling Winter, Apologizing to the Earth",
+      "02 Metal Rouge - Dying Palms: New American Century",
+      "03 Metal Rouge - Talon",
+      "04 Metal Rouge - [untitled]",
+      "05 Metal Rouge - Making a Third World (Leaves Falling)",
+      "06 Metal Rouge - 4am, Street Cleaning",
+      "07 Metal Rouge - Sewers of Passing Faith",
+      "08 Metal Rouge - Into the Ground"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2qzhrqgh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/calling-winter_d8b436f46706"
+    }
+  }
+}
