@@ -1,0 +1,32 @@
+{
+  "id": "ephemeroptera-v_11ce9687c7bd",
+  "fingerprint": "11ce9687c7bd6d8877ea4499dd7acf2c50f67e42646999b5528af3822f497757",
+  "archived_at": "2026-12-13T06:03:10Z",
+  "metadata": {
+    "title": "Ephemeroptera V",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2428,
+    "duration_human": "00:40:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Odanata: I Am Ancient",
+      "02 Metal Rouge - For Dr. Mark Sadgrove",
+      "03 Metal Rouge - Doppler Injection"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qe5rapk3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ephemeroptera-v_11ce9687c7bd"
+    }
+  }
+}
