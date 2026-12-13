@@ -1,0 +1,31 @@
+{
+  "id": "eulogy-for-keeler_8f76947b56a7",
+  "fingerprint": "8f76947b56a7c5e7b26ea81fc29a65b38e08c5af756b61070eb11312d49f3f8c",
+  "archived_at": "2026-12-13T06:43:00Z",
+  "metadata": {
+    "title": "Eulogy for Keeler",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2826,
+    "duration_human": "00:47:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Unwanted Wood",
+      "02 Metal Rouge - Buy a Ghost Town"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/rkzcbra7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/eulogy-for-keeler_8f76947b56a7"
+    }
+  }
+}
