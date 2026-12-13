@@ -1,0 +1,32 @@
+{
+  "id": "republican-trees_778fa0f28d67",
+  "fingerprint": "778fa0f28d679e5e23d5c60eb3f8dbc04aadb665ee45d37b9b10947be2ddab5e",
+  "archived_at": "2026-12-13T08:43:09Z",
+  "metadata": {
+    "title": "Republican Trees",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2161,
+    "duration_human": "00:36:01",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Perfect Failure",
+      "02 Metal Rouge - Sea of Ohkost",
+      "03 Metal Rouge - Lite Storms"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qknidmmx.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/republican-trees_778fa0f28d67"
+    }
+  }
+}
