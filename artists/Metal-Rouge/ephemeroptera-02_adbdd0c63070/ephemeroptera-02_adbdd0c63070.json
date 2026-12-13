@@ -1,0 +1,35 @@
+{
+  "id": "ephemeroptera-02_adbdd0c63070",
+  "fingerprint": "adbdd0c63070c4559d96399d82e832ce111e0c00291711dfd37e81a8b661e47e",
+  "archived_at": "2026-12-13T05:27:57Z",
+  "metadata": {
+    "title": "Ephemeroptera 02",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2561,
+    "duration_human": "00:42:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Water Strider's Invisible Tracks",
+      "02 Metal Rouge - Boatman Raga",
+      "03 Metal Rouge - Larval Movement I",
+      "04 Metal Rouge - Larval Movement II",
+      "05 Metal Rouge - Religious Breathing",
+      "06 Metal Rouge - Water Boatman Restoratives"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tkgjpfmr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ephemeroptera-02_adbdd0c63070"
+    }
+  }
+}
