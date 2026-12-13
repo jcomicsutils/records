@@ -1,0 +1,31 @@
+{
+  "id": "storm-veil-desert-champion_0577a18aae1a",
+  "fingerprint": "0577a18aae1afd7ab093608dfdddf10049f5e73146f1465f6c390f4b827719ec",
+  "archived_at": "2026-12-13T09:44:33Z",
+  "metadata": {
+    "title": "Storm Veil / Desert Champion",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1755,
+    "duration_human": "00:29:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Storm Veil",
+      "02 Metal Rouge - Desert Champion"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u1bm2yrp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/storm-veil-desert-champion_0577a18aae1a"
+    }
+  }
+}
