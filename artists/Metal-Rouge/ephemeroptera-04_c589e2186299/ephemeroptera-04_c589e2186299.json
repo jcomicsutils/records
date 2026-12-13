@@ -1,0 +1,34 @@
+{
+  "id": "ephemeroptera-04_c589e2186299",
+  "fingerprint": "c589e21862999135ebbb2f80371216e20d73cb5fee6484644655ec19a39bfcf9",
+  "archived_at": "2026-12-13T05:46:27Z",
+  "metadata": {
+    "title": "Ephemeroptera 04",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2442,
+    "duration_human": "00:40:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Madly Whirling Breathing School",
+      "02 Metal Rouge - Seeing Below",
+      "03 Metal Rouge - Leaving the Wind Tunnel",
+      "04 Metal Rouge - Seeing Above",
+      "05 Metal Rouge - Compound Eye"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zx248zb3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ephemeroptera-04_c589e2186299"
+    }
+  }
+}
