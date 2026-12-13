@@ -1,0 +1,30 @@
+{
+  "id": "ceremonial-junk_9d2c62e97cea",
+  "fingerprint": "9d2c62e97ceae425d11982e5c7610dac5b5fda09c17b637dda9ffba27dd126bb",
+  "archived_at": "2026-12-13T04:48:42Z",
+  "metadata": {
+    "title": "Ceremonial Junk",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1294,
+    "duration_human": "00:21:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Ceremonial Junk"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4aql2f8e.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ceremonial-junk_9d2c62e97cea"
+    }
+  }
+}
