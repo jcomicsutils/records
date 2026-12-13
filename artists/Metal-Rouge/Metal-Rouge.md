@@ -16,6 +16,7 @@
 | [Live](live_030a70e9c936/live_030a70e9c936.md) | 2010 | FLAC | 00:53:28 | [Pomf](https://pomf2.lain.la/f/ws9cer4y.tar) |
 | [Live Dead Elk](live-dead-elk_8719029cd909/live-dead-elk_8719029cd909.md) | 2012 | FLAC | 00:43:22 | [Pomf](https://pomf2.lain.la/f/rib0q68t.tar) [IA](https://archive.org/details/live-dead-elk_8719029cd909) |
 | [Let Us Pretend That We Have No Place to Go](let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2/let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2.md) | 2012 | FLAC | 00:40:51 | [Pomf](https://pomf2.lain.la/f/5yadld6z.tar) [IA](https://archive.org/details/let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2) |
+| [Soft Erase](soft-erase_fd4e45ac668f/soft-erase_fd4e45ac668f.md) | 2013 | FLAC | 00:38:41 | [Pomf](https://pomf2.lain.la/f/qtm7o2m1.tar) [IA](https://archive.org/details/soft-erase_fd4e45ac668f) |
 | [Gamble](gamble_eab12cf4905f/gamble_eab12cf4905f.md) | 2014 | FLAC | 00:34:53 | [Pomf](https://pomf2.lain.la/f/qt1ozw1c.tar) [IA](https://archive.org/details/gamble_eab12cf4905f) |
 | [Broke Out](broke-out_9f01d7121794/broke-out_9f01d7121794.md) | 2016 | FLAC | 00:37:26 | [Pomf](https://pomf2.lain.la/f/rx808nkn.tar) [IA](https://archive.org/details/broke-out_9f01d7121794) |
 | [Broke In](broke-in_9573990ca194/broke-in_9573990ca194.md) | 2016 | FLAC | 00:33:09 | [Pomf](https://pomf2.lain.la/f/pkrom51d.tar) [IA](https://archive.org/details/broke-in_9573990ca194) |

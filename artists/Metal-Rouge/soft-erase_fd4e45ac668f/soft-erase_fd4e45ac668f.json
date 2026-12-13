@@ -1,0 +1,33 @@
+{
+  "id": "soft-erase_fd4e45ac668f",
+  "fingerprint": "fd4e45ac668f385e05f59217d3ad52002d0dab18bef1023f6b7af7f49dc5eff9",
+  "archived_at": "2026-12-13T09:21:55Z",
+  "metadata": {
+    "title": "Soft Erase",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2321,
+    "duration_human": "00:38:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Take It",
+      "02 Metal Rouge - When Will the Blues Leave?",
+      "03 Metal Rouge - Dig a Hole",
+      "04 Metal Rouge - White Cube Graffiti"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qtm7o2m1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/soft-erase_fd4e45ac668f"
+    }
+  }
+}
