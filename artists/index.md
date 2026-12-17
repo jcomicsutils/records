@@ -89,6 +89,7 @@
 - [Big Blood](Big-Blood/Big-Blood.md)
 - [Biotroia](Biotroia/Biotroia.md)
 - [Bird Violence](Bird-Violence/Bird-Violence.md)
+- [Birdcatcher](Birdcatcher/Birdcatcher.md)
 - [Bitum](Bitum/Bitum.md)
 - [Black Blight](Black-Blight/Black-Blight.md)
 - [Black Magick SS](black-magick-ss/black-magick-ss.md)

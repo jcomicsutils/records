@@ -1,0 +1,35 @@
+{
+  "id": "a-cloak-for-fading-eyes_5a19eb73bb3d",
+  "fingerprint": "5a19eb73bb3d22c5a044fbf1300e825e2987f16b761c14c15dadd710c8612b53",
+  "archived_at": "2026-12-17T23:44:10Z",
+  "metadata": {
+    "title": "A Cloak for Fading Eyes",
+    "artist": "Birdcatcher",
+    "creators": [
+      "Birdcatcher"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2328,
+    "duration_human": "00:38:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Birdcatcher - Telescopic",
+      "02 Birdcatcher - Mantle",
+      "03 Birdcatcher - One Speck Creek",
+      "04 Birdcatcher - A Cloak for Fading Eyes",
+      "05 Birdcatcher - Black Wing",
+      "06 Birdcatcher - Cumulus : Slow Edge"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xlmxekz6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-cloak-for-fading-eyes_5a19eb73bb3d"
+    }
+  }
+}
