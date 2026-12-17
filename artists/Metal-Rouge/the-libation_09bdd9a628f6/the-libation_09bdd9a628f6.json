@@ -1,0 +1,30 @@
+{
+  "id": "the-libation_09bdd9a628f6",
+  "fingerprint": "09bdd9a628f67ac668b59a96ad5ddf325683920c22d183636dfce30d52ab871b",
+  "archived_at": "2026-12-17T20:34:52Z",
+  "metadata": {
+    "title": "The Libation",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 461,
+    "duration_human": "00:07:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - A Libation"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e8amdnqu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-libation_09bdd9a628f6"
+    }
+  }
+}
