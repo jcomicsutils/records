@@ -1,0 +1,32 @@
+{
+  "id": "war-oasis-ur-ships_1fdecb699df7",
+  "fingerprint": "1fdecb699df7e8b6405bea11742107e671275fc5ab7a7e7308e545b9ccff8d71",
+  "archived_at": "2026-12-17T23:31:31Z",
+  "metadata": {
+    "title": "War Oasis / Ur Ships",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge",
+      "The Strange Girls"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1432,
+    "duration_human": "00:23:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - War Oasis",
+      "02 The Strange Girls - Ur Ships"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9oz19yop.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/war-oasis-ur-ships_1fdecb699df7"
+    }
+  }
+}

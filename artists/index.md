@@ -720,6 +720,7 @@
 - [The Owl](The-Owl/The-Owl.md)
 - [The Runners From 1984](The-Runners-From-1984/The-Runners-From-1984.md)
 - [The Sleeping Moustache](The-Sleeping-Moustache/The-Sleeping-Moustache.md)
+- [The Strange Girls](The-Strange-Girls/The-Strange-Girls.md)
 - [THE VEIL](THE-VEIL/THE-VEIL.md)
 - [Thee Angels ov Light Meet Thee Angry Love Orchestra](Thee-Angels-ov-Light-Meet-Thee-Angry-Love-Orchestra/Thee-Angels-ov-Light-Meet-Thee-Angry-Love-Orchestra.md)
 - [Thee Majesty](Thee-Majesty/Thee-Majesty.md)
