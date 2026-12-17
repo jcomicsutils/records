@@ -1,0 +1,35 @@
+{
+  "id": "then-in-shadow_02dece42cefc",
+  "fingerprint": "02dece42cefc43086382ee2f44e58def917ee8310226cc6b55fbc5da7d2a0730",
+  "archived_at": "2026-12-17T20:36:39Z",
+  "metadata": {
+    "title": "Then in Shadow",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2962,
+    "duration_human": "00:49:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Fast Flora Lights II",
+      "02 Metal Rouge - Lucid Dreaming at Bohemian Grove",
+      "03 Metal Rouge - Grey Area II",
+      "04 Metal Rouge - Haze Underbelly",
+      "05 Metal Rouge - Tsuki Ni Nari",
+      "06 Metal Rouge - Grey Area III"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ehllsb4a.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/then-in-shadow_02dece42cefc"
+    }
+  }
+}

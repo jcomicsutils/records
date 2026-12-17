@@ -15,6 +15,7 @@
 | [Republican Trees](republican-trees_778fa0f28d67/republican-trees_778fa0f28d67.md) | 2009 | FLAC | 00:36:01 | [Pomf](https://pomf2.lain.la/f/qknidmmx.tar) [IA](https://archive.org/details/republican-trees_778fa0f28d67) |
 | [Ephemeroptera V](ephemeroptera-v_11ce9687c7bd/ephemeroptera-v_11ce9687c7bd.md) | 2009 | FLAC | 00:40:28 | [Pomf](https://pomf2.lain.la/f/qe5rapk3.tar) [IA](https://archive.org/details/ephemeroptera-v_11ce9687c7bd) |
 | [Live](live_030a70e9c936/live_030a70e9c936.md) | 2010 | FLAC | 00:53:28 | [Pomf](https://pomf2.lain.la/f/ws9cer4y.tar) |
+| [Then in Shadow](then-in-shadow_02dece42cefc/then-in-shadow_02dece42cefc.md) | 2011 | FLAC | 00:49:22 | [Pomf](https://pomf2.lain.la/f/ehllsb4a.tar) [IA](https://archive.org/details/then-in-shadow_02dece42cefc) |
 | [Live Dead Elk](live-dead-elk_8719029cd909/live-dead-elk_8719029cd909.md) | 2012 | FLAC | 00:43:22 | [Pomf](https://pomf2.lain.la/f/rib0q68t.tar) [IA](https://archive.org/details/live-dead-elk_8719029cd909) |
 | [Let Us Pretend That We Have No Place to Go](let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2/let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2.md) | 2012 | FLAC | 00:40:51 | [Pomf](https://pomf2.lain.la/f/5yadld6z.tar) [IA](https://archive.org/details/let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2) |
 | [Soft Erase](soft-erase_fd4e45ac668f/soft-erase_fd4e45ac668f.md) | 2013 | FLAC | 00:38:41 | [Pomf](https://pomf2.lain.la/f/qtm7o2m1.tar) [IA](https://archive.org/details/soft-erase_fd4e45ac668f) |
