@@ -1,0 +1,33 @@
+{
+  "id": "trails_7dc100eaaa02",
+  "fingerprint": "7dc100eaaa023841b947348a3295e5e8ed4f40dbcb82834e84c1681f25251d32",
+  "archived_at": "2026-12-17T23:04:26Z",
+  "metadata": {
+    "title": "Trails",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2597,
+    "duration_human": "00:43:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - The Sunshine Path",
+      "02 Metal Rouge - May 1971",
+      "03 Metal Rouge - Ripe Century",
+      "04 Metal Rouge - The Sad Song (666)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cxnq1f4a.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/trails_7dc100eaaa02"
+    }
+  }
+}
