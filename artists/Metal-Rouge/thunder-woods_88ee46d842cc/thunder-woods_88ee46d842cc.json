@@ -1,0 +1,34 @@
+{
+  "id": "thunder-woods_88ee46d842cc",
+  "fingerprint": "88ee46d842ccc1cc30c4a1ce9ebf629595ee768cfd41c4c43a2c9ad9e2bc1afe",
+  "archived_at": "2026-12-17T22:29:51Z",
+  "metadata": {
+    "title": "Thunder Woods",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2451,
+    "duration_human": "00:40:51",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Metal Rouge - Dead Elk (Early Version)",
+      "02 Metal Rouge - Cosmic Forest",
+      "03 Metal Rouge - Dawn Chorus & Rapid Smoke",
+      "04 Metal Rouge - Grey Area",
+      "05 Metal Rouge - Dust Fight"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/eg0h02to.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/thunder-woods_88ee46d842cc"
+    }
+  }
+}
