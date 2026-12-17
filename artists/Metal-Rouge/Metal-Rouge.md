@@ -6,6 +6,7 @@
 | [Ephemeroptera 01](ephemeroptera-01_f6be52860c0c/ephemeroptera-01_f6be52860c0c.md) | 2007 | FLAC | 00:43:12 | [Pomf](https://pomf2.lain.la/f/8mg9rpff.tar) [IA](https://archive.org/details/ephemeroptera-01_f6be52860c0c) |
 | [Calling Winter](calling-winter_d8b436f46706/calling-winter_d8b436f46706.md) | 2007 | FLAC | 00:47:52 | [Pomf](https://pomf2.lain.la/f/2qzhrqgh.tar) [IA](https://archive.org/details/calling-winter_d8b436f46706) |
 | [Eulogy for Keeler](eulogy-for-keeler_8f76947b56a7/eulogy-for-keeler_8f76947b56a7.md) | 2007 | FLAC | 00:47:06 | [Pomf](https://pomf2.lain.la/f/rkzcbra7.tar) [IA](https://archive.org/details/eulogy-for-keeler_8f76947b56a7) |
+| [Three for Malachi Ritscher](three-for-malachi-ritscher_1be97be8690a/three-for-malachi-ritscher_1be97be8690a.md) | 2008 | FLAC | 00:40:04 | [Pomf](https://pomf2.lain.la/f/cemsr483.tar) [IA](https://archive.org/details/three-for-malachi-ritscher_1be97be8690a) |
 | [Ephemeroptera 02](ephemeroptera-02_adbdd0c63070/ephemeroptera-02_adbdd0c63070.md) | 2008 | FLAC | 00:42:41 | [Pomf](https://pomf2.lain.la/f/tkgjpfmr.tar) [IA](https://archive.org/details/ephemeroptera-02_adbdd0c63070) |
 | [Salt Stones](salt-stones_10a63e8d0b70/salt-stones_10a63e8d0b70.md) | 2008 | FLAC | 00:47:19 | [Pomf](https://pomf2.lain.la/f/c9cwtfmh.tar) [IA](https://archive.org/details/salt-stones_10a63e8d0b70) |
 | [Ceremonial Junk](ceremonial-junk_9d2c62e97cea/ceremonial-junk_9d2c62e97cea.md) | 2008 | FLAC | 00:21:34 | [Pomf](https://pomf2.lain.la/f/4aql2f8e.tar) [IA](https://archive.org/details/ceremonial-junk_9d2c62e97cea) |

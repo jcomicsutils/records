@@ -1,0 +1,32 @@
+{
+  "id": "three-for-malachi-ritscher_1be97be8690a",
+  "fingerprint": "1be97be8690a3a10a25ca3cda3e136d8a6aa2a1c4aa826eb461764729d390033",
+  "archived_at": "2026-12-17T21:10:06Z",
+  "metadata": {
+    "title": "Three for Malachi Ritscher",
+    "artist": "Metal Rouge",
+    "creators": [
+      "Metal Rouge"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2404,
+    "duration_human": "00:40:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Metal Rouge - Anger, Awaken",
+      "02 Metal Rouge - Love, Awaken",
+      "03 Metal Rouge - Sorrow, Awaken"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cemsr483.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/three-for-malachi-ritscher_1be97be8690a"
+    }
+  }
+}
