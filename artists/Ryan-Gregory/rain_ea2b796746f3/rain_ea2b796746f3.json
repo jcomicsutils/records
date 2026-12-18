@@ -1,0 +1,31 @@
+{
+  "id": "rain_ea2b796746f3",
+  "fingerprint": "ea2b796746f3ebcc4f2f89636bec9d618d59746bc8389a395330075cdf60f176",
+  "archived_at": "2026-12-18T03:10:34Z",
+  "metadata": {
+    "title": "Rain",
+    "artist": "Ryan Gregory",
+    "creators": [
+      "Ryan Gregory",
+      "Christine Jeanine"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 788,
+    "duration_human": "00:13:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ryan Gregory + Christine Jeanine - Rain"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0td2ybjv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rain_ea2b796746f3"
+    }
+  }
+}
