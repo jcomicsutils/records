@@ -1,0 +1,30 @@
+{
+  "id": "115-the-heart-made-mad_8e5163e27d21",
+  "fingerprint": "8e5163e27d21ad4fcc8b6085b39e05adc07bd0b7fc658a82c1c8788f5424a405",
+  "archived_at": "2026-12-18T06:44:45Z",
+  "metadata": {
+    "title": "115. The Heart Made Mad.",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 549,
+    "duration_human": "00:09:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - The Heart Made Mad."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r19vhmfu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/115-the-heart-made-mad_8e5163e27d21"
+    }
+  }
+}
