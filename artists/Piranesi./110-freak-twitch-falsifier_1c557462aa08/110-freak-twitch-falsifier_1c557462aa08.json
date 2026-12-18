@@ -1,0 +1,30 @@
+{
+  "id": "110-freak-twitch-falsifier_1c557462aa08",
+  "fingerprint": "1c557462aa080ac35fd7c48759adec787e88d7f0a7e6c8633e0cde2c76225f76",
+  "archived_at": "2026-12-18T04:59:23Z",
+  "metadata": {
+    "title": "110. Freak Twitch Falsifier.",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 3111,
+    "duration_human": "00:51:51",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - Freak Twitch Falsifier."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/v0padxly.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/110-freak-twitch-falsifier_1c557462aa08"
+    }
+  }
+}
