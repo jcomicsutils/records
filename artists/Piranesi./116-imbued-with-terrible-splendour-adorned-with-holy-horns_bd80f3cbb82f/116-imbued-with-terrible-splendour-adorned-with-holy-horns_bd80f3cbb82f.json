@@ -1,0 +1,35 @@
+{
+  "id": "116-imbued-with-terrible-splendour-adorned-with-holy-horns_bd80f3cbb82f",
+  "fingerprint": "bd80f3cbb82fe52e317e8b74d4e06433bda99c0f71c3fef87b4b29ab23efde2d",
+  "archived_at": "2026-12-18T06:54:03Z",
+  "metadata": {
+    "title": "116. Imbued With Terrible Splendour, Adorned With Holy Horns.",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 14400,
+    "duration_human": "04:00:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - Imbued With Terrible Splendour, Adorned With Holy Horns."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/gmw4w5v4.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/ibh4md57.tar"
+        }
+      ]
+    }
+  }
+}
