@@ -27,6 +27,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/ws9cer4y.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live_030a70e9c936"
     }
   }
 }
