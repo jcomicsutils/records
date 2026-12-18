@@ -1,0 +1,27 @@
+{
+  "id": "111-heat-haze-high-or-twelve-steps-from-nazareth_50460c62ab0a",
+  "fingerprint": "50460c62ab0a90ef0dd7d23c755722e6de0352f052feef96e79a8d8f6a0106f1",
+  "archived_at": "2026-12-18T05:37:49Z",
+  "metadata": {
+    "title": "111. Heat Haze High, or: Twelve Steps From Nazareth.",
+    "artist": "Piranesi.",
+    "creators": [
+      "Piranesi."
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2759,
+    "duration_human": "00:45:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Piranesi. - Heat Haze High, or: Twelve Steps From Nazareth."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nrli0pug.tar"
+    }
+  }
+}
