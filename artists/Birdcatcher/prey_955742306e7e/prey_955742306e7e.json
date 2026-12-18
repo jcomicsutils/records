@@ -1,0 +1,35 @@
+{
+  "id": "prey_955742306e7e",
+  "fingerprint": "955742306e7ee62b8418a4e06b1e5d79cf742e679bc8100f44c4775795b5c6aa",
+  "archived_at": "2026-12-18T00:00:05Z",
+  "metadata": {
+    "title": "Prey",
+    "artist": "Birdcatcher",
+    "creators": [
+      "Birdcatcher"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2128,
+    "duration_human": "00:35:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Birdcatcher - Sky Flooding Like a River",
+      "02 Birdcatcher - The Departed Sea",
+      "03 Birdcatcher - Moss on Bones and Branches",
+      "04 Birdcatcher - Sometimes a Little Sun",
+      "05 Birdcatcher - Open Ages Shuttered Eye",
+      "06 Birdcatcher - Sepia (Wind Blown Grass)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vfh4moji.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prey_955742306e7e"
+    }
+  }
+}
