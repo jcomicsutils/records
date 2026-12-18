@@ -188,6 +188,7 @@
 - [DATAMAFIA](DATAMAFIA/DATAMAFIA.md)
 - [Datamon](Datamon/Datamon.md)
 - [David Dellacroce](David-Dellacroce/David-Dellacroce.md)
+- [David Kirby](David-Kirby/David-Kirby.md)
 - [DCLXVI](DCLXVI/DCLXVI.md)
 - [De Mannen Broeders](De-Mannen-Broeders/De-Mannen-Broeders.md)
 - [dead garage](dead-garage/dead-garage.md)

@@ -1,0 +1,31 @@
+{
+  "id": "uredinales_ba8c9556bfce",
+  "fingerprint": "ba8c9556bfce898cf7594f937a4c65caf4a47ec55f2a4a313bc0e3a7eb01fcc0",
+  "archived_at": "2026-12-18T03:15:01Z",
+  "metadata": {
+    "title": "Uredinales",
+    "artist": "Ryan Gregory",
+    "creators": [
+      "Ryan Gregory",
+      "David Kirby"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1473,
+    "duration_human": "00:24:33",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 David Kirby + Ryan Gregory - Uredinales"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/32hiwute.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/uredinales_ba8c9556bfce"
+    }
+  }
+}
