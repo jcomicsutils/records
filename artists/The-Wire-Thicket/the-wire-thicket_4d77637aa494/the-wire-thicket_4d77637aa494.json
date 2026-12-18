@@ -1,0 +1,32 @@
+{
+  "id": "the-wire-thicket_4d77637aa494",
+  "fingerprint": "4d77637aa494c31696d817a4a0a37bcd1754468728fe25e20c9130be25a34c84",
+  "archived_at": "2026-12-18T03:23:55Z",
+  "metadata": {
+    "title": "The Wire Thicket",
+    "artist": "The Wire Thicket",
+    "creators": [
+      "The Wire Thicket"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2902,
+    "duration_human": "00:48:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Wire Thicket - Open Door, Fireflies Drift",
+      "02 The Wire Thicket - Granulation",
+      "03 The Wire Thicket - Almost Wasn't"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/77mty9xr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-wire-thicket_4d77637aa494"
+    }
+  }
+}
