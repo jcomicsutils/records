@@ -1,0 +1,33 @@
+{
+  "id": "the-sky-tied-down_bf0ba656b6c1",
+  "fingerprint": "bf0ba656b6c161639247d1b6c20fd5e0fade923c3ab602aeac2c5f5ebd5174f9",
+  "archived_at": "2026-12-18T00:28:35Z",
+  "metadata": {
+    "title": "The Sky Tied Down",
+    "artist": "Birdcatcher",
+    "creators": [
+      "Birdcatcher"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 4904,
+    "duration_human": "01:21:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "1-01 Birdcatcher - [untitled]",
+      "1-02 Birdcatcher - [untitled]",
+      "1-03 Birdcatcher - [untitled]",
+      "2-01 Birdcatcher - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/aj5srqwp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-sky-tied-down_bf0ba656b6c1"
+    }
+  }
+}
