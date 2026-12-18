@@ -1,0 +1,31 @@
+{
+  "id": "dust-static_b09cb3f35da1",
+  "fingerprint": "b09cb3f35da16635524de32d7345474d386c7b9421860c1a0896092bbee9007b",
+  "archived_at": "2026-12-18T03:20:47Z",
+  "metadata": {
+    "title": "Dust, Static",
+    "artist": "The Wire Thicket",
+    "creators": [
+      "The Wire Thicket"
+    ],
+    "year": "2007",
+    "codec": "Opus",
+    "num_tracks": 2,
+    "duration_seconds": 1302,
+    "duration_human": "00:21:42",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Wire Thicket - Dust, Static",
+      "02 The Wire Thicket - Brilliant Dead Highways: Revisited"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mleqsbjb.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dust-static_b09cb3f35da1"
+    }
+  }
+}

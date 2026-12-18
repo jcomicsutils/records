@@ -726,6 +726,7 @@
 - [The Sleeping Moustache](The-Sleeping-Moustache/The-Sleeping-Moustache.md)
 - [The Strange Girls](The-Strange-Girls/The-Strange-Girls.md)
 - [THE VEIL](THE-VEIL/THE-VEIL.md)
+- [The Wire Thicket](The-Wire-Thicket/The-Wire-Thicket.md)
 - [Thee Angels ov Light Meet Thee Angry Love Orchestra](Thee-Angels-ov-Light-Meet-Thee-Angry-Love-Orchestra/Thee-Angels-ov-Light-Meet-Thee-Angry-Love-Orchestra.md)
 - [Thee Majesty](Thee-Majesty/Thee-Majesty.md)
 - [Thee Temple ov Psychick Youth](Thee-Temple-ov-Psychick-Youth/Thee-Temple-ov-Psychick-Youth.md)
