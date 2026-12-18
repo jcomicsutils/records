@@ -22,6 +22,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/nrli0pug.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/111-heat-haze-high-or-twelve-steps-from-nazareth_50460c62ab0a"
     }
   }
 }
