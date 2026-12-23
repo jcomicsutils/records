@@ -1,0 +1,35 @@
+{
+  "id": "crashing-circles-in-the-midnight-horn_04f13eb459c8",
+  "fingerprint": "04f13eb459c839090f12b39cfbed71be30797a74dce7dfb94114373e6d2ed177",
+  "archived_at": "2026-12-23T02:36:51Z",
+  "metadata": {
+    "title": "Crashing Circles in the Midnight Horn",
+    "artist": "Muffin Seeks Sunship",
+    "creators": [
+      "Muffin Seeks Sunship"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 3010,
+    "duration_human": "00:50:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Muffin Seeks Sunship - [untitled]",
+      "02 Muffin Seeks Sunship - [untitled]",
+      "03 Muffin Seeks Sunship - [untitled]",
+      "04 Muffin Seeks Sunship - [untitled]",
+      "05 Muffin Seeks Sunship - [untitled]",
+      "06 Muffin Seeks Sunship - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nukmstae.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/crashing-circles-in-the-midnight-horn_04f13eb459c8"
+    }
+  }
+}
