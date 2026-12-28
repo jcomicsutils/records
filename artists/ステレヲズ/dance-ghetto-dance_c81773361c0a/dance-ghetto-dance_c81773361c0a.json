@@ -1,0 +1,34 @@
+{
+  "id": "dance-ghetto-dance_c81773361c0a",
+  "fingerprint": "c81773361c0ab8d8ed01075b13df1307d09d55656227b86c05abcbd189637bef",
+  "archived_at": "2026-12-28T01:57:29Z",
+  "metadata": {
+    "title": "Dance Ghetto Dance",
+    "artist": "ステレヲズ",
+    "creators": [
+      "ステレヲズ"
+    ],
+    "year": "1983",
+    "codec": "Opus",
+    "num_tracks": 5,
+    "duration_seconds": 3454,
+    "duration_human": "00:57:34",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 ステレヲズ - イントロダクション／ゲットー・ダンスを踊ろうよ",
+      "02 ステレヲズ - ステレヲ",
+      "03 ステレヲズ - 埋葬",
+      "04 ステレヲズ - Moving of Jap People",
+      "05 ステレヲズ - 街の上で"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8x7fw650.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dance-ghetto-dance_c81773361c0a"
+    }
+  }
+}
