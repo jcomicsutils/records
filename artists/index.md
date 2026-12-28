@@ -235,6 +235,7 @@
 - [Egor Klochikhin](Egor-Klochikhin/Egor-Klochikhin.md)
 - [Ein Sof](Ein-Sof/Ein-Sof.md)
 - [el_masmore](el-masmore/el-masmore.md)
+- [Enkidu](Enkidu/Enkidu.md)
 - [Ensemble Pearl](Ensemble-Pearl/Ensemble-Pearl.md)
 - [Entrelacs](Entrelacs/Entrelacs.md)
 - [ENVVY](ENVVY/ENVVY.md)
