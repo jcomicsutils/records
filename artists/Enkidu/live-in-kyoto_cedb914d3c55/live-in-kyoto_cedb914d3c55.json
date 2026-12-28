@@ -1,0 +1,33 @@
+{
+  "id": "live-in-kyoto_cedb914d3c55",
+  "fingerprint": "cedb914d3c55d39a07615b94bf474c35aacddb57c599a5f0a299d1cd9975c6f8",
+  "archived_at": "2026-12-28T02:19:12Z",
+  "metadata": {
+    "title": "Live in Kyoto",
+    "artist": "Enkidu",
+    "creators": [
+      "Enkidu"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 4139,
+    "duration_human": "01:08:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Enkidu - [untitled]",
+      "02 Enkidu - [untitled]",
+      "03 Enkidu - [untitled]",
+      "04 Enkidu - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tuhfl0c0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-in-kyoto_cedb914d3c55"
+    }
+  }
+}
