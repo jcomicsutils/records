@@ -1,0 +1,88 @@
+{
+  "id": "whirling-dervishes_e75e208ae7df",
+  "fingerprint": "e75e208ae7dfabf35ebe435187da0dd55481ef977365b239490f68e9ec93752a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Whirling Dervishes.mp3",
+      "duration_seconds": 1321,
+      "sha256": "0eabb586d289947c3dfc9c5b1d72bf71abe0103f9c021194fc48e2ddf444a91f",
+      "fingerprint_sha256": "cb900686346ce075dd271b6499c849bd48087102d38107fc2e3c787260363a90"
+    },
+    {
+      "file": "02 Vasilisk - Heavens Above.mp3",
+      "duration_seconds": 274,
+      "sha256": "19dcb7dbe80acc3087cd766cadb53bcbba3d9a4342469b4db43d99e16bfb1738",
+      "fingerprint_sha256": "40fe607bb9c04b2b7f07340e546294b3afd58e00ff06552bb59b432c3fde70aa"
+    },
+    {
+      "file": "03 Vasilisk - Bricks.mp3",
+      "duration_seconds": 192,
+      "sha256": "b3a34c2aaacb92ef31b335ad7d063cc2b750600d849d8de32f3c27816e8b1646",
+      "fingerprint_sha256": "5313317b29790fae77f36d2e3bc4144c2a1d3da134dbd3b23162b3595ae030ae"
+    },
+    {
+      "file": "04 Vasilisk - Cracking.mp3",
+      "duration_seconds": 182,
+      "sha256": "bd6ace48167404612bbfbffafc98eb603f309412aab8627c46f5f78bb6cd1d21",
+      "fingerprint_sha256": "b16089e897ba704f2a8d6733f16a02564d9e73e767fe3bacb934bdbcb2a7a392"
+    },
+    {
+      "file": "05 Vasilisk - Taksim.mp3",
+      "duration_seconds": 174,
+      "sha256": "6691ce0134f1e1201a93dd0d919a9824716a5e3bd78f6ac10f39490fdfcfe198",
+      "fingerprint_sha256": "ed18f2f4c98e49709316b565ccc36c588c9935bccab7e0ba3d10831c35953f78"
+    },
+    {
+      "file": "06 Vasilisk - Incarnation.mp3",
+      "duration_seconds": 203,
+      "sha256": "e9cd1d39c903e01a373f0628ed259a1f28c2b65c2cb31a72de3ebe8c6daacc83",
+      "fingerprint_sha256": "c99dfc1ea8ce25bb65c101249b8399087a0923d13a34ba0900139eddca0ff846"
+    },
+    {
+      "file": "07 Vasilisk - Whole in the Sky.mp3",
+      "duration_seconds": 287,
+      "sha256": "e2ee5eee041eb984f16a864a966c920ded33a1b216c9f70298b4545bac9cd177",
+      "fingerprint_sha256": "8b040ac656c2189bdb53a257ff02f15c8a2b7ada0f64f91ae2e0a85887fd62e2"
+    },
+    {
+      "file": "08 Vasilisk - The Ritual Mask.mp3",
+      "duration_seconds": 256,
+      "sha256": "b38a0e482dfd319345c3fe8a585bab036bc8be5dd74403ca7ddbfcc5c9dd30ed",
+      "fingerprint_sha256": "183852c1eea6630d8b34028f52ae9b35772de60e23004e744dcb847c0c3da67b"
+    }
+  ],
+  "archived_at": "2026-12-29T21:49:56Z",
+  "metadata": {
+    "title": "Whirling Dervishes",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 2888,
+    "duration_human": "00:48:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vasilisk - Whirling Dervishes",
+      "02 Vasilisk - Heavens Above",
+      "03 Vasilisk - Bricks",
+      "04 Vasilisk - Cracking",
+      "05 Vasilisk - Taksim",
+      "06 Vasilisk - Incarnation",
+      "07 Vasilisk - Whole in the Sky",
+      "08 Vasilisk - The Ritual Mask"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4s1o9zcj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/whirling-dervishes_e75e208ae7df"
+    }
+  }
+}
