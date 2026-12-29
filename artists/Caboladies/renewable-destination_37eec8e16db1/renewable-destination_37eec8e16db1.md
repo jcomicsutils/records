@@ -1,5 +1,7 @@
 # Caboladies — Renewable Destination (2011)
 
+![Cover](https://archive.org/download/renewable-destination_37eec8e16db1/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/0t90ar5v.tar)
+- [Archive.org](https://archive.org/details/renewable-destination_37eec8e16db1)
 
 ## Tracklist
 

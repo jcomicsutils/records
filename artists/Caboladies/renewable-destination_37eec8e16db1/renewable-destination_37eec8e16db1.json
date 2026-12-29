@@ -29,6 +29,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/0t90ar5v.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/renewable-destination_37eec8e16db1"
     }
   }
 }
