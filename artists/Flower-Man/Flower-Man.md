@@ -3,3 +3,4 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [16 Question Marks](16-question-marks_5de41221429f/16-question-marks_5de41221429f.md) | 2008 | MP3 | 00:26:27 | [Pomf](https://pomf2.lain.la/f/mnhgvula.tar) [IA](https://archive.org/details/16-question-marks_5de41221429f) |
+| [Another Ozone Hex](another-ozone-hex_86196e319c4f/another-ozone-hex_86196e319c4f.md) | 2009 | MP3 | 00:29:11 | [Pomf](https://pomf2.lain.la/f/pv4glz8g.tar) [IA](https://archive.org/details/another-ozone-hex_86196e319c4f) |
