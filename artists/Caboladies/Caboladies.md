@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Outsideintattooos](outsideintattooos_d3a7e644ce98/outsideintattooos_d3a7e644ce98.md) | 2006 | Opus | 00:37:58 | [Pomf](https://pomf2.lain.la/f/iv4dnuh3.tar) [IA](https://archive.org/details/outsideintattooos_d3a7e644ce98) |
 | [Body Tides](body-tides_f496eba1ab16/body-tides_f496eba1ab16.md) | 2007 | Opus | 00:42:53 | [Pomf](https://pomf2.lain.la/f/7pqo33x8.tar) [IA](https://archive.org/details/body-tides_f496eba1ab16) |
 | [Optopio](optopio_ab9a35936523/optopio_ab9a35936523.md) | 2007 | MP3 | 00:28:15 | [Pomf](https://pomf2.lain.la/f/xx23z0m0.tar) [IA](https://archive.org/details/optopio_ab9a35936523) |
 | [Burning Portal Bathtubs](burning-portal-bathtubs_12f8bf17deca/burning-portal-bathtubs_12f8bf17deca.md) | 2008 | MP3 | 00:30:33 | [Pomf](https://pomf2.lain.la/f/wewmwhc2.tar) [IA](https://archive.org/details/burning-portal-bathtubs_12f8bf17deca) |

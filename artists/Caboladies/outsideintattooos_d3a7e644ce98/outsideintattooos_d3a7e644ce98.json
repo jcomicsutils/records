@@ -1,0 +1,32 @@
+{
+  "id": "outsideintattooos_d3a7e644ce98",
+  "fingerprint": "d3a7e644ce9878e983f319c09d7957f5df9a304c2be943bec80113e0cb45146b",
+  "archived_at": "2026-12-29T18:51:23Z",
+  "metadata": {
+    "title": "Outsideintattooos",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2006",
+    "codec": "Opus",
+    "num_tracks": 3,
+    "duration_seconds": 2278,
+    "duration_human": "00:37:58",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]",
+      "03 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/iv4dnuh3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/outsideintattooos_d3a7e644ce98"
+    }
+  }
+}
