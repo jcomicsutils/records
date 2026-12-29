@@ -30,6 +30,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/ocaxju3h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/slowmo-matterade_f7ba87ce1bee"
     }
   }
 }

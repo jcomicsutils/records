@@ -1,5 +1,7 @@
 # Flower Man — Slowmo Matterade (2009)
 
+![Cover](https://archive.org/download/slowmo-matterade_f7ba87ce1bee/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/ocaxju3h.tar)
+- [Archive.org](https://archive.org/details/slowmo-matterade_f7ba87ce1bee)
 
 ## Tracklist
 
