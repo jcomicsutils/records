@@ -1,0 +1,95 @@
+{
+  "id": "the-infant-paths_9e853e1c00ad",
+  "fingerprint": "9e853e1c00ade0d51e25fab50ad6d37229094055087bb6853522142ecfca1ca8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Of - Ice on the Elm Star.flac",
+      "duration_seconds": 139,
+      "sha256": "df9a189673329d64526f9ab95a5c7649e3aa925a97053b59400561f3fb6acf32",
+      "fingerprint_sha256": "7c781490ea71b789570b51d924598342d92c69d9cd9077c2bc02a831f934916c"
+    },
+    {
+      "file": "02 Of - Black Paper.flac",
+      "duration_seconds": 668,
+      "sha256": "61b4195d2b77eeefb849f8d07767b86512354803b276d140a61d8c543567a8b0",
+      "fingerprint_sha256": "eedd22d39af72fd8d85a7436d8c56143da72b7e4015465b1043e0319e82f1774"
+    },
+    {
+      "file": "03 Of - Voice Through a Cloud.flac",
+      "duration_seconds": 236,
+      "sha256": "1468a0fc7f918671c04012b6d9f2c554359bfe3643c32a0dd312e45e259787f6",
+      "fingerprint_sha256": "8112d5b0410a928d5f4a0ba4b366ea929b96747d63fbd3e136df10fd2ca52d68"
+    },
+    {
+      "file": "04 Of - The Lamp Shell Path.flac",
+      "duration_seconds": 295,
+      "sha256": "297869a6bf0cf1bbfa1d8c45d3c13882a4098856e0c5b2f7773ff125697074f6",
+      "fingerprint_sha256": "1e1e2fdab4f179b1aeacb008550f4177dae52f81e7d880db7d9f868aa13779bc"
+    },
+    {
+      "file": "05 Of - Theodolites and Chains.flac",
+      "duration_seconds": 305,
+      "sha256": "3e8ad2cba1145fdb5235bdf7c6f8f1640ea401d932eb088a2d93ea9086c3ef41",
+      "fingerprint_sha256": "35e74b94c415b161bd6687d2e5f04de7c6c1aeab527d3f92d907aaa4cbcf8aaa"
+    },
+    {
+      "file": "06 Of - Torus at the Sunrise Turn.flac",
+      "duration_seconds": 329,
+      "sha256": "3f8f3fc5cdb90bf300916be3d387d0ea6a9366fdc9599e9d85c36e4120bb78b5",
+      "fingerprint_sha256": "139baf5a55ba4ebc11d3d9c0715d6f8c48a22485e0dc698a9a17821d721c753d"
+    },
+    {
+      "file": "07 Of - Green Memory.flac",
+      "duration_seconds": 69,
+      "sha256": "feded05edf1d57e449f23896c8cdeab4bb0af8778afc94a7d66f3075fff84460",
+      "fingerprint_sha256": "9c63237342573c83029357c4bba730b38cc9874e7590c1cdea407e3acef79b31"
+    },
+    {
+      "file": "08 Of - The Waterfall Room.flac",
+      "duration_seconds": 782,
+      "sha256": "151fbc856e20adabf1b9651cbf7f9e5b65902b0d4fd5247cca5240acf3010684",
+      "fingerprint_sha256": "9ace29dad23fea695b26220b74043e0f00965106cba6e6884dd032bf3f9a7c52"
+    },
+    {
+      "file": "09 Of - A Chant Out of Doors.flac",
+      "duration_seconds": 203,
+      "sha256": "61471b57e5510f47da29bf18f2eb665432e97dc04d0d351ec6ff66aeefc3c89c",
+      "fingerprint_sha256": "125d7529c0196bd11bf2377df9b9ac5d68fdf7a3817f904f647e8c99d8b2df4a"
+    }
+  ],
+  "archived_at": "2026-12-29T22:09:52Z",
+  "metadata": {
+    "title": "The Infant Paths",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 3025,
+    "duration_human": "00:50:25",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Of - Ice on the Elm Star",
+      "02 Of - Black Paper",
+      "03 Of - Voice Through a Cloud",
+      "04 Of - The Lamp Shell Path",
+      "05 Of - Theodolites and Chains",
+      "06 Of - Torus at the Sunrise Turn",
+      "07 Of - Green Memory",
+      "08 Of - The Waterfall Room",
+      "09 Of - A Chant Out of Doors"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/46eu3uzf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-infant-paths_9e853e1c00ad"
+    }
+  }
+}
