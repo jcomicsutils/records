@@ -1,0 +1,32 @@
+{
+  "id": "crowded-out-memory_0b6ae8a44df9",
+  "fingerprint": "0b6ae8a44df9e56372f6e70fdc57ef7f76a0ad535e6f8ef2e25d40c3fcd4f89d",
+  "archived_at": "2026-12-29T17:40:03Z",
+  "metadata": {
+    "title": "Crowded Out Memory",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 1886,
+    "duration_human": "00:31:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - Crowded",
+      "02 Caboladies - Out",
+      "03 Caboladies - Memory"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8t96berh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/crowded-out-memory_0b6ae8a44df9"
+    }
+  }
+}
