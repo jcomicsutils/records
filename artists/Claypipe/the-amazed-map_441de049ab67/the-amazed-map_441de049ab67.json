@@ -1,0 +1,160 @@
+{
+  "id": "the-amazed-map_441de049ab67",
+  "fingerprint": "441de049ab67f8aa10d12e6852266a1b00c00e139508bfaf37961a1ec8b638ff",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Claypipe - Soil.mp3",
+      "duration_seconds": 126,
+      "sha256": "8fb1f3c16f4abcfd8a891ecf39b0f20bd89c1515260750c3c8faccff19264684",
+      "fingerprint_sha256": "dcf748843f29579d5899b9d61293d1ac4c4bc118e2abf29e0b5efc7468b375d2"
+    },
+    {
+      "file": "02 Claypipe - Audit.mp3",
+      "duration_seconds": 234,
+      "sha256": "36e86ac1e4c26cd6308d8b2813dd9b74313d4748310921bd4eb631f36680e491",
+      "fingerprint_sha256": "61e11810de2cc97e9bd94fa34892cf0ed6fea9e3673b7d47e224780deaa06ec0"
+    },
+    {
+      "file": "03 Claypipe - The Walk.mp3",
+      "duration_seconds": 157,
+      "sha256": "f44d39d79122215db499cccd3c9d3e0a2629c20b91154ff58cc067608a3bbd5a",
+      "fingerprint_sha256": "f1b733a4eae219ee957c90b55de7acce2fa248256b377b6f8a981bafa01d18af"
+    },
+    {
+      "file": "04 Claypipe - Rusty Gun (Emplacement).mp3",
+      "duration_seconds": 274,
+      "sha256": "6a11087c440eca07f2df2738aa264d1095e844edd3b1910044464f78054b3510",
+      "fingerprint_sha256": "70bac29806a0ead1ceb5211083c6402d0148fde736483ef6cad998759f4cf45b"
+    },
+    {
+      "file": "05 Claypipe - Water Fence.mp3",
+      "duration_seconds": 129,
+      "sha256": "710c451d71a5de2644a9c45142b53f4435909151607479d126e35da556611c9b",
+      "fingerprint_sha256": "97bb918253987a9b37a8eeab28ea4f290207d81a6e919fb54fa35596790311f1"
+    },
+    {
+      "file": "06 Claypipe - Soil Two.mp3",
+      "duration_seconds": 80,
+      "sha256": "77739a7401fb5ca2c1db9882d2e47989dc68ba5005db22f86462ed105c4412f3",
+      "fingerprint_sha256": "94b95c09e5ebcce4877102dffb1fa7c00b054d9bd319a8743a9ad8b54eee9f1b"
+    },
+    {
+      "file": "07 Claypipe - The Colour of the Day.mp3",
+      "duration_seconds": 120,
+      "sha256": "810806a96a81808248cb58bf2d9f326407944f691574f8b8f00177a77582cac8",
+      "fingerprint_sha256": "343a08a510eec34c35a10909124f666f5d05df7a3e09c07ac11ec0b751807656"
+    },
+    {
+      "file": "08 Pekko Kappi - Hevonsilma Tulikekale.mp3",
+      "duration_seconds": 219,
+      "sha256": "4321eada1fd52992ab938dcd12e3faa374daeff7638292af7df3f6b59ae2db50",
+      "fingerprint_sha256": "ff54aa8234d0ffe37cd33e3474d38f988ec0493b4d8526d0733953974b7aae9c"
+    },
+    {
+      "file": "09 Pekko Kappi - Yhta Kirottua.mp3",
+      "duration_seconds": 181,
+      "sha256": "379619188fa6d6d5817b32cfaa601bfd92882f5d2be59d6b4c35708da769567b",
+      "fingerprint_sha256": "d249029b43aeef005994e0d09283564b9d52bd0f9fd87111131b033ea8fc2958"
+    },
+    {
+      "file": "10 Pekko Kappi - Llmoitus.mp3",
+      "duration_seconds": 166,
+      "sha256": "44bbc101493105d355f7c1acfa05e4c42dfd9d95220d8cd33e7726c08c1ba944",
+      "fingerprint_sha256": "24364eff1300de5f5d736b8a89b44ddda13b761446ad8fe037a381665c41daaa"
+    },
+    {
+      "file": "11 Pekko Kappi - Uniteiden Hullu Hepo.mp3",
+      "duration_seconds": 175,
+      "sha256": "db6f7439410a41d5aa3270db05c5f925fce3ba89d7a3d6060ce755999e7ca02b",
+      "fingerprint_sha256": "71bd5c81163f7918f21d4d5d142f3f7fd0e220f2354e2a5f3033432d91a16e8c"
+    },
+    {
+      "file": "12 Pekko Kappi - Laahuus.mp3",
+      "duration_seconds": 144,
+      "sha256": "58219b14a6d4b407db05fa91f43c119104e8f14b2f5007180a7955040849a24f",
+      "fingerprint_sha256": "39bdf5d2d31ed37cfcc0027f41d8275abba9c25af3f79d8d5cdb7e92324379d2"
+    },
+    {
+      "file": "13 Pekko Kappi - Fragmentiipuutarha.mp3",
+      "duration_seconds": 180,
+      "sha256": "3aa97ead427de4819956832548d37c72a9d0056696bf04d73ac85c71f1e01281",
+      "fingerprint_sha256": "b99790baa64b82296ccf5380eaab4489c20b968b808ead132aed76e32237144a"
+    },
+    {
+      "file": "14 The Blithe Sons - The Afternoon Wheel.mp3",
+      "duration_seconds": 181,
+      "sha256": "e8ba7745e17dc41b883fca7b3c2988e696a655e800d16dddca4a16f5ec046a1d",
+      "fingerprint_sha256": "1315fdc33072577ab6b06e51d9c67cf34be831313d42c3b60fceed075edb6cd3"
+    },
+    {
+      "file": "15 The Blithe Sons - Morning at Night.mp3",
+      "duration_seconds": 347,
+      "sha256": "8195546dea60891639d22516927322a7e563a89adce37a7e9ce8d9a4f052aa3e",
+      "fingerprint_sha256": "258adb72ee96696b831cb99d59b4efa3d9e4e73d5342f819e50f4a4ec8fea27c"
+    },
+    {
+      "file": "16 The Blithe Sons - Culvert Window.mp3",
+      "duration_seconds": 387,
+      "sha256": "2257656761b0bde94fb6c2c69d0c6aaffd2e9e96d8221cedef046f83a793a1e5",
+      "fingerprint_sha256": "636a1a52901ee72b59e7e6529a632d5ee5ccf02ccbf035c564ecd85b4ac1c2ea"
+    },
+    {
+      "file": "17 The Blithe Sons - The Clock Takes Time.mp3",
+      "duration_seconds": 271,
+      "sha256": "ecf300bf1b8c332006995bd1a8882935138962ca89023fd18faf2771dc3201e7",
+      "fingerprint_sha256": "76226f6cf5371cbc0d64e9fb5f063499c1c1a4032d4b27b73b6e18f238dc66ad"
+    },
+    {
+      "file": "18 The Blithe Sons - [untitled].mp3",
+      "duration_seconds": 181,
+      "sha256": "b0e304d0bffbd4816308067ca1c884fe80af9acc70a04772798a55177c8718d5",
+      "fingerprint_sha256": "6c9ff09ef3d0aa9bdd09f57925d2f946398f23f5a7273fa9a18b1f5cf24048c2"
+    }
+  ],
+  "archived_at": "2026-12-29T23:45:54Z",
+  "metadata": {
+    "title": "The Amazed Map",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons",
+      "Claypipe",
+      "Pekko Kappi"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 18,
+    "duration_seconds": 3549,
+    "duration_human": "00:59:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Claypipe - Soil",
+      "02 Claypipe - Audit",
+      "03 Claypipe - The Walk",
+      "04 Claypipe - Rusty Gun (Emplacement)",
+      "05 Claypipe - Water Fence",
+      "06 Claypipe - Soil Two",
+      "07 Claypipe - The Colour of the Day",
+      "08 Pekko Kappi - Hevonsilma Tulikekale",
+      "09 Pekko Kappi - Yhta Kirottua",
+      "10 Pekko Kappi - Llmoitus",
+      "11 Pekko Kappi - Uniteiden Hullu Hepo",
+      "12 Pekko Kappi - Laahuus",
+      "13 Pekko Kappi - Fragmentiipuutarha",
+      "14 The Blithe Sons - The Afternoon Wheel",
+      "15 The Blithe Sons - Morning at Night",
+      "16 The Blithe Sons - Culvert Window",
+      "17 The Blithe Sons - The Clock Takes Time",
+      "18 The Blithe Sons - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/uxh80urq.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-amazed-map_441de049ab67"
+    }
+  }
+}
