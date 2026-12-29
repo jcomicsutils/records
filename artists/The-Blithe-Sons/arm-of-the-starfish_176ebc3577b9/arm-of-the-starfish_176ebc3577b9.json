@@ -1,0 +1,67 @@
+{
+  "id": "arm-of-the-starfish_176ebc3577b9",
+  "fingerprint": "176ebc3577b955f8198f52285ff99cc83d7a8d9d4d9478f0c450273fa45901e2",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - Sparkling Diatoms.m4a",
+      "duration_seconds": 522,
+      "sha256": "c6d7e10156b2799ea6eee1716de55a2612e90184b04eab0f944b6edddc628241",
+      "fingerprint_sha256": "c1ec5b41a1f2625553ac807e128cf6971703ca8cbb3ec2d9ff0425c4bd18e453"
+    },
+    {
+      "file": "02 The Blithe Sons - Sun Anenome.m4a",
+      "duration_seconds": 405,
+      "sha256": "108230218cd0540fd977b79fd6b9528f96686181198e2826da5a81115cc50b47",
+      "fingerprint_sha256": "ae8736ff8912debd71a2b80c14308b4ae8bd9856747527ddeaa552265a3386df"
+    },
+    {
+      "file": "03 The Blithe Sons - Animals of the Seashore.m4a",
+      "duration_seconds": 336,
+      "sha256": "635d97e38bec58949fd9696b3ce22ff02dd86b82217e628a0a97c528309bf1c0",
+      "fingerprint_sha256": "f6c78a570872283a27ed848e148fbdbcfa05ac1870fa0deed0bbe3fecda0a784"
+    },
+    {
+      "file": "04 The Blithe Sons - Foam.m4a",
+      "duration_seconds": 435,
+      "sha256": "209090b7d84169d33d59f662eacb7adfde8397abe8fbb7be5f32db72eca3e0ee",
+      "fingerprint_sha256": "8d6ea81e7edb0a9f9f262b12a06262e15c1ffe810750199a539fee46ea22201b"
+    },
+    {
+      "file": "05 The Blithe Sons - Sea-Glass.m4a",
+      "duration_seconds": 1035,
+      "sha256": "05d4d10d34636fa4540bf93a557a88e82b60bb979cd99719640709285e313401",
+      "fingerprint_sha256": "e125802b1e06868aeeb9ca572ecca5ef5b2823872b81a17d2c40949131fcd37c"
+    }
+  ],
+  "archived_at": "2026-12-29T23:28:55Z",
+  "metadata": {
+    "title": "Arm of the Starfish",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2004",
+    "codec": "ALAC",
+    "num_tracks": 5,
+    "duration_seconds": 2732,
+    "duration_human": "00:45:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Blithe Sons - Sparkling Diatoms",
+      "02 The Blithe Sons - Sun Anenome",
+      "03 The Blithe Sons - Animals of the Seashore",
+      "04 The Blithe Sons - Foam",
+      "05 The Blithe Sons - Sea-Glass"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2i3yrh3h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/arm-of-the-starfish_176ebc3577b9"
+    }
+  }
+}
