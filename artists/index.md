@@ -240,6 +240,7 @@
 - [Entrelacs](Entrelacs/Entrelacs.md)
 - [ENVVY](ENVVY/ENVVY.md)
 - [Eraserdrone](Eraserdrone/Eraserdrone.md)
+- [Eric Lanham](Eric-Lanham/Eric-Lanham.md)
 - [Errant Static](Errant-Static/Errant-Static.md)
 - [Espers](Espers/Espers.md)
 - [Ethan Chambers](Ethan-Chambers/Ethan-Chambers.md)
