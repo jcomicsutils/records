@@ -1,0 +1,88 @@
+{
+  "id": "the-buried-stream_a4f24d927751",
+  "fingerprint": "a4f24d9277514f380db849f4fda624dc2b941b49332d350da76da6098f4e4413",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Of - Underground Cloud.mp3",
+      "duration_seconds": 996,
+      "sha256": "dc8cb0c35d67259ebd12588e9c09b441825ec4996b04142b8681a63898fb9628",
+      "fingerprint_sha256": "9f41a7ccf242935a73728d4e73dc09500bcf40e6a0611555fa4776be4ce4dc68"
+    },
+    {
+      "file": "02 Of - The Jut of Rock.mp3",
+      "duration_seconds": 433,
+      "sha256": "2321c34a1f9efa87b93b86c08c1f1a33aa8dfddfef29540e20edd891a9a673f1",
+      "fingerprint_sha256": "ece7cf5d998eab9bc2732357d9c466b9e9fff962330bcaccb74250c4b5eae6c4"
+    },
+    {
+      "file": "03 Of - Axes.mp3",
+      "duration_seconds": 234,
+      "sha256": "967a724d2f2e2b4224617014447a2f7daec4d7704b6d9f031999c157bc062ea4",
+      "fingerprint_sha256": "72fbecd1bf8b28ea9e36d3373d9f8cfc3eeef19583b9fc9fdc54fd22414ef2ff"
+    },
+    {
+      "file": "04 Of - Glowing Prints.mp3",
+      "duration_seconds": 162,
+      "sha256": "d6295339ac4ef12e391596ab33f9e6504272b74137d2a33d3050646dbc42b0da",
+      "fingerprint_sha256": "4df69fb626d7c8f701a5c2aac3c5175fbaee95b7b7cacf4e3b3c02cced1654f1"
+    },
+    {
+      "file": "05 Of - The Coral Fungus.mp3",
+      "duration_seconds": 864,
+      "sha256": "bce58840b118aca4526a52e28f40579d48b1c6f248981af716082a383823b0f4",
+      "fingerprint_sha256": "a93d41df007ddea18a2947e24a1fe73169e2b3e25443463ebf761040d108b926"
+    },
+    {
+      "file": "06 Of - Many Marriages.mp3",
+      "duration_seconds": 75,
+      "sha256": "e74b237097df951a60ecc733ae82cdf05956cd62d5e8ea1ca144184d0fbb5fdb",
+      "fingerprint_sha256": "4d76206242457555fc3c67059fc910e0b6f10649a310ead3431231a8046ec4f2"
+    },
+    {
+      "file": "07 Of - Mud Vowels.mp3",
+      "duration_seconds": 781,
+      "sha256": "3be73857a2072fb0b9a026c4fabe90fb5b98466eff6ef555fea95a5f2c03bd56",
+      "fingerprint_sha256": "b9e9d9583631c9f85d99dbab598dcdc2e19b8f06f901be97635de27244a54daf"
+    },
+    {
+      "file": "08 Of - The Guidepost.mp3",
+      "duration_seconds": 106,
+      "sha256": "467293f691a4ef061b23281273497b6f95696cd4f6f78c1e15b664fd1895e7e5",
+      "fingerprint_sha256": "0dc275f479720c5f3c4a0dfa0af94816189bdf5740496057bff32f781a1d0c55"
+    }
+  ],
+  "archived_at": "2026-12-29T22:05:35Z",
+  "metadata": {
+    "title": "The Buried Stream",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 3649,
+    "duration_human": "01:00:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Of - Underground Cloud",
+      "02 Of - The Jut of Rock",
+      "03 Of - Axes",
+      "04 Of - Glowing Prints",
+      "05 Of - The Coral Fungus",
+      "06 Of - Many Marriages",
+      "07 Of - Mud Vowels",
+      "08 Of - The Guidepost"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/96blptoq.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-buried-stream_a4f24d927751"
+    }
+  }
+}
