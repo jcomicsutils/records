@@ -1,0 +1,34 @@
+{
+  "id": "psychic-birthmark_60f49d392b20",
+  "fingerprint": "60f49d392b20f33c8725c2dcf724fdfb457a77f8ede98578aa1c64cc643ba05d",
+  "archived_at": "2026-12-29T18:53:05Z",
+  "metadata": {
+    "title": "Psychic Birthmark",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1992,
+    "duration_human": "00:33:12",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]",
+      "03 Caboladies - [untitled]",
+      "04 Caboladies - [untitled]",
+      "05 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5a6dy41n.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/psychic-birthmark_60f49d392b20"
+    }
+  }
+}
