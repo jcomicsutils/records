@@ -1,0 +1,38 @@
+{
+  "id": "the-sincere-interruption_5901d9c42c32",
+  "fingerprint": "5901d9c42c32b32418cf72086e3650de47e54aff460f96682c6c83294430ac4d",
+  "archived_at": "2026-12-29T04:31:02Z",
+  "metadata": {
+    "title": "The Sincere Interruption",
+    "artist": "Eric Lanham",
+    "creators": [
+      "Eric Lanham"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2375,
+    "duration_human": "00:39:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Eric Lanham - Handling Noise",
+      "02 Eric Lanham - 21:00",
+      "03 Eric Lanham - The Sincere Interruption",
+      "04 Eric Lanham - Liminalimit",
+      "05 Eric Lanham - WN 689",
+      "06 Eric Lanham - AM/ER JOS",
+      "07 Eric Lanham - Position: BWIK15",
+      "08 Eric Lanham - No Ordinates",
+      "09 Eric Lanham - SDF 689"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o5zfucp7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-sincere-interruption_5901d9c42c32"
+    }
+  }
+}
