@@ -1,0 +1,34 @@
+{
+  "id": "waterslide-mines_dcd4fc122249",
+  "fingerprint": "dcd4fc1222491a14fd9100dcefc28a757b72c77eac9e2eb7d01dea27a1fd734f",
+  "archived_at": "2026-12-29T19:04:39Z",
+  "metadata": {
+    "title": "Waterslide Mines",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1697,
+    "duration_human": "00:28:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - Caught in Cradle Flypaper",
+      "02 Caboladies - Ouija Riverboat",
+      "03 Caboladies - Hitch Hiker's Handwriting",
+      "04 Caboladies - Prototype",
+      "05 Caboladies - Truncated Platitude Rhythm"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xu7a8oqs.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/waterslide-mines_dcd4fc122249"
+    }
+  }
+}
