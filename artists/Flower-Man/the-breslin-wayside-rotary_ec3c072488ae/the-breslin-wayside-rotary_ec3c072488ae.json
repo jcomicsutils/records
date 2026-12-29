@@ -1,0 +1,39 @@
+{
+  "id": "the-breslin-wayside-rotary_ec3c072488ae",
+  "fingerprint": "ec3c072488ae4e3656c2fcd3af7b9dd0c2ffa681ea02aa03d906279608a2c39a",
+  "archived_at": "2026-12-29T17:16:47Z",
+  "metadata": {
+    "title": "The Breslin Wayside Rotary",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 1161,
+    "duration_human": "00:19:21",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "00 Flower Man - The Breslin Wayside Rotary",
+      "00 Flower Man - Away Outdoors",
+      "00 Flower Man - Yayenna Airplane",
+      "00 Flower Man - The Quoclo Zoom",
+      "00 Flower Man - A Ripple Near the Sun",
+      "00 Flower Man - Fostered by a Latch",
+      "00 Flower Man - Resurfacing",
+      "00 Flower Man - The General Effect of Science",
+      "00 Flower Man - To Be / Wildlife",
+      "00 Flower Man - Seagull Pill Box"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/btrgktk6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-breslin-wayside-rotary_ec3c072488ae"
+    }
+  }
+}
