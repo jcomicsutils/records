@@ -1,0 +1,31 @@
+{
+  "id": "kind-glaze_82b5cb236954",
+  "fingerprint": "82b5cb2369549f410806f2637dbf4857fc7d23db361e828a0763c54702f92b49",
+  "archived_at": "2026-12-29T18:37:30Z",
+  "metadata": {
+    "title": "Kind Glaze",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 838,
+    "duration_human": "00:13:58",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - Kind Glaze",
+      "02 Caboladies - White Out"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u6yqpuko.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/kind-glaze_82b5cb236954"
+    }
+  }
+}

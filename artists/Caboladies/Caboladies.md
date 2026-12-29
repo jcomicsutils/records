@@ -9,3 +9,4 @@
 | [Caboladies / Oneohtrix Point Never *(with Oneohtrix Point Never)*](caboladies-oneohtrix-point-never_8c0c126a2a31/caboladies-oneohtrix-point-never_8c0c126a2a31.md) | 2009 | FLAC | 00:30:54 | [Pomf](https://pomf2.lain.la/f/045qr1ng.tar) |
 | [Crowded Out Memory](crowded-out-memory_0b6ae8a44df9/crowded-out-memory_0b6ae8a44df9.md) | 2009 | MP3 | 00:31:26 | [Pomf](https://pomf2.lain.la/f/8t96berh.tar) [IA](https://archive.org/details/crowded-out-memory_0b6ae8a44df9) |
 | [Atomic Weekender](atomic-weekender_d1e9de0e0903/atomic-weekender_d1e9de0e0903.md) | 2009 | MP3 | 00:31:17 | [Pomf](https://pomf2.lain.la/f/16ea432q.tar) [IA](https://archive.org/details/atomic-weekender_d1e9de0e0903) |
+| [Kind Glaze](kind-glaze_82b5cb236954/kind-glaze_82b5cb236954.md) | 2010 | MP3 | 00:13:58 | [Pomf](https://pomf2.lain.la/f/u6yqpuko.tar) [IA](https://archive.org/details/kind-glaze_82b5cb236954) |
