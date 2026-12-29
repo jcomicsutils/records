@@ -1,0 +1,60 @@
+{
+  "id": "the-sun-the-earth-together_f9058c3c642c",
+  "fingerprint": "f9058c3c642cfc22cac8215fa9ea4fc295eb335c6a40cbd2fc034728436f53a8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Of - Ignimbrites.flac",
+      "duration_seconds": 200,
+      "sha256": "44d5e6dbbc2ba78efc2220559c15254663fafafba316bf973a847d18fcab1129",
+      "fingerprint_sha256": "6e3d8de095cc4f2b88f759f382f37e9d99eccbdc60d935de92e4daedac0005d5"
+    },
+    {
+      "file": "02 Of - Vog Rings.flac",
+      "duration_seconds": 497,
+      "sha256": "1cfd46357f7bf7f16b9ee72adcaad43aeff73ff0708f821fc5593f886670823c",
+      "fingerprint_sha256": "36bff576d5918f3e8d3e631817e3091763933bee78a347c1315827b0356a163c"
+    },
+    {
+      "file": "03 Of - Archangelic Curtains.flac",
+      "duration_seconds": 798,
+      "sha256": "c13d0a7393cd3ac32296cbbf765f3a8bc83ca44fb3b6e89f11d3fe4a8ae83674",
+      "fingerprint_sha256": "0696bb95c8d0088e7f83eeaae9d44efc3dd0f7c3aba6b6adc558dd72539943c7"
+    },
+    {
+      "file": "04 Of - The Sun and Earth Together.flac",
+      "duration_seconds": 1570,
+      "sha256": "edc1ab9059bf2a33d9e80c5782bddef4fe2ff053dafa2040320210eeade8dc4c",
+      "fingerprint_sha256": "fc8f3dd58c3cf04190bbb72d8ce563b221b27d9d1e0f97df13800b381a7b24c2"
+    }
+  ],
+  "archived_at": "2026-12-29T22:16:20Z",
+  "metadata": {
+    "title": "The Sun & The Earth Together",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 3065,
+    "duration_human": "00:51:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Of - Ignimbrites",
+      "02 Of - Vog Rings",
+      "03 Of - Archangelic Curtains",
+      "04 Of - The Sun and Earth Together"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r2j98c0m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-sun-the-earth-together_f9058c3c642c"
+    }
+  }
+}
