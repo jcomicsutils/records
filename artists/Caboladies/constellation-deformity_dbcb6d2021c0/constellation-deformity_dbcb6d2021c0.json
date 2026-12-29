@@ -1,0 +1,31 @@
+{
+  "id": "constellation-deformity_dbcb6d2021c0",
+  "fingerprint": "dbcb6d2021c01488b90e3b803f8b9b33466c5655bd863f31bb7713967168e1de",
+  "archived_at": "2026-12-29T17:37:28Z",
+  "metadata": {
+    "title": "Constellation Deformity",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1147,
+    "duration_human": "00:19:07",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m3ghxm80.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/constellation-deformity_dbcb6d2021c0"
+    }
+  }
+}
