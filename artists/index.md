@@ -785,6 +785,7 @@
 - [Vacant Align](Vacant-Align/Vacant-Align.md)
 - [Valvan](Valvan/Valvan.md)
 - [Various Artists](Various-Artists/Various-Artists.md)
+- [Vasilisk](Vasilisk/Vasilisk.md)
 - [Veil of Nature](Veil-of-Nature/Veil-of-Nature.md)
 - [veiled eternity](veiled-eternity/veiled-eternity.md)
 - [venus days](venus-days/venus-days.md)
