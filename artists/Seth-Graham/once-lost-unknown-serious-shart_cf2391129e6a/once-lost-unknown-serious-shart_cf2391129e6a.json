@@ -1,0 +1,32 @@
+{
+  "id": "once-lost-unknown-serious-shart_cf2391129e6a",
+  "fingerprint": "cf2391129e6ae6cf7423161da89a427d558a242cf7cb67ef5d32f598eb00ec94",
+  "archived_at": "2026-12-29T17:11:15Z",
+  "metadata": {
+    "title": "Once Lost Unknown / Serious Shart",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man",
+      "Seth Graham"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1169,
+    "duration_human": "00:19:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Flower Man - Once Lost Unknown",
+      "02 Seth Graham - Serious Shart"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vcudwj87.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/once-lost-unknown-serious-shart_cf2391129e6a"
+    }
+  }
+}
