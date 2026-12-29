@@ -1,0 +1,47 @@
+{
+  "id": "fennel-tangerine-ferns-will-crumble_987fb3237050",
+  "fingerprint": "987fb3237050ffe7f957b4ee4878cc3791be87ce84df640da177c25f6228b244",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Greg Davis - Fennel & Tangerine.mp3",
+      "duration_seconds": 202,
+      "sha256": "8746cd138175c878bf5a61b743cdabcdf816abf1eb7825d261015884de0943e2",
+      "fingerprint_sha256": "0178b46efab08351ecf7352fe9417300355c963881ced6a3508e4355b8cd9e9e"
+    },
+    {
+      "file": "02 Of - Ferns Will Crumble.mp3",
+      "duration_seconds": 353,
+      "sha256": "c231ffdb5fe7ab9c7a045d64698b9d72a14d16aff533252175293138a8585b26",
+      "fingerprint_sha256": "8a5141984153bf92c17022c037d15e66602cc001b4a5a381b6d1c35b11cd0605"
+    }
+  ],
+  "archived_at": "2026-12-29T21:55:35Z",
+  "metadata": {
+    "title": "Fennel & Tangerine / Ferns Will Crumble",
+    "artist": "Of",
+    "creators": [
+      "Of",
+      "Greg Davis"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 554,
+    "duration_human": "00:09:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Greg Davis - Fennel & Tangerine",
+      "02 Of - Ferns Will Crumble"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mycni9lk.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/fennel-tangerine-ferns-will-crumble_987fb3237050"
+    }
+  }
+}
