@@ -1,0 +1,42 @@
+{
+  "id": "liberation-and-ecstasy_51df476eebf0",
+  "fingerprint": "51df476eebf0d2473beff56362877f0b7f309afd18abc943da666fa557b4d640",
+  "archived_at": "2026-12-29T19:09:38Z",
+  "metadata": {
+    "title": "Liberation and Ecstasy",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "1990",
+    "codec": "FLAC",
+    "num_tracks": 13,
+    "duration_seconds": 4500,
+    "duration_human": "01:15:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Vasilisk - Thorn",
+      "02 Vasilisk - Awakening",
+      "03 Vasilisk - Photongnoul",
+      "04 Vasilisk - Sacred Dance",
+      "05 Vasilisk - The Spirit as Ancestor",
+      "06 Vasilisk - Woza Moya !",
+      "07 Vasilisk - Fangs and Claws",
+      "08 Vasilisk - Taksim",
+      "09 Vasilisk - The Holy Mountain",
+      "10 Vasilisk - The Core of Africa ~ And in Dying Is All",
+      "11 Vasilisk - Incarnation",
+      "12 Vasilisk - Acqua",
+      "13 Vasilisk - Whirling Dervishes"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/b1jsce63.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/liberation-and-ecstasy_51df476eebf0"
+    }
+  }
+}
