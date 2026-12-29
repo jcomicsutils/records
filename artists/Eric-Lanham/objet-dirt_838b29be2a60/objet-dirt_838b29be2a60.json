@@ -28,6 +28,9 @@
   "hosts": {
     "archive_org": {
       "url": "https://archive.org/details/objet-dirt_838b29be2a60"
+    },
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e8lpnl9d.tar"
     }
   }
 }
