@@ -1,0 +1,40 @@
+{
+  "id": "mkwaju_61073f42901d",
+  "fingerprint": "61073f42901de293b12868a47ec1353025162b605a284211e0e0d68a88a7c5bd",
+  "archived_at": "2026-12-29T19:26:33Z",
+  "metadata": {
+    "title": "Mkwaju",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 11,
+    "duration_seconds": 2987,
+    "duration_human": "00:49:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vasilisk - The Core of Africa",
+      "02 Vasilisk - You Are Not the Target",
+      "03 Vasilisk - Photongnoul",
+      "04 Vasilisk - Mkwaju I",
+      "05 Vasilisk - The Spirit as Ancestor",
+      "06 Vasilisk - Woza Moya!",
+      "07 Vasilisk - Fangs and Claws",
+      "08 Vasilisk - The Holy Mountain",
+      "09 Vasilisk - And Dying Is All",
+      "10 Vasilisk - Mkwaju II",
+      "11 Vasilisk - Elephant's Memories"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u63n0am7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mkwaju_61073f42901d"
+    }
+  }
+}
