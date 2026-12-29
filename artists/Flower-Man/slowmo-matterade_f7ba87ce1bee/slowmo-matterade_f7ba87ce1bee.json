@@ -1,0 +1,35 @@
+{
+  "id": "slowmo-matterade_f7ba87ce1bee",
+  "fingerprint": "f7ba87ce1beee89f2752c9364e1316964f196ddda5a11cba1ce2c24323b310d1",
+  "archived_at": "2026-12-29T17:14:55Z",
+  "metadata": {
+    "title": "Slowmo Matterade",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 9,
+    "duration_seconds": 1482,
+    "duration_human": "00:24:42",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Flower Man - Galaxy's Agenda",
+      "02 Flower Man - Gluing Tape to Water",
+      "03 Flower Man - Code Med",
+      "04 Flower Man - A Ladie",
+      "05 Flower Man - Scattered Around Orlando",
+      "06 Flower Man - The Hem Is Ironing",
+      "07 Flower Man - A Plate of Hard Candy",
+      "08 Flower Man - The Middle Muscle",
+      "09 Flower Man - Morning Peel"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ocaxju3h.tar"
+    }
+  }
+}
