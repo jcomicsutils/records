@@ -1,0 +1,88 @@
+{
+  "id": "rocks-will-open_35355402dff3",
+  "fingerprint": "35355402dff382d35995e48a3745ca24c349615a0e7ee6053472ef786aed9ccb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Of - Rocks Will Open.mp3",
+      "duration_seconds": 530,
+      "sha256": "852cd1002c0894b559f15295f0f850090dc831fa79826dfadc405ba57769aced",
+      "fingerprint_sha256": "7796c36cc49835820e748131e7ac2c30cefe05b2d7f8bd6488ec043bcdd97ffb"
+    },
+    {
+      "file": "02 Of - Trail of Hornfel.mp3",
+      "duration_seconds": 717,
+      "sha256": "357b98725872ffc31dfad1cbde1c15edc2df2f22f50dadf92b4e9de50463b7de",
+      "fingerprint_sha256": "d6e3a8509a92dbd67009be89897866148c44cfe8286c4382df0d0ea99a1f2d8c"
+    },
+    {
+      "file": "03 Of - Coal Seams.mp3",
+      "duration_seconds": 581,
+      "sha256": "6acd7a26916e9f5c7b63b5b1344d6c6c2be8ef638a2ce9293861b3d3208fee2f",
+      "fingerprint_sha256": "d6b47f82d860029d0fa1d699ec208bff4648b8612acefdf0ea0f8ed75789d0c1"
+    },
+    {
+      "file": "04 Of - The Paper Raft.mp3",
+      "duration_seconds": 267,
+      "sha256": "b5836409be4c7c3c7a7d5cae92f9fd4c0c29b2ad815bd3a69e03ce3265dde3e4",
+      "fingerprint_sha256": "f3f1ab9b6cd7117407f88be06c066f193cac987bc35a8fc8e5f2700fc193833f"
+    },
+    {
+      "file": "05 Of - Violets in the Mountain Have Broken the Rocks.mp3",
+      "duration_seconds": 764,
+      "sha256": "33056910db6b7dc75cbd210758c00fbc6301e0472844f89f8e2b4fe247fba032",
+      "fingerprint_sha256": "0fa8735161d30689fdd258a6b2d1518c3633acefa36da20821c290df3284fbf3"
+    },
+    {
+      "file": "06 Of - Oolithic Feelings.mp3",
+      "duration_seconds": 407,
+      "sha256": "ff324b38e20239c2962126449d0bd4803c49e01c75517be22c74b710a9bab101",
+      "fingerprint_sha256": "2eb4193388e40baf8ec6d0058249b74d14f7731adf563c4c59d276666b6b94d5"
+    },
+    {
+      "file": "07 Of - Longings on Grey Leaves.mp3",
+      "duration_seconds": 413,
+      "sha256": "3791af318919430cc8106a70b6e821b59e88154e673b34ee35ab4a3d11304563",
+      "fingerprint_sha256": "8134031417dbff4700f8c5df5f432e424924d61065b174659ec6e14495b0d3bc"
+    },
+    {
+      "file": "08 Of - Agate Cups.mp3",
+      "duration_seconds": 221,
+      "sha256": "c4ae8d772d8b106c68f6125a3a96b3835d63c33e4b5c42903b6ca9ec7c1e6a7a",
+      "fingerprint_sha256": "ffa8e44ad76cab9ce6a633623e11cf7197cf78d3880fe56a6a1beeb90d7a73e6"
+    }
+  ],
+  "archived_at": "2026-12-29T21:57:47Z",
+  "metadata": {
+    "title": "Rocks Will Open",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 3900,
+    "duration_human": "01:05:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Of - Rocks Will Open",
+      "02 Of - Trail of Hornfel",
+      "03 Of - Coal Seams",
+      "04 Of - The Paper Raft",
+      "05 Of - Violets in the Mountain Have Broken the Rocks",
+      "06 Of - Oolithic Feelings",
+      "07 Of - Longings on Grey Leaves",
+      "08 Of - Agate Cups"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/x6k1ulso.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rocks-will-open_35355402dff3"
+    }
+  }
+}
