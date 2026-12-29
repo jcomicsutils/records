@@ -1,0 +1,31 @@
+{
+  "id": "optopio_ab9a35936523",
+  "fingerprint": "ab9a35936523f077a969aa52acda682c1b05329fe1706c867c9dd61404e814e4",
+  "archived_at": "2026-12-29T18:48:03Z",
+  "metadata": {
+    "title": "Optopio",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1695,
+    "duration_human": "00:28:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xx23z0m0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/optopio_ab9a35936523"
+    }
+  }
+}

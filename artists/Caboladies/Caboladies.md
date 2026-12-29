@@ -3,6 +3,7 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Body Tides](body-tides_f496eba1ab16/body-tides_f496eba1ab16.md) | 2007 | Opus | 00:42:53 | [Pomf](https://pomf2.lain.la/f/7pqo33x8.tar) [IA](https://archive.org/details/body-tides_f496eba1ab16) |
+| [Optopio](optopio_ab9a35936523/optopio_ab9a35936523.md) | 2007 | MP3 | 00:28:15 | [Pomf](https://pomf2.lain.la/f/xx23z0m0.tar) [IA](https://archive.org/details/optopio_ab9a35936523) |
 | [Burning Portal Bathtubs](burning-portal-bathtubs_12f8bf17deca/burning-portal-bathtubs_12f8bf17deca.md) | 2008 | MP3 | 00:30:33 | [Pomf](https://pomf2.lain.la/f/wewmwhc2.tar) [IA](https://archive.org/details/burning-portal-bathtubs_12f8bf17deca) |
 | [Earth Canal](earth-canal_7d092adc7c9f/earth-canal_7d092adc7c9f.md) | 2008 | FLAC | 00:28:26 | [Pomf](https://pomf2.lain.la/f/8cv2hcjc.tar) [IA](https://archive.org/details/earth-canal_7d092adc7c9f) |
 | [Constellation Deformity](constellation-deformity_dbcb6d2021c0/constellation-deformity_dbcb6d2021c0.md) | 2009 | MP3 | 00:19:07 | [Pomf](https://pomf2.lain.la/f/m3ghxm80.tar) [IA](https://archive.org/details/constellation-deformity_dbcb6d2021c0) |
