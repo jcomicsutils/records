@@ -1,0 +1,102 @@
+{
+  "id": "green-mansions_d9dc797a9f45",
+  "fingerprint": "d9dc797a9f456e2b4fa07ee014f37c872fe6c401947fb79846f3b4e8aad1a5c6",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - Patio of the Cypresses.mp3",
+      "duration_seconds": 324,
+      "sha256": "4359163098c9c1b5c662591d44d07f8309ac8cdd402b2ac0f7a88cc463d7ca86",
+      "fingerprint_sha256": "2b5695720daa25d426fbaacf1021c25563b66de7a18b379127e3e4c5005769d7"
+    },
+    {
+      "file": "02 The Blithe Sons - Merciful Clouds.mp3",
+      "duration_seconds": 289,
+      "sha256": "787c08f1b1e7e300910549c0d6e9c4edb3bc91eac7d1e7d9ef7e1feafddcf9a8",
+      "fingerprint_sha256": "55505d789cf28b41f8b328e70df104e6654778843d500bf01b4ac9453a269480"
+    },
+    {
+      "file": "03 The Blithe Sons - Stone Door.mp3",
+      "duration_seconds": 800,
+      "sha256": "6e119d49bd868bca5cb5894f19b4a982f202bd3d2572686c308ccf4f74231bbc",
+      "fingerprint_sha256": "50e4952f3d7c1e1eb65ab1e7412ad63673f097fd29fe48ac1c8ff0732c617576"
+    },
+    {
+      "file": "04 The Blithe Sons - The Rustic House.mp3",
+      "duration_seconds": 119,
+      "sha256": "51437f03c44117f388b8bf6ee31e4bfdafbfb45ad4734da80875d762b43ac07f",
+      "fingerprint_sha256": "1964b20f190e20cd27f3dfc69bb0b74a6f82cb44203b4437cb2aa458612e9ca3"
+    },
+    {
+      "file": "05 The Blithe Sons - The Grazing Line.mp3",
+      "duration_seconds": 417,
+      "sha256": "7ecedb2a7101c938039776722f2bf20f986df402434d290546a251e0dc1f45de",
+      "fingerprint_sha256": "71ea338ef36d164f3b88be09c1837d5818c3d4f2c0a601ad9923a89f44d1ca09"
+    },
+    {
+      "file": "06 The Blithe Sons - Moon Ponds.mp3",
+      "duration_seconds": 276,
+      "sha256": "779510985fa81593a0600dc9ce7c3d238086a9bc7624a0c4dad1ce75e0a5b459",
+      "fingerprint_sha256": "95fc2820d1824cd2510cdda4adf9a26d1e0b75da7a50e8ce78ce4137410cec21"
+    },
+    {
+      "file": "07 The Blithe Sons - The Circular Garden.mp3",
+      "duration_seconds": 374,
+      "sha256": "c7b94937401ddd311d8f5feca236d8efd348a62c0be1f437c36ac8bba7db5591",
+      "fingerprint_sha256": "079faf98f70911750e5a5caffb13d8e6f277891a7b8ce7c2ca3708229ba32966"
+    },
+    {
+      "file": "08 The Blithe Sons - Fountain.mp3",
+      "duration_seconds": 227,
+      "sha256": "1f813507a9479301df5a0d707e135d65ba18b7b4a446bdeea54cad60bd765241",
+      "fingerprint_sha256": "819c65b46d4813f9c8523d9dc71bc131bf759b7616ddcbe332239bdc47ded7ce"
+    },
+    {
+      "file": "09 The Blithe Sons - Place of the Past.mp3",
+      "duration_seconds": 215,
+      "sha256": "a0023cfde212194b4900128ba70683a0b11eed70343e7f0891c67b0d4c3dd2a5",
+      "fingerprint_sha256": "81beb27b61d4b7feae37301696eb1b0fd14b4c2bccdbe5dd84c4796a777f9c69"
+    },
+    {
+      "file": "10 The Blithe Sons - The Resting Wall by the Stream.mp3",
+      "duration_seconds": 281,
+      "sha256": "eecc2f2dc88b841957d8a926448e69097c34c573f2b8ca057251fec826895f1f",
+      "fingerprint_sha256": "32056639fd948db84ea6238e98ef3b9620243596902b466e3e8cb25fb5cc2b84"
+    }
+  ],
+  "archived_at": "2026-12-29T23:40:24Z",
+  "metadata": {
+    "title": "Green Mansions",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 3320,
+    "duration_human": "00:55:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Blithe Sons - Patio of the Cypresses",
+      "02 The Blithe Sons - Merciful Clouds",
+      "03 The Blithe Sons - Stone Door",
+      "04 The Blithe Sons - The Rustic House",
+      "05 The Blithe Sons - The Grazing Line",
+      "06 The Blithe Sons - Moon Ponds",
+      "07 The Blithe Sons - The Circular Garden",
+      "08 The Blithe Sons - Fountain",
+      "09 The Blithe Sons - Place of the Past",
+      "10 The Blithe Sons - The Resting Wall by the Stream"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o518ndru.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/green-mansions_d9dc797a9f45"
+    }
+  }
+}
