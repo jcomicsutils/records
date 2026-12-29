@@ -1,0 +1,36 @@
+{
+  "id": "live-anywhere_e2df9e15473e",
+  "fingerprint": "e2df9e15473ee4c9ca9c5ece54aa451b1dbb3ba26717dd466255dd373a5849c2",
+  "archived_at": "2026-12-29T18:39:15Z",
+  "metadata": {
+    "title": "Live Anywhere",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 1971,
+    "duration_human": "00:32:51",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]",
+      "03 Caboladies - [untitled]",
+      "04 Caboladies - [untitled]",
+      "05 Caboladies - [untitled]",
+      "06 Caboladies - [untitled]",
+      "07 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pqk28pmo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-anywhere_e2df9e15473e"
+    }
+  }
+}
