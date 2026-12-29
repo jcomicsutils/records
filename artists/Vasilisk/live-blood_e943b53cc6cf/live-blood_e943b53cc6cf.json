@@ -1,0 +1,31 @@
+{
+  "id": "live-blood_e943b53cc6cf",
+  "fingerprint": "e943b53cc6cf6de3ebc250b2fe1069d89651685ef9dba0e055c27bb4b5f9ac24",
+  "archived_at": "2026-12-29T19:18:54Z",
+  "metadata": {
+    "title": "Live Blood",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3396,
+    "duration_human": "00:56:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vasilisk - Blood-A: The Blood / Primal Tongue / Ascension",
+      "02 Vasilisk - Blood-B: Pundarika / Photongnoul / Into the Circle / Elephant's Memories / The Holy Mountain"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9j47ps47.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-blood_e943b53cc6cf"
+    }
+  }
+}
