@@ -1,0 +1,67 @@
+{
+  "id": "the-great-orthochromatic-wheel_9adb2b253593",
+  "fingerprint": "9adb2b253593764ee944ae5b483b84c7b61989acd1f4156e8e5183f0b8392248",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - In the Shade of Earth.mp3",
+      "duration_seconds": 398,
+      "sha256": "973a6bba30618205fc5575352b797e10308ba5369a943f70f3963202af852977",
+      "fingerprint_sha256": "f15e14826fd4df56d90d3dd253db107579a452d6554ce28d56081db304d2bddf"
+    },
+    {
+      "file": "02 The Blithe Sons - Try to Find a Memory in a Dark Room.mp3",
+      "duration_seconds": 481,
+      "sha256": "b5a746dddc06abe466b2da56365be3c01cbd3e269f30cf4d0dbd26f18ba769e1",
+      "fingerprint_sha256": "66a45986c537a475130870924d09b434be200c54d26390d61f5462cb9b473c8a"
+    },
+    {
+      "file": "03 The Blithe Sons - Circling.mp3",
+      "duration_seconds": 317,
+      "sha256": "7ce80dc651815b2c39ca79e36ac487306f9d8404e764b5690a1477299abe1e11",
+      "fingerprint_sha256": "21cfd398cd907593e17559517e899f96c36f8299cf072ece35aec0d6277bbe22"
+    },
+    {
+      "file": "04 The Blithe Sons - The Genesis of the Great Orthochromatic Wheel.mp3",
+      "duration_seconds": 764,
+      "sha256": "005d677176a097e33b59e441f649c701f987fe1c2f4dc13131e059fd59114a60",
+      "fingerprint_sha256": "4fc245e5a277db13da6f964fd863a46932bb6dc4048761c2a901d8d6c67b508b"
+    },
+    {
+      "file": "05 The Blithe Sons - The Wheel Nearly at Rest.mp3",
+      "duration_seconds": 402,
+      "sha256": "84b4b8c10730823eccb05f153345a206281d3b819d9f2f8c68156cbc0dfb603b",
+      "fingerprint_sha256": "41eb871842a8ed38b0a3ab85ca5fe8796b2a0e8e64fb96c8920fa98ac557ba8c"
+    }
+  ],
+  "archived_at": "2026-12-29T23:54:29Z",
+  "metadata": {
+    "title": "The Great Orthochromatic Wheel",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 2362,
+    "duration_human": "00:39:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Blithe Sons - In the Shade of Earth",
+      "02 The Blithe Sons - Try to Find a Memory in a Dark Room",
+      "03 The Blithe Sons - Circling",
+      "04 The Blithe Sons - The Genesis of the Great Orthochromatic Wheel",
+      "05 The Blithe Sons - The Wheel Nearly at Rest"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/n73zdvl7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-great-orthochromatic-wheel_9adb2b253593"
+    }
+  }
+}
