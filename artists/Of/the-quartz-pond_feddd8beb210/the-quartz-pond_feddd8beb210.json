@@ -1,0 +1,53 @@
+{
+  "id": "the-quartz-pond_feddd8beb210",
+  "fingerprint": "feddd8beb210f60b6d18b0f721e92109d9f5cbf8173745be7e4ef6cdedf924e3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01-01 I.flac",
+      "duration_seconds": 333,
+      "sha256": "c1462b592764b67896522ba1052c00405c32cf7b9e8c54b2f3a605be64182960",
+      "fingerprint_sha256": "8a00e52be7084d7d3892df16b6d44e74a8f348df2c83698cbf6a0cbf0bc565bb"
+    },
+    {
+      "file": "01-02 II.flac",
+      "duration_seconds": 1207,
+      "sha256": "7a32332550d8de1ca51764890002386280b1622057fc32a3fdce4b52d9960cf4",
+      "fingerprint_sha256": "f2068c9a10266bdf34486da635f434c27ca149991d258325291cff4d5ee8923d"
+    },
+    {
+      "file": "04 - Loren Chasse - of 'the carapace and its soul-life'.flac",
+      "duration_seconds": 413,
+      "sha256": "8278f470124625d8e355094822759a6739acb39a2527a60ba5b17fd737780458",
+      "fingerprint_sha256": "6e876afdc6d422d13484a77d3567f838b619dc2fe2c474aab6bed5d39e75dde4"
+    }
+  ],
+  "archived_at": "2026-12-29T22:14:21Z",
+  "metadata": {
+    "title": "The Quartz Pond",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1951,
+    "duration_human": "00:32:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "03 Of - The Carapace & It's Soul-Life",
+      "01 Of - I",
+      "02 Of - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/51br3fo1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-quartz-pond_feddd8beb210"
+    }
+  }
+}
