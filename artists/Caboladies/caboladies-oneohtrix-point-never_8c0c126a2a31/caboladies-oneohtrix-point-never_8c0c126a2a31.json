@@ -1,0 +1,33 @@
+{
+  "id": "caboladies-oneohtrix-point-never_8c0c126a2a31",
+  "fingerprint": "8c0c126a2a31ce5d20f253d33f6345a195c7f7b4d4ac9dddd36a905542510fe5",
+  "archived_at": "2026-12-29T17:34:56Z",
+  "metadata": {
+    "title": "Caboladies / Oneohtrix Point Never",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies",
+      "Oneohtrix Point Never"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 1854,
+    "duration_human": "00:30:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Caboladies - Reweaving the Charity Basket",
+      "02 Oneohtrix Point Never - Samovars in Tula",
+      "03 Oneohtrix Point Never - Identity",
+      "04 Oneohtrix Point Never - Memory Vague",
+      "05 Oneohtrix Point Never - Sand Partina",
+      "06 Oneohtrix Point Never - Identity (Reprise)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/045qr1ng.tar"
+    }
+  }
+}
