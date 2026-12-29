@@ -1,0 +1,81 @@
+{
+  "id": "tribal-zone_debcbe786040",
+  "fingerprint": "debcbe78604097734f39d9869a0ebef7977c51a797e13023b052815606a07bf0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Pagan Ritual.mp3",
+      "duration_seconds": 355,
+      "sha256": "6483a85acd007d5812a19416af00ad26d35757862bcc43d5015255fb812dd1be",
+      "fingerprint_sha256": "a2f3cbba6eb47654cc9b362dcc6193366605fc4f4b3c8d97fdf5f6c8143260b5"
+    },
+    {
+      "file": "02 Vasilisk - Sacrifice.mp3",
+      "duration_seconds": 438,
+      "sha256": "bc020b17a69c3da631290cbe40fd21b52c16c52e351a85bd90a40b5fc6f55362",
+      "fingerprint_sha256": "632113918836572dc6eab02d95063405c1b2799470e6c32a948f342190f02fde"
+    },
+    {
+      "file": "03 Vasilisk - Riot in Lhasa.mp3",
+      "duration_seconds": 485,
+      "sha256": "999d800c3c242666529adf6ff5411fb48bd24fb282fa0c5b187fb31b42518fb1",
+      "fingerprint_sha256": "fab3102b7a435cb84a47113e58b6cdb903848dce47a8bfe6e35a0ffa4772e0b2"
+    },
+    {
+      "file": "04 Vasilisk - Burning Monk.mp3",
+      "duration_seconds": 320,
+      "sha256": "7741d07b19e8df6cb1433f357a1c745c14683625b758c9d20c9a8fb83391689c",
+      "fingerprint_sha256": "b1ad1477073733940708dd1d81a41a7b42f880199ec86c1de931d697034e7460"
+    },
+    {
+      "file": "05 Vasilisk - Into the Circle.mp3",
+      "duration_seconds": 466,
+      "sha256": "306f8159e86469380c657ba2818ab3dc89581be4800800ca4b7ea6ce4f316542",
+      "fingerprint_sha256": "5dc4a33c204d00ecfaa9f8e0f7a77c8c1cdddbd76223e484d9417d1321ee039a"
+    },
+    {
+      "file": "06 Vasilisk - Tribal Zone.mp3",
+      "duration_seconds": 422,
+      "sha256": "9a2f35d9cc2541e93b8a08dd8f7931e03a94ed0fd53c379f3c48612cd9c3acb3",
+      "fingerprint_sha256": "4356f6c690f1248c790320554682add813cefcd235da79df65fa20a33f40fa6f"
+    },
+    {
+      "file": "07 Vasilisk - Silent War.mp3",
+      "duration_seconds": 306,
+      "sha256": "de0bd4c2d592896bb61262b59b7c7a10d2af2fb30521df434a6c5aaf41a4c19f",
+      "fingerprint_sha256": "21db369e757fdd3a20271fc676f3921de31f8d66f64110bd7ae590ebd54c44b1"
+    }
+  ],
+  "archived_at": "2026-12-29T21:45:10Z",
+  "metadata": {
+    "title": "Tribal Zone",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 7,
+    "duration_seconds": 2792,
+    "duration_human": "00:46:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vasilisk - Pagan Ritual",
+      "02 Vasilisk - Sacrifice",
+      "03 Vasilisk - Riot in Lhasa",
+      "04 Vasilisk - Burning Monk",
+      "05 Vasilisk - Into the Circle",
+      "06 Vasilisk - Tribal Zone",
+      "07 Vasilisk - Silent War"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/z31jrf2n.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/tribal-zone_debcbe786040"
+    }
+  }
+}
