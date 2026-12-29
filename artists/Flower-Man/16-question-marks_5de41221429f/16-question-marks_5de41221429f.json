@@ -1,0 +1,31 @@
+{
+  "id": "16-question-marks_5de41221429f",
+  "fingerprint": "5de41221429f3d7faaa36e45de499a542591a5344420315c3651728d79edc87f",
+  "archived_at": "2026-12-29T17:01:20Z",
+  "metadata": {
+    "title": "16 Question Marks",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1587,
+    "duration_human": "00:26:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Flower Man - [untitled]",
+      "02 Flower Man - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mnhgvula.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/16-question-marks_5de41221429f"
+    }
+  }
+}
