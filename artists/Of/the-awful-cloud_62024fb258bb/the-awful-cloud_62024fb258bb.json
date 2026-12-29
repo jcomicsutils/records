@@ -1,0 +1,60 @@
+{
+  "id": "the-awful-cloud_62024fb258bb",
+  "fingerprint": "62024fb258bbe0e07f88966054f07fa6355632cfe47e0ed156b498be450b4498",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Of - The Uglich Bell.mp3",
+      "duration_seconds": 409,
+      "sha256": "81fc11a5569dff2e6f78f274bfe54253dbb71d1ef8f359b7de691ee4b5c21c06",
+      "fingerprint_sha256": "858766e73da94df91cf8bc88b925300801e956beceeaeb7029c095f4a17ba2e9"
+    },
+    {
+      "file": "02 Of - Psychotic Episode.mp3",
+      "duration_seconds": 241,
+      "sha256": "56dbc7a8b9b8d4b626e36f15f0810d55e711b4e6f7bed7e850ea525e5ad1db63",
+      "fingerprint_sha256": "2eecb354cc108ba00aa56479edf49bc8572daa20b7d197c31e099443af77e64f"
+    },
+    {
+      "file": "03 Of - Human Absence.mp3",
+      "duration_seconds": 1015,
+      "sha256": "931675d3a2a6778cd45f29235e60740d888b0451be794e0e627ad7e3084037c6",
+      "fingerprint_sha256": "9939b91232e3def35385d69ce930807103c7245af603d6bcd21ad5a95f9957a4"
+    },
+    {
+      "file": "04 Of - The Cumulus Deceased.mp3",
+      "duration_seconds": 662,
+      "sha256": "c574818a4eca04746d0b6ad10305dde8eb42875936f8ec0e2c04a5ba32b2e46a",
+      "fingerprint_sha256": "6a232f8c391056984a69c7c712fb70ae529c066f1b5e420c861fd52679d75c12"
+    }
+  ],
+  "archived_at": "2026-12-29T22:01:52Z",
+  "metadata": {
+    "title": "The Awful Cloud",
+    "artist": "Of",
+    "creators": [
+      "Of"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 2326,
+    "duration_human": "00:38:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Of - The Uglich Bell",
+      "02 Of - Psychotic Episode",
+      "03 Of - Human Absence",
+      "04 Of - The Cumulus Deceased"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/iogpl1xa.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-awful-cloud_62024fb258bb"
+    }
+  }
+}
