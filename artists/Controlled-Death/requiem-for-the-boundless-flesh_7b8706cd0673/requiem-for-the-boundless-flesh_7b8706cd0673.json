@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/requiem-for-the-boundless-flesh_7b8706cd0673"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Rè-quiem Carnem I.flac",
+      "duration_seconds": 318,
+      "sha256": "f81c29625f94cbc9df19fbd18a4c5f3167f6d13917542c3458bdebdbaffa3f4a",
+      "fingerprint_sha256": "c3722149c7e85a873722f175597b282db4d4e4fc40a79da4d2e27b5c325bef95"
+    },
+    {
+      "file": "02 Controlled Death - Rè-quiem Carnem II.flac",
+      "duration_seconds": 336,
+      "sha256": "69038084b09c9425489ac9e0c11b0640ad2bbf8af6e9e128903924a0acf85495",
+      "fingerprint_sha256": "9874e90966b35a9408ecd51b5f48912529bac768d93de8dc1d5ab136af6efd20"
+    },
+    {
+      "file": "03 Controlled Death - Rè-quiem Carnem III.flac",
+      "duration_seconds": 350,
+      "sha256": "40ed1c6d53c7dc33d804259e23aa540c6a2c2efba9fe71b946d44a9d9985b1ef",
+      "fingerprint_sha256": "61efa699f1bb1ece745cc343e1010ee2da13caeb98b2fcdcc79a9543df60255b"
+    },
+    {
+      "file": "04 Controlled Death - Rè-quiem Carnem IV.flac",
+      "duration_seconds": 312,
+      "sha256": "ee487b8006251b225d4a09ab5c0ca493111d2d4a518b1798bbfe2cfb05b24ce7",
+      "fingerprint_sha256": "b262eae00c7603721bb55ee4357058e5ed3e28bfeb54d2358f9af25a5c05774d"
+    },
+    {
+      "file": "05 Controlled Death - Rè-quiem Carnem V.flac",
+      "duration_seconds": 347,
+      "sha256": "4ef21dca6b711912437077a41beec8d9418b97c00d04f9f17724184486e632d1",
+      "fingerprint_sha256": "e6099176d47ab3fe1e83381326ad3eee7b6afbd712519b63fc6fdab245c2dbcf"
+    },
+    {
+      "file": "06 Controlled Death - Rè-quiem Carnem VI.flac",
+      "duration_seconds": 301,
+      "sha256": "302cf6a88cb9a4e154aed73e1c593c3948d02fcc275d66269ceb26e9600e8b43",
+      "fingerprint_sha256": "cd7628d2bb4ddadb84ef3b9302882c510522d45039177b7f368aabc93b29490c"
+    },
+    {
+      "file": "07 Controlled Death - Rè-quiem Carnem VII.flac",
+      "duration_seconds": 306,
+      "sha256": "bf02520961a55a2ab98ca7d5c37db4522cdd477eb97df1387ec7397acebb3ef9",
+      "fingerprint_sha256": "bae4492de87b5f320317dc00babc15167f3962612252bcd444d326fd0ce72e75"
+    },
+    {
+      "file": "08 Controlled Death - Rè-quiem Carnem VIII.flac",
+      "duration_seconds": 354,
+      "sha256": "c4089541aeece340bb2d7b843a1a8b8db4ae98742e583651151bb0f0f25d4c2e",
+      "fingerprint_sha256": "2631814fe7bce6540bee2e3fea4691d31e4e1259574e3803ecb94866e38354f4"
+    },
+    {
+      "file": "09 Controlled Death - Rè-quiem Carnem IX.flac",
+      "duration_seconds": 314,
+      "sha256": "3a6464fbb46e268539dce3a5a5d7ae52b41d9239269417f7ea1745d8c9704271",
+      "fingerprint_sha256": "f0444bef775284a13de9bc866b7ac3f7deda859708db6ff4fcdaa9c1a62b54d3"
+    },
+    {
+      "file": "10 Controlled Death - Rè-quiem Carnem X.flac",
+      "duration_seconds": 313,
+      "sha256": "55f5fad6186aafd6f35157c8f38cb7a74bda4fb0d11aa4b7787325a96d238ea0",
+      "fingerprint_sha256": "f7ddc7ffc18136d81b849c5c010051be94710256ee675fe2650f0c158284ac32"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/crevee_c4b2169f902e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Crevée.flac",
+      "duration_seconds": 1200,
+      "sha256": "c9520f294b89f3e03462f087749349d1348341ec76a0ffb43c3d853922973263",
+      "fingerprint_sha256": "c4b2169f902e832e5c246a69eb42b18f10fa7184a1e1b26dbe1dc9d7b622d9ca"
+    }
+  ]
 }

@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/i-saw-myself_f76eb8866ff4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - Ring of Bone.flac",
+      "duration_seconds": 277,
+      "sha256": "e9250ace144126a1797a53167b42ce240398da0bed83e3949e655890278c497c",
+      "fingerprint_sha256": "075031464ef9dae41cd9e4a56356e5b0dc0c1f8d4e4f40bf790cc46b7f172eb0"
+    },
+    {
+      "file": "02 Yek Koo - Last Lust Lost.flac",
+      "duration_seconds": 855,
+      "sha256": "2846f3c35e4a51c6d34b436cd927852e6f5fd959aadbb2a4f69d74a3e59cde91",
+      "fingerprint_sha256": "f33ff271b2c579cc5d1d985ecb37c433a5f42c2ea034fd07d1e8a4e73e722abb"
+    },
+    {
+      "file": "03 Yek Koo - Yellow Fever Dance.flac",
+      "duration_seconds": 440,
+      "sha256": "a99826c5dffbf013dd002f9df4114e54ed9c37bfb6a6b8cf7766eb857476a4a7",
+      "fingerprint_sha256": "eafee4ca8f7325845f852e97c6637931ea0abf8e8247753dd6f939cb08872551"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/self-portrait_974bde9bb6b7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Waiting for you to find out who I really am.flac",
+      "duration_seconds": 1800,
+      "sha256": "b46bfaba6dcfd586e14964fb4ed3e3948250525607a2e0373811d84543366e5a",
+      "fingerprint_sha256": "12527584008406f891a940072c8dca1349d62a076570f3a735d2533b2cc1a9ed"
+    },
+    {
+      "file": "02 Angel B - So I can kill myself with a clean conscience.flac",
+      "duration_seconds": 1800,
+      "sha256": "36b01d54a2f9b43df30698279e706937dfd89e4d8859b878089037fb467a7437",
+      "fingerprint_sha256": "41983bbfe31ae0ef0ee9c016e35a3d5e9a2720e76ebcb88c43766cb39e40955a"
+    }
+  ]
 }

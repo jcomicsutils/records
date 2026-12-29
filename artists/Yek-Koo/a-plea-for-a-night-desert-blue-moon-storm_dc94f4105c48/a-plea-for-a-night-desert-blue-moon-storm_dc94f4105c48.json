@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/a-plea-for-a-night-desert-blue-moon-storm_dc94f4105c48"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - East Hollywood Studio Apt., Glam Landlord Interrupts.flac",
+      "duration_seconds": 472,
+      "sha256": "e452eb52bc42bb21b711014e8e9c07e3f8539145573207ee25b323ec0a45958e",
+      "fingerprint_sha256": "62fc8a24237540ff62b8df51addb64f1ffa35263adc634e179e947bb36388380"
+    },
+    {
+      "file": "02 Yek Koo - East Hollywood Studio Apt., Looking at My Feet (Night).flac",
+      "duration_seconds": 120,
+      "sha256": "2386af061a71886e53cdf447dd84bc53a03627860e6cdb254d02b3485af776e8",
+      "fingerprint_sha256": "c585dd85c694a6117cb80572891cda5f0d03bdfc0fe3d685ef39432941af8101"
+    },
+    {
+      "file": "03 Yek Koo - Folks House in the Canyons, Looking at My Feet (Red Skies).flac",
+      "duration_seconds": 182,
+      "sha256": "f33c0ec9ca49ac8a1e6a8a74ae52b1f93811e34719ddc641762705181b866a00",
+      "fingerprint_sha256": "bc437527c0038a3f4eb4690ae88d89a33802e7320c1a2bdc58cc41286cf00c72"
+    },
+    {
+      "file": "04 Yek Koo - East Hollywood Studio Apt., Looking at My Feet (Midnight).flac",
+      "duration_seconds": 314,
+      "sha256": "58fe4e64c04a3cc6d3ba055690c8b76c47a1cc76dde543eb96681ba9616ec823",
+      "fingerprint_sha256": "a5c66bbe79d63f24cf00d53d03f13bcc8ae0039bc6cd8e36ec547ab426d7dafd"
+    },
+    {
+      "file": "05 Yek Koo - Folks Place, Looking at My Feet (There's a Backdrop of Mountains).flac",
+      "duration_seconds": 800,
+      "sha256": "3a76fe70dd99fac3936b7af92a2199cf3cbcd62e912d8179c6998a30ad7f41d8",
+      "fingerprint_sha256": "534dfd8ffc599b5505903a201b76870f0f6504fc8d03068960822c958de64a48"
+    },
+    {
+      "file": "06 Yek Koo - Folks Place, Looking at a Rocket Test and a Chicken (Clear Skies).flac",
+      "duration_seconds": 712,
+      "sha256": "70d6ca0ded6368f7c954cac49d8e752d14cd365e1662da213f5318ba166fed82",
+      "fingerprint_sha256": "9ca20da84147d8160c0d31bd5cae53c044f6867eeb563b65d56a783392c9a4f4"
+    }
+  ]
 }

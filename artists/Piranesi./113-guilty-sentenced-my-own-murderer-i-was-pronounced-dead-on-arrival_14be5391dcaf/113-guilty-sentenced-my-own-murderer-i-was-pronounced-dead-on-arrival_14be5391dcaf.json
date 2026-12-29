@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/113-guilty-sentenced-my-own-murderer-i-was-pronounced-dead-on-arrival_14be5391dcaf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Guilty! Sentenced My Own Murderer, I Was Pronounced Dead on Arrival.flac",
+      "duration_seconds": 2153,
+      "sha256": "6831fcce280c067f1a6bd1263a74ca5fd54113a37cf44b961d1d9a7fbdba3e31",
+      "fingerprint_sha256": "14be5391dcaf540ebdb34dea069c386ac77db0699fa8862414bca0219e041aa0"
+    }
+  ]
 }

@@ -31,5 +31,32 @@
     "archive_org": {
       "url": "https://archive.org/details/concettathemiserablevision-split_b21365f6e9a0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Concetta - Frankie.flac",
+      "duration_seconds": 398,
+      "sha256": "a4f347253c96266403a5438b800450d71395bc93f8b9e77d1b16c28cf139054e",
+      "fingerprint_sha256": "5c6266833724317f100a1fb17a0bf5e6928098c306cdf0507d1574593215d2cf"
+    },
+    {
+      "file": "02 Concetta - Beyond the Language of Love (Where the Boys Are Reprise).flac",
+      "duration_seconds": 339,
+      "sha256": "30b325e03ae3f4f9bcb6d123ea6c8cc0038578dfa3b3ee5925cd10ed877be43f",
+      "fingerprint_sha256": "3ad69d59912cc485c7cb10d5157e7503720d7bc1c21a1dd98688848ca5b6485a"
+    },
+    {
+      "file": "03 themiserablevision - shattered porcelain.flac",
+      "duration_seconds": 405,
+      "sha256": "ac4772d1818bb5303b12c19029815716157b532a0f6a7a478043300e0b1f6b7e",
+      "fingerprint_sha256": "cbb083e4a6be0c5405d52919b8a4870d6dc6460d206b34050617ba2494af8fa4"
+    },
+    {
+      "file": "04 themiserablevision - disorder.flac",
+      "duration_seconds": 445,
+      "sha256": "f3fbbae19ffc1e2e6150e356ec74722ee57221f5301539727f0fd11f5cfc4063",
+      "fingerprint_sha256": "b0e9a10d3245cee0b57f67440ed1b0a42ff8a7f6f09fade65037076dbd1b68e9"
+    }
+  ]
 }

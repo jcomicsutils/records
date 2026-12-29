@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/church-of-ammunition_e86f28cf7c24"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Asphalt Lilacs.flac",
+      "duration_seconds": 218,
+      "sha256": "b31f4f33e5e52c4fe7937ad5c78b6a75f429cef119cc3616589722e1d29a112d",
+      "fingerprint_sha256": "adf64c36a23a5cd54ad0a0b905808b0304923fb1617dd8b7117c92d4096bc4b4"
+    },
+    {
+      "file": "02 Prurient - Cement Lilies.flac",
+      "duration_seconds": 212,
+      "sha256": "f550d5beb45f7cb8518d618c01a03b86b0a17a1b9886931f3b393ce97ddbbd09",
+      "fingerprint_sha256": "987ad1e17105e5a36c9381fa848995e279861bec6206e8b9f382f786aa5ca027"
+    }
+  ]
 }

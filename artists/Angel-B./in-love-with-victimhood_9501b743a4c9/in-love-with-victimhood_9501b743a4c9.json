@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/in-love-with-victimhood_9501b743a4c9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - In Love With Victimhood.flac",
+      "duration_seconds": 1350,
+      "sha256": "012f25738c2e4d8ec910701524620d90838265371b6e7af53790315fa5732c70",
+      "fingerprint_sha256": "9501b743a4c960e3157f80c01750be93edb87579333ce5ac8a5935d004695b83"
+    }
+  ]
 }

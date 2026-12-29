@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/earth-canal_7d092adc7c9f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Aquarium Railroad.flac",
+      "duration_seconds": 572,
+      "sha256": "6c40a583abe40dac8d835f6a7696cd51d49efe8eaa3ba86513942af13a56b558",
+      "fingerprint_sha256": "a219770ffc2c8797f30f85efacdbb0e495d51a1d9dc55b52937890f8a2aaf1f3"
+    },
+    {
+      "file": "02 Caboladies - Specular Tea.flac",
+      "duration_seconds": 233,
+      "sha256": "a1ce60bdf832c7f126cc585f68ac1ac2462015039549133d41b541dc9cc14580",
+      "fingerprint_sha256": "361f2a120a88ef69cd99f4419ff4cb889a3d2731dbc6ab15ee49d5714c7a6eb1"
+    },
+    {
+      "file": "03 Caboladies - Limestone Nightlife.flac",
+      "duration_seconds": 250,
+      "sha256": "301224d56b7bad6544077fc28435d8d5f0bff8c0c3cc91a2a295eeb5dc76cc99",
+      "fingerprint_sha256": "076758dc4971e85b5ee463c9484955786652d91eabd8c0c0718433580ad56282"
+    },
+    {
+      "file": "04 Caboladies - Trim Deep.flac",
+      "duration_seconds": 463,
+      "sha256": "02f5ebc2ec3012d26e015bb225bce98225c55f3c9d486c760955f344dedf06ea",
+      "fingerprint_sha256": "e3336ece20097cdd22cbd957b2da707770c240357fa2b05af8ac7ba158579c86"
+    },
+    {
+      "file": "05 Caboladies - Callous Hysteria.flac",
+      "duration_seconds": 188,
+      "sha256": "44fbbf1a05347dedffae2e069e849e96578ea867707e718a6e05ac3ba0099de2",
+      "fingerprint_sha256": "ce3634d683524efe971ce46d08c4cbb0c280d01c5542609e7e1b75abd2c8620c"
+    }
+  ]
 }

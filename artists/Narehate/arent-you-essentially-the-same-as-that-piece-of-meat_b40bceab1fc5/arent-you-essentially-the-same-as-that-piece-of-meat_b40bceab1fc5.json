@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/arent-you-essentially-the-same-as-that-piece-of-meat_b40bceab1fc5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3520,
+      "sha256": "9d71c6070eeecb47694eeeb1fbb981b9961c1b0a5319c09929e5fa4c915fab79",
+      "fingerprint_sha256": "b40bceab1fc59b29bdc7baaad15cd9bcb56e21c00481f2568021a829b96c7260"
+    }
+  ]
 }

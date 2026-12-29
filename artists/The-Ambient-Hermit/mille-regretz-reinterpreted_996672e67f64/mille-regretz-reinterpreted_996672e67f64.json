@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/mille-regretz-reinterpreted_996672e67f64"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Mille regretz (Reinterpreted).flac",
+      "duration_seconds": 4110,
+      "sha256": "e4dde1cd18886763117402ee12613414501c4d7cec3a61a21fe5f468ee88ffc5",
+      "fingerprint_sha256": "996672e67f64fb73a7f1908b7baf26ee46375a59cfd7215b26f777f797a4e50c"
+    }
+  ]
 }

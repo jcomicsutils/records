@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/black-scorpion-rising_83b2672eaf6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - I.flac",
+      "duration_seconds": 1171,
+      "sha256": "48d070f423c4f677491400638f8c0ede7c4686c334122e2e5bdd72346f671d0b",
+      "fingerprint_sha256": "286e27f734df30814158914c23ba2d3539ca42de5aa1ed229e417f6910574a8c"
+    },
+    {
+      "file": "02 Controlled Death - II.flac",
+      "duration_seconds": 1180,
+      "sha256": "8c3e361e51a9bd0528a6a3314173a0f5f059fe01c4de68d6043555999755d119",
+      "fingerprint_sha256": "cbaa18cd0796ffc03fdee49d64d0a801ca2eb753d9fcce58ac3a86968ff47793"
+    },
+    {
+      "file": "03 Controlled Death - III.flac",
+      "duration_seconds": 1183,
+      "sha256": "b0cc5a746740e7bc39e9a1a119909f39a17f02e23f00af906b43d3df8e8bb332",
+      "fingerprint_sha256": "41e66b6bcf21f51e34ffd3ef2850c8dcfa707479726b302030b1b5ff485b8e1e"
+    },
+    {
+      "file": "04 Controlled Death - Ejaculatory Initiation (Live).flac",
+      "duration_seconds": 1184,
+      "sha256": "059c27ebaff606d5921f5fa0b790d733b12d1fb8920469b28a134c293235d81d",
+      "fingerprint_sha256": "a31877be908787110ef9727e7f01017fea724cb3934e0e3c863423597e1dbf7b"
+    },
+    {
+      "file": "05 Controlled Death - B.H.N. I.flac",
+      "duration_seconds": 389,
+      "sha256": "9f1cb1057213129e1986a05283953a0eebf01b56daaa8347fdd026738aaaacc3",
+      "fingerprint_sha256": "822fa1aff89f7edd61e0aa2a704e9be8e2f2fca05d740811792f16574ba983e0"
+    },
+    {
+      "file": "06 Controlled Death - B.H.N. II.flac",
+      "duration_seconds": 387,
+      "sha256": "a854db5790f816abdc71f3b4e28b5fe68a7e630a595f6ff09a800922b05be21f",
+      "fingerprint_sha256": "1f5ab9a45040d3aa842beeab674ee289949700cff7d30d194d504e8afcef8d75"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/black-crows-cyborg_8b39bdfbfccd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Merzbow, Prurient - Part I City Barbarism Melancholy.flac",
+      "duration_seconds": 993,
+      "sha256": "30200241b0405d27f9db319c832033c2324f58f7049118394d494a2126465e09",
+      "fingerprint_sha256": "7063bddd3fe4f94718ffd82b32e3b8cd590f160a3d83ec8d41466c3c85782c85"
+    },
+    {
+      "file": "02 Merzbow, Prurient - Part II Cylinders Raven.flac",
+      "duration_seconds": 816,
+      "sha256": "300e7ad6647def8807fa11ad74a080c7eeb36419bc256637c1701b09375ec26c",
+      "fingerprint_sha256": "6f9ff5ab669bd221ac0ded3466e6219b2621a006c9e115e14f2bda59da0c23c4"
+    }
+  ]
 }

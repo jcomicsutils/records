@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/split-w-gvillotina_63ff58cff847"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Une sourde envie.flac",
+      "duration_seconds": 1014,
+      "sha256": "8fbd1afeab392f1761c00c59222210f79acfac519036aaf9c82af7744708c0a3",
+      "fingerprint_sha256": "ff84f68110ce5515e45a37cc79650f53dd5d0b3282f82b52f782d9917cc021ef"
+    },
+    {
+      "file": "02 Deaf Ballerina - Mourir jeune.flac",
+      "duration_seconds": 1076,
+      "sha256": "3c807c6bd681e750874df701e0c5956ea148710e44971afecb163427aa8e017a",
+      "fingerprint_sha256": "44bc812c934e5832036f7337f99bad0261cacf4d81dc309e5f9d121badf4a6f3"
+    }
+  ]
 }

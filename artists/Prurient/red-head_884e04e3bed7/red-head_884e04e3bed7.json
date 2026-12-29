@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/red-head_884e04e3bed7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Pedestrian Deposit + Prurient - Sap.mp3",
+      "duration_seconds": 299,
+      "sha256": "86f935a55ded45795dddd5cf1566e77bcf4ba25427ca58069c5de12c893349f6",
+      "fingerprint_sha256": "0060ad787f73dfd88898390b04ed7cc7cc53933e572b87b9622e1a90e71def61"
+    },
+    {
+      "file": "02 Pedestrian Deposit + Prurient - Collar.mp3",
+      "duration_seconds": 420,
+      "sha256": "400a187ec40d8389bf348ee75785325871c84ecd24d0f4176011850c3a2ecff7",
+      "fingerprint_sha256": "b5e82dfcb826f20114f9b0b4e93d43b39bd0bf09de457373afd2ccc472224074"
+    },
+    {
+      "file": "03 Pedestrian Deposit + Prurient - Apple Core.mp3",
+      "duration_seconds": 441,
+      "sha256": "a2a007aa8ad008872a644f3ed3241bcae682a3e635ffd2c907f039a7ddc07905",
+      "fingerprint_sha256": "c7ffd01abc0d40d6fee57f73726ba4e9f4f5911b01bb124028832986d65be2bd"
+    },
+    {
+      "file": "04 Pedestrian Deposit + Prurient - Streaks.mp3",
+      "duration_seconds": 385,
+      "sha256": "edc34eddfcd142fbe3a5ad83162c8060ea490da3286df1b5f4e86322703c09fe",
+      "fingerprint_sha256": "0941d434e7e4e63025eb5a4eab09b6d39ad7e07a404e04a2a8004e8610fde4c0"
+    }
+  ]
 }

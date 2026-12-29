@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/coin-lickers_92d5e6af15e8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Coin Lickers.flac",
+      "duration_seconds": 3367,
+      "sha256": "64cecb63ae7cb17af42c97d71329d558838b6041cc9441f261b44e485b66a3b8",
+      "fingerprint_sha256": "92d5e6af15e8659cefcaad139f2dd1b607f8b345e23d242c561ad0ec0027ecfb"
+    }
+  ]
 }

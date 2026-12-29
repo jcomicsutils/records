@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/voluspa-prophecy-of-the-seeress_61e2377db5d2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Old North Spirit.flac",
+      "duration_seconds": 224,
+      "sha256": "09eda20c17ea2bf707ec239cec0e3509884606c806e5ec1c256c8b5247d3fc46",
+      "fingerprint_sha256": "b4a7e38644836517a901d0e585494fa73afadbecab861e395431ed93ceaa6957"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Valfather (Valföðr).flac",
+      "duration_seconds": 169,
+      "sha256": "5813614edee9787f4b15be3be28f2a96eae347cb1ee99d939677221cf2b594ef",
+      "fingerprint_sha256": "be5f181e363ff02e447930de247087be6fe28cdd33a06fba240da1ec4807a198"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - The Tale of the North Wind.flac",
+      "duration_seconds": 371,
+      "sha256": "07ad45c8016c6fe4e004cce771a43be856edfbd7a52301ba22df94ce0a04a0c6",
+      "fingerprint_sha256": "eeb97cfa52847b1fb6e59ea1dd5519de6e0091f78b2b8cd326c9ea616640f4d9"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - The Seeress (Völva).flac",
+      "duration_seconds": 178,
+      "sha256": "cf7879bfc8592eb429d6b773a736a533314c1bdd4c3b5049dcdba68cefea6e81",
+      "fingerprint_sha256": "c1f907a562d3d39f6dc34dfcf14213ec85da0436ac10a639d1e1b248a99bcd38"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Jörmungandr (World Serpent).flac",
+      "duration_seconds": 286,
+      "sha256": "5695a560cceee0cccacef7bace72f04d90a22299f9df88c6edf50d26ac43073f",
+      "fingerprint_sha256": "39712b709e5711cec72a521a4e45673febd57c26c61264db45f02ab83e221d01"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - The Final Destiny of the Gods.flac",
+      "duration_seconds": 332,
+      "sha256": "a55153e7fe6fba3b604cd2298e2a56dd36eb38ae964903d260ddc10fa8c05a3f",
+      "fingerprint_sha256": "24773770487b07c8b5d6da44ea9f9877fe433502ba490c8df85649e903963281"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - Ill Days Among Men.flac",
+      "duration_seconds": 328,
+      "sha256": "6e239e06780047a70ccb2058979621c153c05cdff66fbd56838f98ba74f3cec6",
+      "fingerprint_sha256": "e9bf61fd5d35e50570253f4a76d1f82a096e6983eee16ddc5cc8d74972b7c5da"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta - A Thousand Years Are Swept Away.flac",
+      "duration_seconds": 289,
+      "sha256": "a880863eaf69cfdeb6415fef79abfcc714645c2d1cb3eafcf574f8af2433ddcd",
+      "fingerprint_sha256": "27934dcbfe1175d938ece1c6ce33075a08fa7bbe964a40e8089eafc531ede2ba"
+    },
+    {
+      "file": "09 Séraphitüs-Séraphîta - Líf and Lífþrasir (Lif and Lifrasir).flac",
+      "duration_seconds": 304,
+      "sha256": "e348e258f1ec7e6cb6b183dfdd8967a41e92a006eb24aaa9bc3c5070651e95ee",
+      "fingerprint_sha256": "5debaccda4c9ca821234bcb93f5a404b7a4744126ffd5e0c6361c0b8f15b70a2"
+    }
+  ]
 }

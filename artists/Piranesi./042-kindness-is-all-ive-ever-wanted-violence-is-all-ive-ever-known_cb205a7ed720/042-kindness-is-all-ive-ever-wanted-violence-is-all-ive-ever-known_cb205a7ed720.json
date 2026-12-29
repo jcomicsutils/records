@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/042-kindness-is-all-ive-ever-wanted-violence-is-all-ive-ever-known_cb205a7ed720"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Kindness Is All I've Ever Wanted, Violence Is All I've Ever Known.flac",
+      "duration_seconds": 2013,
+      "sha256": "d901d115b9519e42639c52cbc27eca1d7f5e798554d3d6dbf73693d19797576d",
+      "fingerprint_sha256": "cb205a7ed720e3673619455317316d5f2955dfa24b1317b25776c33592085c8b"
+    }
+  ]
 }

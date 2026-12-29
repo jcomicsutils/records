@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/please-promise-me-that-you-will-forget-me_d622f9d8f0e3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel Lyza Brügger - Please promise me that you will forget me.flac",
+      "duration_seconds": 2488,
+      "sha256": "a373df36ed3694d3293a105102f2aab1d245143b288b15e99c453e9bceb74ffe",
+      "fingerprint_sha256": "d622f9d8f0e346e4f29db02a41b36211db37dc4340c44f56dac353ad02bd98b6"
+    }
+  ]
 }

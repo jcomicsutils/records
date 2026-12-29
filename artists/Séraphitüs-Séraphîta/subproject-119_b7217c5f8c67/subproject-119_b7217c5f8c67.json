@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/subproject-119_b7217c5f8c67"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Eva Kadmon - Subproject 119.flac",
+      "duration_seconds": 303,
+      "sha256": "ddedd21a754796559279c406ea4e1bfcd96e446059c8a558bd230098b802255e",
+      "fingerprint_sha256": "b7217c5f8c67da7d91d30289681d2ee328dc9bdf80fca8cdf7b31a56a9b8366d"
+    }
+  ]
 }

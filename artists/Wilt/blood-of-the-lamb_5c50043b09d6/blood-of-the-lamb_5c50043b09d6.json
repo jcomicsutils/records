@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/blood-of-the-lamb_5c50043b09d6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 456,
+      "sha256": "788fe33cfd21a80c7555a90036d80d7b6f03811d2b6a9d22b59860eaa97763c1",
+      "fingerprint_sha256": "80ffd12cc273557bddf62cc2145274ffac46e424e174285ec043abc4fec0ec74"
+    },
+    {
+      "file": "02 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 239,
+      "sha256": "61f80d2646e721213e1765adeba6ca6c4397eb8e7b734b3eef579d6112005e29",
+      "fingerprint_sha256": "23a415e64dc5cc39bb98f36831e4a250acee64795abb2066a50b807ca1bad502"
+    },
+    {
+      "file": "03 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 332,
+      "sha256": "92fea7b1dc52465343060bd5675215ff8d9480834b3eda7dff4223c96591a568",
+      "fingerprint_sha256": "ebfb06fb38311a6ef5ec3171f01318b958a1c5bed1e468ed0a47293f3bf7b74d"
+    },
+    {
+      "file": "04 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 326,
+      "sha256": "ffad7855a3abc1f13bc7654485956ec5dad4563a4f3107e9708cc40a4f56c95b",
+      "fingerprint_sha256": "1eefa3d3dbdf6860b8ada30a2c71bd06a48230505ac4196557968435c2c98235"
+    },
+    {
+      "file": "05 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 255,
+      "sha256": "4e95119f298ca6726d6b121ca174c30986ea7e54e1598fc109628516f317f238",
+      "fingerprint_sha256": "4be8c3ec06a4bb566c6a82c945cdceeb62fb97ba0cdca1e26e73a6f5e171cd92"
+    },
+    {
+      "file": "06 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 387,
+      "sha256": "c1f479e1662707eb22ef900e5468fbc857c0ff1ab0cde4e3223877d4a528ebfe",
+      "fingerprint_sha256": "bba7ecce706baa77732c9186689209744ce81b2065b884b820293c943667e15d"
+    },
+    {
+      "file": "07 Prurient & Wilt - [untitled].mp3",
+      "duration_seconds": 280,
+      "sha256": "57a6314b0a48bbae37562f78e92417d70ea3ee0cb5e4e5396fc5a8a31c274978",
+      "fingerprint_sha256": "11b52ae6b4e7da4e0801f52076978e9bf40c3900e639794f9a3612c9360ad6c4"
+    }
+  ]
 }

@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/the-land-of-the-fallen-shall-be-consumed_eed15e0e2dd5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Take Heed.flac",
+      "duration_seconds": 182,
+      "sha256": "e7f248dc2da4c9b370384f8f147bfee01975163299d3131e3bb23e4f77a7d62e",
+      "fingerprint_sha256": "9d064af6c185561569a07caf829e25e1c080f81317f82309d9ed5b0c3f336265"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Last Few Ordinary Days.flac",
+      "duration_seconds": 655,
+      "sha256": "6995a6041742c57f22da3dc6b1e89c4fc6ae08ddb238b6423d846acb41e5ff62",
+      "fingerprint_sha256": "664f19deb34891ac5cd166d9694af4fee6150262dd85813e7824aecfbfdeb9d2"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Incoming.flac",
+      "duration_seconds": 212,
+      "sha256": "7f8d689223a7b98fe10dabfe2834a020f3f7ddf5353e338235212bde33b061a4",
+      "fingerprint_sha256": "6b9146fbc6ca810431d6d9ce5e731691c5fc5f9b3703ffda6eaece27027cd936"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - The Takeover.flac",
+      "duration_seconds": 788,
+      "sha256": "26a4a1f9ee92febc4f9d7b424aa19c8410c673e14ff86087a12462518eff6551",
+      "fingerprint_sha256": "b4192a0a9b71dc45123e158e1b0a1577bd4352286f09a3ab9901340db579e120"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Irredeemable.flac",
+      "duration_seconds": 434,
+      "sha256": "4e262c49e9b4c5756d7f06f19ed9f9773d715ac171527c6642ebfafd390b1488",
+      "fingerprint_sha256": "30f062ed0a06e4c8cbfb68252e463be4f0617243bc2ed5d90fa07c76fc7df43d"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - Arrival of the Locusts.flac",
+      "duration_seconds": 597,
+      "sha256": "787070fd84aacfbeaa0c59e16e23846125df8f41cdc64451a95161558aac63fb",
+      "fingerprint_sha256": "02207d072f2b0d2acaf0c89ef0501ef0efaf9803cb1a15892c91014bbfaf59a9"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - The Land of the Fallen Shall Be Consumed.flac",
+      "duration_seconds": 154,
+      "sha256": "f29cf5247c6e26e2c27fcc50df1fe2722a0a50e05ae2b3119dfe5806f3db803f",
+      "fingerprint_sha256": "0e7eb8ef48dbf392d1e360dded50aba57435599306f794f8a4c488d60588c855"
+    }
+  ]
 }

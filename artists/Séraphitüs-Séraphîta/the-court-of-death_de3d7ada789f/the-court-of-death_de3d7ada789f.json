@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-court-of-death_de3d7ada789f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Delirium Tremens.flac",
+      "duration_seconds": 693,
+      "sha256": "ee407d3468d882919e6d141210f239e83238931721a36f7c0147806348f2ad5b",
+      "fingerprint_sha256": "de3d7ada789f6bb97c2e13430762c44c115f373f67f1c7631499fee1bee96fbf"
+    }
+  ]
 }

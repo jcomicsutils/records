@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/amor_2740aaa753b3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Militia Dei - Amor.flac",
+      "duration_seconds": 2015,
+      "sha256": "315b4d2ef27705d9281f83e9a47b3f0dfbaa1dcbd914dbe76e379208c663db0f",
+      "fingerprint_sha256": "2740aaa753b353f91ad28906f8f3b3002a56e864bed8e2ac994eaced3a5ec73b"
+    }
+  ]
 }

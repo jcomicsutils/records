@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/on-the-breath-of-the-wind_76a6a4c4d501"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - On the Breath of the Wind.flac",
+      "duration_seconds": 653,
+      "sha256": "36137b9363ade2f87bb6c1a06374fd80cf06159e0559737dfd4c29a5734af000",
+      "fingerprint_sha256": "76a6a4c4d5014050d25125cb15928332222e12d86f5c80524d1c92aa045cb989"
+    }
+  ]
 }

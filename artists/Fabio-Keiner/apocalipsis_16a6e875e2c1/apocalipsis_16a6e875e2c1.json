@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/apocalipsis_16a6e875e2c1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Et apertus est puteum abyssi.flac",
+      "duration_seconds": 681,
+      "sha256": "3cb84e9478d9282ab94e1cb627ebe034492a0b0d0ccfa13dd9c1781dd4c1cf76",
+      "fingerprint_sha256": "eac2d6f28bc918fd62822185eeef7bdd3458003937a32284b37beb2b12261c75"
+    },
+    {
+      "file": "02 Fabio Keiner - Sicut habent potestatem scorpiones terrae.flac",
+      "duration_seconds": 282,
+      "sha256": "d0d064a7957ec3b134bd397c08a26986f852ee814e41aacac22290578114f21d",
+      "fingerprint_sha256": "27cf6670f3b14a995c297cbe73795858d580d80be0979afba2c66bfd4738e98a"
+    },
+    {
+      "file": "03 Fabio Keiner - Similes equis paratis in proelium.flac",
+      "duration_seconds": 336,
+      "sha256": "882d8d762d061139465c7bd6a30da17143218ebdd93c3dfb813c73cf2f74e12a",
+      "fingerprint_sha256": "9bcb62481a2aa899766473acd5eb02fc050bf81f7c5fc4a7edb4d7d8427caefe"
+    },
+    {
+      "file": "04 Fabio Keiner - Sicut dentes leonum erant.flac",
+      "duration_seconds": 264,
+      "sha256": "bdfd89cabeec8db64279f4a69e1078a87504c85af73773f213142927d7c1dd05",
+      "fingerprint_sha256": "3f3b84a3c611792611ec1559cab62381a27645eed9e87b3cb2ff5010839adc1b"
+    },
+    {
+      "file": "05 Fabio Keiner - Et vox alarum eorum sicut vox curruum equorum.flac",
+      "duration_seconds": 273,
+      "sha256": "3082388d39897787525e37c4547f7df3c8c270c5b30ec8a824da32b232088e20",
+      "fingerprint_sha256": "912f6d1eafaaf00632a7dcfb891cd7eac44ea9c3bef2d2f7f5c30a2f4f12db99"
+    },
+    {
+      "file": "06 Fabio Keiner - Et de ore eorum procedit ignis et fumus et sulphur.flac",
+      "duration_seconds": 288,
+      "sha256": "cf9276e2ca546022a68d71c8700364da0485ec95931d923c885d88344fe514be",
+      "fingerprint_sha256": "d97e20fd9c29628885a1158bb97747c045688f6aa352ec8b9029b37eee59600a"
+    },
+    {
+      "file": "07 Fabio Keiner - Et ab his tribus plagis occisa est tertia pars hominum.flac",
+      "duration_seconds": 657,
+      "sha256": "f9bc0e43678cb4b64636bde89d831913a00ca1ff5c8632f447a2354c3c1ef389",
+      "fingerprint_sha256": "010212275e1662af565e0b27f9dbc22942a7c05d47c0574cecb07a8c1890991a"
+    },
+    {
+      "file": "08 Fabio Keiner - Potestas enim in ore eorum est et in caudis.flac",
+      "duration_seconds": 276,
+      "sha256": "9c468bcffaf16ad8426d16fe23f40e1532fa7bf3f530416dcd22761e5b197d6f",
+      "fingerprint_sha256": "45d3eff3019b59b6276a21afa2cb403786fea643d717e22c56a77920141ba510"
+    }
+  ]
 }

@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/oxidation_40fe7b23ddff"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Ecstacy Slave.flac",
+      "duration_seconds": 1873,
+      "sha256": "27f627cf5479a4e23bd5c726d875ef844039d2dccedbc42b9faff9d939f9cffa",
+      "fingerprint_sha256": "68ce2940604bf35c79ececc91dbb17d94948f3731f75a3315d1f6e487f03f455"
+    },
+    {
+      "file": "02 Prurient - Ketamine Slave.flac",
+      "duration_seconds": 1875,
+      "sha256": "6544b043778605fb8aa23754581a9cac4a48305b10db3fd28341eef632232923",
+      "fingerprint_sha256": "0da8434e401395ab8fd4554e847a6e93db4a02d6f8784bc7d1b926b22e6ecc41"
+    },
+    {
+      "file": "03 Prurient - Vicodin Slave.flac",
+      "duration_seconds": 1707,
+      "sha256": "635b95938f11a0f50421a7a4405e5339044a287c8fd11678434e2af0ef5ee917",
+      "fingerprint_sha256": "ca0c35d87e1b37fee62197f781c096b4346f565122a7b8fa064669e38d4257ba"
+    },
+    {
+      "file": "04 Prurient - Cocaine Slave.flac",
+      "duration_seconds": 1464,
+      "sha256": "9197b78198ec8623291ef37c309ba2164cb5dc3128d63a205b411492af8f8ea9",
+      "fingerprint_sha256": "097fcb15b785e90a8fc9b7eba872a0045d22506b0978b8008a534010a98ed5df"
+    }
+  ]
 }

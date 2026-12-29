@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/yanpeng_a15e85cbf110"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 炎鵬 (Enhō) Part I.flac",
+      "duration_seconds": 489,
+      "sha256": "3f8b1ac953fc496e886054d38af8f947418d6f0e1164a06605a478944fd2e102",
+      "fingerprint_sha256": "6bc3cfeb9af12368abc7230cbd96a41fd5cf381f50067565b536052b86bf4a65"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 炎鵬 (Enhō) Part II.flac",
+      "duration_seconds": 190,
+      "sha256": "a3f0a72f8ff1b35bf2d85d8e1c3310bb83b3eea3a1c050077523b3516d812930",
+      "fingerprint_sha256": "3c121f3ef5d5ec9374e1494f78ac0054cf9f49a8c54f4ae4d63bbd705b79d99b"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - 炎鵬 (Enhō) Part III.flac",
+      "duration_seconds": 109,
+      "sha256": "011eb370d6eaf1fc4d4f5fd6fcb57ce423e5560df8f2c2bbf4733a08fdc3e2f8",
+      "fingerprint_sha256": "c196dfc2d089196612dac005b587856815c9dc10c962abf103501324141caa44"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - 炎鵬 (Enhō) Part IV.flac",
+      "duration_seconds": 340,
+      "sha256": "71548d01141d6231743b914fbd6ce1282e90c5a4556d9b4de1012e698b4bc2b7",
+      "fingerprint_sha256": "556f16804c3d83e6f9a446793243279d7cead6eb0e2f6067fd0009bd84a12350"
+    }
+  ]
 }

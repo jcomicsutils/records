@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/point-and-void_37311d227936"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Untitled 1.flac",
+      "duration_seconds": 602,
+      "sha256": "1d4b6aa4e28d6c2669ac83312288c3e3c663b65ae79a4dd90e6e71c765310c88",
+      "fingerprint_sha256": "a64f3d2bdbe366527afe296d43dfa13b558f8f8283c9109b1faed6dd21cef5ea"
+    },
+    {
+      "file": "02 Prurient - Untitled 2.flac",
+      "duration_seconds": 576,
+      "sha256": "5129a8b006c999eaf097d31f8e44718b6bea862f03eb6443798c1172a6d6828c",
+      "fingerprint_sha256": "ddbae8e2eab09eebe59488ac15303e38f7ad967e6cbc7ea8f20e515e310c9cf5"
+    },
+    {
+      "file": "03 Prurient - Untitled 3.flac",
+      "duration_seconds": 601,
+      "sha256": "faab10386f181a9e7c3b13b9978e2c5b9fbef72a59a53436961d3c6b084af55f",
+      "fingerprint_sha256": "abf5b05b0cb38b90d695c70ddc5745caff8c3f22fa39c22e127efac5ec7acee0"
+    },
+    {
+      "file": "04 Prurient - Untitled 4.flac",
+      "duration_seconds": 601,
+      "sha256": "7cc120b35b39c2a7cd0faaf0683882bea1cffc27cd2c3d4f195ba52802e3a427",
+      "fingerprint_sha256": "8ac1c29dd0f2594a1d908ef26a683da72c8fafc5694ff539577ea5b9c2ae0211"
+    }
+  ]
 }

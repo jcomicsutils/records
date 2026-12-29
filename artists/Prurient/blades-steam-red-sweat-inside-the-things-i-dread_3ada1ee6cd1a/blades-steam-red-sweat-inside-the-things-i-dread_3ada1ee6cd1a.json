@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/blades-steam-red-sweat-inside-the-things-i-dread_3ada1ee6cd1a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Serenity.flac",
+      "duration_seconds": 866,
+      "sha256": "b2b3653b1ea70b80eda1626b0d0fe411deeb9531b02143e48df891b4a0f0fdef",
+      "fingerprint_sha256": "030124cd893b0d1fb00e2440a98975a09ba2648bd138b5f1aa883d74f944d9c8"
+    },
+    {
+      "file": "02 Prurient - Drum Noise (Warfield Bleeds for the First Time).flac",
+      "duration_seconds": 1366,
+      "sha256": "eb00c7c0c2e6c831eb75bb88d5d5dd37425dcecf62798038df7e75281d76f4ab",
+      "fingerprint_sha256": "3c4536f6f433b2668b5ba9a813378f640b569b0dfd442d9537a589a3076e9546"
+    },
+    {
+      "file": "03 Prurient - Are You Alright.flac",
+      "duration_seconds": 709,
+      "sha256": "69e7167990ce7aabddab986dbd4faf40e969de06cf951fc17a757a7e4ff93935",
+      "fingerprint_sha256": "5ba8c48eb9dedc41536967ccfebf14267b0b3852ef508fdaf59eae77778539a8"
+    },
+    {
+      "file": "04 Prurient - Whats Left in Me.flac",
+      "duration_seconds": 1254,
+      "sha256": "7a1e572df529e5ec137f2ccfd80d04144d3d7f109be8738ca608c16cce8a7f82",
+      "fingerprint_sha256": "d310ad8ee46a2859f60f618c10a335ef4a91887b6ee5107597d940db94975863"
+    }
+  ]
 }

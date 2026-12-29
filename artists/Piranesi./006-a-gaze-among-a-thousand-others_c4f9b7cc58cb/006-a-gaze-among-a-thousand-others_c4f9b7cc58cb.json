@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/006-a-gaze-among-a-thousand-others_c4f9b7cc58cb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Gaze Among a Thousand Others.flac",
+      "duration_seconds": 2573,
+      "sha256": "543af26d2c33c8636c4c6f2ed88a619e57e455bcaf2dd90ebf508c70b88ab9a7",
+      "fingerprint_sha256": "c4f9b7cc58cbe39383ea49073c3797a489bb7717e737fe6162942574e3ea2b48"
+    }
+  ]
 }

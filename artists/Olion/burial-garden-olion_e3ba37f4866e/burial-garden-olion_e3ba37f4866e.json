@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/burial-garden-olion_e3ba37f4866e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - 12th Wall 7.17.24.flac",
+      "duration_seconds": 1500,
+      "sha256": "c1dd2e34690d5e27659432171eacb6c9584cffcedf232eb47dfb37555d1ec104",
+      "fingerprint_sha256": "729a6770f504a09493055e36822d6d1b2caebf03ef6bf376b10a1375d76c7e5e"
+    },
+    {
+      "file": "02 Olion - 7.25.24.flac",
+      "duration_seconds": 1651,
+      "sha256": "e409b2f6c9f28cfa22780a72a03bcaddce9ba92485b591c44a709e9795772e58",
+      "fingerprint_sha256": "02c2b63932dc79d0d5a0b4b284b5fa89c061ab1e507b24acf1f5b7cdeacfd311"
+    }
+  ]
 }

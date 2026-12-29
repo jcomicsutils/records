@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/not-i_6b9c6caf9447"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Not I.flac",
+      "duration_seconds": 846,
+      "sha256": "b41f87b4000252da14141edecc594293103c7872bf5520d5e0b7b655f57d451d",
+      "fingerprint_sha256": "6b9c6caf9447597af8acd23235f8e6a5717d2d876075951dbeaf978cb025f962"
+    }
+  ]
 }

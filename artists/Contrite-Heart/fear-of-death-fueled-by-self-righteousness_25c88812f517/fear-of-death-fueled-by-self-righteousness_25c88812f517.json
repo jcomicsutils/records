@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/fear-of-death-fueled-by-self-righteousness_25c88812f517"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Fear and Anxiety.flac",
+      "duration_seconds": 1534,
+      "sha256": "f45f32ffd74f393892da65bc11535d0855ca671789b7a077b2018964eaa80c29",
+      "fingerprint_sha256": "6612583231fc844827b4009a1e636ddb0c284e9f36f2b0b219a556873e9062a9"
+    },
+    {
+      "file": "02 Contrite Heart - My Wretched Pride.flac",
+      "duration_seconds": 1935,
+      "sha256": "177bde2c15af21fadad68f26726b66948f705d44b892dbd6426fc6e1dda9cbb9",
+      "fingerprint_sha256": "aa844b776c6e0cc67abb9c540e0f8f06624d736426e54b4666cf38f38a2bef5a"
+    }
+  ]
 }

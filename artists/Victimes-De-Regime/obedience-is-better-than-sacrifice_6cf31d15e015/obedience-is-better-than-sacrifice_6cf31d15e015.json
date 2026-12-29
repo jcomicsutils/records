@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/obedience-is-better-than-sacrifice_6cf31d15e015"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Victimes De Regime - To die is gain.flac",
+      "duration_seconds": 260,
+      "sha256": "24b6c9485bade639bc991cb473121cb8aac252edd914142408241d8ce58841b3",
+      "fingerprint_sha256": "d6046933d5a3143e25aa453ae9fd11913e2a73585717ddc3593e6413761ecbd0"
+    },
+    {
+      "file": "02 Victimes De Regime - Accept Jesus Into Your Heart.flac",
+      "duration_seconds": 334,
+      "sha256": "34f98c2ccde2dc962a303711766ded7974a2f7c752a1e438a9220e90f7a1b119",
+      "fingerprint_sha256": "250581c867cdc49a9f981190ff11e51d533eab36cdc02db7f35a3cb031d411e0"
+    },
+    {
+      "file": "03 Victimes De Regime - Walk as He Walked.flac",
+      "duration_seconds": 299,
+      "sha256": "54d9cc92efd703d7544c59f77b87f795140d1ac3a6d4a52725e37ccae12da8fa",
+      "fingerprint_sha256": "9ae7a5c544005df7b45a23f96e64edeab66c35f77e302e420e0355a571c845ba"
+    },
+    {
+      "file": "04 Victimes De Regime - We Have Lost Everything.flac",
+      "duration_seconds": 482,
+      "sha256": "0142ad9cd6e791e9ee83c31de90c54232e65a6861ed90d9f7bfb81e33791fe85",
+      "fingerprint_sha256": "4e511b4cce9c7fc6cecfa3eb9dd84b15af314c526254926a2afcc9a007fb9296"
+    },
+    {
+      "file": "05 Victimes De Regime - When Christ Calls a Man.flac",
+      "duration_seconds": 192,
+      "sha256": "0a25689df4b396a04adc823b348227e4d9b67b23800f6766d916d39f14abdec1",
+      "fingerprint_sha256": "0a8acfd3a7b50108f1ed1aed02be84322771c513b9cfb6aac16ae9052fb7e816"
+    },
+    {
+      "file": "06 Victimes De Regime - Who Do People Say I Am.flac",
+      "duration_seconds": 382,
+      "sha256": "ea417ca29e555020c2e8778242440ba670d45a64c27785fd513c9374a2e185ea",
+      "fingerprint_sha256": "705b173a715035dee7c27086c66368e0047cfcac92c887fa70ec8e3c8aafc3e3"
+    },
+    {
+      "file": "07 Victimes De Regime - Obedience Is Better Than Sacrifice.flac",
+      "duration_seconds": 263,
+      "sha256": "ba8a946339ff2a1966c15819aa0695f281d50fa8fd07e4fec5a8fec27e924a65",
+      "fingerprint_sha256": "4f51efbb1659ed2dbded19c1cb7e0f3de8f87a08b85bc6a154a13eab0f2148cb"
+    },
+    {
+      "file": "08 Victimes De Regime - The Cross Is Suicide.flac",
+      "duration_seconds": 310,
+      "sha256": "98d0dbfa6d594b247de1a54133799297ef4a7f0bcdde69482095d8e856426e10",
+      "fingerprint_sha256": "59c4ef11f3254b11a60af134bc482a9dc054106addd8e6fe60ad48b35302d96e"
+    }
+  ]
 }

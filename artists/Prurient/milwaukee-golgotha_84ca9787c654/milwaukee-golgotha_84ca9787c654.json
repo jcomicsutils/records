@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/milwaukee-golgotha_84ca9787c654"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Kill by the Barbell, Die by the Barbell.flac",
+      "duration_seconds": 260,
+      "sha256": "c8a7e47abae1e6a50076becb911ca37d4ca96ab0586e4239629ff9e488ec1b2e",
+      "fingerprint_sha256": "7f56b64a96c7a953f1e868b8475af36b18e4e27ad1d0495f868435df7871c98f"
+    },
+    {
+      "file": "02 Prurient - If Jesus Lives Till 34.flac",
+      "duration_seconds": 287,
+      "sha256": "a52342e3256e3903d0c21b3324d54762242556709fcbfd3c52f517e5a1029e9e",
+      "fingerprint_sha256": "f24e14711ce45c3941e4ac780ade6b271898ff08e9bc03eb030304918aa40f52"
+    }
+  ]
 }

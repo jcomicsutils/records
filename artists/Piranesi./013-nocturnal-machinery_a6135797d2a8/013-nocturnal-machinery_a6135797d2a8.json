@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/013-nocturnal-machinery_a6135797d2a8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Nocturnal Machinery.flac",
+      "duration_seconds": 4872,
+      "sha256": "bf57281df42aa775e9ce5e2c290f42c3045bf868503569c250cd8f0d3879fb0e",
+      "fingerprint_sha256": "a6135797d2a85d36cde87326c68fe3d3d0ff21ba2ba8ea4d16ea7a8fea5943cf"
+    }
+  ]
 }

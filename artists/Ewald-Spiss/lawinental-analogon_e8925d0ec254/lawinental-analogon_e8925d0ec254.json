@@ -36,5 +36,74 @@
     "archive_org": {
       "url": "https://archive.org/details/lawinental-analogon_e8925d0ec254"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Lawinental - Einstieg.flac",
+      "duration_seconds": 137,
+      "sha256": "bf39aa6e99bd548d57b6e2b0579d7dd648168cf3d53b4166f8eccc31dc0fb7c5",
+      "fingerprint_sha256": "5c163833318cf7761ef173c2b268c40925e38ffecfa2d0837c3940833d39183c"
+    },
+    {
+      "file": "02 Ewald Spiss - Lawinental - Schlagen im Wasserschloss.flac",
+      "duration_seconds": 355,
+      "sha256": "054c8ad60a5283a49569b570d9203e970b91796ced9a7f970c4f056c69e68724",
+      "fingerprint_sha256": "263fd2e93e484dc009eb2b9d81bae87b389a3602986d0d20e549a41365cd62df"
+    },
+    {
+      "file": "03 Ewald Spiss - Lawinental - Geächz im Holz.flac",
+      "duration_seconds": 445,
+      "sha256": "ac2c4f8133934f5d8334ebdb829f16f4dce8fa4c95ebdceb6bfed56db01f9090",
+      "fingerprint_sha256": "c3364ae0c0410ce98387810609c1b2c26d9a85a1fd1b4cf481d27098fd42f2d2"
+    },
+    {
+      "file": "04 Ewald Spiss - Lawinental - Wasser weiter unten.flac",
+      "duration_seconds": 171,
+      "sha256": "127295d016bbccad262dc2a8fbbd6824cd173cd9bdcb8cab635527a61d447ee9",
+      "fingerprint_sha256": "e9983cadb381a2efe0fba27c438baa74866950ae0921f26e66babf6601509984"
+    },
+    {
+      "file": "05 Ewald Spiss - Lawinental - Wasser ist aus Blumen gemacht.flac",
+      "duration_seconds": 275,
+      "sha256": "38fc65541185b953ddceb0ee4687ff5d138ebaf06f08118e5f5de2883fd2b06a",
+      "fingerprint_sha256": "0c8c51e83006820d2135244ecf3d51df33f549b2ed12f1db93b0da29c30b2774"
+    },
+    {
+      "file": "06 Ewald Spiss - Lawinental - Das eiserne Tor zum Stein.flac",
+      "duration_seconds": 226,
+      "sha256": "f80ce622bcb8631ef072500eb77107582fae9b9e271191f958c7acf556906b99",
+      "fingerprint_sha256": "36ac0f59748af062373abc5b352e245559c876b179138c50129935be3777cef0"
+    },
+    {
+      "file": "07 Ewald Spiss - Lawinental - Geborgenes Erz.flac",
+      "duration_seconds": 232,
+      "sha256": "8cd13ba6a5a8bf96df03920bbfdbe177e861e3ca45acf33a29ceab8db7064946",
+      "fingerprint_sha256": "1fc442e8d3c9cc9035ce482dd999858a9bcd93acc4a0e348e0426431d3772cf3"
+    },
+    {
+      "file": "08 Ewald Spiss - Analogon - Viermetall I.flac",
+      "duration_seconds": 711,
+      "sha256": "7cd437a3ca6abecd16a49ab835208c36d1fa9759a697232d90340e3648678062",
+      "fingerprint_sha256": "47b4c063de245819303a1cba8d86ca1b935cb6ea2f94f64a176336dbf7636cda"
+    },
+    {
+      "file": "09 Ewald Spiss - Analogon - VIAD.flac",
+      "duration_seconds": 615,
+      "sha256": "2c4f56060ceff3db6dae9ba13d0d713364ecd24069fa67830b03c31f04cd5172",
+      "fingerprint_sha256": "13032578f9bb6b6a6aca37b8173022c92ad89126bfbab82a25a3eee34493c4ff"
+    },
+    {
+      "file": "10 Ewald Spiss - Analogon - Viermetall II (Interpretation von Chria).flac",
+      "duration_seconds": 441,
+      "sha256": "82d73326808c4f6a94554afa2382e5ee023b435e4b6cd8c4941e4adcb78d1a44",
+      "fingerprint_sha256": "454693881b15fab41e42483d34fea85960951bd7629a3b709d4257218d76788c"
+    },
+    {
+      "file": "11 Ewald Spiss - Analogon - Viermetall III und ferne Frömmigkeit.flac",
+      "duration_seconds": 93,
+      "sha256": "582f9f266e0b7af1d50c5007310fa43540c28ccc8a81cfe80a938f91bbedefdf",
+      "fingerprint_sha256": "35e51d16a07eb473228a12c2cb2ff43a13ac9a1710a7aa8a3140bf65ae2b8da0"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-devil-in-the-belfry_f8372b86f880"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Part I.flac",
+      "duration_seconds": 1086,
+      "sha256": "c0a7cdbc2f892fbbabaebf743ff6ebd3d8293a644a0d7c6dd6ec8ae4edb8bb51",
+      "fingerprint_sha256": "6562d17ed9201eec6a39cd13efbcad357071cd960df5d26ad8c29793c37b5b8c"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Part II.flac",
+      "duration_seconds": 1057,
+      "sha256": "70d72a8c2ce7ca0be9c8070c7fac33e003cfd512fe376b9162bbd17a46a7b075",
+      "fingerprint_sha256": "cc3640f1b05113e2f034b8b56a4e1f8d059bbcfc98a0dfbbde9d1059c3b57b71"
+    }
+  ]
 }

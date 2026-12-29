@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/selected-evil-and-death-works-2018-2019_6b76c57a533f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Evil Discharge (Pt. 1 & 2).mp3",
+      "duration_seconds": 321,
+      "sha256": "0a97b032e9498e42ee94acb50a296b77c9c49719a4b46bb4632420ee337392ad",
+      "fingerprint_sha256": "f1f4be704d04f8bb033c205468a4fded8d94fcce6b4a408cddf4af49a0afab4d"
+    },
+    {
+      "file": "02 Controlled Death - Evil Discharge (Pt. 3 & 4).mp3",
+      "duration_seconds": 271,
+      "sha256": "069951013f65c8d47c778fed6b3a61106e17e72bc1d362b4b575575f5a6d2b05",
+      "fingerprint_sha256": "ae7f5d0d5151e5ea07e2a12fb6dc51e0e437d4e458cc88fb20ca971f928e7616"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].mp3",
+      "duration_seconds": 898,
+      "sha256": "c179ad90cf0a2f0e2dbfa0880638560f73d9994f5ebb82eeae75a3877db4db5e",
+      "fingerprint_sha256": "08a56a51e3f8212f3a38f12ed85ef3e00849523478bacec228435ce4ed09d051"
+    },
+    {
+      "file": "04 Controlled Death - Black Lucifer Rising.mp3",
+      "duration_seconds": 875,
+      "sha256": "ff4936768c2d40aac7b2fc0ac9dadd3b40e113fbf2d0e5101a3915d58eb3f380",
+      "fingerprint_sha256": "e8ff82d5c7c93042d3fed04f89c7de45da32f6b8ceb5a1b5ee02fc5356d5e6d7"
+    },
+    {
+      "file": "05 Controlled Death - Death Trip (Unreleased).mp3",
+      "duration_seconds": 151,
+      "sha256": "3c199e14c64fce1dd5930bb0fd3fe885b191ef8e379ad7ff29e88642468c1072",
+      "fingerprint_sha256": "cc9e35ad3e91d5731c530b2d3425174718cc299b8cfcc3cadc1881ddf4ca93b4"
+    },
+    {
+      "file": "06 Controlled Death - Prayer for a Holy Death.mp3",
+      "duration_seconds": 911,
+      "sha256": "684edca77fd7261aa7a91be87562346d8c864ec657b1d8a46dda3e307792206d",
+      "fingerprint_sha256": "2233891cfada8949e0d45911a1f896475a3bebc8b829f8ec8ab90ee133bc4c74"
+    }
+  ]
 }

@@ -36,5 +36,26 @@
     "archive_org": {
       "url": "https://archive.org/details/musica-aeterna-laeta_c48624ee5119"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sergey Pakhomov - Musica Aeterna Laeta Pt.I.flac",
+      "duration_seconds": 4803,
+      "sha256": "9ff6c0e78ed9a44962c9c6f532a4daa0b0b6ca0964f2124c1f48c6edee05dd66",
+      "fingerprint_sha256": "6c31d004ec93b53fddb45321d53f9069631ff78d22108cf55e9c8ba9ddcad8e3"
+    },
+    {
+      "file": "02 Sergey Pakhomov - Musica Aeterna Laeta Pt.II.flac",
+      "duration_seconds": 4800,
+      "sha256": "25e14b4e4348218f96442050a2b3a1f9bc75e734890770b083996fdff93096fa",
+      "fingerprint_sha256": "61b34be1ddaf06ba8e4942103ef565db1a165c3a713542175f672a261b8b0b34"
+    },
+    {
+      "file": "03 Sergey Pakhomov - Musica Aeterna Laeta Pt.III.flac",
+      "duration_seconds": 4800,
+      "sha256": "4c9000aa5477a51c473776420601d61cea5efb0e8dcb799959ea4c7f0d060b9c",
+      "fingerprint_sha256": "8168885653a0d31bc18c3769ea81d47527ed43ed5bcab46ed2ea24215eab9a5e"
+    }
+  ]
 }

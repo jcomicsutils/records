@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/ritualistic-mutilation-in-the-bloody-darkness_befba07b8738"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 852,
+      "sha256": "8054f3937323eb528acd6a2db9e6d9d3f0014e3095a0c8e3a3c5e0a38d3e01ca",
+      "fingerprint_sha256": "29758e301b4cbac793d609e6ef81e7eca5cb89b834e7dc5bf308c96f44deb515"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].flac",
+      "duration_seconds": 880,
+      "sha256": "ddb2e088f9060f43179d296238427d03831abbd89f9c93d4efd95fa15e0993e3",
+      "fingerprint_sha256": "d8e60653111d2e3ad2e48ea9c8f020bc08acd8dd64cdc30938c904ae106e6989"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].flac",
+      "duration_seconds": 832,
+      "sha256": "a129c168be7b6a513aebbdff19f565833b936e56022f0fc51c10c364285eba22",
+      "fingerprint_sha256": "5cc7761620032145027350a59bc30330d4b688fdd048b920967260ccad71148f"
+    },
+    {
+      "file": "04 Controlled Death - [untitled].flac",
+      "duration_seconds": 901,
+      "sha256": "d7955fc2deba43fbccfaaea0c47784a8a07bac16c0b5539984540c6005437b65",
+      "fingerprint_sha256": "60ebefab98bb507c054371595c0a498d20d9aa106590fda1779b930d5859e0d5"
+    }
+  ]
 }

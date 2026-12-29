@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/whooping-cough_9d0289406ac0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Chime.flac",
+      "duration_seconds": 591,
+      "sha256": "9c8f4aa674933da63ad2c84ce03874a2a042c1d2d99d496dc0a4804999bdea76",
+      "fingerprint_sha256": "37681fc2818ee32ade36698c41b031a860aac1a3d7fdd6a92dd254b0a431373c"
+    },
+    {
+      "file": "02 Prurient - Chisel.flac",
+      "duration_seconds": 592,
+      "sha256": "9ca608de96579313b04f2cbac8b49439a563bccbd3c58e415984744b920b58bd",
+      "fingerprint_sha256": "9ad6e01e55e7c8a4b4d4f28b0cbad7224e7cc1fffa36e6099f408b109d257e52"
+    }
+  ]
 }

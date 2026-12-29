@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/electronic-city_0de239f23f57"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Called Upon to Help.flac",
+      "duration_seconds": 378,
+      "sha256": "488af888b589c5d3d5ad7eca7fbdb4376128237d633fe32e0bee315e3bd13ce8",
+      "fingerprint_sha256": "2dd5264b90619dd3b6253153936dec5deada06c07580d8d5bc3636c2f9ebcf3d"
+    },
+    {
+      "file": "02 Prurient - Ruined Makeup.flac",
+      "duration_seconds": 162,
+      "sha256": "09573944afe9b40f1e23cc103ee4abe531137281d2f6b749b780e5ed08684234",
+      "fingerprint_sha256": "7fad171b240461d9bd190a8cab9068bb9f6ee552fd3ca718dcea2fe6fc391289"
+    },
+    {
+      "file": "03 Prurient - Objects of the Grim Reaper.flac",
+      "duration_seconds": 149,
+      "sha256": "be420f2437b3001ccea6f0a7f24184aa42c67235590ea6d4c32d0c378046cd65",
+      "fingerprint_sha256": "ed5a5b55e3799d5d9bcc696eb21f15bd30a16b2a609335d8e1077025da0891a2"
+    },
+    {
+      "file": "04 Prurient - Electronic City (Evil Like Me).flac",
+      "duration_seconds": 356,
+      "sha256": "c108b3ac1ad80eb1d88aeeb866f061f69db72b28d58e92cd1b74d10bcb4dfeb2",
+      "fingerprint_sha256": "c412bf93f7537b211866c40e32f66a2321c97337bd72228c2d8972ab8d3b4f38"
+    }
+  ]
 }

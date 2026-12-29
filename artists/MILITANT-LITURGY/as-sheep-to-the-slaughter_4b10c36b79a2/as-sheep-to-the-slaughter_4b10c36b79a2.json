@@ -38,5 +38,80 @@
     "archive_org": {
       "url": "https://archive.org/details/as-sheep-to-the-slaughter_4b10c36b79a2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Victimes De Regime - A More Perfect Union.flac",
+      "duration_seconds": 316,
+      "sha256": "17ef0ff2d4e87e87dd3fec6749ebe9f37a77e4959025290fd4866d982fe4b919",
+      "fingerprint_sha256": "9ae2e2d7c03a1f00be7a22f4addace64e034d70a4ea47e6ec72db020633b3e78"
+    },
+    {
+      "file": "02 Victimes De Regime - Agenda 1.flac",
+      "duration_seconds": 484,
+      "sha256": "016acf229ad50229ac07706bb851df580e1aeab93d379911fd24b7a2fcf74efb",
+      "fingerprint_sha256": "e793cb0f609c5ddf2f21661c063a5ca7f0c78cacb91c8aa1b1a58fc5e557d8c0"
+    },
+    {
+      "file": "03 Victimes De Regime - American Combatants.flac",
+      "duration_seconds": 268,
+      "sha256": "35deaf4ed25327c623b76535903b7528b9630e4f86132da448657b3a70c9de90",
+      "fingerprint_sha256": "51a6621b6d0acb591cf1d6e8581b28e8657503b5bbc012db2f940513360479d8"
+    },
+    {
+      "file": "04 Victimes De Regime - The Name of the Empire.flac",
+      "duration_seconds": 489,
+      "sha256": "dc4942520215c95ab6865fe73b50d1e2f62e3c3175f53e06ab9427d9fb13c0a6",
+      "fingerprint_sha256": "bf17764e3ae996fe1494bdf376157524602f2dc3b36e6493cd8624dfb9ca74bd"
+    },
+    {
+      "file": "05 Victimes De Regime - Don't Worry I Am God.flac",
+      "duration_seconds": 297,
+      "sha256": "a4142a47378e49ca945de5869bd30caa36e30685c8496697e2af4a2887f8b160",
+      "fingerprint_sha256": "e505d6842e21ce666d90a5cdbe84b9283c69c406409df54e06a3f24cde17d191"
+    },
+    {
+      "file": "06 Victimes De Regime - Peace and Safety.flac",
+      "duration_seconds": 429,
+      "sha256": "8cb0522f0afebc84c4e919473511f4922a3090ca9b687eb94062ea8073d42807",
+      "fingerprint_sha256": "3895c8dcaa276a44aeace6663a887a9b66a3c387f2282660a85e1084d7d1f630"
+    },
+    {
+      "file": "07 Victimes De Regime - Rights of One Man.flac",
+      "duration_seconds": 443,
+      "sha256": "9b23464a8d56cb8709e0e3e55ec88c650b1793ca23c6bd3d3b6f99aafbeb9d66",
+      "fingerprint_sha256": "648a1277e3fcb5b5cb178db846a8cf42902f0ad96cfbb8687a1904e84aebb3c8"
+    },
+    {
+      "file": "08 Victimes De Regime - Sheep to the Slaughter.flac",
+      "duration_seconds": 343,
+      "sha256": "69ba7379f443b5bae89c7242e5aadd57f2c74612617a6056cad786a7cd78ab6d",
+      "fingerprint_sha256": "d8f3ff37f2fc78fb818b9a2025e668b2c44968a7ee0147bb194c24d5d82ac810"
+    },
+    {
+      "file": "09 Victimes De Regime - When History Repeats Itself.flac",
+      "duration_seconds": 421,
+      "sha256": "0c0c0d27cecbf4624fd7b2d36ee5601a1e20f06a677c73b05ccb1379f76ff1d4",
+      "fingerprint_sha256": "04a297512ead2e6e7715ebe4a3d9c97666d3d25009008a5f1331661a9e556f94"
+    },
+    {
+      "file": "10 Victimes De Regime - The Danger in Thought.flac",
+      "duration_seconds": 190,
+      "sha256": "23b1c41d73e6980d0153bf13b7fc6870b6d5c8cefcb3cc9d24c2ee1a826f29c6",
+      "fingerprint_sha256": "b3a50cd472e6021f2b2302b4dd96669de06f6a7e74088a3e096dbb79544cd94f"
+    },
+    {
+      "file": "11 Victimes De Regime - The Media Is a Lie.flac",
+      "duration_seconds": 557,
+      "sha256": "8fa84281cf0db9861808912f0dbbff8e76d039cf4d8b4e91ac8b21f380ebcd77",
+      "fingerprint_sha256": "9b54a47ee26dbeb1b2b1569bc8f60774ca1dcdf0485ce057103db99bf9155793"
+    },
+    {
+      "file": "12 Victimes De Regime - It Will All End in Fire.flac",
+      "duration_seconds": 257,
+      "sha256": "f26ae9cb5e53ac0eaa570e2251ab61af1d8d4510bf3f3a8cfedf4c0846ec5423",
+      "fingerprint_sha256": "6e3665989d5fd2ce828ac24bdde826391b51043186b751fa0780b52133560052"
+    }
+  ]
 }

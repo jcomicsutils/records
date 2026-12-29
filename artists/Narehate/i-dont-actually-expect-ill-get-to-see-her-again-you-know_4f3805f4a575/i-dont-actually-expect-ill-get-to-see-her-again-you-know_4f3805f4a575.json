@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-dont-actually-expect-ill-get-to-see-her-again-you-know_4f3805f4a575"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - That was just my heart speaking.flac",
+      "duration_seconds": 5401,
+      "sha256": "441e7be1fd306868496b2f9a6041e5203a25d34d75e7cbc8976caed916f81de4",
+      "fingerprint_sha256": "4f3805f4a575fb803a06a0082850ca9a2e18a92109158e21c08bd709a9083777"
+    }
+  ]
 }

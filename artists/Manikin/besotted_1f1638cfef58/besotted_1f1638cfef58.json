@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/besotted_1f1638cfef58"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Manikin - Besotted.flac",
+      "duration_seconds": 1360,
+      "sha256": "8913c865ea41303a6bcf66b72abb124b6d7ff49f454c3570e0222e6ae74134c9",
+      "fingerprint_sha256": "1f1638cfef58695f563ef3f1ecbd81b4becc96ee59d09c306154e8fdbabafcbc"
+    }
+  ]
 }

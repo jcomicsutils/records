@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/symphony-for-the-black-murder_edb6cd64071a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 290,
+      "sha256": "c8c73d9ef0809d28112bf6bec4258d6b6a603f3f68d56c35e6b0db3155205d17",
+      "fingerprint_sha256": "b54426de89f95b79751ce22fd25e1d68d67d0c188537fd05e0502402edc3ac3b"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].flac",
+      "duration_seconds": 198,
+      "sha256": "fa17d7037460c5fbc1757e4672b4987c521b7a55d6bb67719fc64b995c1b3202",
+      "fingerprint_sha256": "cb0461e9b1aa0658ab6f8de474bdc815fc01ebb577806317a6dbda24dac77925"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].flac",
+      "duration_seconds": 286,
+      "sha256": "d483a88cd502575b25e85e8f5124c38b2e4655eec641e9958b8b3faabd4b7418",
+      "fingerprint_sha256": "7ca6c1beefd06f5406e8949e48ae0957786ef8707bc5f4f5fdd1ded0f90eaa27"
+    },
+    {
+      "file": "04 Controlled Death - [untitled].flac",
+      "duration_seconds": 170,
+      "sha256": "a149fc4aecc9c17c5221d0bfa077388749d7401eb0371e702a0c72acd2fd8255",
+      "fingerprint_sha256": "08feb5d70f691aeb2812634862a16ef288e7388663f69622d56640ca5c00672c"
+    },
+    {
+      "file": "05 Controlled Death - [untitled].flac",
+      "duration_seconds": 164,
+      "sha256": "081f9a2f4558d6108dc726fd6d0a079f7f89476136d9a82f6591ede6eac949b8",
+      "fingerprint_sha256": "adcaa795ca6b3963b218487576ac0edef11568347546f0da0a8bfc497146d8c1"
+    },
+    {
+      "file": "06 Controlled Death - [untitled].flac",
+      "duration_seconds": 146,
+      "sha256": "31ff41d423e21828e11b84c5b188eaa91c263e2256c7fafb365d457a1eff1331",
+      "fingerprint_sha256": "02de95b8dcf4c8e26cb30eb98fbea42027b0f46626661f0ad2518638cbabbf26"
+    },
+    {
+      "file": "07 Controlled Death - [untitled].flac",
+      "duration_seconds": 98,
+      "sha256": "e18989e5713df3be3e49875af6f3bbc8cb48b30462d3ec00943769fc8d3272a7",
+      "fingerprint_sha256": "b4d3bd81443b730f1ab2e4c46fd53a26a26ecd50b4ca0df6232739f49467b746"
+    },
+    {
+      "file": "08 Controlled Death - [untitled].flac",
+      "duration_seconds": 366,
+      "sha256": "609871b6e7a1fc68b6059b0f92b32bde3ebafc383d7d27a16df2c81fb267727f",
+      "fingerprint_sha256": "755d31c999341505c23f0bc2a896432c9ca2b3d4e14addaa6ede1b29f1e732e6"
+    },
+    {
+      "file": "09 Controlled Death - [untitled].flac",
+      "duration_seconds": 165,
+      "sha256": "4e33157a952ef51f434c47c489d7307eedd356d64cb538df54cf6999dd950bd1",
+      "fingerprint_sha256": "99a99814b4b0f0d3ebed27b757c436eb19c19a02175cdbdec94197aa7ae9cf0f"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/023-the-lone-and-level-sands-stretch-far-away_e970f42f3c84"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Lone and Level Sands Stretch Far Away.flac",
+      "duration_seconds": 2640,
+      "sha256": "52b05f49672083c2e919c2ec3225a0371c12d563d7d3a4fed50e1ff991b2a872",
+      "fingerprint_sha256": "e970f42f3c848ba0f522342a5d4103029b50779d6f139088c59caa78960149ff"
+    }
+  ]
 }

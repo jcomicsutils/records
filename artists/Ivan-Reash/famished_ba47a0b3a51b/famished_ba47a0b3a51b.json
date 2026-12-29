@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/famished_ba47a0b3a51b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Famished.flac",
+      "duration_seconds": 586,
+      "sha256": "7113de33f036b80bdeecada8c6c268b474fef5dc8fc33a718ac161e946ca7979",
+      "fingerprint_sha256": "8720e3a2892374db53b0eac09fb0abf327e52cad3e73be0445fc7b525e8555af"
+    },
+    {
+      "file": "02 Ivan Reash - In.flac",
+      "duration_seconds": 612,
+      "sha256": "51139a68ef0669f440c96a352769bc05c6c531f718a67aaa153f905d6fe2fe39",
+      "fingerprint_sha256": "e41e6963c3d2bdf51926ec700e6cb7a28810e866639d56ac51ec0c73f70b7034"
+    },
+    {
+      "file": "03 Ivan Reash - Four.flac",
+      "duration_seconds": 995,
+      "sha256": "aa5d58961a8228830ef42013271bc7aa7595d2325edfb0f9f3d3f944a62e0a75",
+      "fingerprint_sha256": "f610a2f64dc0efe25bc4a40987aa583a0b5790d779ca5f76f379b3f4d7140d6c"
+    },
+    {
+      "file": "04 Ivan Reash - Parts.flac",
+      "duration_seconds": 1238,
+      "sha256": "39e77064e1ac69cce65bdfd97fd4793803348f7a382c8b1cbd523f4e27895259",
+      "fingerprint_sha256": "e2ec774adbf9a074c0b3a7c93ddc521f5437fa436020a3a05244ba07d94269d2"
+    }
+  ]
 }

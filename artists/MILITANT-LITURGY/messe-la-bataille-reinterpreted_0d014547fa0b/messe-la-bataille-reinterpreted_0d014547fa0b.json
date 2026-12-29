@@ -39,5 +39,38 @@
     "archive_org": {
       "url": "https://archive.org/details/messe-la-bataille-reinterpreted_0d014547fa0b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Kyrie (Reinterpreted).flac",
+      "duration_seconds": 1847,
+      "sha256": "b829660cedbfcaac5e51e0939dde0d2f121b093e5b7b4d7633bdce102f327c0c",
+      "fingerprint_sha256": "5e71487a8a6c75c09ab55b7d3a3a37ad84d90aa517fab88464b8753e2b0690cf"
+    },
+    {
+      "file": "02 The Ambient Hermit - Gloria (Reinterpreted).flac",
+      "duration_seconds": 1782,
+      "sha256": "25f6cd6bee32535f5df9afd8e68795d114e050fe20de057ef24ee1aae21be7da",
+      "fingerprint_sha256": "68a383651411c151c152b1fe601238617785c374bf6353495c50a0616f8ba46a"
+    },
+    {
+      "file": "03 The Ambient Hermit - Credo (Reinterpreted).flac",
+      "duration_seconds": 2453,
+      "sha256": "c7ff0fe897ce6a2f05aa4c942c5ee26f01c4ec86ab7549a7ea3f3b7834324e50",
+      "fingerprint_sha256": "fb7e5b51d9a0f4afac64975b866a0f6ad018ce0d435421732176f94bac165bca"
+    },
+    {
+      "file": "04 The Ambient Hermit - Sanctus (Reinterpreted).flac",
+      "duration_seconds": 1680,
+      "sha256": "9cf5531fd68b3005b63ce40ab4f30aa53876dfa460238f3c238c6c3ecd2d048e",
+      "fingerprint_sha256": "5fa04b3ff1bf442ba4ffaa68a9118245999dbc3880ea5b9f2dc1f4b54f6f85a2"
+    },
+    {
+      "file": "05 The Ambient Hermit - Agnus Dei (Reinterpreted).flac",
+      "duration_seconds": 2192,
+      "sha256": "58dfedaf6c238010bec223cc4cdd0b449b1c1f9dfa5cd5a824bdfc67d58f0d9a",
+      "fingerprint_sha256": "caadeabbc3783f8992305e874ceab354eb38c4a5f705a5c2c4a98c892d0c6adb"
+    }
+  ]
 }

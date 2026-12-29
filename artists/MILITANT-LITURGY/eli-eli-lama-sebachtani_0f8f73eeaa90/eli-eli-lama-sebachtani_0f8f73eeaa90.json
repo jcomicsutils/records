@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/eli-eli-lama-sebachtani_0f8f73eeaa90"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Eli, eli lama sebachtani.flac",
+      "duration_seconds": 3485,
+      "sha256": "40554a0aca676f21a241213ce3ff46ef1e1ff167a53f495dfe3b93b8320865fe",
+      "fingerprint_sha256": "0f8f73eeaa9034e03bec37b535946a941c6d09ef32f54ffa43c0096c7f2d30ac"
+    }
+  ]
 }

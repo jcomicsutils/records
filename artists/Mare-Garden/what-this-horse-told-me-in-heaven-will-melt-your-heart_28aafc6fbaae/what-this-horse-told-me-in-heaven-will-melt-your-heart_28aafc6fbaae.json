@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/what-this-horse-told-me-in-heaven-will-melt-your-heart_28aafc6fbaae"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mare Garden - Awaiting Execution by Farming Tools.flac",
+      "duration_seconds": 1079,
+      "sha256": "d733a84aa22287413c79d5a91b251663421308f5903ed017bd86a9478b346c35",
+      "fingerprint_sha256": "28aafc6fbaaec0b69915503396a2bb57f9637c58131d29fa154f20c1114e53b2"
+    }
+  ]
 }

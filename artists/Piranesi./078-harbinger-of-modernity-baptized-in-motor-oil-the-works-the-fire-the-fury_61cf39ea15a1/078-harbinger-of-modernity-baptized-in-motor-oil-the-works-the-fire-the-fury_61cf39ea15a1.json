@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/078-harbinger-of-modernity-baptized-in-motor-oil-the-works-the-fire-the-fury_61cf39ea15a1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Harbinger of Modernity, Baptized in Motor Oil The Works! The Fire! The Fury!.flac",
+      "duration_seconds": 2275,
+      "sha256": "c4ede0a206b8e5d60cc42c1baedd81c3c32d2d719d95c98984942dc47fc8fcb9",
+      "fingerprint_sha256": "61cf39ea15a13a33a006007674c4ad5d0d07c287ab1d9ec149dafea8451ebcfb"
+    }
+  ]
 }

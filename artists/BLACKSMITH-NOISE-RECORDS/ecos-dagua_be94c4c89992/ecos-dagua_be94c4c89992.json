@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ecos-dagua_be94c4c89992"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hyhan - Ecos d'água.flac",
+      "duration_seconds": 236,
+      "sha256": "e449dff50246547737f108194e095d1b882e113a6396f88edfcafed98292e1be",
+      "fingerprint_sha256": "be94c4c89992ae05eb406e9bc6b3fb16d1ae6b9888041d41e50a988c869c7f55"
+    }
+  ]
 }

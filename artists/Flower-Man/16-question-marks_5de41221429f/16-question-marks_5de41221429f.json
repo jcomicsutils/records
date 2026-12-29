@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/16-question-marks_5de41221429f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - [untitled].mp3",
+      "duration_seconds": 818,
+      "sha256": "ddacb9af878c3f13ff3b6a0917e5b40844bc15d9d993cb8bd86c671f7f93b3ee",
+      "fingerprint_sha256": "de00b865a9254f121f99b9883089706190ede073678af73439d111580bd8ee76"
+    },
+    {
+      "file": "02 Flower Man - [untitled].mp3",
+      "duration_seconds": 770,
+      "sha256": "a7b5234ac115475db4d8ec8d4ae835743d694db2432a1d0793dfe754f2ef7b94",
+      "fingerprint_sha256": "8aeb98af0f626e446072b53636ce3a9eaa5eb3a589e294106c9f374e93e1be66"
+    }
+  ]
 }

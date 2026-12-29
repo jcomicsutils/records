@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/then-in-shadow_02dece42cefc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Fast Flora Lights II.flac",
+      "duration_seconds": 43,
+      "sha256": "26d9a85cf3ab8965b0e74759747467c0b80f3385dd465adcc717d9e050a5d8e5",
+      "fingerprint_sha256": "c49cff900745b3479dee34a9bf6c2d8694e0f18eb4039001897387a95ea24304"
+    },
+    {
+      "file": "02 Metal Rouge - Lucid Dreaming at Bohemian Grove.flac",
+      "duration_seconds": 1020,
+      "sha256": "2ed28d8a9fec6778ffb98bcab7027120c8b6d2c5754ff99af8cd33dcf3df37e6",
+      "fingerprint_sha256": "94f05d40fc8bfbbca0c6ac29cd2ae1888e5b829f880ff286f844c1a4fbca9e52"
+    },
+    {
+      "file": "03 Metal Rouge - Grey Area II.flac",
+      "duration_seconds": 373,
+      "sha256": "cb94bb0bd426b78a84c98e45577d0a1d3df597eba107dace3d366fa4d03d887f",
+      "fingerprint_sha256": "be4e5a7228e5b2ebcc9e72d7c44947665cffa75e23ee0aa01ab24604c9b26ba4"
+    },
+    {
+      "file": "04 Metal Rouge - Haze Underbelly.flac",
+      "duration_seconds": 355,
+      "sha256": "edb112814751dccc93f24cb0210476c12691ab368f4651294fe7e9157932c29d",
+      "fingerprint_sha256": "2e99a7a19289677ab30d92b0de39ef56da9981763f8b3932483d533f59609620"
+    },
+    {
+      "file": "05 Metal Rouge - Tsuki Ni Nari.flac",
+      "duration_seconds": 771,
+      "sha256": "95016d565962baae7cb602584828d9710ad0d29f78686f89f2c91ec73957496d",
+      "fingerprint_sha256": "efa1ebd2b4b45ca4902dcab1b0a8eb5e20cfd7451561c1caf21b47ea96ad4942"
+    },
+    {
+      "file": "06 Metal Rouge - Grey Area III.flac",
+      "duration_seconds": 400,
+      "sha256": "58c3cc66344409710f1bb9fbaa02b1140a091db8efd75452d3af06d1f5e580ab",
+      "fingerprint_sha256": "90e6a93d4711016edeee757932f56df1be5498bbb41d8b7da156423b6053ece4"
+    }
+  ]
 }

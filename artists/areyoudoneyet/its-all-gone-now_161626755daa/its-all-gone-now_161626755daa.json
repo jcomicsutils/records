@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/its-all-gone-now_161626755daa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 shivering fox & pinniped - even as i hold onto our promises, i know they mean nothing to you.flac",
+      "duration_seconds": 600,
+      "sha256": "cbcc5a86538adc531ddd517a4182df44bcc94622f9e28f31c4370ff851ae3036",
+      "fingerprint_sha256": "bbd0962384bab528588cb5759e58017c86dfc591906442e63521f606b3327340"
+    },
+    {
+      "file": "02 - if i could have shown you what i would have given up during our last hours together, i would have broken it all down and done something otherwise.flac",
+      "duration_seconds": 1801,
+      "sha256": "a60c2e406419d3e425cd49db3d94beae6975f6002f8053117deef62f522a842e",
+      "fingerprint_sha256": "2dfbe23aa6ef1c0fdf7d4ce3c798cf852e27f15e6d2430e9712942d619ce7b04"
+    }
+  ]
 }

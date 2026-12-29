@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/038-heartbeat-hivemind_79ad6fb41cec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Heartbeat Hivemind.flac",
+      "duration_seconds": 1120,
+      "sha256": "cbbfa9d903b1a43be2ce7ab84afc60e6afb26c7f1fad44f50c696f81cd921c88",
+      "fingerprint_sha256": "79ad6fb41cec17de932094a5cd27cd2d56e0dbf61bfc893bf5d4918cc4c36765"
+    }
+  ]
 }

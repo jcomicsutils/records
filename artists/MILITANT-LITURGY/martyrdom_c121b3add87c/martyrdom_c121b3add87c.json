@@ -31,5 +31,32 @@
     "archive_org": {
       "url": "https://archive.org/details/martyrdom_c121b3add87c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart & Hailing Her Heavens - Martyrdom I.flac",
+      "duration_seconds": 324,
+      "sha256": "7b0fdcb72cf6cc490b200475eeab8381cd9c0c1cf86b3b2f904f30623130d701",
+      "fingerprint_sha256": "c804d6a9bc437602914ec89296992bc4bc6629f13860a3cfe7caa3c7bf39ca64"
+    },
+    {
+      "file": "02 Contrite Heart & Hailing Her Heavens - Martyrdom II.flac",
+      "duration_seconds": 325,
+      "sha256": "7228125c346c6fd3028801dae6f171fbe1ab1bd3aa992358f9489261821042dd",
+      "fingerprint_sha256": "1da8f0d404fbb3bc3bbe91b7e7f2dc14e0b550746625df9d041bcbc81c96fab5"
+    },
+    {
+      "file": "03 Contrite Heart & Hailing Her Heavens - Martyrdom III.flac",
+      "duration_seconds": 262,
+      "sha256": "e702d841efa893832773eb36deb3eb856990c06bcc59520609b5fb45e2ca8b25",
+      "fingerprint_sha256": "ebd663bb6b3f762ed5956a11ef3fb5feb79e645ee70f29348007b00f0f6cbc19"
+    },
+    {
+      "file": "04 Contrite Heart & Hailing Her Heavens - The Trembling Joy.flac",
+      "duration_seconds": 257,
+      "sha256": "f61fb62509bedaaf44268b74cc9c838b7bc49c3ee9853bfe1a28fc9e392af9d7",
+      "fingerprint_sha256": "066ee4d099b6c9606a41d1045352c186112c52eb7f7f0d9ea3e19276c70941bd"
+    }
+  ]
 }

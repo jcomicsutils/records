@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/yes-she-quietly-repeated-to-herself-the-angels-see-this-and-understand-it_09bcfca25094"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - She felt a more naked kind of peace now the trees, the road, the rain, even the night, all radiated.flac",
+      "duration_seconds": 3583,
+      "sha256": "27243bab2f7fc6009009e3bb3d007b2d9e79caf02d9101f9e4169bd57389a2e9",
+      "fingerprint_sha256": "09bcfca25094e0e6f94276e4c18b486ea624a565c5aae37c3d3ae7044d20c316"
+    }
+  ]
 }

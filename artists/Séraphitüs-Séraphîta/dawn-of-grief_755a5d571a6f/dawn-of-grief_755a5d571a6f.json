@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/dawn-of-grief_755a5d571a6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Dawn of Grief.flac",
+      "duration_seconds": 959,
+      "sha256": "b382dc0608086cfb106e6e6fa1ef8401ba2a72f37d1b00d555206c3f91d14ea6",
+      "fingerprint_sha256": "1bf4e0cf9b94d368fba31c69097c97e4f46d2fe01ce871d5d4d68f3e5bfe9c5b"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Desperate Search for Meaning.flac",
+      "duration_seconds": 1152,
+      "sha256": "189476c5827d33354e2c44c767f8a508c376a7153df4273cdb918ac691eaf20b",
+      "fingerprint_sha256": "df87728f638825c34d0c96fcb7cfb594bd9932c541064e52f9b1ca68f12f6539"
+    }
+  ]
 }

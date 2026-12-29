@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/crowded-out-memory_0b6ae8a44df9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Crowded.mp3",
+      "duration_seconds": 343,
+      "sha256": "3297dfef76c51dc6ea14449887d5aff98e7434a89674689493348add0649369a",
+      "fingerprint_sha256": "df4767887d0f2276a0c4750484e2446c534e877fe6ca19cf862f5003c621c62f"
+    },
+    {
+      "file": "02 Caboladies - Out.mp3",
+      "duration_seconds": 1123,
+      "sha256": "ab40f01da0110531514b255677b11840f87d653deec329ef5f1dbde8428144c9",
+      "fingerprint_sha256": "bc01cd6d55ee7265301edcb7b3480ecbb08af20a993ed6d0bb82c6cae12c6f19"
+    },
+    {
+      "file": "03 Caboladies - Memory.mp3",
+      "duration_seconds": 421,
+      "sha256": "44b7d993df8ad02ce7737064c1d2e23b60d3392ab26e4e0acf26e119d4fb6877",
+      "fingerprint_sha256": "b3b7282cf354e6a624f72ed12dfaaee080d8b0923e38190cb242707c3bea2062"
+    }
+  ]
 }

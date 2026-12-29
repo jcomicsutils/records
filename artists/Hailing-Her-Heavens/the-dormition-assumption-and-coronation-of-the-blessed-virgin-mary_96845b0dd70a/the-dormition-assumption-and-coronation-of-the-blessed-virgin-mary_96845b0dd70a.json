@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-dormition-assumption-and-coronation-of-the-blessed-virgin-mary_96845b0dd70a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - The Dormition of the Blessed Virgin Mary.flac",
+      "duration_seconds": 462,
+      "sha256": "a3984be36a42c5ec3f7bb624c6b4032259f2ef4421ee53b1eaab941e132aeff0",
+      "fingerprint_sha256": "897ed76335a2aa632b017d2a4fe2a6285adcc70cd5b8fb27322c8e061607bf83"
+    },
+    {
+      "file": "02 Hailing Her Heavens - The Assumption of the Blessed Virgin Mary.flac",
+      "duration_seconds": 462,
+      "sha256": "747cbab95a363cccd15571aead67b30a14944624d997c9c802c4fb39693bdf63",
+      "fingerprint_sha256": "e4102536937f5b9f241752ccbb2cf1f415e63eff7591204201ac781fe832a4cd"
+    },
+    {
+      "file": "03 Hailing Her Heavens - The Coronation of the Blessed Virgin Mary.flac",
+      "duration_seconds": 462,
+      "sha256": "df712747909c1dbffb4cd0922c6c4bef4368b0f12ad4c033a6cd0d2f0312eb81",
+      "fingerprint_sha256": "7d8ca6d46f591d1b21d5f8447d7122b400f32d16be5d68bbe8552611524c6111"
+    }
+  ]
 }

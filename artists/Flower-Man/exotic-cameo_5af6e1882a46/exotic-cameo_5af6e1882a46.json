@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/exotic-cameo_5af6e1882a46"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - Behind The Habit Wheel.flac",
+      "duration_seconds": 247,
+      "sha256": "bcb75b4791e46a36c59835bee7e3c464e9e4fe3734991e8e6d17b60b65d9966c",
+      "fingerprint_sha256": "f5d051d750c1a9140463f61abbee69ffd5088ba262b7faf236cf72fbe7c91d84"
+    },
+    {
+      "file": "02 Flower Man - Exotic Cameo.flac",
+      "duration_seconds": 63,
+      "sha256": "0c743cb8f85afc66a58df1938a00c2fa3dd5ffc980f19be027196c4d07d7e73a",
+      "fingerprint_sha256": "14cf7113b394f055a88823179a1f831a8a27267da1498b63c490bc8dab129d04"
+    },
+    {
+      "file": "03 Flower Man - Channeling.flac",
+      "duration_seconds": 104,
+      "sha256": "4e67c480080d0bd2eb0c3e484db9810b21d1b44f9151a297f94cdecde2ede832",
+      "fingerprint_sha256": "f0a576d031e476eef76dc6b8e5084a3ee183d3f51b0c67b79f6217e2f402fa15"
+    },
+    {
+      "file": "04 Flower Man - Isn't It Nice To Say Hello Again.flac",
+      "duration_seconds": 27,
+      "sha256": "1df71cce85313d389f3db0766d67a9fab6a9ec03a2e7ebd4e80b04548769e53b",
+      "fingerprint_sha256": "1618b2c919c8d1741428a8c2be9857297d7f4004171e61bff0067fd843380d69"
+    },
+    {
+      "file": "05 Flower Man - Neptune's Nose.flac",
+      "duration_seconds": 102,
+      "sha256": "75d13d736f4e06e09aed87dd84f0f6e81bddfb67e4390dc1f32d66387476aac4",
+      "fingerprint_sha256": "d0fe6c2425325c00ae4e653ad25a0c563a62e973b3022bf7a80616646631cbd9"
+    },
+    {
+      "file": "06 Flower Man - Closed Circuit Seance.flac",
+      "duration_seconds": 139,
+      "sha256": "dc5a29d5a31338e6c649a0f7d0b91e0dc156a11310755e02c2a2caed38c75671",
+      "fingerprint_sha256": "4fc1a50ac15e1508f0094b4ed96bdd879f857705cfb32a34b8365ab0cfea89b1"
+    },
+    {
+      "file": "07 Flower Man - Post Op Distant Lands.flac",
+      "duration_seconds": 201,
+      "sha256": "7e37c596ee55418d61bbf3cecb0e6538a14cf6d68523be4cb4bea6a0f6fa3f98",
+      "fingerprint_sha256": "1baee8d2b48a33717da617d61ef27e5c4a6df152e30efd652adbef438d6e7a80"
+    },
+    {
+      "file": "08 Flower Man - Swirling.flac",
+      "duration_seconds": 95,
+      "sha256": "4831b4bc2f4f61e9363663da8307590bf616531231ad0a326c82a2761da8996d",
+      "fingerprint_sha256": "c651d1b18cdc523351c25fdd28329e63c84d713d38bc018081cd5f2b143f8844"
+    },
+    {
+      "file": "09 Flower Man - Have You Just Been Rewinding.flac",
+      "duration_seconds": 58,
+      "sha256": "7dc80d938ed9ff79e10ab608d92d7032f4b862b8bed2951cf80010db5d3b1152",
+      "fingerprint_sha256": "af8119d1b0dc846570aba8c8aa6815cf0329d469d3fa91a846da79ee2efd94ee"
+    },
+    {
+      "file": "10 Flower Man - Memory Screen.flac",
+      "duration_seconds": 54,
+      "sha256": "6eb14e4fe751ee34d1c9a087ad591133214de3851fc6bdd0a5252ccaa92e89ba",
+      "fingerprint_sha256": "8fcf903c745c5d3cc3713047e62443116a7b42e94423970c1db058a558710028"
+    },
+    {
+      "file": "11 Flower Man - Perhaps We're Floating On.flac",
+      "duration_seconds": 343,
+      "sha256": "cc6f4c3e752623c83ba1691afd9851a49aa55aca154e2f3b121f4ca0583c965f",
+      "fingerprint_sha256": "0713d46c64d3873fa5bfcc6edd4b04a2589f67d3a39aab7ca94b2b37ce22ab18"
+    },
+    {
+      "file": "12 Flower Man - Mirrors In Orbit.flac",
+      "duration_seconds": 181,
+      "sha256": "e44416905a53acf5cce9a3957c48fad6b91baf4d8dc6f168e191d9cfe11b61e9",
+      "fingerprint_sha256": "32862544dcc53c836c8e61a423d504b783e52370210838c9410671dd37912693"
+    }
+  ]
 }

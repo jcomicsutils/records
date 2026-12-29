@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/zunfushi_2ac44d5f4b2f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 尊富士 (Takerufuji) Pt. I.flac",
+      "duration_seconds": 404,
+      "sha256": "043fcd9995f4747c1845480a7c936c9893292447ac80e595496d1b7975a2447c",
+      "fingerprint_sha256": "e9d4517eea7571904137cc73f2a354978100517810f04c6e982ee1cccbc368f2"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 尊富士 (Takerufuji) Pt. II.flac",
+      "duration_seconds": 339,
+      "sha256": "9c3cffd2618c814ca8d35b51ab6c1d7bfcd9dee8bbcd9cb1f66d0b323eee3e32",
+      "fingerprint_sha256": "4bb372b6289ff8480f6e75201e52e04dc28b78f3a393f23c8f7fac94acb9f5f3"
+    }
+  ]
 }

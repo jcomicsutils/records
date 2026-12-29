@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/mirror-shards_ccabdf6148a6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Substak + Séraphitüs-Séraphîta - Shard I — Substak.flac",
+      "duration_seconds": 360,
+      "sha256": "53763c593869eb41e6ec1e8889f956fd253c9f90fdd626e8b5b8c316cf04d1b3",
+      "fingerprint_sha256": "05a78169d91a559e15d12e69f4cedf1c451f2ca40b15f7c5d3939b1cbb58be86"
+    },
+    {
+      "file": "02 Substak + Séraphitüs-Séraphîta - Shard II — Substak.flac",
+      "duration_seconds": 476,
+      "sha256": "5ef00f6130545736b228c8f68daf45a851e88e6ccf6be8e1d6420ab9fbee25cb",
+      "fingerprint_sha256": "b8d1ff40f1ce2342d6cb4a620397734f390fedeb7e62b6f71e946cf7d140a147"
+    },
+    {
+      "file": "03 Substak + Séraphitüs-Séraphîta - Shard III — Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 194,
+      "sha256": "fd31398bbc8676e538f4980f66e26b9a2d6ac6465efb46025efa21cc0d3a21fb",
+      "fingerprint_sha256": "cfdee2abc0fcd944a668d78f3aabb5ccc6034a7a67fc06c241ae5b24a2cdf9c8"
+    },
+    {
+      "file": "04 Substak + Séraphitüs-Séraphîta - Shard IV — Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 464,
+      "sha256": "165550c6c3d9ace556bbd6ddd966409e3023ecf9289268e9f8f0fddee7dab966",
+      "fingerprint_sha256": "7cdd7bbc5c29924604106cd408edd69f3215fe40dd6e42a7259d8d344b83ac56"
+    },
+    {
+      "file": "05 Substak + Séraphitüs-Séraphîta - Shard V — Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 240,
+      "sha256": "66f58352cc4dd50e1fed62790597a74fd7f2203bbdf0837cae4d2f8194e49b93",
+      "fingerprint_sha256": "ef00771f4a20bff5fc239237ad9baad9fcf31ec347e2d9ba019279721c97fcf3"
+    }
+  ]
 }

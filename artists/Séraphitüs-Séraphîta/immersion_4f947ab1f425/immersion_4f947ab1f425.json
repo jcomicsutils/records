@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/immersion_4f947ab1f425"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Immersion I.flac",
+      "duration_seconds": 523,
+      "sha256": "537a3fbea42ab5cea7c6c8d53e94b2a6a66fd594ffa24b547383a7d39d63b4c2",
+      "fingerprint_sha256": "bd266fdba9ddcd1c0b7e65a33f6ab2df3d071af2d93bbbab5f9ad6fe784fab6f"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Immersion II.flac",
+      "duration_seconds": 439,
+      "sha256": "1108c597f06bd54fff571e99efb7612ee64eee0c84410cbd9a0574186538e586",
+      "fingerprint_sha256": "5310dc3d1c55398fb373cfae86e4924ee47974f3b08b3214d377ccb6b6404170"
+    }
+  ]
 }

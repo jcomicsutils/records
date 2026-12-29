@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ceremonial-junk_9d2c62e97cea"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Ceremonial Junk.flac",
+      "duration_seconds": 1295,
+      "sha256": "89dc0921a966190015fe803de39e5842c735b4ef986efd8794b2af8a1c530360",
+      "fingerprint_sha256": "9d2c62e97ceae425d11982e5c7610dac5b5fda09c17b637dda9ffba27dd126bb"
+    }
+  ]
 }

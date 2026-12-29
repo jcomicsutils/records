@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/electrice-the-girl-who-defies-electricity_50a9a6fceecd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Electrice — The Girl Who Defies Electricity.flac",
+      "duration_seconds": 808,
+      "sha256": "05a2e3e6c23e5b8940f54c50f54f81c655a9f54797a8ef48c71a9d5f49ee28c1",
+      "fingerprint_sha256": "50a9a6fceecd19f97d893fcbca28968c266b4c67f458beec21c0a2b60900dff6"
+    }
+  ]
 }

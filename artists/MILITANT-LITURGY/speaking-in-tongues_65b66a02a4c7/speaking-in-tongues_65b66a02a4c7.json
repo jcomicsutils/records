@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/speaking-in-tongues_65b66a02a4c7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Veni, sancte spiritus.flac",
+      "duration_seconds": 99,
+      "sha256": "ce7832afd328c6bb3638d2635cdf7881c9ee8815caf11e3c9ed1abe8af40f8c3",
+      "fingerprint_sha256": "1c558812fa51ea9fcbfcfdb06198ceeb5d375cf05c4abf79e56f0260fd5ac6c6"
+    },
+    {
+      "file": "02 Fabio Keiner - Veni, paper pauperum.flac",
+      "duration_seconds": 152,
+      "sha256": "6d35be14953d8bf5087f7d2966c903e7c0d3dd2df70826ed3f540ef547ca6548",
+      "fingerprint_sha256": "baa43202300f1e08672a8f6dc3142f4005e93d7cb270de415bafb29800cc3016"
+    },
+    {
+      "file": "03 Fabio Keiner - O, Lux Beatissima.flac",
+      "duration_seconds": 133,
+      "sha256": "d00252ec54703bd6395e1dda02521a4c3672a0aa8eae54c2a48077f4c608b0e3",
+      "fingerprint_sha256": "7b667739ee77eefd193b1cd61c41e782a071343573aa1aff7b0fc2d039296cac"
+    },
+    {
+      "file": "04 Fabio Keiner - Nihil est in homine.flac",
+      "duration_seconds": 184,
+      "sha256": "cd5db070df1cde9f8c48cfdc7d900e22e355b40b43906a835fe127aaf7ed8749",
+      "fingerprint_sha256": "724b7d198e7a6936c06efb568b2afa18a545f2031e0487ff7db4f68763f73979"
+    },
+    {
+      "file": "05 Fabio Keiner - Pentecostes.flac",
+      "duration_seconds": 1368,
+      "sha256": "7792d1caa1dbc6ca39f80afd84b982bb9d72a85377f057f0592c6a161ba2cf37",
+      "fingerprint_sha256": "cc4ffb0e770a9a826115cc4c958c7e73cdd491ad48975562aeb644d480542128"
+    },
+    {
+      "file": "06 Fabio Keiner - Da virtutis meritum.flac",
+      "duration_seconds": 268,
+      "sha256": "86f301169afc6cc8a778556828b9c7c88ffb8343f820b67ab82778a3c56edd3f",
+      "fingerprint_sha256": "36d3521656db72e7b5b8dc2ea3952051f8ac0783babc6c1fad3c013e6d51f282"
+    },
+    {
+      "file": "07 Fabio Keiner - Sacrum Septenarium.flac",
+      "duration_seconds": 169,
+      "sha256": "ec5dbf745c2d28ab788782d02b8840d395cd907c399b94d3f5d57cbf78d79f26",
+      "fingerprint_sha256": "4d4c6b1dfebbb2e48adfb378479082198c9bf806f654dc73b15026fbd9af8185"
+    }
+  ]
 }

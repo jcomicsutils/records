@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/serenita-per-i-morti-viventi_ef03ad703882"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rudolf Eb.er + Controlled Death - Serenità per i morti viventi - I.mp3",
+      "duration_seconds": 688,
+      "sha256": "cf31c4d82e9f50ef12861c2c4a2ce644b9bb49ebed991fb41e5cb1324113b9dc",
+      "fingerprint_sha256": "303c7d5e1dc4d796f75eefc72431d99d676e7179fe9714520f30a46fd767c45e"
+    },
+    {
+      "file": "02 Rudolf Eb.er + Controlled Death - Serenità per i morti viventi - II.mp3",
+      "duration_seconds": 689,
+      "sha256": "561a922de7fe709018c38846ba2f8372fb8ff0e95f7df07d52119aa619cd2963",
+      "fingerprint_sha256": "1756daf97ade4b05cc96f5470e3e3774e1b03721500b54744b605e5675c6d69e"
+    }
+  ]
 }

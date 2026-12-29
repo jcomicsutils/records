@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/snail-on-a-razor_a29af5a29bcb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hototogisu & Prurient - Flashing, Like the Wind.flac",
+      "duration_seconds": 2249,
+      "sha256": "dbb3899503b28ef2b9048ed33d398c5a07cea40c43fba373a24152659a6d47c0",
+      "fingerprint_sha256": "976770bb0f74c0e38210a386f601e2b10238abb8d918f6ec840d352580431c2d"
+    },
+    {
+      "file": "02 Hototogisu & Prurient - Snail on a Razor.flac",
+      "duration_seconds": 938,
+      "sha256": "9970ffbf1181d1442306de27dcfa54215475fcc4fa3c9d9cadfa8c0d7e093c6e",
+      "fingerprint_sha256": "9d67815b88e2c3430a2a1678579fa3d2f8eb68ba448951ff4201cc664e87e7ad"
+    },
+    {
+      "file": "03 Hototogisu & Prurient - This Is Now.flac",
+      "duration_seconds": 1007,
+      "sha256": "6a350b6564853c3501762c96694368ef8e11be2c5236124038686efb654e84a2",
+      "fingerprint_sha256": "9d81f2c2d5d2c21433aafaf13b1732c16d7ecb6c557111520d53169468bb4958"
+    }
+  ]
 }

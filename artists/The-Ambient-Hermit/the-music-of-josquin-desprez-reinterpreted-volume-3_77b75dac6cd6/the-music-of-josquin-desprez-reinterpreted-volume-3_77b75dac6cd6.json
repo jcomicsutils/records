@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-music-of-josquin-desprez-reinterpreted-volume-3_77b75dac6cd6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Si congié prens (Reinterpreted).flac",
+      "duration_seconds": 2310,
+      "sha256": "3a9a9165b1b675ad1613e525d5ff38a052d4d8b01afefcbe868d1f2d66b02e8c",
+      "fingerprint_sha256": "85eacbe12ef3ea5bcced0b9519a3802472d3d3588d4dfa94b0373abe5045a606"
+    },
+    {
+      "file": "02 The Ambient Hermit - Allegez moy (Reinterpreted).flac",
+      "duration_seconds": 1050,
+      "sha256": "dea4b3de1a412f1d2343f88a982bbb3335060edc1248279c4b67cfaff0dd2887",
+      "fingerprint_sha256": "787a456658cbdade7a63fdd009b2e2ba3f404bef4caa1bbc23cc4ad8099e4fc4"
+    },
+    {
+      "file": "03 The Ambient Hermit - Vous l'arez s'il vous plaist (Reinterpreted).flac",
+      "duration_seconds": 1300,
+      "sha256": "d00f09b6a5b7556934cd2d8a45ed2de049ad6cc3d03ea3870beb4a19ee28cd79",
+      "fingerprint_sha256": "04f0bf78bbf66a433501279f30a3366ef5e80a33283c59dbdda16927cab1e04a"
+    }
+  ]
 }

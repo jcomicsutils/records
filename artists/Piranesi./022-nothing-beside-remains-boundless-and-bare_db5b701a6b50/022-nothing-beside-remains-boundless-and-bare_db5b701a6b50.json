@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/022-nothing-beside-remains-boundless-and-bare_db5b701a6b50"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Nothing Beside Remains, Boundless and Bare.flac",
+      "duration_seconds": 2288,
+      "sha256": "67fd3848164a32b0da02fc169aac585ebf01559e7552a37ab0de8be85fc9f14f",
+      "fingerprint_sha256": "db5b701a6b50dc268f4dcf20e481dfae9ee777618b6335bf6fbaa59f3ad43908"
+    }
+  ]
 }

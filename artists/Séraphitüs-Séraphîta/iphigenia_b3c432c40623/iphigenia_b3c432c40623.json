@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/iphigenia_b3c432c40623"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Intro The Grecian Princess.flac",
+      "duration_seconds": 62,
+      "sha256": "f5ff05a1ca1edebf2acd6b7ced59c26fc7f34fca80306c07a54f1dd8b6f974f5",
+      "fingerprint_sha256": "5e3caebaf324d9095045bd1c43010df123daab4d2a89e4b1fc105d6946edd2c8"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Oh, Immovable Law of Heaven!.flac",
+      "duration_seconds": 211,
+      "sha256": "8d33a7952e1e5051ab142abe44f7c8b7851ff78f8dff164b62265e0b7c42cf73",
+      "fingerprint_sha256": "9996299ec09632c7d3160b6bc410ebfd74ca3ced6bf9c2b73d2ac600116e8496"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - With Noble Blood.flac",
+      "duration_seconds": 94,
+      "sha256": "73d3ba75c82fe025e8e49ecd9371343d2d4daba91c002829f9452f1310ce3ae4",
+      "fingerprint_sha256": "f0a310c44a51187cd41b7ef3ef05285d47d9ec85766ca4e72fbb8ede319312c2"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - To the Altar (Funereal Interlude).flac",
+      "duration_seconds": 91,
+      "sha256": "295afc53750e2caf9e1e5b1f6068863bc231818042c5d852e39084be58d90c36",
+      "fingerprint_sha256": "22322ff6763d86eb47c326f3449ada61ca08d0fe643f5fec9649336924bf96d6"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Taken to Live Amongst the Gods.flac",
+      "duration_seconds": 160,
+      "sha256": "e1773a09d11cf90e45326fe63bb332ae4d9cadb72e546c16f70ee3119592082d",
+      "fingerprint_sha256": "1d248c87705191605c9c73eeafca96737bac19407b8cca211634190cb562841f"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - And In Her Place, A Deer.flac",
+      "duration_seconds": 233,
+      "sha256": "fbe9c323516677b0d29fd121d1827b0187d73e751e4fbee63d4e5e0ae4049a04",
+      "fingerprint_sha256": "dd15717d545e901d6889c9850a8f5387c761857e817f6acafcf8237664ad687d"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - Outro Reunion With Orestes.flac",
+      "duration_seconds": 170,
+      "sha256": "a605002bf6b101237d98ab03a997cb205a6ebdf58e65206131bcacc3ef50f3c5",
+      "fingerprint_sha256": "58dbe26b8ed32958afb99e87e484a1edab5baa2e9be7371980ecfe950de92cce"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta - Bonus Track Quotidian (Schwarzer Tag Remix) [Lydian Fields + Taken to Live Amongst the Gods].flac",
+      "duration_seconds": 271,
+      "sha256": "cb18f8d7696594106f37aba1d837e6092ea8ee74cfb943fb9e68607bdddf27a1",
+      "fingerprint_sha256": "eee27c69ab13bb45f197a6d49359c92d0c2359773fc152d4af338f3ec63a66da"
+    }
+  ]
 }

@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/my-favorite-star-went-to-heaven-today_7edd00abd2fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 KG - my favorite star went to heaven today.flac",
+      "duration_seconds": 1062,
+      "sha256": "1dec39871b3f283e4ec273d6727674e7083be5330280d719479dcd4a2734d049",
+      "fingerprint_sha256": "7edd00abd2fc9f270b09356dd0ccdd5deb36abe18c82da6ab5c02c8dcc6e6d07"
+    }
+  ]
 }

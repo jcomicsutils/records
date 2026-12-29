@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/black-lucifer-rising_26f2296fc25a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 897,
+      "sha256": "bc54c2fe68f0c16419274c4ee74541e3e8284ab5c59b9a44c1fbc401a419c531",
+      "fingerprint_sha256": "d8c517e2e1453dd301697c22f48ac7e375b663621945eeb31086a28a896478fa"
+    },
+    {
+      "file": "02 Controlled Death - Black Lucifer Rising.flac",
+      "duration_seconds": 874,
+      "sha256": "338072f8204ac36c1f0c3b55192fc35d0f646f198549f734e45ed72788ff7884",
+      "fingerprint_sha256": "0d9b899262a7a791659ae6442c06b004c96373ac7a89d2e2a64623d87924342c"
+    }
+  ]
 }

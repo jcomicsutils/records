@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/104-let-not-light-see-my-black-and-deep-desires_c64515bb2d37"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Let Not Light See My Black and Deep Desires.flac",
+      "duration_seconds": 2796,
+      "sha256": "6a10adf3e3c0cb3ff0797477128b139a2d9aedc12ef460e1f8863ece408ff776",
+      "fingerprint_sha256": "c64515bb2d37462c09af3a8befdb41c2a6fc600c62e4a68abe455aefce3e1417"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/249wqdet.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Under the Control of a Loving Disposition.flac",
+      "duration_seconds": 2684,
+      "sha256": "3fe9335009246473c2db73a91565b5caaf4cb46f8b58ddb23fd8484b4f669dac",
+      "fingerprint_sha256": "95c530d977ee76a637c7d528d11bce20bf6f5916c2aa4fe9697ea857bb560d41"
+    }
+  ]
 }

@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/zweite-ubung_f576758e40b1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Zweite Übung.flac",
+      "duration_seconds": 928,
+      "sha256": "a5e6a2ccc118318e182005cf472065a03755a0e4c865dd072ef7293398fc6185",
+      "fingerprint_sha256": "894b651145bea734b54620e11d40434151b8a5e8bccc866f420077d8f496f0cd"
+    },
+    {
+      "file": "02 Ewald Spiss - Klavierstück.flac",
+      "duration_seconds": 631,
+      "sha256": "55980da6d8459c3869475366e641ea5e3e0865698c58e48bda017f43099f6111",
+      "fingerprint_sha256": "9b5bb7fc1a9a3a3d277716fb934553cab1d62bbdbe1b205ea0ad79215a066575"
+    },
+    {
+      "file": "03 Ewald Spiss - Versuch für Strings 1.flac",
+      "duration_seconds": 54,
+      "sha256": "df9c9162433b61df05f94f1c940ae9dd49daf290be71a2e75ab0f2e3105b9077",
+      "fingerprint_sha256": "8e789fd6d1f7824045e8e178432d672e3547bfc2a686c811bdff3cf2b37802a5"
+    },
+    {
+      "file": "04 Ewald Spiss - Versuch für Strings 2.flac",
+      "duration_seconds": 170,
+      "sha256": "cca82111909814242afaa1abac96d38b60736b1b844cd10f72c722ea45a142ce",
+      "fingerprint_sha256": "58552f7bd2c8d6d12f55c4fa91427eabb22741262c97307393cff151e3c6c49b"
+    },
+    {
+      "file": "05 Ewald Spiss - Versuch für Strings 3.flac",
+      "duration_seconds": 49,
+      "sha256": "1917b6b7138e6e8f6984f6b5d31d5523d52cf86fa10f395b020e10fffae37636",
+      "fingerprint_sha256": "c06acc70df81521ce5696d8b5205171da56e7f7637c9cc09ef9b5e827a19ae18"
+    }
+  ]
 }

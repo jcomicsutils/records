@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/live-blood_e943b53cc6cf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Blood-A The Blood Primal Tongue Ascension.mp3",
+      "duration_seconds": 1846,
+      "sha256": "70f8e7c22967512ddadecf8f6f0f06d334518019854a5c0b3d8ee99723d305c7",
+      "fingerprint_sha256": "6484796204d543082208e762b40b9465dbbf4293f1f3cd8054f69ca0252af56b"
+    },
+    {
+      "file": "02 Vasilisk - Blood-B Pundarika Photongnoul Into the Circle Elephant's Memories The Holy Mountain.mp3",
+      "duration_seconds": 1550,
+      "sha256": "771ed54ca1d75ddd131f285a6a779d3a0c2867fb9784454ff3b04773a91a2071",
+      "fingerprint_sha256": "307feb7436ba56870d89a2dc5e18b5b70ba7b3c8ac3296e02d76f52edfbba7ec"
+    }
+  ]
 }

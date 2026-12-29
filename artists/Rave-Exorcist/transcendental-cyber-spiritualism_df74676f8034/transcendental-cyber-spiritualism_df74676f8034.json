@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/transcendental-cyber-spiritualism_df74676f8034"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rave Exorcist - Transcendental Cyber Spiritualism.flac",
+      "duration_seconds": 902,
+      "sha256": "8859210af4c53196ac606a7af8e62dcfe64dd92b701c8be0867f473fde777525",
+      "fingerprint_sha256": "df74676f80346dfdf57c3067a28f0057387106933448d6586f9adcb21c588af7"
+    }
+  ]
 }

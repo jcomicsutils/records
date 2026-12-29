@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/rubber-bullets_773cb23b42b8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Stone Steps.flac",
+      "duration_seconds": 598,
+      "sha256": "2b1e9fbf29778e218c48bb9f9b3198c06866a653ee2d4b048edf266ab5e298d1",
+      "fingerprint_sha256": "18e3b4511813da80bcd450a420c2000b32190a0aab7b3ac470ae9a9ca29bf5e0"
+    },
+    {
+      "file": "02 Prurient - Fetid Lily.flac",
+      "duration_seconds": 596,
+      "sha256": "2c40bdda4832803409bb619b862f5b837dfb8fdc2b366df4628d5b65928972d6",
+      "fingerprint_sha256": "bb198a7f7075c0d1a27095ed7d1adaba73cff8aef54d888943b8244218e50985"
+    }
+  ]
 }

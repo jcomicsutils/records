@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/moctezuma-y-cortes_dbe93cf305d4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Saint Elisabeth - Moctezuma.flac",
+      "duration_seconds": 1537,
+      "sha256": "3f12734a0404137998ef2111292b5efc68c8f1380c0243a002fdd9f38f5ab6d4",
+      "fingerprint_sha256": "201d7903e930ce13d96c626f25db72facd01c29c32bc0e3a7b889e9677e777ff"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + Saint Elisabeth - Cortés.flac",
+      "duration_seconds": 632,
+      "sha256": "9968e0041883107507254f4816c54e66f4753ff15d1392da26af6ce4fcf465c3",
+      "fingerprint_sha256": "1cce06af01ed5b5ad7b4a78e9d4f598b30552c9a1ac6f150aafbafdadb2996ae"
+    }
+  ]
 }

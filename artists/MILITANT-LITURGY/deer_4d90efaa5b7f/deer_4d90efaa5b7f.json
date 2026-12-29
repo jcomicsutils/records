@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/deer_4d90efaa5b7f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Deer.flac",
+      "duration_seconds": 2124,
+      "sha256": "3ecc5b4f7e35a8c8c0da6d02526bd3daf9c5165d029431f4eaf2ead5eb0c9e77",
+      "fingerprint_sha256": "4d90efaa5b7f7c2a97ab7244f5082be02e88ceba4525b85b0193c856d17aa26f"
+    }
+  ]
 }

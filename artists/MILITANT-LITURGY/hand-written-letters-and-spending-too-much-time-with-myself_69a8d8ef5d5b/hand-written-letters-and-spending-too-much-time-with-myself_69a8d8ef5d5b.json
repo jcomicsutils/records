@@ -45,5 +45,122 @@
     "archive_org": {
       "url": "https://archive.org/details/hand-written-letters-and-spending-too-much-time-with-myself_69a8d8ef5d5b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Dolly Part 1.flac",
+      "duration_seconds": 122,
+      "sha256": "8c033802af109a982b7f6e29036180cd4ffe2bb1bb334484e3e55ffdb40e44b0",
+      "fingerprint_sha256": "b2d8cb57be7c1a0a793da76981388800d46fa7a03223746486a31ead8483e6b4"
+    },
+    {
+      "file": "02 Ivan Reash - Prelude no.1.flac",
+      "duration_seconds": 308,
+      "sha256": "369e34cd99012235a87c0352812b997812e0911f33bf3da4057ebb673c6ee085",
+      "fingerprint_sha256": "04e4160d661db4e2864ee4ae7f4bc28a4233998c0debe60b449559305e78cecc"
+    },
+    {
+      "file": "03 Ivan Reash - Shopping for Clothes no.1.flac",
+      "duration_seconds": 97,
+      "sha256": "c0c09219d9abfab51943b028defebd5fcd7efa51e82bdb3fd7ca205926d22077",
+      "fingerprint_sha256": "27fd8ccb09fbf36ca552c49aaa989f592a2f47639dbcbe296c6761181800b898"
+    },
+    {
+      "file": "04 Ivan Reash - Shopping for Clothes no.2.flac",
+      "duration_seconds": 687,
+      "sha256": "f92bbdd3a9c60743401d872b2cfad857bc91895603a9f82d6803ecff659de316",
+      "fingerprint_sha256": "5911a26acd80ad971291ff74403131a3d43f6b9fafbecf384e8170cf1315093c"
+    },
+    {
+      "file": "05 Ivan Reash - Break.flac",
+      "duration_seconds": 85,
+      "sha256": "ab24ff6d77ebbe650f4a2aaeadc2ae64ab33ca25a6d393e67a88eadf6a2fa2e2",
+      "fingerprint_sha256": "5decfa3e3ba9334e6eb35263aacbd2624405b51fce45d1ec2afd9e996d4ba503"
+    },
+    {
+      "file": "06 Ivan Reash - Break 2.flac",
+      "duration_seconds": 86,
+      "sha256": "6aa950d3d588455a0b3f237ac2dc24ba63be75cb47235e78862bf95ef8923814",
+      "fingerprint_sha256": "f4b8a2fbca3357d83bf6927015dc922518e7a7653de8e5fe3ff2a9e792b8fda4"
+    },
+    {
+      "file": "07 Ivan Reash - Dolly Part 2.flac",
+      "duration_seconds": 351,
+      "sha256": "20ab55d26fede068a4a148de723d53ebd1b11c8a41c3a77acb1141be6fe412e8",
+      "fingerprint_sha256": "94074973d026305a469caa5dacc7edfb50146da03262c0eb6e7d8f3326e83a13"
+    },
+    {
+      "file": "08 Ivan Reash - Prelude no.2.flac",
+      "duration_seconds": 371,
+      "sha256": "40dccc73440ff1aa557cd2c3d43d2a3f290ac5b9cf8390bc7b0323d349d89b93",
+      "fingerprint_sha256": "1a4c45e11924f0296ccc16d827ac8adbd5eeffd7b9169f9f3e9dccfd7f2b722d"
+    },
+    {
+      "file": "09 Ivan Reash - Crushing Small Birds.flac",
+      "duration_seconds": 614,
+      "sha256": "810a48175d3b4a60e1824369ec2664418c609f637f5f154276f3206870f827bf",
+      "fingerprint_sha256": "037501dc7fa75a3e51abb76b307753b1d0d8a96259a3c4abe7a6cf12b770e06d"
+    },
+    {
+      "file": "10 Ivan Reash - Laß Mich Sterben no.1.flac",
+      "duration_seconds": 324,
+      "sha256": "bab8684405a5ed86c7664ef976e1137b39fab78d78ff4ec0fa7885a77f060bf5",
+      "fingerprint_sha256": "4530d707889f272a179f4f5651c73e4e7ee3b5ff1126749e8d5e6f6f3bd30752"
+    },
+    {
+      "file": "11 Ivan Reash - Laß Mich Sterben no.2.flac",
+      "duration_seconds": 413,
+      "sha256": "ce6fbc5ae429d094939a67521365fd2fde89cd2ebedb6cf31d041382095fd3bd",
+      "fingerprint_sha256": "25debbf3bd15fc6fe461772c5b1f0dc81ee21b92ba3ce19edd70bc3818433b7a"
+    },
+    {
+      "file": "12 Ivan Reash - Prelude no.3.flac",
+      "duration_seconds": 403,
+      "sha256": "46d673b470acd7ac8b2bef46550667d0f60e672fddc8259de54ac5543bc70a83",
+      "fingerprint_sha256": "de4a0d992f63e8d9834916f668855695c2083cf23b02ad192d7d9b6a424d6db6"
+    },
+    {
+      "file": "13 Ivan Reash - Laß Mich Sterben no.3.flac",
+      "duration_seconds": 834,
+      "sha256": "4a9ca7a0c3953141adbbf32cb969cc0dc8dc311dde7042c6540f0ebfca8f118b",
+      "fingerprint_sha256": "ce6ae82936342839477bf35d6c1be10860561168ba6c7a523b129f333d9ea9c4"
+    },
+    {
+      "file": "14 Ivan Reash - Laß Mich Sterben no.4.flac",
+      "duration_seconds": 637,
+      "sha256": "befbec06b6d9025ded422097565babb639c8fbe49346e3c3913d25756af4e617",
+      "fingerprint_sha256": "fc81c26588a6ca74ead5b4d41ded2cda06c3d310f19916120023120b1fcd8b0d"
+    },
+    {
+      "file": "15 Ivan Reash - Hold Me.flac",
+      "duration_seconds": 422,
+      "sha256": "f99e8e53eae6f1164847ad159cfda43151fc9aaaf4eeb7d1c0fe43b4e2891d8e",
+      "fingerprint_sha256": "267a1e5e42172fcf8611e46a8f6839362f8e360056765e1c7c5d1c8d4544d149"
+    },
+    {
+      "file": "16 Ivan Reash - And Please.flac",
+      "duration_seconds": 146,
+      "sha256": "ae86287515ec91c86ed97f8cfe50784991d8a01b6a0dff01b0a72301d59a6bf9",
+      "fingerprint_sha256": "afd2ec6a7e5cee939e1352d5fcc3feb3a30be95dadd12565ec6861cde44ad146"
+    },
+    {
+      "file": "17 Ivan Reash - Dont Ever.flac",
+      "duration_seconds": 126,
+      "sha256": "555ce62a34f633793d11b20127042bc8f314b66dc4448b4e2d1bf105bf287872",
+      "fingerprint_sha256": "fc86a1f584fd4f20a1dc83f11ca75ccb307528d2c9e5b1db5d7ba27ad8f9053b"
+    },
+    {
+      "file": "18 Ivan Reash - Let Me.flac",
+      "duration_seconds": 194,
+      "sha256": "9f67b0c69f0c17cf9612f92b8c44c0c0b7721a743ebb0ed90a8f080c931a8f10",
+      "fingerprint_sha256": "b9dad53e30d051ab743a40b421f102f25988b3e3314de29ada0985053cf04e91"
+    },
+    {
+      "file": "19 Ivan Reash - Go Back.flac",
+      "duration_seconds": 145,
+      "sha256": "45bfd257942967afe8cd16dd3ddc2606360f456e1f7571b0cc5b2c8d95ef7022",
+      "fingerprint_sha256": "2cfd97c98bd77afbab957333403d71c6446279ca63f40ec5f58106b7797adbee"
+    }
+  ]
 }

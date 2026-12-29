@@ -36,5 +36,74 @@
     "archive_org": {
       "url": "https://archive.org/details/mkwaju_61073f42901d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - The Core of Africa.mp3",
+      "duration_seconds": 111,
+      "sha256": "70481ade48233254f6236e272e5f06b4327343c57079e08f3955ecefd9be6027",
+      "fingerprint_sha256": "9ca27f899cbdd1ff2d5a53a8abd9b8093f511a1212a9cc55f4cfb376a25d10bf"
+    },
+    {
+      "file": "02 Vasilisk - You Are Not the Target.mp3",
+      "duration_seconds": 327,
+      "sha256": "5a1b23d8afcbc7058a931ba85cd12fd06695fee6b996e42792c43d987324a3bf",
+      "fingerprint_sha256": "5834e801b59dc32c809362c88abc07a5fb236133749361ccfee55465d550450f"
+    },
+    {
+      "file": "03 Vasilisk - Photongnoul.mp3",
+      "duration_seconds": 207,
+      "sha256": "3b5bcbddf5b62a5925b3dab653d832468cbdda67c0c85b56eedaa4417d656e9f",
+      "fingerprint_sha256": "7367e9f48cfdec3cecea0b74a01b9034d47e21de400416f172bcfc5a814a6c25"
+    },
+    {
+      "file": "04 Vasilisk - Mkwaju I.mp3",
+      "duration_seconds": 261,
+      "sha256": "5d9ece76cf0d51d4a86eec6b691f349a87a1518880cca2e9e1eda49a764722b9",
+      "fingerprint_sha256": "f1f99003c2bcfd5005e31b3526a15070d063ee3e57f174ca62782f5f48b1174b"
+    },
+    {
+      "file": "05 Vasilisk - The Spirit as Ancestor.mp3",
+      "duration_seconds": 462,
+      "sha256": "7db9928973a9bd8d92a5a590118c26a46164d8eb10383c44c938aa5f1f66862e",
+      "fingerprint_sha256": "de6e06ec441181ec73b9108cc54aa74b02a50905382af0102d78b52977bb7111"
+    },
+    {
+      "file": "06 Vasilisk - Woza Moya!.mp3",
+      "duration_seconds": 76,
+      "sha256": "9be6f3b8d642c184c569298882cdc1cf88c558d852485fce96e796b423acb50c",
+      "fingerprint_sha256": "f8daca848000e4fa906b02dfe7a76fcfc188cf1f224e166c3af98be453217628"
+    },
+    {
+      "file": "07 Vasilisk - Fangs and Claws.mp3",
+      "duration_seconds": 247,
+      "sha256": "6a65d483272ccdbe6516138cad68ce54301f5a9b8994ad33411143125bddf1b5",
+      "fingerprint_sha256": "f0e16a1b1ffe444e27c08459e11d4d7fa808096a475728973887b1259d760b28"
+    },
+    {
+      "file": "08 Vasilisk - The Holy Mountain.mp3",
+      "duration_seconds": 321,
+      "sha256": "c5f6bb9b27d27eb48ce69721b61d5e9f46ccf67331d40a94514e900c784614dc",
+      "fingerprint_sha256": "ced603ccc5d4835cd2ab2ec0370465415b45d63a84fe6c1d3efa5217593dd118"
+    },
+    {
+      "file": "09 Vasilisk - And Dying Is All.mp3",
+      "duration_seconds": 506,
+      "sha256": "6311b56ef1ae4f51a5314201a356051ff93ec6f417d8cfee264e1fdea9c75e39",
+      "fingerprint_sha256": "4403817d61e96c486fac83d4c565bb33133952bd5c3d44a30901ec08d9e0191d"
+    },
+    {
+      "file": "10 Vasilisk - Mkwaju II.mp3",
+      "duration_seconds": 188,
+      "sha256": "f32c4794d2892abc0dc4dc4e6f86b206582718989849f6054974154c5fa20786",
+      "fingerprint_sha256": "5b24fbfad542712004c445a7e5b6c8c7a5970aaee30782002ce455d50d42058a"
+    },
+    {
+      "file": "11 Vasilisk - Elephant's Memories.mp3",
+      "duration_seconds": 282,
+      "sha256": "cf420ba255b523973b2e11fe04f51f1ad101668a0828a24de87c2323dba26102",
+      "fingerprint_sha256": "e798e75c13783d1287a0199b88173a376a56f247a488b6d8d1f9f4b503abe351"
+    }
+  ]
 }

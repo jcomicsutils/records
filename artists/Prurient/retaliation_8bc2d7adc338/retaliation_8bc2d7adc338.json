@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/retaliation_8bc2d7adc338"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Interred as Paupers.flac",
+      "duration_seconds": 97,
+      "sha256": "ab33144c99fb6ff772b04566d2128b87ea9b0faefa137e528045b5bfcc620ac0",
+      "fingerprint_sha256": "eae4ae9a2e36d8eef0aa5a5779ed9e4236ccfbab0263b408e33fef9f9eebe75f"
+    },
+    {
+      "file": "02 Prurient - Sex Without Feeling.flac",
+      "duration_seconds": 580,
+      "sha256": "bfa054a6d64f9adc2454ca04e486f0627813f3c25c58bc7b6e91a53235e7aab5",
+      "fingerprint_sha256": "308932cc3d8a52a99ebcbe50c513fd2f8d70494a2b85c05d5e67f91fd900387b"
+    },
+    {
+      "file": "03 Prurient - Looking in the Wrong River.flac",
+      "duration_seconds": 178,
+      "sha256": "4b0c5866318253e8065d2397fc28ff0ea27d50fb1f67d7340c961eb3505c9a8a",
+      "fingerprint_sha256": "e04ca6bc1138cc4ba8801ce89317633580f8c9fb2c0d2142552514e9105ace91"
+    },
+    {
+      "file": "04 Prurient - Some Pain Has to Be Endured.flac",
+      "duration_seconds": 676,
+      "sha256": "cf1de8e763dbf4c8a8a237eb2505a2f4ae5dec5c5aafe8908f775eb127527b79",
+      "fingerprint_sha256": "1fd058fca464fb104975e537606010885a44254f2358f1a0f85a43c7a718f6e1"
+    },
+    {
+      "file": "05 Prurient - Deep Freeze '79.flac",
+      "duration_seconds": 248,
+      "sha256": "706e2e4ae28dc2fd2efcd9a6ba99774bce315de0b3b9f3491ed12b30db717a4b",
+      "fingerprint_sha256": "f220822c757c22c4b5e5d4bc415071cdbbb4c40eee713e8b343899c7b5a39b4b"
+    },
+    {
+      "file": "06 Prurient - Retaliation.flac",
+      "duration_seconds": 393,
+      "sha256": "e9a5a0709e29a6ab72a508c39748226a9d3a791cc1c77f3950774ed54449aef9",
+      "fingerprint_sha256": "7983fbf78e2f7b640cf6cbebc05fa8db6e77615262e93ffe75b35cb2c2ab8eb7"
+    },
+    {
+      "file": "07 Prurient - Cat and Mouse Control.flac",
+      "duration_seconds": 726,
+      "sha256": "67c3e5f2aed193290eac1fc479a6304a5648706dc4ad01dae56f5580f1212309",
+      "fingerprint_sha256": "bab551013d1e3e1ca00d2da0d45a82044959f9976a9b7b5b73a86b1a92a0eeb9"
+    }
+  ]
 }

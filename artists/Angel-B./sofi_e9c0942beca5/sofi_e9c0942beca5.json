@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/sofi_e9c0942beca5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - 2012 - 2025.flac",
+      "duration_seconds": 2572,
+      "sha256": "458c834c478f19d0368711d8e911f30c091f794b4b43f3c30c0c9d0763a2b7aa",
+      "fingerprint_sha256": "e9c0942beca5b1ac82ab42c9314880698771d1c7e5ab818969708884d832a1de"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants-iv_841c8a3dc5d9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 8 (Serbian).flac",
+      "duration_seconds": 1799,
+      "sha256": "e9e9977b96aaba2f4ab6385d5f38d10fdbd9d217ef896d418088000b43edde28",
+      "fingerprint_sha256": "14878ea6fbe289ced3437d08be4bf8c0989436b2d973002efd35f3d764db1b2a"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 9 (Arabic).flac",
+      "duration_seconds": 1722,
+      "sha256": "b7bb85ef31d05de891ef0b0b25f2fb18be6cbcc1c5db3c2a77ad12a06f4c0adb",
+      "fingerprint_sha256": "dd267f0cac7045cd4863a57854d564cf7189e95e7f55f3adad3bd13211c4fcbd"
+    }
+  ]
 }

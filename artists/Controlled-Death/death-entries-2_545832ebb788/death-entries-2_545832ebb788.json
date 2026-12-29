@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/death-entries-2_545832ebb788"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Death Entries 2A.flac",
+      "duration_seconds": 961,
+      "sha256": "93dfabea21200a21684f4e4fdb3448d7495d0f532f20030125dfa2a6e053b273",
+      "fingerprint_sha256": "044ba01db56a08e737a69d39e2807e0e728edef5f8492ee77bb43a615510ccf7"
+    },
+    {
+      "file": "02 Controlled Death - Death Entries 2B.flac",
+      "duration_seconds": 951,
+      "sha256": "13c02970ceb7ecd575fd4c656665c3d90e6510d014a747ba5b632da712648d04",
+      "fingerprint_sha256": "9c375be6d327d6683fb0a40fd15049df70b52ea8751bd033a38f55781814414b"
+    }
+  ]
 }

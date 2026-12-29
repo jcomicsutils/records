@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/through-the-window_6f4f089082fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Through the Window.flac",
+      "duration_seconds": 1061,
+      "sha256": "8103c564c509bf7d4028da93f0e6fef2d59e3f63b98d9758f6f0113bc59b4025",
+      "fingerprint_sha256": "7a8345bad0a1d7cedfb6c754392bc699dd4291ba444d7fd5fbe280e073ad1a0d"
+    },
+    {
+      "file": "02 Prurient - Terracotta Spine.flac",
+      "duration_seconds": 232,
+      "sha256": "6c8eeee113b24eed16829d1adb30d3f3bd92b5fc3b39cc0d6116c8d8b21d35a9",
+      "fingerprint_sha256": "2a8c6960ce118107951ee5f57db13034b52b4373cdaee64537a59f529236ab44"
+    },
+    {
+      "file": "03 Prurient - You Show Great Spirit.flac",
+      "duration_seconds": 611,
+      "sha256": "498efc7f1913bd7f984a7e8365c10e0afc4196671f5de340a5217d40517b705f",
+      "fingerprint_sha256": "feda8d0d5b6a190c4850e88ed90c28e8492c968b82f8619fb342439153bf7285"
+    }
+  ]
 }

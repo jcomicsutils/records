@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/033-mad-dogs-full-of-rain-take-from-them-their-spears-take-from-them-their-intimate-sig_d7bdd9e8b205"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - Mad Dogs Full of Rain! Take From Them Their Spears. Take From.flac",
+      "duration_seconds": 1500,
+      "sha256": "4b741f9e0164c8e57bc793dcd7bc0a2aadd4b33aac434650911535eb1a502f46",
+      "fingerprint_sha256": "d7bdd9e8b205ab211c4c1625a42d737a416e18055a00a32990fb7e335e5e4b0d"
+    }
+  ]
 }

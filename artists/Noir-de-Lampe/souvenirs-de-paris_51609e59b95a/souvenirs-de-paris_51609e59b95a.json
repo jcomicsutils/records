@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/souvenirs-de-paris_51609e59b95a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Demain la nuit.flac",
+      "duration_seconds": 1200,
+      "sha256": "d167d57bfde9b4393f4d93fb7d9467617ac94de5a9edc4e83c44d7a1fe22399a",
+      "fingerprint_sha256": "6056d27662e889da175736709fd408b5cf608b4d399e93a7c799b92e2de507df"
+    },
+    {
+      "file": "02 Noir de Lampe - French Kiss with Iron Teeth.flac",
+      "duration_seconds": 1057,
+      "sha256": "9773725267d408e6319754d32942665ed3ce9077fe49346170f75350f82610c6",
+      "fingerprint_sha256": "34e0166b3faa04c9df753b369ce03c509014b6d7cf3bc96e6b48019e441e6720"
+    },
+    {
+      "file": "03 Noir de Lampe - Le Voyageur de Nuit.flac",
+      "duration_seconds": 1221,
+      "sha256": "14e1d6268ced4b66cb792f75fcb2ff0ff61e8c44e8e815bc6fcc2e1485241e33",
+      "fingerprint_sha256": "a9a8f6f61cfad2124a72c34a5b21a299d29c5ba41e8d8349917293603bb1096c"
+    },
+    {
+      "file": "04 Deaf Ballerina - Après la vie.flac",
+      "duration_seconds": 1200,
+      "sha256": "709c9b3a903dfa54926dd8917e12cc78434d3d661c3e6d70a63510ab865f5832",
+      "fingerprint_sha256": "5a194d5b9ce046e4379a151866c6dc493caf21ecb86ba500d41c90f6514aa4b5"
+    }
+  ]
 }

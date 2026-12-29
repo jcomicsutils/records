@@ -39,5 +39,38 @@
     "archive_org": {
       "url": "https://archive.org/details/messe-de-la-pentecote-reinterpreted_734a9662412d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Entree, Les Langue de Feu (Reinterpreted).flac",
+      "duration_seconds": 1318,
+      "sha256": "8a928dce6fc5510ea4d84f34fb4e6bc16b50e8f669136d6d97f1ba118582ff37",
+      "fingerprint_sha256": "a9d11710ed3cc64bde61a649124f006cd4d536927c57878304abecc22e110ebf"
+    },
+    {
+      "file": "02 The Ambient Hermit - Offertoire, Les Choses Visibles et Invisibles (Reinterpreted).flac",
+      "duration_seconds": 1087,
+      "sha256": "0681cd3f48d874a46f141de305621c0a188618b540b72fdb925e7f40eba0c456",
+      "fingerprint_sha256": "e97da130eb72e0a72ec1bf7319aed7f13df7e26661da4445a62476e80c3ecb9f"
+    },
+    {
+      "file": "03 The Ambient Hermit - Consecation, Le don de Sagesse (Reinterpreted).flac",
+      "duration_seconds": 1307,
+      "sha256": "e6989d625cd1b52f5bc7b0131eddf1d9ce4374d4c39e584ce81a2e839ecc9678",
+      "fingerprint_sha256": "b53e9ad8dfe65a0df5f8cd173bab63cb685093f538a9c1f06c99d00ceed44381"
+    },
+    {
+      "file": "04 The Ambient Hermit - Communion, Les Oiseaux et les Sources (Reinterpreted).flac",
+      "duration_seconds": 1059,
+      "sha256": "3f632d3455a2aa2facd4dce9cafe9a981834e6b47276f77d62b4b444d032dffa",
+      "fingerprint_sha256": "24c55e6e2e77e45900d66d0873a69d986796bb999cc0cf7be98691e77998c7eb"
+    },
+    {
+      "file": "05 The Ambient Hermit - Sortie, Le Vent de L'Esprit (Reinterpreted).flac",
+      "duration_seconds": 1250,
+      "sha256": "10bbb2ba807adc9bd4497eceb972978797334cec981a99707a3385a80d282479",
+      "fingerprint_sha256": "c55690479564b03675797ff8f97bc3ab68d9358d78d9adbf904c98bfddf9e6fd"
+    }
+  ]
 }

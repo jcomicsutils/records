@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/stars-explode_29b06fe76171"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Cold Cave Prurient - Gravitys Victory.flac",
+      "duration_seconds": 679,
+      "sha256": "7e989dfc4d49662211a5e099c4d9b53ba59c1e06a49be25058bfbe5e37306646",
+      "fingerprint_sha256": "b9034cfe79e90d38727afa609fee74a9f2d18c23fcf2328080f413b44ae6077b"
+    },
+    {
+      "file": "02 Cold Cave Prurient - Presomnal.flac",
+      "duration_seconds": 402,
+      "sha256": "10a010084c7140584b60129fb4777fca3cf338703e0a834e57885e2e4676cddd",
+      "fingerprint_sha256": "084c68abf195d32d07e0dce4161953dc6077879c0db51285c383028778ac9e67"
+    },
+    {
+      "file": "03 Cold Cave Prurient - Injured in Sleep.flac",
+      "duration_seconds": 125,
+      "sha256": "b2aa289046add36590e87ffaeffffce2f539448d5a792a6480775c79718eebea",
+      "fingerprint_sha256": "e0fa948859e809e48414f1f7eaa11ab5f02a3f2f70dfdcab5767b1fa950de283"
+    },
+    {
+      "file": "04 Cold Cave Prurient - Stars Explode.flac",
+      "duration_seconds": 143,
+      "sha256": "f3fe31278d228c866e5626e5eacc3afeba1157c995c1d17e5022d0bc058ea975",
+      "fingerprint_sha256": "1d5076a1188561cab87936a07043424a9a552bb933cac631fe8d772e18db0997"
+    }
+  ]
 }

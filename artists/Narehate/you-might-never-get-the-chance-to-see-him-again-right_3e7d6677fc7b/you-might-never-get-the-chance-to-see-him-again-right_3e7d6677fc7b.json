@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/you-might-never-get-the-chance-to-see-him-again-right_3e7d6677fc7b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - Do you really want to just leave things unresolved like this.flac",
+      "duration_seconds": 3648,
+      "sha256": "b0f663f049e2eb33ad3f9bfc72378cf9c0351c064ec4d90d765e1360600ab2f0",
+      "fingerprint_sha256": "3e7d6677fc7b2ae474cce5b5a0f8eb03d8e1f3ff3ed1919899110a83a4d5ac02"
+    }
+  ]
 }

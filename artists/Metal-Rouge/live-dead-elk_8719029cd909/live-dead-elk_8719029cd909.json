@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/live-dead-elk_8719029cd909"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Dead Elk (Auckland).flac",
+      "duration_seconds": 1260,
+      "sha256": "1b8bfc28cc83f4ce1482313da8f7bc7e68f00c3e219a6bab1ad51797bd120b06",
+      "fingerprint_sha256": "8101ea470fd38ce67ee9ef7e90d43df754ee9fcb378b6d6f99cb063f4241caa0"
+    },
+    {
+      "file": "02 Metal Rouge - Dead Elk (Wellington).flac",
+      "duration_seconds": 1342,
+      "sha256": "f395b924a513797856aef79ddd8fd84a9c29a14430939bb32d9f1bea0a2e3c2f",
+      "fingerprint_sha256": "5e6e86f41d62c8fd1073aad43480be8b40b230a19257338dca578f920ffb6cb7"
+    }
+  ]
 }

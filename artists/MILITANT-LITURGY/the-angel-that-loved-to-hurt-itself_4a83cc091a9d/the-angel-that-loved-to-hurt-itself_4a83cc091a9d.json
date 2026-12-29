@@ -49,5 +49,80 @@
     "archive_org": {
       "url": "https://archive.org/details/the-angel-that-loved-to-hurt-itself_4a83cc091a9d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Workerbee - Protect Me in Battle.flac",
+      "duration_seconds": 1148,
+      "sha256": "2ad902a37cb7e9d73a87320d1f5be252e2d7f305680a416d7ebbe35830a0dd18",
+      "fingerprint_sha256": "8413a882ccac7bb74d7442f10f5b0d5e1b0e397fbde2b3695c5326bdf10c665f"
+    },
+    {
+      "file": "02 Workerbee - My Pain Is Nothing Like Your Pain, Yours Is Worse.flac",
+      "duration_seconds": 1201,
+      "sha256": "f74e1eaca72101f727768617b2debbc8dd3b6de055522b3abe01cc184f516ec0",
+      "fingerprint_sha256": "d33d133e6e4076ca47184c2687a3134678571c911fd711054da0686a57681e0c"
+    },
+    {
+      "file": "03 Workerbee - I Can't Feel at Home in This World Anymore, and Frankly I Never Did.flac",
+      "duration_seconds": 1170,
+      "sha256": "0ce7e1d5956d12374824fa37e3d4832874cae34c949aadb21e4d51043a78968e",
+      "fingerprint_sha256": "2cdac0f61f7e75fa174b1b0a86f7f5aeea997e2240aed33a38600fc5e3a9f6dd"
+    },
+    {
+      "file": "04 Workerbee - All of This Shall Be Washed Away, Into the Open Mouth of the Pauper's Grave.flac",
+      "duration_seconds": 1200,
+      "sha256": "c244345592cb688cdf52cbd127790fcd4f44b99c3d86df2f7bf7ec0a8857354c",
+      "fingerprint_sha256": "e43c591e3068ddbe4765fc5f8f4b4f811a7e113935d62ccf48a4b79f5ede1f77"
+    },
+    {
+      "file": "05 Workerbee - Make Plans and God Laughs.flac",
+      "duration_seconds": 2400,
+      "sha256": "d07fc70fe923b74db3b5bc5e6195b3b2b54d7a5bce01c03f7e5503b3ddb023ba",
+      "fingerprint_sha256": "ad70bb8b8f028c686a41258b5a6cbeddb70375ab66ad142971ffef06bbb07862"
+    },
+    {
+      "file": "06 Workerbee - The Angel That Loves to Hurt Itself.flac",
+      "duration_seconds": 2160,
+      "sha256": "a39deed03fb097d57371f24802c4c0595b26e1d4812f6ba6b504d811ce08ba11",
+      "fingerprint_sha256": "cad7dc1c465040bbb8ed899f5653a42559c24e1f2d8b47a91bf9d031bd4cc05d"
+    },
+    {
+      "file": "07 Workerbee - Palus somni.flac",
+      "duration_seconds": 3601,
+      "sha256": "86b81f02eab71e1753dfaf1c5ee60c3a27b75679dd67294b0564ab113b550ede",
+      "fingerprint_sha256": "8b0aeb634f9e472ba1387f931052dc92cab4c4e278de1a700a216db7b917ebc6"
+    },
+    {
+      "file": "08 Workerbee - Clipped Wings, Replaced by Rope.flac",
+      "duration_seconds": 2400,
+      "sha256": "3c3a28aad40447d879d57924d4ad7638f5da4ea746e4aa83bc0139c76f537926",
+      "fingerprint_sha256": "f6cdb671b3e520b57c7d764bd0d0352edb9a40d29ce6939501e07927e180dfae"
+    },
+    {
+      "file": "09 Workerbee - Blood of the Lamb.flac",
+      "duration_seconds": 2400,
+      "sha256": "50166bf54a298cd041a4222efd9a4bb72d3e180a627d45bd6a21749ab3829a2f",
+      "fingerprint_sha256": "8fe8f80e977d8034fe3036a748f1c73ab470203df0361cdd59c548b90caaa603"
+    },
+    {
+      "file": "10 Workerbee - I Hate You, Don't Leave Me.flac",
+      "duration_seconds": 1504,
+      "sha256": "2d06eb1383ef13817ee41f6588dc673a0a7df4591e4ebdca42c5cc1782fdecb8",
+      "fingerprint_sha256": "62661c1801e72479fad6a729b6cb1f6996e12336714103f1f9777ca82e957910"
+    },
+    {
+      "file": "11 Workerbee - I Love You Don't Touch Me.flac",
+      "duration_seconds": 1280,
+      "sha256": "4215ae0f0d634f8bd5d3ef1ced7e5583a2086955f39c8cd8ab7292f990327b27",
+      "fingerprint_sha256": "30023fc3c556bd5761ffb0ce88217d06aa6f125ffe71d85bf780542d3d43d06a"
+    },
+    {
+      "file": "12 Workerbee - I Need You Don't Save Me.flac",
+      "duration_seconds": 1376,
+      "sha256": "cffbc4f60db1c44e262669732f1865c16ae88bfacd78fe0044182f047a4810ee",
+      "fingerprint_sha256": "90b32255f3dea173466a61c48a4d949b72be9ee6d9d07d4ed3ce408c68c5decc"
+    }
+  ]
 }

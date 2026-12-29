@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/hymn-to-eternal-death_8bd48a085cd6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].mp3",
+      "duration_seconds": 63,
+      "sha256": "087b1f2e5ab72fc0c2180c8b642b4e7c8eca2121997efe9361d954c6676d3a4b",
+      "fingerprint_sha256": "3d11db55b7b68717e02bfd788ca07cfe62658371821eb2b9dcfa979cfe5f3a85"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].mp3",
+      "duration_seconds": 643,
+      "sha256": "7024824a1cd50fed51fa5eddcaf8ea05420ddd836b6a2bb9239e1d09d0666dfe",
+      "fingerprint_sha256": "2cdfed368117c3329bdd5ea543c8867023b80f099f61555a0c9633b0099f57ee"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].mp3",
+      "duration_seconds": 110,
+      "sha256": "b45e02a388c9329f0c0bce9039b1604e02110bba14019afaff4af86f1a599632",
+      "fingerprint_sha256": "474d257c8b589cb422b3adc12ef600188dfe490cec09556dede09e7e0f793694"
+    },
+    {
+      "file": "04 Controlled Death - [untitled].mp3",
+      "duration_seconds": 166,
+      "sha256": "6fc8c022bcd72c1121322bfdfc4f54ace04b7160b39d316aa028fa2469bb8644",
+      "fingerprint_sha256": "e76d47ae37ccd551d3827afce5f9130e3695fd0fb0ddd4dd2b1cc21c9c89a8f5"
+    },
+    {
+      "file": "05 Controlled Death - [untitled].mp3",
+      "duration_seconds": 135,
+      "sha256": "5426d8ceb082a1dc75c08a2295609945d33f114969a53915e4ecd47cc7b62a7b",
+      "fingerprint_sha256": "8f9a765526787abacbfd31e2c3020ecd163bd81f618c3259cd238c6a7e841cdf"
+    },
+    {
+      "file": "06 Controlled Death - [untitled].mp3",
+      "duration_seconds": 271,
+      "sha256": "48a9477fbe94dab2c4dc7f258de1ff4e6943256502e2873327ed0afc8b39d5b6",
+      "fingerprint_sha256": "40becf332b6a8ac4d7e0e7b13851fc9a6f5a3ec91e91264fe2687f04569d4552"
+    },
+    {
+      "file": "07 Controlled Death - [untitled].mp3",
+      "duration_seconds": 911,
+      "sha256": "43b4da1a2ee4c6b1942e5fd3d2bc5d2c2067dcd05207ed4e162cecf21afe0bf5",
+      "fingerprint_sha256": "9ac0047cbefd8662ac6293538569f1a2d807b76952d1154b61a0b47d8b64a641"
+    },
+    {
+      "file": "08 Controlled Death - [untitled].mp3",
+      "duration_seconds": 898,
+      "sha256": "0ee4ded39a469087f23f6bd840a29a69579725b5262d0d003fc5cd9b109d801f",
+      "fingerprint_sha256": "24325ad39ad67ab29657697ae5f108d673129d8531c9f18fc2e01150771ec87e"
+    }
+  ]
 }

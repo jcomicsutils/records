@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/this-is-no-time-to-cry_1c5bae85c86d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - The more I hesitate, the more Riko suffers.flac",
+      "duration_seconds": 3373,
+      "sha256": "085d988f0cc801936f1898809550500857e6864b877ae2bc0aabb12afe1eb0ac",
+      "fingerprint_sha256": "1c5bae85c86db4539e6801a7f05dd7e3512d38bc813d90edd196c140de44c3c8"
+    }
+  ]
 }

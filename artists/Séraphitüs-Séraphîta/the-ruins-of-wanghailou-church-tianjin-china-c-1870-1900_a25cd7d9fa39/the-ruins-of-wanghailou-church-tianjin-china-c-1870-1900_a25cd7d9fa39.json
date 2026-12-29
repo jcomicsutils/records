@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-ruins-of-wanghailou-church-tianjin-china-c-1870-1900_a25cd7d9fa39"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Part I Spiritual Exile.flac",
+      "duration_seconds": 1983,
+      "sha256": "34c32c3eb77274c720294c06f367d0b1f32e008f6597e00088cdd42a386c7ac7",
+      "fingerprint_sha256": "97d145457f8c3f970b41fb984f5e12e15ab9124acabb40b75edb053720684227"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Part II Spiritual Desolation.flac",
+      "duration_seconds": 2033,
+      "sha256": "c887c81683c276ece4779a65b82b83b6441a825b0547d4f41f39e5f467d95b3c",
+      "fingerprint_sha256": "32a12c37e350da41e55620ac7d430ee7c321d4eb66a7d798bf0567ec1b80b22d"
+    }
+  ]
 }

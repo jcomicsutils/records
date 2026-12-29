@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ive-always-wanted-a-friend-like-you_be0bf05bd0af"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3925,
+      "sha256": "d7286fd0f9230f654ff7c5cc582d617e0ff266f2189195735a7b99235974d890",
+      "fingerprint_sha256": "be0bf05bd0afcb15fa4716a7e12687d79e56510dd42680626bed61305ca82399"
+    }
+  ]
 }

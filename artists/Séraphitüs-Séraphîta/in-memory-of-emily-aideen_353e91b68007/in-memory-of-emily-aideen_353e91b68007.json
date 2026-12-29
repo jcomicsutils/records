@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/in-memory-of-emily-aideen_353e91b68007"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Sister in Noise I.flac",
+      "duration_seconds": 1825,
+      "sha256": "12cff9fb45a4ed0282b372cf01afcc94631f8bbfc55ecad52ac11c882caf6432",
+      "fingerprint_sha256": "63fc11d258d7b6e6029d3016599f03933ab2a2ecf8623e452d2b3130e76dd2e8"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Sister in Noise II.flac",
+      "duration_seconds": 1773,
+      "sha256": "18be1394a1b24c8f56d701caae432fef0910457c5db6cce59ad691a19a30dfb0",
+      "fingerprint_sha256": "ae0c8c141dc4f801c06fccba7313274c4c27e51e156918d29087cc8c905753cf"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/alone-together-3-oh-woman-flame-creation_3b4259856087"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - Oh Woman.flac",
+      "duration_seconds": 238,
+      "sha256": "64616e2602c0148b4c55c7819b1b172e38e3311cc8313cc68a17c00ee70f43c0",
+      "fingerprint_sha256": "20b5198735bf509c7c9cbb7bb397f290892b82dc2fc3a71c32f750b95b2e0602"
+    },
+    {
+      "file": "02 Yek Koo - Flame Creation.flac",
+      "duration_seconds": 272,
+      "sha256": "1eba9b6c67dac36f172d6193a09ce59a972877a38d6877e5f8768dd61238612d",
+      "fingerprint_sha256": "b6067438756470187760fab1a6a97c5d1bf9b17f12654dfd1cc4b23afaa4a23a"
+    }
+  ]
 }

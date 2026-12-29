@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/010-down-the-river-around-the-bend_e55c1fde7edb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Down the River, Around the Bend.flac",
+      "duration_seconds": 2575,
+      "sha256": "337d5538089c779fb1b1e11536f11ea8af9fe05d3af322d94c57f7d74b4a97ce",
+      "fingerprint_sha256": "e55c1fde7edbf56535a8a664ce440e13c9d1d37c0e22ba6170b4dacb55fc1054"
+    }
+  ]
 }

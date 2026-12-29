@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/redshift-single-an-eclectic-collection-of-dust_5aaa13fee7eb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - REDSHIFT.flac",
+      "duration_seconds": 260,
+      "sha256": "61718e10f79e3728392a8ad34e314e7bf18a9fb08ee24cc8cd93cabe50709713",
+      "fingerprint_sha256": "5aaa13fee7eb6d1ec8e541419c599d5c3d8e8a75f126a3c1e84566b469f60bc0"
+    }
+  ]
 }

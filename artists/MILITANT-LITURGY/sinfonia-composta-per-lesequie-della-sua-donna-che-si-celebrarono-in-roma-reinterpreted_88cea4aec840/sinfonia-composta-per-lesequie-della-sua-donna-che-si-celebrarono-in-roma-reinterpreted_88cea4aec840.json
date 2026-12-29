@@ -39,5 +39,38 @@
     "archive_org": {
       "url": "https://archive.org/details/sinfonia-composta-per-lesequie-della-sua-donna-che-si-celebrarono-in-roma-reinterpreted_88cea4aec840"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Lamento Largo (Reinterpreted).flac",
+      "duration_seconds": 2820,
+      "sha256": "93945e1a96a4e60a74a20989642693cf3debfb4e366fa6abda7062550158bfee",
+      "fingerprint_sha256": "4fdacec019ff8a628c9e2c70c0f961510600bad951540ce4ec8f2ab0853586c8"
+    },
+    {
+      "file": "02 The Ambient Hermit - Alla breve ma moderato (Reinterpreted).flac",
+      "duration_seconds": 1425,
+      "sha256": "cba54ce859fb35d3704e4609c753c04f839a317ae80293686ebe34a4ea930f9d",
+      "fingerprint_sha256": "589ec5155da5d90c52b9c4f35025185c14b5297652cb6cd78034556c2cd50ed4"
+    },
+    {
+      "file": "03 The Ambient Hermit - Grave (Reinterpreted).flac",
+      "duration_seconds": 1650,
+      "sha256": "03230a63e2f371a993838c50673e45a7ed3831de9f47dd017313f6960b97ca0f",
+      "fingerprint_sha256": "0cb5d690b7251a623185b1b3c3959e1b65a327afab18e5334715404829a8e248"
+    },
+    {
+      "file": "04 The Ambient Hermit - Non presto (Reinterpreted).flac",
+      "duration_seconds": 1756,
+      "sha256": "750caae96f4dca612831e29293c1d847492399a7244341f5b4f89cd924d485b0",
+      "fingerprint_sha256": "5ab3015b89d1c47eb711c6eebe809a77db1cd426bc7eeab1cb649a008a2a5d2a"
+    },
+    {
+      "file": "05 The Ambient Hermit - La Consolazione Andante (Reinterpreted).flac",
+      "duration_seconds": 2057,
+      "sha256": "1f7f7a9beb6ab02941458d963036c097d16d6fc6f9b262e937a2068a97894f53",
+      "fingerprint_sha256": "67d77b084edec6b11d332f89da93256b82732c55ae49d5b6a6456688a0a4c40c"
+    }
+  ]
 }

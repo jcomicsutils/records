@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/fossil_f0fbaa50fedc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - With You.flac",
+      "duration_seconds": 1678,
+      "sha256": "1b1a9ce73b135474054d7149a6133c1cefe710c01e5c39b1265f0050ccaefdd1",
+      "fingerprint_sha256": "faf8fa7239ac2e70b58f14f2e9c05a819f60e75874d7a9db7ef2e77a84b0544a"
+    },
+    {
+      "file": "02 Prurient - Waiting.flac",
+      "duration_seconds": 1819,
+      "sha256": "987237417798ca78976322fb695a9ebc37562a1ac263a9b0cc8afa721a1a4e21",
+      "fingerprint_sha256": "4cb8ee65bcfb285c58a30804149dd8e142281fdd4359c18b7f6b83a32bbf6c54"
+    }
+  ]
 }

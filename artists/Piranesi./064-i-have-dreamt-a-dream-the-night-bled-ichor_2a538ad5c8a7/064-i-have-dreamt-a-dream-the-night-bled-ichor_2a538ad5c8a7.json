@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/064-i-have-dreamt-a-dream-the-night-bled-ichor_2a538ad5c8a7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Have Dreamt a Dream... The Night Bled Ichor.flac",
+      "duration_seconds": 724,
+      "sha256": "157f83730bcecb2b125add378b19be95c56b934cc9a9a5595968b9750bdbbf98",
+      "fingerprint_sha256": "2a538ad5c8a79d366dea497bc1c53d2826183dd28590e1adc725d115db561d03"
+    }
+  ]
 }

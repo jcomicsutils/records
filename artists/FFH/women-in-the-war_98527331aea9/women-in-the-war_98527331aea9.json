@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/women-in-the-war_98527331aea9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 FFH Prurient - Always Fresh Hay for the Barn's Hungry Mouth.mp3",
+      "duration_seconds": 298,
+      "sha256": "79fe82454411bb033daaafd0e037bf1b31e3b2a6611e7702d863125e988fd7d7",
+      "fingerprint_sha256": "2ec681fdce257b79c8ef275c4501a334d7128e7dfb6bfddf38c24c3692769253"
+    },
+    {
+      "file": "02 FFH Prurient - Mother From a Fortress.mp3",
+      "duration_seconds": 185,
+      "sha256": "d64db23b3cd8a32b6ef248fa0d7270dce58eead1fbf1a7d8bccb83ffc5b4c55f",
+      "fingerprint_sha256": "05287fc321190c94e8db70be287b05459096ea032e15fc36ef95995e2e71818f"
+    },
+    {
+      "file": "03 FFH Prurient - Echo of Every Rumor.mp3",
+      "duration_seconds": 295,
+      "sha256": "02c80a02a0b8b0a4ebb9d4ba15b0f56857b6ca69a27dedcea0ef93f89715bd58",
+      "fingerprint_sha256": "d52a50ef584cfb0e3d13b9687755a333d71f08f5d360787f3c54ec2b810f003b"
+    },
+    {
+      "file": "04 FFH Prurient - Daughters of Eve.mp3",
+      "duration_seconds": 447,
+      "sha256": "64b4e3e32f4665c11a93a8f0ed3d48252173e3b8a0d3e6128c83a87c66dfab4c",
+      "fingerprint_sha256": "39e81c7b06af352cd734c0df58cce91cfc4a3b03edf734b78787a686c9eb93fa"
+    },
+    {
+      "file": "05 FFH Prurient - A Close Prisoner.mp3",
+      "duration_seconds": 220,
+      "sha256": "86f00b929a5d4d77fb9bc873440c4ba43376afce812ddb18f334c5607d463e53",
+      "fingerprint_sha256": "5754baed7e015334a48d1d18669850c2606bce7b0b92c870ada04cd18117d1c8"
+    },
+    {
+      "file": "06 FFH Prurient - Virginia's Dark Waters.mp3",
+      "duration_seconds": 262,
+      "sha256": "77edbb69a308367b0c002ad0bbd1788aaf189ab3e5227ece54b23570a2b37c5f",
+      "fingerprint_sha256": "d69784e1c15de9987ac2f5b875ea9b5aaa02f1fb69f4551864b5e290a34c9aaf"
+    }
+  ]
 }

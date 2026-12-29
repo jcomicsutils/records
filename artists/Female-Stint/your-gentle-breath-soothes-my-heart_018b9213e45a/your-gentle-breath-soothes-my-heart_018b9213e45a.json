@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/your-gentle-breath-soothes-my-heart_018b9213e45a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 pinniped - the pure thin white of your hands in the dark.flac",
+      "duration_seconds": 600,
+      "sha256": "f82d785ad3a5f1f9c4c61e746c3427814494ff12a5053299b5ddf121f3b0bca6",
+      "fingerprint_sha256": "018b9213e45a0bf30d06d8ebba6424e71d9cc5d35cf895b9e506ed61c905efab"
+    }
+  ]
 }

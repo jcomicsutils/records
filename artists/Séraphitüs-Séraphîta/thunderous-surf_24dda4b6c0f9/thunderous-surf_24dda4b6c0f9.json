@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/thunderous-surf_24dda4b6c0f9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Thunderous Surf.flac",
+      "duration_seconds": 1595,
+      "sha256": "84411342e69ed33be2ccc495ce6d4b3bafc1b5d06c22a3c182691ee5c0261f34",
+      "fingerprint_sha256": "24dda4b6c0f97a036e597933e246321c1929c8ca638fdf66db51591bb3ca658d"
+    }
+  ]
 }

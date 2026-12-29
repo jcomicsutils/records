@@ -42,5 +42,104 @@
     "archive_org": {
       "url": "https://archive.org/details/sonografias-de-rincones_d694f1a7644e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 maldito tinnitus - 29º16'28''N 13º28'44''W.flac",
+      "duration_seconds": 120,
+      "sha256": "db9cdee89a6190a0be081114efa7b51de362bc44431f8e66773c3edbe51d9711",
+      "fingerprint_sha256": "66da671b88cdd5dbac428bfcf8626e88c9560b9ce2bd043dd385a2c3b355d451"
+    },
+    {
+      "file": "02 maldito tinnitus - 8º56'54''N 79º32'48''W.flac",
+      "duration_seconds": 120,
+      "sha256": "bd761d0346b6fb8548f859a94ffd2614ddc9a26e6990aac0f71e7bd2dd1c84db",
+      "fingerprint_sha256": "f004ec4d62d114913b25f92849ffad118f1a103759ea97412ec4683925cb87d6"
+    },
+    {
+      "file": "03 maldito tinnitus - 68º21'07''N 166º46'51''W.flac",
+      "duration_seconds": 120,
+      "sha256": "eb5c25948200dfdda82ad57140093ef41280c3748bdb80b6b3755811df19b26c",
+      "fingerprint_sha256": "2e3c2cf50aa710b8dfdec8268fd723a58c90430e76c59535657c20739304809b"
+    },
+    {
+      "file": "04 maldito tinnitus - 28º08'44''N 16º26'04''W.flac",
+      "duration_seconds": 120,
+      "sha256": "40c2d25f5436876d1954d744efb9823800ca126e10c6f759272d4dc79d94d272",
+      "fingerprint_sha256": "7844f4b4aaf47fd4ccebe07f1b6f3d34d6ec9e6095f7f140c72f5b4a027c28e2"
+    },
+    {
+      "file": "05 maldito tinnitus - 28º42'35''N 17º52'38''W.flac",
+      "duration_seconds": 120,
+      "sha256": "2f936dba0662b26d6d4c457977c23f7e177f52ad21ad1f59f650602689659b70",
+      "fingerprint_sha256": "e1e0e7a769804d4558f607163136f7105b6193a05dced3923fb0656346210184"
+    },
+    {
+      "file": "06 maldito tinnitus - 49º55'28''N 1º03'30''E.flac",
+      "duration_seconds": 120,
+      "sha256": "30ec68d682c1b444048295991bc22e3f42441f930f38d029b8970b0e69eb4cc5",
+      "fingerprint_sha256": "be6b128cd8191dd29a64a0a1d0a5ca2d74f33f6841b660681392dd6c1fde6a0c"
+    },
+    {
+      "file": "07 maldito tinnitus - 10º31'31''N 66º53'09''W.flac",
+      "duration_seconds": 120,
+      "sha256": "b3579e09d3b813ac21014916ef52a3d46d5ad23438f6ed60f070675484a09a32",
+      "fingerprint_sha256": "303c3b25a98cd675214229679f526d196ff071a209569af92b2a089a703e4796"
+    },
+    {
+      "file": "08 maldito tinnitus - 15º18'40''S 147º27'59''W.flac",
+      "duration_seconds": 120,
+      "sha256": "c9c80fe291d6c890bc046bdd6766a77fb654873ce61b43fa778da03d63ef2a62",
+      "fingerprint_sha256": "b9e2e33bedc692a1f9dff01d06ad9741524cf80f132515d6708e6d53b6c3dcdd"
+    },
+    {
+      "file": "09 maldito tinnitus - 51º53'59''N 176º41'18''W.flac",
+      "duration_seconds": 120,
+      "sha256": "431359c17af4a74e7b678ed8e79f8a26d91c920ec7dc903f766c8cdc7373de2f",
+      "fingerprint_sha256": "77ec2700f1d6f602ea41be47d4090665db271d73221f09fa25ce29a7eb2334ab"
+    },
+    {
+      "file": "10 maldito tinnitus - 34º48'17''N 67º16'00''E.flac",
+      "duration_seconds": 120,
+      "sha256": "196c56aaac7598880af182c64b1e6c14599703af255b1b9bb932039e8139c319",
+      "fingerprint_sha256": "61a92a1ef31b307eb2d74cf20871c4b264ea4f0576a43ac2ebb993fed0fd7b43"
+    },
+    {
+      "file": "11 maldito tinnitus - 7º24'52''S 64º45'33''W.flac",
+      "duration_seconds": 120,
+      "sha256": "c6a3fd160a2d25a695e8efac64360f2f6d6b4aa96c299800d5f941e535b2be01",
+      "fingerprint_sha256": "b374dce88b566e87d0f31581c1001da566e94eb8003c40cc4e0ce1dc977f4ea1"
+    },
+    {
+      "file": "12 maldito tinnitus - 28º57'28''N 13º49'49''W.flac",
+      "duration_seconds": 120,
+      "sha256": "12574b8cad8a81a18fdfd1032ac5d75e91035cff89b73a199a3cef59c5042961",
+      "fingerprint_sha256": "1ad4de4f5f8e0e6189c96ae803e35ee5a3ae226ef55a74f308ef95628664a921"
+    },
+    {
+      "file": "13 maldito tinnitus - 43º50'11''N 146º55'07''E.flac",
+      "duration_seconds": 120,
+      "sha256": "192649bf09bf66145f90e421fba9088f717e048e4ab3cd4cf74e4b96894f877b",
+      "fingerprint_sha256": "81702eb6cce92e36b387bbb241ba9ff3bfa365ca96467ae8c9c73cb510af7ecc"
+    },
+    {
+      "file": "14 maldito tinnitus - 33º29'50''S 70º39'32''W.flac",
+      "duration_seconds": 120,
+      "sha256": "c213f2b5407af301fd0544afb85305d248b61496c5989bac96015d47ed4c55d2",
+      "fingerprint_sha256": "4bb2b816b0d841f58b401882781c0d2fa9d62d33975a7f8351d81476b358f0b5"
+    },
+    {
+      "file": "15 maldito tinnitus - 67º28'10''N 64º01'26''E.flac",
+      "duration_seconds": 120,
+      "sha256": "f67db660be991e23cb763da19f3709f067084833073344ea8150a5127ea3a1cb",
+      "fingerprint_sha256": "3a8eceaadd98778e83a69d47689ddd7d44b5442bc265a92d66e38401dee4436e"
+    },
+    {
+      "file": "16 maldito tinnitus - 28º31'31'' N15º19'15''W.flac",
+      "duration_seconds": 1800,
+      "sha256": "89ab95c9967e1d28a36b60b1288d6e886b9ecf2bf976e95f0e0330811f70c48e",
+      "fingerprint_sha256": "788934d30512b708e6c5b3c9bbca95f5375e2eef9f8579d0e033b284a5030231"
+    }
+  ]
 }

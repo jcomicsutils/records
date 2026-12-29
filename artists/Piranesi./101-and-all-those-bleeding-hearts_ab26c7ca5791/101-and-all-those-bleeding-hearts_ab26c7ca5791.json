@@ -26,5 +26,14 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/95zxaeb9.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - And All Those Bleeding Hearts.flac",
+      "duration_seconds": 130,
+      "sha256": "c3be6ceefc9a59de49fa9977abfb53fb7021cb7cbf838ee9af78821e00a43a88",
+      "fingerprint_sha256": "ab26c7ca57910b6922c5c8d45402545278381504255d709f69895d5af6dc41f3"
+    }
+  ]
 }

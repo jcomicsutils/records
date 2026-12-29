@@ -39,5 +39,86 @@
     "archive_org": {
       "url": "https://archive.org/details/hail-bright-cecilia-reinterpreted_abe4a83178a0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Symphony (Reinterpreted).flac",
+      "duration_seconds": 930,
+      "sha256": "0f43836fa61e9d4204a08a031d9423d8f68c1de48aa1054dc87b5c06c81bd987",
+      "fingerprint_sha256": "db00db0d8612558fc222550166108e4157aa20069e38e58b040876710f706f95"
+    },
+    {
+      "file": "02 The Ambient Hermit - Hail! Bright Cecilia (Reinterpreted).flac",
+      "duration_seconds": 846,
+      "sha256": "9c06dda4666ee0c59f9ed21ab922299c53b78d7cbc4c2d3258a7bfe3ee3185bf",
+      "fingerprint_sha256": "818299266f5aa40e5e4795c471db0a7dd7a96b11422b5a121d669133cba62060"
+    },
+    {
+      "file": "03 The Ambient Hermit - Hark Each Tree (Reinterpreted).flac",
+      "duration_seconds": 772,
+      "sha256": "3eeda8e1a4d197e9542dc0899ad4974d062cb1ff13d74981b1707493434a00f1",
+      "fingerprint_sha256": "1ea9255c0f0d86c382b0cda4f81dd0c6a06dadca8f54879a392d076a6d4a4e9c"
+    },
+    {
+      "file": "04 The Ambient Hermit - 'Tis Nature's Voice (Reinterpreted).flac",
+      "duration_seconds": 875,
+      "sha256": "e3af411b2181b49eee5dfe334f7334245480b3b0b7b07d26c3d23f0b3fa1fbd5",
+      "fingerprint_sha256": "47fc617019d68dea43f13a1d0178cd685a3af24d0348fa7c2c0519897b8b79b6"
+    },
+    {
+      "file": "05 The Ambient Hermit - Soul of the World (Reinterpreted).flac",
+      "duration_seconds": 755,
+      "sha256": "ba1b7af960acf38577fc7dab823d7d08a337abf14c0646f4202254ffeb5bd9bf",
+      "fingerprint_sha256": "2b4757f26152f9ea38314d23fa4bec4aca635e900ee17956f31e81aaa8ffb6ee"
+    },
+    {
+      "file": "06 The Ambient Hermit - Thou Tun'st This World (Reinterpreted).flac",
+      "duration_seconds": 856,
+      "sha256": "5d9b7664a45f835a5e0fb37393e1462c934bca86ad74e98180a14963b5957124",
+      "fingerprint_sha256": "44b1775f754e4402362812f33bf334a346755470f835298a5936d7440c4b203f"
+    },
+    {
+      "file": "07 The Ambient Hermit - With That Sublime Celestial Lay (Reinterpreted).flac",
+      "duration_seconds": 856,
+      "sha256": "7b1ec92d928c751eb941062ee1877ee8ee8d6dd67073011dad1b4741fd3c9679",
+      "fingerprint_sha256": "f61b881fa37ec70b6bf8eed374a78e58dbfe148bc7b6d0589741f7579a5b6cc6"
+    },
+    {
+      "file": "08 The Ambient Hermit - Wondrous Machine! (Reinterpreted).flac",
+      "duration_seconds": 900,
+      "sha256": "3d2eb105ef50a75569850ff52c36fd25055ef96175b3579b897332adabf4cf2a",
+      "fingerprint_sha256": "a9f1a3f50885f3bc7278752e48f63fdc2ccbed9467ca114dc4c86c3747efaf0c"
+    },
+    {
+      "file": "09 The Ambient Hermit - The Airy Violin (Reinterpreted).flac",
+      "duration_seconds": 870,
+      "sha256": "cedd468b46b253e3ec41ddb63d313fe91a3533fe84bbdaad442fe725ee630d93",
+      "fingerprint_sha256": "fb5e75d609f89cd6370b122aec3b660421200d82b4226087e3d6158950ad7ee1"
+    },
+    {
+      "file": "10 The Ambient Hermit - In Vain the Am'rous Flute (Reinterpreted).flac",
+      "duration_seconds": 870,
+      "sha256": "2f9315a8c91ff5cc163fa22834b4503231cd3fc9307bdb9a558c7b14f19745f5",
+      "fingerprint_sha256": "aca3958aa3c83972f7be2a27f6248abdbc45b744ca05679d645c91764b5e369d"
+    },
+    {
+      "file": "11 The Ambient Hermit - The Fife and All the Harmony of War (Reinterpreted).flac",
+      "duration_seconds": 870,
+      "sha256": "38eb09f2f2d211b1888d4e4baacad4c03e37d655df7d1d0a3c9ebaa564ef6585",
+      "fingerprint_sha256": "e2b0b13dfccf74db6a297c78bdc6c6bcdf54cdf2dec88956f636fd4a5a6fc14f"
+    },
+    {
+      "file": "12 The Ambient Hermit - Let These Amongst Themselves Contest (Reinterpreted).flac",
+      "duration_seconds": 870,
+      "sha256": "c95e504f440a6f63b637b25ec1af6f127df6e1e0542de165d4dfbaab1f58068b",
+      "fingerprint_sha256": "d33978621a19eaffdc573c99e6838744c2be508f24cda23fad49439a1522e5f3"
+    },
+    {
+      "file": "13 The Ambient Hermit - Hail! Bright Cecilia (Reinterpreted).flac",
+      "duration_seconds": 745,
+      "sha256": "77d192e7449872e5fe811e78ad1e6017b173b42d46fbb4ca9a9e8194a9e16fc3",
+      "fingerprint_sha256": "251ee07b23fb7482aafb21e709e856493623573367166032713af2d2e735733d"
+    }
+  ]
 }

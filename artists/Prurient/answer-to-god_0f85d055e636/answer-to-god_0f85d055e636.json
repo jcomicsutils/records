@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/answer-to-god_0f85d055e636"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Is the Heart Beating.flac",
+      "duration_seconds": 349,
+      "sha256": "98dca54387df377e120f0b2776212d9c212e94b7cbd4ba918b50fb9fae907d12",
+      "fingerprint_sha256": "663563fa6561692f3f5488c9af0d644917c8a11ef1248ae76e4dd4c56db92db1"
+    },
+    {
+      "file": "02 Prurient - The Kiss of Life.flac",
+      "duration_seconds": 347,
+      "sha256": "712dccaa47ab53a5a0e3cc1c8680be8a328abf98bb5d053e92f5d16a1abaeb46",
+      "fingerprint_sha256": "d2ab46ff2512c438faba5a72439cab0282df3ba708c0e23dd688063e35e3277f"
+    }
+  ]
 }

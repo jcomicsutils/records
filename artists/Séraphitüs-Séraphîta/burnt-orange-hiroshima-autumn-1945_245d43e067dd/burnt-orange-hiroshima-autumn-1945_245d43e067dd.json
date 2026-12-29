@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/burnt-orange-hiroshima-autumn-1945_245d43e067dd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 1.1.flac",
+      "duration_seconds": 817,
+      "sha256": "24054dd19cc577fcf4fa4900486e29a954831daf5ea33b83623d32f4c169373f",
+      "fingerprint_sha256": "3fbbce903a33e942b486acb9e18d949ad14619b137580faf61ab1fd3b8511a0b"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 2.1.flac",
+      "duration_seconds": 863,
+      "sha256": "7c688e9c75b9788dbfecea45fa4fdf4f49afaa8ed0b53bfaa666f5ef21607310",
+      "fingerprint_sha256": "7c043380bc16ac3f418d6f4ebe7cb6e9b22d8f202fe972dcd7e3180562b7dbfd"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - 1.2.flac",
+      "duration_seconds": 898,
+      "sha256": "2a230b3f2476520c32384c682c3400b560f1c25e41770398cc05c9c3a15df79a",
+      "fingerprint_sha256": "06563814813fab1f2b64c2af99212ce8765f7d04781544d96a391ee7bd15b65a"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - 2.2.flac",
+      "duration_seconds": 569,
+      "sha256": "032877643aa2a76e877cf05801b2fbadb4e2c804dcc75e7154246e922468e12d",
+      "fingerprint_sha256": "a2aa56a025a207e1cc4eb2162279c0a55bf3c9049e7576b7af5cc93d4c6e0847"
+    }
+  ]
 }

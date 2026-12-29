@@ -23,5 +23,14 @@
     "archive_org": {
       "url": "https://archive.org/details/sunshine-system_4e22e7040ee3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 arsenic tongue - Sunshine System.flac",
+      "duration_seconds": 2513,
+      "sha256": "80a5f929b0b48352fe049faf2f6a0466780f20068baae730e1a1a8f5a02fdb98",
+      "fingerprint_sha256": "4e22e7040ee37fcd6f14851d4e276d6e623acc64b4a3d9fee4763a49602b1f32"
+    }
+  ]
 }

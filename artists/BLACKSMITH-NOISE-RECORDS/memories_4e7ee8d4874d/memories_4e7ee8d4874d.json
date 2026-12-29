@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/memories_4e7ee8d4874d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 THE GOLDEN SPIRAL - MEMORY ONE.flac",
+      "duration_seconds": 300,
+      "sha256": "07c117cc89edde3577b80dae1894f08f40d225b37a9f8f08a95ea7e4ec917dfe",
+      "fingerprint_sha256": "21e716993b8a75ea4eb78bd754a46d2c7bf35f2dafecf6465063602eb1fcd39a"
+    },
+    {
+      "file": "02 THE GOLDEN SPIRAL - MEMORY TWO.flac",
+      "duration_seconds": 300,
+      "sha256": "e8032761c89f1e58ee194da00ecb33fdb2c8e1523af0e1c9db69b01a485e7dea",
+      "fingerprint_sha256": "2e9721161e8d0ef33fe095063a345a077b3a4ae833e9f348a52f6419fb6e554e"
+    },
+    {
+      "file": "03 THE GOLDEN SPIRAL - MEMORY THREE.flac",
+      "duration_seconds": 298,
+      "sha256": "646d65b47dc10adb648211ddae2f82016f754f04a78faccef163a8de112124ab",
+      "fingerprint_sha256": "e239a26d6e4f956e70771e3feb95763708cc918d86605ab3cc8eaed47d19cc5c"
+    },
+    {
+      "file": "04 THE GOLDEN SPIRAL - MEMORY FOUR.flac",
+      "duration_seconds": 300,
+      "sha256": "793391484a0c217da70f6564e4ad2cb78f0d8936839142a914efac094c7605e9",
+      "fingerprint_sha256": "b2845f90c383a32c74623272bb748f963627317a98f74c6bb647ae2d21cd3349"
+    },
+    {
+      "file": "05 THE GOLDEN SPIRAL - MEMORY FIVE.flac",
+      "duration_seconds": 300,
+      "sha256": "feda49557e5681fb5bd01bc73a3773bc760c2090efad8ce5072ddbefbbac3130",
+      "fingerprint_sha256": "1ec9602dc29543370995fc08fdc33da6197afbdfd0cd78d6abc5f9947be147c8"
+    },
+    {
+      "file": "06 THE GOLDEN SPIRAL - MEMORY SIX.flac",
+      "duration_seconds": 300,
+      "sha256": "b7570e1b2cd39f067c8d64f42ab3e83e991a0773e6872964320be616545ea19e",
+      "fingerprint_sha256": "4ac0db87b0ff1f4c946d5c9fc7f70d99039ee7221850566c0c5d8797d6dc03b6"
+    },
+    {
+      "file": "07 THE GOLDEN SPIRAL - MEMORY SEVEN.flac",
+      "duration_seconds": 300,
+      "sha256": "8d9fa38546d5d17cb0672949e802a2b89319c9345e6530db5c612e3424210ab2",
+      "fingerprint_sha256": "6492b5f0021691a7e9d06a747e863896cd1abdc6ec923cfd122a630753c0a426"
+    },
+    {
+      "file": "08 THE GOLDEN SPIRAL - MEMORY EIGHT.flac",
+      "duration_seconds": 300,
+      "sha256": "cdff71ab9064aa629e0f0a307ef0433d0b5957b207a419818f2af36dc26dc49d",
+      "fingerprint_sha256": "9c025f7da561d86993f69a60df970588e6bc43ce548f87f8afd5adc81bd9777d"
+    }
+  ]
 }

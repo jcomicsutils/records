@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/rheonome-6_ae98458c147b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rheonome - Rheonome 6.flac",
+      "duration_seconds": 3300,
+      "sha256": "4397c4721622585fef72bfd99623cce6591363769c61b27d9a7414d767e5beee",
+      "fingerprint_sha256": "ae98458c147b50f03394502423916593de480a7f4e2f0afff5d9042b83d55a2e"
+    }
+  ]
 }

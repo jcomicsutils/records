@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/050-the-fire-next-time_d210ec9218a9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Fire Next Time.flac",
+      "duration_seconds": 3449,
+      "sha256": "0dda0ac5b3502e500b0d01f1405d65fa6a48eb1ccad1e505ca392704a12a87fd",
+      "fingerprint_sha256": "d210ec9218a9ccb12b0144298874ae2dad74cbd0f6590f0532c81152523831be"
+    }
+  ]
 }

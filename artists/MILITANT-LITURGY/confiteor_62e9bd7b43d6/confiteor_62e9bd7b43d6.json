@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/confiteor_62e9bd7b43d6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 AGDISTIZ - Confiteor - sed tantum dic verbo.flac",
+      "duration_seconds": 402,
+      "sha256": "6b11f5bf4e26a0398f13111d5a4d706a408b5c33b55289ef040cf0e42e434b13",
+      "fingerprint_sha256": "c654b41c3faa3b114d512f225dfc0f1b55a68ad3d891095307d1898cec2d8c57"
+    },
+    {
+      "file": "02 AGDISTIZ - Confiteor - non sum dignus, ut intres sub tectum meum.flac",
+      "duration_seconds": 610,
+      "sha256": "fe4db2c9a4445cb864bda04ac9472f7ed4632a933d9c37e9052e330b04d179f1",
+      "fingerprint_sha256": "0ec460a10cac77680fc505c18645f40c0b49f0a6ea95df3fb100e8aaa0a8fdeb"
+    },
+    {
+      "file": "03 AGDISTIZ - Confiteor - mortem tuam annuntiamus.flac",
+      "duration_seconds": 718,
+      "sha256": "8439d2952d9d4244fcd54276a517fab040de31beb8fed3b642faee3f90e4e662",
+      "fingerprint_sha256": "19bf23eaedac9af59412d030755d17be1e5dd24e2200a93c0d4d7bcfe9963bbb"
+    },
+    {
+      "file": "04 AGDISTIZ - Confiteor - peccata mundi.flac",
+      "duration_seconds": 336,
+      "sha256": "4d5f1df9fed75e97cfeedb100d37cf12b76e85cb4e6b77e2e6534cf6e94f2531",
+      "fingerprint_sha256": "2acf859eaf68b6a14860b382aad7bc0cdfac8a2ef6c6e1d2268e45c5e6d482fb"
+    }
+  ]
 }

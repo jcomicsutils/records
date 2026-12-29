@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-masculine-presence_f6577e924e98"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - A Masculine Presence.flac",
+      "duration_seconds": 2621,
+      "sha256": "aa2285dba7305e9451129f53931d62fd2b7c169cf9612b81b8477f151fa3a7f3",
+      "fingerprint_sha256": "f6577e924e98429681a9461b5a45738b237d3ebc179317004f35d1c2de6c6874"
+    }
+  ]
 }

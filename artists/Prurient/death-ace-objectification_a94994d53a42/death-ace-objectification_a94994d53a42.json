@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/death-ace-objectification_a94994d53a42"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - The Things They Carried.mp3",
+      "duration_seconds": 238,
+      "sha256": "6ad05ce3f5c673d6606e4564e71fff093f12928177081116200a679d792ac4d7",
+      "fingerprint_sha256": "27a62017e872ebce5eec8344a1cd6806dbe608645fe3e5953f5b134d08f48aef"
+    },
+    {
+      "file": "02 Prurient - Serial Killer of Couples.mp3",
+      "duration_seconds": 415,
+      "sha256": "2f5cf32e71157dc3718cb9a1b3b485520785a0791532421be0cdeb26ebbeab7e",
+      "fingerprint_sha256": "7b25228d321ec4e54aed732b72ee185f156ec96ae8dd01d405502a17b57ec14f"
+    }
+  ]
 }

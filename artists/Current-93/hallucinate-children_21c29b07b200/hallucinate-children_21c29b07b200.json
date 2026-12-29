@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/hallucinate-children_21c29b07b200"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Current 93 - Hallucinate.flac",
+      "duration_seconds": 1073,
+      "sha256": "b9c5705590f414a296178da1f097c54cb72da06904d7c3205a4968424a220843",
+      "fingerprint_sha256": "8d886608fef009291a4061c4c067b02d7d708bfe274d5b0c408a3afbb9920881"
+    },
+    {
+      "file": "02 Current 93 - Children.flac",
+      "duration_seconds": 1081,
+      "sha256": "b8dda6327e8a7dcd90d81f4c090d30fed3218c87fec33f26b660bab730d8387d",
+      "fingerprint_sha256": "d873ed54b818d4aefd36a14b3852b91718eca33ceecc80a38c231430ecfc6b69"
+    }
+  ]
 }

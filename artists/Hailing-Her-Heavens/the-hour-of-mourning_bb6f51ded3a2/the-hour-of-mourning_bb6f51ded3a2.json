@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-hour-of-mourning_bb6f51ded3a2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - The Hour of Mourning.flac",
+      "duration_seconds": 3600,
+      "sha256": "92e88bf639b3ea9c9aa7eadfe29203004985a0b28ce7973d609dc29277ed0dbf",
+      "fingerprint_sha256": "bb6f51ded3a20e9d01e538d674211dc192e893b5d98da6f05f7b7a6189425933"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/moral-depravity-by-way-of-comfort_d640e426b4ad"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Moral Depravity.flac",
+      "duration_seconds": 993,
+      "sha256": "7074ee9a3ecc5606d7cb2c9fa67888b9e2f6a55cfe3077e1ea10cf1e1b7a0ade",
+      "fingerprint_sha256": "475c81ff38c80d2a374a20352fc9e9f7731134f0e8e05275573bd0d4339ae888"
+    },
+    {
+      "file": "02 Contrite Heart - By Way of Comfort.flac",
+      "duration_seconds": 1281,
+      "sha256": "f0760dd662310721f4f55dff174e7ad7e553b5d0e10760f4535c5bcc3abf30b1",
+      "fingerprint_sha256": "5392e75a8ba0f3327e29ef6f07b5dc0e81565a848429c551642b852d9a1db195"
+    }
+  ]
 }

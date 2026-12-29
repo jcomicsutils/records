@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/trust_95cde36ac7bd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Look Directly Into the Sun and Tell Me What You See.flac",
+      "duration_seconds": 1830,
+      "sha256": "be09eb40f11321bad635a0f32a45e67a200a45574791a3748f0a0ca9a671cafe",
+      "fingerprint_sha256": "95cde36ac7bdc9884ef37b7b0c055cfbe603c25c63d35032e7541c7a739bb683"
+    }
+  ]
 }

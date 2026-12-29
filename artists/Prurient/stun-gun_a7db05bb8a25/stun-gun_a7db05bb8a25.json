@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/stun-gun_a7db05bb8a25"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - He Scratches at the Window.mp3",
+      "duration_seconds": 248,
+      "sha256": "c438fd5fa6ea5f55250d4b62e3c9f1b32561f354ae184c85c4b2009d7ea00b35",
+      "fingerprint_sha256": "02b1e6bf3aae1b13c21f19966ac621eae92ef9ca509b599949377f64d98205ad"
+    },
+    {
+      "file": "02 Prurient - He Hides Under the Bed.mp3",
+      "duration_seconds": 178,
+      "sha256": "083c7c3e8cd0031208d81eb88e6475f2a16bee282a3de389cbe94918375de2a5",
+      "fingerprint_sha256": "aece247bb792e6c1617919eb4349aba54909cc18f3f5e4b3837d23e8e2283a10"
+    }
+  ]
 }

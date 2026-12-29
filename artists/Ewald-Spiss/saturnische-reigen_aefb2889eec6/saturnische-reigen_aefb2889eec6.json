@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/saturnische-reigen_aefb2889eec6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - MTNP.flac",
+      "duration_seconds": 536,
+      "sha256": "0a11bb655c3a1f61b2cc2dd6a077b035636b49f3fdb17df1bb87fbb652944c7c",
+      "fingerprint_sha256": "d23472d71fb8aea0b06a128cd8d3ea6e4d8aa27d99a279bd8a75eda28d6d5f34"
+    },
+    {
+      "file": "02 Ewald Spiss - Reigen.flac",
+      "duration_seconds": 489,
+      "sha256": "ddd2664fb17c900716afcabe529e945f20dac5dcb49ba941707cf5d52d5ff9cc",
+      "fingerprint_sha256": "2bffa7b628b54ebf043ad014766acc1733e109395699400c3fde32df4b960ee0"
+    },
+    {
+      "file": "03 Ewald Spiss - Helles und Zähes.flac",
+      "duration_seconds": 807,
+      "sha256": "49a525433b602635b294188c1632dcbf37c02ede9352ec93dc60955b314c2422",
+      "fingerprint_sha256": "a582d87dadd0a5ce59751d7253c1789542a05ad3d4a75689842c8cb1e71edf4f"
+    },
+    {
+      "file": "04 Ewald Spiss - Putrefakt.flac",
+      "duration_seconds": 399,
+      "sha256": "8fc0d4f872cc6d36d63fa6e663e62708e202d678288d92e880aad332ab47123e",
+      "fingerprint_sha256": "d761742560caeb440dffeb993e5ffd4c0bde0b5d3f7daf641501c4c601525b5b"
+    },
+    {
+      "file": "05 Ewald Spiss - Saturnakt.flac",
+      "duration_seconds": 887,
+      "sha256": "0c7abd22fafbb226b732aa1883565e1be5eee0f5dbd7f7b72e30c5cf4c402213",
+      "fingerprint_sha256": "9083a169556584ceef2c8c677b991c951df84d254c4b7f86e26967d32e504fc6"
+    },
+    {
+      "file": "06 Ewald Spiss - Kaim.flac",
+      "duration_seconds": 352,
+      "sha256": "a1efa9b83dda0f7d228297c65f4cf2e1b15fc9ef822853f2177fb13dd3d4e5bc",
+      "fingerprint_sha256": "585d5f99b852ec07c88c3fdca3c648e348f47e73a5b1e8e7f7f326db80b2e250"
+    },
+    {
+      "file": "07 Ewald Spiss - Hydrox.flac",
+      "duration_seconds": 194,
+      "sha256": "4709c65055704f65404ad362a1ccb75440f2a3ee2601815e610f5400600410ce",
+      "fingerprint_sha256": "898b277169fce02c2767b50eb4ea8adf5a917d9f9c37d44d90633902c99504d1"
+    }
+  ]
 }

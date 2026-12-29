@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/you-keep-celebrating-the-bare-minimum_71b7fbd083d3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - and we all pay the price.flac",
+      "duration_seconds": 2111,
+      "sha256": "04c670b6dedf6065d9d9720ec0e78e9bd70422fb2fde2537004439c7c14be03a",
+      "fingerprint_sha256": "71b7fbd083d359d669d163d3cb6ccae390445a7ae66b9c26572ef29008d4c101"
+    }
+  ]
 }

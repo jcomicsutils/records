@@ -39,5 +39,86 @@
     "archive_org": {
       "url": "https://archive.org/details/annihilationism_5cc004151e16"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Masonna, Prurient - Untitled 1.flac",
+      "duration_seconds": 142,
+      "sha256": "e019c6ad9d839558b1c0d4b24891718b5889758c86520712f280dce24719ebb6",
+      "fingerprint_sha256": "282177188ed167f040eca19064a9067e12ad433163f834432926dc30e61c5a8c"
+    },
+    {
+      "file": "02 Masonna, Prurient - Sidewalk.flac",
+      "duration_seconds": 110,
+      "sha256": "c1ff1c087f1e8f6fe62bc13686af75fd533f89a4de3bd502128eac8bb4044ba4",
+      "fingerprint_sha256": "3b19552ae3ed2d0c713e5a405eb529f7bf5e7bf5a37d85da195ac98d73318e7e"
+    },
+    {
+      "file": "03 Masonna, Prurient - Untitled 2.flac",
+      "duration_seconds": 109,
+      "sha256": "98d50c23648d1dd84a61c21609bff81b20babdbba1962127b9706787a1190843",
+      "fingerprint_sha256": "81e4cb1363b7c6ccf60982604eec28d6597a72b4acbd444e98ddd268718d6e87"
+    },
+    {
+      "file": "04 Masonna, Prurient - Mice Giant Mask.flac",
+      "duration_seconds": 69,
+      "sha256": "ed42c6ecae3980b6a0264554041d9870682b1134acc6a0494ce8e9d606211355",
+      "fingerprint_sha256": "98b6855578af87913d88903b7040aac24478dcb037ae43dd8609eb0fc1eaa10c"
+    },
+    {
+      "file": "05 Masonna, Prurient - Untitled 3.flac",
+      "duration_seconds": 115,
+      "sha256": "922af66c5a97f297b64258f2d964192a3c81300df1927f348d8d33dbb0ce7af3",
+      "fingerprint_sha256": "0f7fb88409ad62a3b65f921140d2e6c23ad0a1353aaf7ab4ef4e6adfbe7579c5"
+    },
+    {
+      "file": "06 Masonna, Prurient - 6000 Year Old Man.flac",
+      "duration_seconds": 255,
+      "sha256": "343b9e9379e30219e8361f4ce86fe0246c7e3c7b405323020bd728d9aa263495",
+      "fingerprint_sha256": "8cccd3679ba4abed0dd326e5743f09c0d220eef3621cbafb81c07458e848e6e3"
+    },
+    {
+      "file": "07 Masonna, Prurient - Untitled 4.flac",
+      "duration_seconds": 140,
+      "sha256": "f08c5bdb6bd86c3f915b2c65fcbf14d7dd546e11a2281198bc2b2d4081126910",
+      "fingerprint_sha256": "d7345737a872a70a5965c1c06940a4de6d92445e877675f442d06dea1356b37b"
+    },
+    {
+      "file": "08 Masonna, Prurient - Jean Jacket.flac",
+      "duration_seconds": 157,
+      "sha256": "2caf2ba1cf141c26225703c7927c381da166c20a6c8ccc598d6cf6ad7e0a99eb",
+      "fingerprint_sha256": "4b660999751fb4cc297fda9dd6d1eee8031b3d5270889d10db59460e9d9e7825"
+    },
+    {
+      "file": "09 Masonna, Prurient - Untitled 5.flac",
+      "duration_seconds": 164,
+      "sha256": "652cd141cb8348e32d8577313ebde27b998e9e4babd7ab3d494b6d6c00a9a9db",
+      "fingerprint_sha256": "d86194734d6cc8eb1135f4dc52e5417471d07d519b43d18a487d814ad96f8ce5"
+    },
+    {
+      "file": "10 Masonna, Prurient - Evil Sex.flac",
+      "duration_seconds": 204,
+      "sha256": "cb6067077abcf537d807d12505168f568879417bde03304bac24d3f8de4ba444",
+      "fingerprint_sha256": "7003bc887eab55825b50c089eccd3c2d9ec8a971ced205bcaa0ea9220193f58d"
+    },
+    {
+      "file": "11 Masonna, Prurient - Untitled 6.flac",
+      "duration_seconds": 131,
+      "sha256": "6603be3363370e390fb3e378a91f85930cc693858ecc8d4be816f46d8a4ed6b2",
+      "fingerprint_sha256": "53f022e310368f4f76688c30e37276f38fc335975be3284ecdd087ce3accc86e"
+    },
+    {
+      "file": "12 Masonna, Prurient - S.T.D. Cocks.flac",
+      "duration_seconds": 124,
+      "sha256": "ee8e49efd4b770e2ddbbcaf532dbc775cf0a5e3e7f61d501ab6f88f4c2b5f6f4",
+      "fingerprint_sha256": "3e5c4c3c7fb191070dba8371c4f3a802633354c86d3504ff921410f5a4c53160"
+    },
+    {
+      "file": "13 Masonna, Prurient - Untitled 7.flac",
+      "duration_seconds": 124,
+      "sha256": "657f7f7b5204858c3a68d83c4d9dbad4e11a3f1dc9fdcea8bce3a40cd23c90fa",
+      "fingerprint_sha256": "c60237a2d6884885ec6e8c174132be5be90525dc064fafa5852c13eed9787142"
+    }
+  ]
 }

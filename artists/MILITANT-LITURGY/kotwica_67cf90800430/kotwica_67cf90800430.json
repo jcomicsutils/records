@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/kotwica_67cf90800430"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Salzig Noise - Kotwica.flac",
+      "duration_seconds": 720,
+      "sha256": "88051b2e3b2c44bbecc6df9709057dffb4b483007420f3d40c603d4b10c9c93a",
+      "fingerprint_sha256": "67cf90800430df5a9a145c404d0b844ef3056e1e3f37e4a0c615b250e8dbbbf9"
+    }
+  ]
 }

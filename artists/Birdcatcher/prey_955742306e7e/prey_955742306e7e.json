@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/prey_955742306e7e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Birdcatcher - Sky Flooding Like a River.flac",
+      "duration_seconds": 426,
+      "sha256": "74f0eae3ca9a1d6af45ba485425d4f9550db0d3dbaab3ff9cd1561dcfa07920b",
+      "fingerprint_sha256": "7d4e61c29415f9306da2da86f88a2510cdd60880082640c9ff3f125f4449b024"
+    },
+    {
+      "file": "02 Birdcatcher - The Departed Sea.flac",
+      "duration_seconds": 188,
+      "sha256": "fb0603ad2c3a8383e7aea19324506607d98b8dbe0fa992a755dcf6dab4d5c2d7",
+      "fingerprint_sha256": "d684d804db6d8469cbef52065b10a33ab32faefa282709df375778493404654f"
+    },
+    {
+      "file": "03 Birdcatcher - Moss on Bones and Branches.flac",
+      "duration_seconds": 318,
+      "sha256": "4d8d1f3f8c7083ad7646169b2f36e0b9a83de15ffbc4d92f0ff846284da94e70",
+      "fingerprint_sha256": "17939838d4f9d13a66c9f8fa3ce805b7532faec6c60b84b4ee492ab8984ac4d2"
+    },
+    {
+      "file": "04 Birdcatcher - Sometimes a Little Sun.flac",
+      "duration_seconds": 346,
+      "sha256": "23c667f29093a2dc6b59440f6288ac30531eb2af3fda6529300aba50a900a78d",
+      "fingerprint_sha256": "991ca03bd56ad91f4a580fd2361545ce47a2f4250d235f7d515a822441dce484"
+    },
+    {
+      "file": "05 Birdcatcher - Open Ages Shuttered Eye.flac",
+      "duration_seconds": 292,
+      "sha256": "0683a20a1df51e32703c58631120764b482564b18cc644def34348616711b4c8",
+      "fingerprint_sha256": "a4b44379c1f107c0bd795efcf06a0213af04b2e9d6f67381e3886a19e31cc850"
+    },
+    {
+      "file": "06 Birdcatcher - Sepia (Wind Blown Grass).flac",
+      "duration_seconds": 559,
+      "sha256": "639d91bc26ae9055aae41e1950ce43ff0f1454d27fa2ff670ea0febae4d25217",
+      "fingerprint_sha256": "772f2d4f5d2a7de444a898a51400cb15fb31e0aa3089b920b02b3b8651602223"
+    }
+  ]
 }

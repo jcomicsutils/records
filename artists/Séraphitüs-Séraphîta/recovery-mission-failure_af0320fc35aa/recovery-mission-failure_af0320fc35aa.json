@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/recovery-mission-failure_af0320fc35aa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Cosmic Debris.flac",
+      "duration_seconds": 353,
+      "sha256": "6b8b827a6a4e41abbe63391e45d4c0de08e5caa50a180b14ecce9be1077f1ab8",
+      "fingerprint_sha256": "89d1061c9d1969b66c4702c12df5352b50dbd015b99a5a1147538b674c397175"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Artificial Gravity.flac",
+      "duration_seconds": 308,
+      "sha256": "52077dcb6c82f9e36359b672609134663286bac69617d831940a6a7f3f61ca34",
+      "fingerprint_sha256": "3bbb30be8eb8b62514e43cab9e441b064dce12f1c10b53ddf3e9cadce7235248"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Manumala Noxhydria.flac",
+      "duration_seconds": 336,
+      "sha256": "f85716bbae5b3faec8fea3a29ac4c58db91bacce7b65237035f9fa7c554eb8ba",
+      "fingerprint_sha256": "00ede5ad7155bd75399a3d05a46ba0ecb05b374c37ed93884f52c4adf73e0dd9"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Fault Detection, Isolation, and Recovery.flac",
+      "duration_seconds": 147,
+      "sha256": "6b937e029d26bd31e4ce5067553ec6712a584b1fa58a52acb82c985b227b9ce2",
+      "fingerprint_sha256": "d31a2d17e9f01297b9c79641c2de807602dd07ae5e60eb0ebfa8dd57eed13aa2"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Futile Medical Droids.flac",
+      "duration_seconds": 399,
+      "sha256": "a7bc2f1d41772f334bb40537e0c02acf345b418fba5e91c88bc9df61f87c9da4",
+      "fingerprint_sha256": "49512fa6ac33dfed08926fc702092f9948ed36ca68296e6487a8995cc56d1cd9"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - Mutagenic Substance.flac",
+      "duration_seconds": 211,
+      "sha256": "cc8b4cb80c64e194e0bb8a7d42cf1ef1327601ed0b7078e3eb39cb697902968e",
+      "fingerprint_sha256": "79da4f6c7aab72188fd5d0996eebedf09d5417a18edaf09a6d5fb7ea652937b0"
+    }
+  ]
 }

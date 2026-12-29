@@ -43,5 +43,62 @@
     "archive_org": {
       "url": "https://archive.org/details/litaneia_79ab619bf4d6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Moral Revulsion - Λιτανεία.flac",
+      "duration_seconds": 325,
+      "sha256": "e5d790b5429ae43f5c2c471e3c79c6c89948464722e84295895453cec2453132",
+      "fingerprint_sha256": "e1085c5bb95d94ce67438359c3624ca6d5efc360d86e35db341d6fd91f72bc95"
+    },
+    {
+      "file": "02 Moral Revulsion - Λιτανεία00001.flac",
+      "duration_seconds": 423,
+      "sha256": "8ca8238f0fab03d3146541bc9872df1d605c79b720adb315b22b10b44b03a165",
+      "fingerprint_sha256": "dc04b620723f01cfb6d8134caa5b8ecbe6af210a282558b360317648070a7599"
+    },
+    {
+      "file": "03 Moral Revulsion - Λιτανεία00002.flac",
+      "duration_seconds": 604,
+      "sha256": "200f1f97a687fa4da0ef157411a24c3e07f66353075d81eaf4272e948d35a5eb",
+      "fingerprint_sha256": "c2cef7677b0e0de890fe48a122fcf984ca057e6ed3afa60d8e4c16160393facf"
+    },
+    {
+      "file": "04 Moral Revulsion - Λιτανεία00003.flac",
+      "duration_seconds": 502,
+      "sha256": "d77f93901dcae39cbdf21bd9040007cf4f0cdd7efb3a3fbcea1068319ba47212",
+      "fingerprint_sha256": "9ad0ef5ff60ebaf1654f02a7189b33575fefe7d47e83d8a60b0490aa626c117b"
+    },
+    {
+      "file": "05 Moral Revulsion - Λιτανεία00004.flac",
+      "duration_seconds": 1176,
+      "sha256": "f707c77515ab755e5db808384c2e171c9a117a8aa06fbae17a0bffa2c36d9291",
+      "fingerprint_sha256": "6e7c22533e653294d487cbea5caa2e47541d525f29bfa45ef34eebed024aa6e7"
+    },
+    {
+      "file": "06 Moral Revulsion - Λιτανεία00005.flac",
+      "duration_seconds": 1100,
+      "sha256": "758ea4b973003e5e1ed4f2edb380278e26089d89ad31e4f18daddc24e6ea3016",
+      "fingerprint_sha256": "9c2e151f1a008a9e817246228583b1edee6274a4e40a3f736a2f90aaeb576d14"
+    },
+    {
+      "file": "07 Moral Revulsion - Beautiful in Everything.flac",
+      "duration_seconds": 476,
+      "sha256": "21865de0294f9b12a96ea9995566971b4029848d7a10821141373b707f833926",
+      "fingerprint_sha256": "793970500ae79b3fdf160a926b8f4377d5a8fe0d63bb36474632950778739be9"
+    },
+    {
+      "file": "08 Moral Revulsion - Λιτανεία00006.flac",
+      "duration_seconds": 678,
+      "sha256": "82ea4a090f578bab20123f4167398a1173f56135b5a7f02b5ba90525a1b60977",
+      "fingerprint_sha256": "0f9ed973aa675fa9ff863a7dabbfd7e13b45209496f3a56b968f2acbf91d8c02"
+    },
+    {
+      "file": "09 Moral Revulsion - Λιτανεία 4_6-7.flac",
+      "duration_seconds": 340,
+      "sha256": "9dca04d2ec6b1ad70acd252a89bca153e21b19b5e92959c59b591e52074de824",
+      "fingerprint_sha256": "917943a7a610de823b85c1a1175c85eaa3386727ae77e253dff5e4e7a96e2e1b"
+    }
+  ]
 }

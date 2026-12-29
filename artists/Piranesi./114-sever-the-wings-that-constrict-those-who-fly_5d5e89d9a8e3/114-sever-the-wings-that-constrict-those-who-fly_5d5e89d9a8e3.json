@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/114-sever-the-wings-that-constrict-those-who-fly_5d5e89d9a8e3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sever the Wings That Constrict Those Who Fly!.flac",
+      "duration_seconds": 3063,
+      "sha256": "deeca8597be824d936a241aabea6c5052fed4f0389c93605cc0801d8d85d55cc",
+      "fingerprint_sha256": "5d5e89d9a8e33e1220187767d1cbce5a3d3f998f3a5d59dba114f4ad7fb24eda"
+    }
+  ]
 }

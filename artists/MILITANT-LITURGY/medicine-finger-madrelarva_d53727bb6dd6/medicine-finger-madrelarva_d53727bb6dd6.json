@@ -32,5 +32,38 @@
     "archive_org": {
       "url": "https://archive.org/details/medicine-finger-madrelarva_d53727bb6dd6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Medicine Finger - Clinic_vhs.flac",
+      "duration_seconds": 231,
+      "sha256": "6a9f9fa675255776ebd6a7ae8e2aa94ea157953258ece287306bc9b70743f11e",
+      "fingerprint_sha256": "b737743fab20a866d675b0273684d8381bf703cbfe791aa7b2f294480b6a110c"
+    },
+    {
+      "file": "02 Medicine Finger - Cruelty_vhs.flac",
+      "duration_seconds": 209,
+      "sha256": "93de2a6aece346abe38489db0ab073af5335ea7bf868dc471c4a4b558d716e21",
+      "fingerprint_sha256": "f5e6f5c098a57a3406cae566c28964792cb64aeeb705416b1e39af4acc544b6b"
+    },
+    {
+      "file": "03 Medicine Finger - Leanyfalu_demo_one-vhs.flac",
+      "duration_seconds": 346,
+      "sha256": "c002ec4356ae0fae5365aca85973c763d216f67e76f748155f51381464fb3106",
+      "fingerprint_sha256": "2d198ae2881064bfd11b71e5ebd88830dd3f5dc54e8e1c7b1c46108b82653c59"
+    },
+    {
+      "file": "04 Medicine Finger - Scalpel Rough mic_vhs.flac",
+      "duration_seconds": 158,
+      "sha256": "b664ffb3a79536b55e8da07fc419dc6c7958ebddefb109f68c45be7fc20fab95",
+      "fingerprint_sha256": "71144e6224bac9db8c0abf39e1faa950b8d7f0ad4ce90d7f6a0fa13bb563de67"
+    },
+    {
+      "file": "05 Madrelarva - Una Gota de Decrepitud.flac",
+      "duration_seconds": 908,
+      "sha256": "425c8cc8cd95714934ba6dcd47b68ccbe6902f0a2735fb46df7292ebe2da0d18",
+      "fingerprint_sha256": "d3f064cc283e3c5c5473def59f886f1de9cd8dc56480b08ed6f40e910a3fae3a"
+    }
+  ]
 }

@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/atomic-weekender_d1e9de0e0903"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Tartar Hologram.mp3",
+      "duration_seconds": 967,
+      "sha256": "52b3d4fbce3ebae7a15ce997443619fdf6ea7f2599116b72d3a9d600e7d5d295",
+      "fingerprint_sha256": "41bca87a598b6e9cff7c9ad4dfdc3008db4cce3f836fa8025fee8aeafe53e65c"
+    },
+    {
+      "file": "02 Caboladies - Space Ladder Spiritual I.mp3",
+      "duration_seconds": 50,
+      "sha256": "a5954fb840d70506cc6b1c3264b02a38a650e9edc9c8f833b37379532aa7bd12",
+      "fingerprint_sha256": "78f1ee8c78f649a14f99d4d3740df4661b916698e74e1a15d745fea0f266adde"
+    },
+    {
+      "file": "03 Caboladies - Space Ladder Spiritual II.mp3",
+      "duration_seconds": 59,
+      "sha256": "4066715da11566c0abab931b912097aa25efdac36f525613e4904c98f3adeedd",
+      "fingerprint_sha256": "8093a8a2167e85605918b3021a755bf1c3512688aa6015780d22bdc765471b58"
+    },
+    {
+      "file": "04 Caboladies - Atomic Weekender.mp3",
+      "duration_seconds": 746,
+      "sha256": "0e2413a8a79a0de5e251b561c198cd73367e97599cec60cbe708d8ee98fb3f5c",
+      "fingerprint_sha256": "0c42cc6fac4eed6b28fffa9a7636ecd4580c6fa49c006bbd4d51c801b3aff92a"
+    },
+    {
+      "file": "05 Caboladies - Space Ladder Spiritual III.mp3",
+      "duration_seconds": 55,
+      "sha256": "c46dd4664da8d7342e3de1ff473b45c894439d354ebf43e0fe52a23acd11ffe5",
+      "fingerprint_sha256": "2cd7b7cd4ca3aa3c3b1a5aad5ebcb22f0ee70ac2d97f1098d4d16e396c1e6fad"
+    }
+  ]
 }

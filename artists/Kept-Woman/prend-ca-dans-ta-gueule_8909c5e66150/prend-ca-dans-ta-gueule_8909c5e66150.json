@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/prend-ca-dans-ta-gueule_8909c5e66150"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kept Woman - Ressens ce qu'elle a ressenti.flac",
+      "duration_seconds": 3882,
+      "sha256": "05bcd88de2eb10c3a922c8d9a367100836746090b6f57881efd88f209543c0bd",
+      "fingerprint_sha256": "8909c5e66150edfed9fad59dcafb8c9c04737fc5e229ce423a223198217b049b"
+    }
+  ]
 }

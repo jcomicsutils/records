@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/you-and-your-dumb-face-came-along-and-made-lyza-go-soft-and-now-you-do-this-to-her_4023862dde2c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 2720,
+      "sha256": "17d78c9e969bcde3c1b6a5ca43c3797a6fa860b6dff85165c1ce719abd0ed21f",
+      "fingerprint_sha256": "4023862dde2cc740fa92a74fdc46e689f243a66b6d9d59ceaec437ee8f6bf150"
+    }
+  ]
 }

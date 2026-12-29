@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/for-the-purpose-of-archival-i-kept-her-hair-and-dead-skin-cells-in-a-jar-which-was-disp_6d083d967fe4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - A River Runs Through My Heart and Explodes.flac",
+      "duration_seconds": 465,
+      "sha256": "54a05d4aaed392ba5316849dffb1b00af9a5a80ee8d3daeb1688dc9165fcb4a5",
+      "fingerprint_sha256": "6d083d967fe4d2d06a9499e3ba527b2b1176eff3204495859ad1418b42f8d615"
+    }
+  ]
 }

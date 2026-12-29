@@ -42,5 +42,104 @@
     "archive_org": {
       "url": "https://archive.org/details/death-ceremonies_a04b07f420b8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) I.flac",
+      "duration_seconds": 155,
+      "sha256": "b3f23a8c74570bf83e20dc3754f4caccc938e2140620a15bf04fb6c31a4a9775",
+      "fingerprint_sha256": "5d47d7ffc88d33fd99a617dd2dce1ccce0ff127d46483cf5b0f7c93aeffca0d9"
+    },
+    {
+      "file": "02 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) II.flac",
+      "duration_seconds": 133,
+      "sha256": "3ff6146bc70d652fdc0cddb756aca139a1163cd75642fa115d447c5ba1286dc8",
+      "fingerprint_sha256": "5a30641d030f3d78cd3433f66dd794efafd6a9679a88392f63d658ffc67ed72d"
+    },
+    {
+      "file": "03 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) III.flac",
+      "duration_seconds": 171,
+      "sha256": "eac21d2d634d64abe9fa6a4ea2d1a1587fd3c93a7a7c80d962e704beda52d33e",
+      "fingerprint_sha256": "8b5916cd5c383f4715932e8ba603489245ff029d0715d4079b30ae90fc3bf6f6"
+    },
+    {
+      "file": "04 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) IV.flac",
+      "duration_seconds": 156,
+      "sha256": "9a213be1e7f1e8f75adc441da784905845540a5276d08202031319d5646056bf",
+      "fingerprint_sha256": "7c8ee39d08f1cdab7d7a8f66d01f6aea55b572275bc78a6535fe70675cb50cb7"
+    },
+    {
+      "file": "05 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) V.flac",
+      "duration_seconds": 150,
+      "sha256": "486d9cf2a46ae0468a1333ce796bbd7bd529853b661ba452c61471b1444f1d41",
+      "fingerprint_sha256": "b377febfb6b5c7fc1c28a6e1bbc2f7faaebc0e36147310b24c4326327df6df77"
+    },
+    {
+      "file": "06 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) VI.flac",
+      "duration_seconds": 173,
+      "sha256": "a28d241677396bbd54cd5afcac05e96a2a3c79838017c2dad919b9f514c9885d",
+      "fingerprint_sha256": "1856307dea27d5e4f0293e6128065fab0193cf70336106da8a62e2f996d6f844"
+    },
+    {
+      "file": "07 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) VII.flac",
+      "duration_seconds": 138,
+      "sha256": "1be2a6f96a2e7e08b17d3507652cb918336e83635da2ae0288ef1d399f763748",
+      "fingerprint_sha256": "c2330b8310cb20afe9a0b73d20e4dd0bae6e2487e67cc8b65a7a7846742bbdb6"
+    },
+    {
+      "file": "08 Rudolf Eb.Er - Ende Leben (Hëxapoda Cëremonia) VIII.flac",
+      "duration_seconds": 99,
+      "sha256": "4b0680c1f42a9292e0fed10185fe639928470eaa175bb8b9f661c7078e757239",
+      "fingerprint_sha256": "f6c605f0c63917fd130ff4a78fd40e2bce876bbe2a1c1600ed99181b89da903c"
+    },
+    {
+      "file": "09 Controlled Death - Death Ceremony I.flac",
+      "duration_seconds": 318,
+      "sha256": "a1a488bdbcc905e390748892da5624d4c7eeeb7eecb73eec5440ee3ef6d621e3",
+      "fingerprint_sha256": "2ba07fd49baa080fa93f59362dc1f7fa330cf01abc39adca0e9dc10244269a28"
+    },
+    {
+      "file": "10 Controlled Death - Death Ceremony II.flac",
+      "duration_seconds": 50,
+      "sha256": "f928d15f8a7b1ab6b281d46b1fcf759919476fbb5b46568b99408bb28853ffd6",
+      "fingerprint_sha256": "6e9a9e219dd2592aa3dd0918cbe1e544bd5498553ba46b992d2c65d795f11406"
+    },
+    {
+      "file": "11 Controlled Death - Death Ceremony III.flac",
+      "duration_seconds": 258,
+      "sha256": "f950fe9229179f0da54c1853b3bcbea4dc76cebf20bd907c58c40ea184fb2800",
+      "fingerprint_sha256": "a6e8fdf41a4c523a27a2fe2cda3399c07d21327628bd556df4026a3c4d6fbfa6"
+    },
+    {
+      "file": "12 Controlled Death - Death Ceremony IV.flac",
+      "duration_seconds": 105,
+      "sha256": "cdf1618e5e522ae8b4c2b8112fa6ed41f741c2a7f9048811752a8aac8aea25b0",
+      "fingerprint_sha256": "b19f9ee6b5b912c21fd18c0a3ab349e2b348abe342ed192cd3e42df0d599efbb"
+    },
+    {
+      "file": "13 Controlled Death - Death Ceremony V.flac",
+      "duration_seconds": 65,
+      "sha256": "1da332e4604c055eaf43bb502bae53fd0043f300c88332e1242426d9ce14c93f",
+      "fingerprint_sha256": "6bc72b96ca8db7f54f48295550b4a7807adb49d4fccc6dc95f9896e30dfb8ce7"
+    },
+    {
+      "file": "14 Controlled Death - Death Ceremony VI.flac",
+      "duration_seconds": 111,
+      "sha256": "b2582d205545a60f33d696fb0315701ecb068b95ca7180cd9805bbea7df82f73",
+      "fingerprint_sha256": "275f003cf95dfa5c4cbf8a036d5dc9890efe0ce1ab3f09a25cdfcc62a1634cd4"
+    },
+    {
+      "file": "15 Controlled Death - Death Ceremony VII.flac",
+      "duration_seconds": 149,
+      "sha256": "34824cab4c22f84db8b6736a4c7cf51796f2b892db340a121f24dea0e7918b6d",
+      "fingerprint_sha256": "cfb6c5e387fc55b2f8092d3499e7d7cdb2894361a18ba31d8fa6f38fcac6885e"
+    },
+    {
+      "file": "16 Controlled Death - Death Ceremony VIII.flac",
+      "duration_seconds": 132,
+      "sha256": "4ef50f9330f86d8914dea6a5238b0999ef80acddb0d22f273a4b34c2c0d6251d",
+      "fingerprint_sha256": "56ccdd7064d273a9e7d6ffe62762ab4f34c908f46a3e8b6cb050c5ed7fa127cc"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/first-love_3bded8ffc939"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Stagn(ant) - First Love I.flac",
+      "duration_seconds": 808,
+      "sha256": "d53588025f72a5e4f53cab048e9ea1fb2d109138d9aff1c86bfb7f3a33fa9cd0",
+      "fingerprint_sha256": "c56ddcbfcdfa2b262700836228165fe001f32804230a38876c02ac36c203e323"
+    },
+    {
+      "file": "02 Stagn(ant) - First Love II.flac",
+      "duration_seconds": 652,
+      "sha256": "3998be8fe1dad921fa34c4c6ccb54c92e4f297e1e952c65da4334bc4f90d6aab",
+      "fingerprint_sha256": "7a57f7d066052cf63c49e2d90ae47bb417c9abe2df89bdb2a2701e2f2cdd40b3"
+    }
+  ]
 }

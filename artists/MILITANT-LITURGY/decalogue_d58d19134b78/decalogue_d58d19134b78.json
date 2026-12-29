@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/decalogue_d58d19134b78"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Introitus.flac",
+      "duration_seconds": 427,
+      "sha256": "f8fa041cb3f116f64a585bc1db679d5bf1c7687f384017f4a7a6865f5a6ce8ef",
+      "fingerprint_sha256": "7aead12e455ffa0b27c5bac77a73c38d2869b01f6f2f657651ed7a90a057c3ba"
+    },
+    {
+      "file": "02 Fabio Keiner - Thou Shalt Not Kill.flac",
+      "duration_seconds": 1533,
+      "sha256": "7717cad383b04fe99c85b78498a24364e0681bf90479f73b342fc29f34c6b6bc",
+      "fingerprint_sha256": "272ee5b7522c272b57585faf4b858a030ef6e69768dbb2eb5f1ddb8337801697"
+    },
+    {
+      "file": "03 Fabio Keiner - Decalogue.flac",
+      "duration_seconds": 2124,
+      "sha256": "4d114a9b9c5dce19b07de913eff18effb7ead7f5d1b7bc232583f204c269c2f3",
+      "fingerprint_sha256": "84912cf3b86b33c9fa32a297dcb006659dd81ca640c6209fb27dde638d848d54"
+    }
+  ]
 }

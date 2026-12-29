@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/beautiful-decomposition_971174e8cf3a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 50,
+      "sha256": "1378d663a3073e7687be7ca59406a59b01ae852112fc124909049f0059b975e2",
+      "fingerprint_sha256": "8f47ea4d5646ae593469cd6dd8ff1b16df5ba261c65911157af983e0287db5f5"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].flac",
+      "duration_seconds": 76,
+      "sha256": "837c744bc71517688f4f70a5c4b3fbcfb4359a064e723062d0fa8b69fdbdf602",
+      "fingerprint_sha256": "d2cbf5491558c69fc24c4057875aaba042e8a99cc5fef2c7b96fb33770ae92d8"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].flac",
+      "duration_seconds": 62,
+      "sha256": "eab1d17d615463bd1510339122dd5a5e811936b8c57e0c7036b1e7dc9fa01077",
+      "fingerprint_sha256": "c6a0dd28bdc79f623ef3dd32ab85a98071fb6e80c090c510e70920b5df06b656"
+    },
+    {
+      "file": "04 Controlled Death - [untitled].flac",
+      "duration_seconds": 55,
+      "sha256": "303ff59d9aaab7165186046e3b2160f4a2f72c795f22fc62843c1eb6aead968e",
+      "fingerprint_sha256": "502c2b2f2bacd9bae3f560ab72667423d624a0639cd886b677d14e4ca680a751"
+    },
+    {
+      "file": "05 Controlled Death - [untitled].flac",
+      "duration_seconds": 41,
+      "sha256": "748cbbe5599b8ab33785e69f41fb2d787ea9d0f9bb322530c85ba2b03a5f8115",
+      "fingerprint_sha256": "8972cdc7009389dc44fec441d724abecba0881416b823ad5957bb4e2e4e618f1"
+    },
+    {
+      "file": "06 Controlled Death - [untitled].flac",
+      "duration_seconds": 77,
+      "sha256": "c6fe04593dbbdcf011ee8294694b1675a31b5ca841aa33313775a627b57ef404",
+      "fingerprint_sha256": "59b12e4c17e4f883e0d43e2d3bf4e3a5d86ab1a3884361c3809f8d5cc4770fc8"
+    },
+    {
+      "file": "07 Controlled Death - [untitled].flac",
+      "duration_seconds": 79,
+      "sha256": "674e2b2412f2a5e098a9b92cbaaffd083e1817c7ea8c4c603ac1d0b13392f97a",
+      "fingerprint_sha256": "21cdd191f8e4ffbde733542884e4851c40e7800de8eece2f5193fddbcb2ae983"
+    },
+    {
+      "file": "08 Controlled Death - [untitled].flac",
+      "duration_seconds": 35,
+      "sha256": "bca547aef44df295f174c7610f82b33c1fae63893e3934167604c16e93c7de2a",
+      "fingerprint_sha256": "214a46d02cbb46e86ba27387307a8a75ae99fe73b6f14a4495a100d23972af30"
+    },
+    {
+      "file": "09 Controlled Death - [untitled].flac",
+      "duration_seconds": 65,
+      "sha256": "4ce2240ebd696072c098b694ae5a61af673c4871754384306184a2a603542cad",
+      "fingerprint_sha256": "eeb1648ce1bf4df01674ab90a972b86a3c5d3bce7cc2e0b92eb01e5ba9ed862a"
+    },
+    {
+      "file": "10 Controlled Death - [untitled].flac",
+      "duration_seconds": 34,
+      "sha256": "ea07a3294d2bfcd03b35dfe445dd9fc985fde977480831a3efe0b8d71730fdc3",
+      "fingerprint_sha256": "78fde292de80ad5ec775ebee259b41c134aea2e116944632d22cf10f1cee30f4"
+    }
+  ]
 }

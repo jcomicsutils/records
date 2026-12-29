@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/we-shall-be-together-forevermore_cfc1732c8fd2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3057,
+      "sha256": "10a755c3742d28e6d868365859d3c9d78362513c3bdb507e1348efac287bef62",
+      "fingerprint_sha256": "cfc1732c8fd260d5074789f9778b28cc6613aa385d89e852115b0bf1e229362f"
+    }
+  ]
 }

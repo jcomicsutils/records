@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/peppermint-steamroom_1ccbaf25b5b0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - [untitled].mp3",
+      "duration_seconds": 559,
+      "sha256": "bb9c458e6004b1d029b335dcc8f821d6a64d621bd9dd3d458a1fbd621b59c963",
+      "fingerprint_sha256": "e56c9de4f636f33ef069178c9f55f94c073796c648811934f610c4f157cc9f88"
+    },
+    {
+      "file": "02 Flower Man - [untitled].mp3",
+      "duration_seconds": 577,
+      "sha256": "091198f9b48e554cd66e7bf4236dde0f1998dd9d1cff74f47d8c5b661e0c9d2d",
+      "fingerprint_sha256": "564470ef768000eeb2791f164ffb4ef6d5edfb0e0d0465cf7bce93c5a51c44b7"
+    }
+  ]
 }

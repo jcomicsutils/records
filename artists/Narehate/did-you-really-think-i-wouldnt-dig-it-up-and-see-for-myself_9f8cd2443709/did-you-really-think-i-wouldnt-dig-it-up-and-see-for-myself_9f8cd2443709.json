@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/did-you-really-think-i-wouldnt-dig-it-up-and-see-for-myself_9f8cd2443709"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3540,
+      "sha256": "b149785b3367c6145aa054daa983e48567d081f990be1399129e02772b6707b6",
+      "fingerprint_sha256": "9f8cd24437091ef00289426ddb5bfb91313ece7de63e123f46d3bd235706fce7"
+    }
+  ]
 }

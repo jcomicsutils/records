@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ennui_45abe27c1583"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Ennui.flac",
+      "duration_seconds": 914,
+      "sha256": "a499b95263324a9bb2653e5d42637fadbb51c85841f35374b4ad4c412231d08f",
+      "fingerprint_sha256": "45abe27c15831f0f92548e0afb5de65abaf0bb2895b1d68a95f49c0a54d7ad1a"
+    }
+  ]
 }

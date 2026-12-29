@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/054-nothing-is-happening-now-that-hasnt-happened-before_a2f2fa45bea4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Nothing Is Happening Now That Hasn't Happened Before.flac",
+      "duration_seconds": 5541,
+      "sha256": "47e3727ef5908a80df18df6e6bf8c97244265269bd61a3834650abf6e8f562fe",
+      "fingerprint_sha256": "a2f2fa45bea455fad219f55580212fab78ce0a9b6e0b3948de61ff53d0dec4c2"
+    }
+  ]
 }

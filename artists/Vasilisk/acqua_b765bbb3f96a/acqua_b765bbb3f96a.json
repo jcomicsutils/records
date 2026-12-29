@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/acqua_b765bbb3f96a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Thorn.mp3",
+      "duration_seconds": 122,
+      "sha256": "bb4799233559483cb8b0f5c24ecac47774e938034cc4ffdf1dc7ea00e394f0b4",
+      "fingerprint_sha256": "cb30537b4d2e42de2068b2aad5795639a87dda47406100999ed1839eb276325e"
+    },
+    {
+      "file": "02 Vasilisk - Awakening.mp3",
+      "duration_seconds": 343,
+      "sha256": "7387caff18e9e2a34073645a84fcb6696a1e409d8fdf39d368f9eacbd45ae211",
+      "fingerprint_sha256": "61f0e2047579268946b600392e1c0a21d44ed8abab42e0431df83210fec4472c"
+    },
+    {
+      "file": "03 Vasilisk - Sacred Dance.mp3",
+      "duration_seconds": 298,
+      "sha256": "6d434813281fe39e502211b120d723da81587a89d0bae1c3b350e7805261a9d4",
+      "fingerprint_sha256": "6ed379742f04aac159ee5153ecb71ed30c948fb3bfdee840264416ed7f9cd3b8"
+    },
+    {
+      "file": "04 Vasilisk - Aphasia.mp3",
+      "duration_seconds": 238,
+      "sha256": "13dd870bc337c792ae095802dd39d990acc8e763e89c90e12847b12de2be9887",
+      "fingerprint_sha256": "7bcc0953071e5d8877dc357c57a20812cea117b18c486df8601d1426aab0c40d"
+    },
+    {
+      "file": "05 Vasilisk - Acqua.mp3",
+      "duration_seconds": 604,
+      "sha256": "166733a50c8c837466c3ad1b2ea52932319aa656a3684059ad3ac1bdaa8d59fa",
+      "fingerprint_sha256": "75f57b2c75f4a4ae0c38f152eab83926e6779fca8a7928484c9aca23c9391ad7"
+    },
+    {
+      "file": "06 Vasilisk - Mkwaju.mp3",
+      "duration_seconds": 313,
+      "sha256": "e389938dfdc1a4d8f3733c7f119a05b9add07177ad60f3b5da1178afd8995062",
+      "fingerprint_sha256": "699b7ba82df9c45d968674a53eda061b127a48dfa547056f6ac196ccececd2f1"
+    },
+    {
+      "file": "07 Vasilisk - Tongue.mp3",
+      "duration_seconds": 267,
+      "sha256": "9a262bc18b3956630b1e01c0c8154aae7c96681af5d397f1a3a7a59915c08be0",
+      "fingerprint_sha256": "46932f8e6525e3464f1cae96c3caf8ec386c066fe982e73fd0be049e6860d5d9"
+    },
+    {
+      "file": "08 Vasilisk - Photongnoul.mp3",
+      "duration_seconds": 286,
+      "sha256": "04520e219b47e2b00f0d579fc578ca28b4f6ec13d9c5ea5d3fc3a9146694b3e8",
+      "fingerprint_sha256": "6f40304664b8acc40ed08147172ad3ff9f92810b55e18d88d0712fc836c09eb8"
+    },
+    {
+      "file": "09 Vasilisk - Taksim II.mp3",
+      "duration_seconds": 244,
+      "sha256": "969a78f45d703e634e16932b318c9f98c533b0ccc54933b589cde1a6be1aaa8d",
+      "fingerprint_sha256": "dc5adbf5b2f285739605ecdbb4896458738be7d9c5c70824118cca50fa4cb8d2"
+    },
+    {
+      "file": "10 Vasilisk - Fangs and Claws.mp3",
+      "duration_seconds": 105,
+      "sha256": "b23113bdd47d1a91ca172a05f3999d7a79b1401e766d180a9af193d17c1dd7bb",
+      "fingerprint_sha256": "ea2ccc3059fcadec71b728252f03d4bddc0cbe6551f84b91c9642cb2a31c0b2e"
+    }
+  ]
 }

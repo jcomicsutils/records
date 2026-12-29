@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/roman_89ad4028aa10"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Dark Blue Woman.mp3",
+      "duration_seconds": 697,
+      "sha256": "6855c8e20c89d7165d247376a402fcafb520e7baa53d4ff82b51b5043447172c",
+      "fingerprint_sha256": "68547803554cec10c9a95f786e11be7e6a57cfc198115df9a77beb103c1d9532"
+    },
+    {
+      "file": "02 Prurient - Cold Bath Red Helmet (Red Stones to the Fire...).mp3",
+      "duration_seconds": 284,
+      "sha256": "a1d7d474571736229d835653aac29cfd01fb3a0f76710b81954541e00ff82d28",
+      "fingerprint_sha256": "54f8041a23d8737741645333666757dffa2b03e2ac9808e9bc5d2cb9d67acc7c"
+    },
+    {
+      "file": "03 Prurient - To the Fire (Because I Have Begun to Turn Into a Pale & Bare Bridge...).mp3",
+      "duration_seconds": 183,
+      "sha256": "3df7b1a7554b8729cb1f367391a40a36407a0d47e1c01aa892cf8bddcf34691e",
+      "fingerprint_sha256": "76b5af987bcd4ee4e6d33675edaab1718e05b9e06828c304a51db93eb42db63f"
+    },
+    {
+      "file": "04 Prurient - Nothing Sprouts Quicker (Nothing Sprouts Quicker...).mp3",
+      "duration_seconds": 133,
+      "sha256": "7ede745c4e68848fb6e7d87b752883ea764eee6545b30bd184f8b5804926494b",
+      "fingerprint_sha256": "de0a84470156598e7a93ebef9267acf0d1bc4916e4477f1d8deac2c65c8d8b41"
+    },
+    {
+      "file": "05 Prurient - White Hell.mp3",
+      "duration_seconds": 354,
+      "sha256": "4a4d56a2e09cdc4122a2589eff708fde7ae36e1f39068555c856f0f454125c32",
+      "fingerprint_sha256": "fe8509dbe688e3c958aa576c9553f37a5aeeb3624b4ce7c09844c06ff30aaeaa"
+    }
+  ]
 }

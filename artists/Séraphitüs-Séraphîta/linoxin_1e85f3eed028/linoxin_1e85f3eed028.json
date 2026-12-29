@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/linoxin_1e85f3eed028"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 栃ノ心 (Tochinoshin).flac",
+      "duration_seconds": 492,
+      "sha256": "d8f183c9876f80767d900ca52014d67f3a88e191dc06487c3806b2e5109b0c5a",
+      "fingerprint_sha256": "1e85f3eed028b5d812007be3fa6fde2eec85a65a8f2f53e996c20a58330260f4"
+    }
+  ]
 }

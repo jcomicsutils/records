@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants_16599ef49bc8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 1 (Syriac).flac",
+      "duration_seconds": 1683,
+      "sha256": "bd932f146b76173bafdae11ec968c6380d51a4cdc4341c51be6489cdbea98394",
+      "fingerprint_sha256": "b9420635725079b0d5e8ed4eb206ae2ea0e36c940c359baea8a174c383436b21"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 2 (Serbian).flac",
+      "duration_seconds": 1759,
+      "sha256": "e14958e33e9e43736801178961bce31525c3b0fe010139da261a632dc5c1e39c",
+      "fingerprint_sha256": "47e7779278df8dba9826e42b0c05371d3acfdb99ea3a122a98ae12f1cafe12c8"
+    }
+  ]
 }

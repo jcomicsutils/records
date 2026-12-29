@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/no-dont-make-me-remember_b9337a40b793"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - Because you and your friends will end up like this too.flac",
+      "duration_seconds": 3540,
+      "sha256": "8848376de0b0e4a5cfac8a7de0dcd65195bef7d13f435ac125232536b5a4d859",
+      "fingerprint_sha256": "b9337a40b793fe8c8a87e16a6782f07d215c7514350c98428071eded34b48248"
+    }
+  ]
 }

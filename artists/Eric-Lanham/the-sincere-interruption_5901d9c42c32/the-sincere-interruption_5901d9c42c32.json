@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/the-sincere-interruption_5901d9c42c32"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Eric Lanham - Handling Noise.flac",
+      "duration_seconds": 97,
+      "sha256": "de03cea7058e752e905f98183de17f6685866d480da87d34f96a7e485a380146",
+      "fingerprint_sha256": "2a6f93f2c9f1a335bcf4ca4c457061be6b7448ce5606b17758578a5c459cb7bc"
+    },
+    {
+      "file": "02 Eric Lanham - 2100.flac",
+      "duration_seconds": 379,
+      "sha256": "f19b6c856d6da8a3b7e295d1cd724c8168d2f7bce21772ad6ac17484b914f74f",
+      "fingerprint_sha256": "870d6c50d2e1f6bac9579368a38c9f495a2f597f9ef89d1cea5cbe4ebee0501b"
+    },
+    {
+      "file": "03 Eric Lanham - The Sincere Interruption.flac",
+      "duration_seconds": 197,
+      "sha256": "a2c26268cb5df9e050727c3e464abf8efa54c8595dc22402c5d86c9a8f22441c",
+      "fingerprint_sha256": "7a0114521e4f94045a7c36bc4027fbbd4a6d0e1d85a5a4456eaa563323c2d43c"
+    },
+    {
+      "file": "04 Eric Lanham - Liminalimit.flac",
+      "duration_seconds": 381,
+      "sha256": "508932bc6f4dd39454f03f971e9e1c4c408b75e54eb6da848c437076de75f472",
+      "fingerprint_sha256": "e314c144fb280e76027f2d8c64731eba25918727fdd14f03d9f5cc6f22323446"
+    },
+    {
+      "file": "05 Eric Lanham - WN 689.flac",
+      "duration_seconds": 147,
+      "sha256": "b3cb7c332f5110f420020c7741b7aabd39fa31be8f1a6fc052ff89c1943666b6",
+      "fingerprint_sha256": "522196cf82c4a19700660402690b00cc4496801d3195a6387d6742a61bc4eb3d"
+    },
+    {
+      "file": "06 Eric Lanham - AM ER JOS.flac",
+      "duration_seconds": 235,
+      "sha256": "2d6542caab18852971c3a86e34e0d41594df2b5a093bd68f29571e6225a359c8",
+      "fingerprint_sha256": "86ac1cc6737868706aad248cebd68684538d218e3b6c9f2b33e396d89308817c"
+    },
+    {
+      "file": "07 Eric Lanham - Position BWIK15.flac",
+      "duration_seconds": 212,
+      "sha256": "0765931d77ef3f1d8e76e61c08234dd81772039d1355e9fd55ad8904f574eb56",
+      "fingerprint_sha256": "0b727b41a175a885c8a8693812630ff2dcf1e75373a00926212cd6ebf56bc264"
+    },
+    {
+      "file": "08 Eric Lanham - No Ordinates.flac",
+      "duration_seconds": 496,
+      "sha256": "33d07cd2cab6a5b515f938d831d35767e046a7fb8c6ed82701722467ef19d75b",
+      "fingerprint_sha256": "54bec5dbb61ad2fb5c309a99119fa5287d4b6543ef780173a69eb9e8ae07db61"
+    },
+    {
+      "file": "09 Eric Lanham - SDF 689.flac",
+      "duration_seconds": 232,
+      "sha256": "a68129c5daa2938eb03db52158f7d6a1d7a13c8aa1e5a152a1ca6d7d30d131fc",
+      "fingerprint_sha256": "2174d1a3301a296fe90bf2fe383bdf347c652d25ec33fba22b293ab7a78f6b08"
+    }
+  ]
 }

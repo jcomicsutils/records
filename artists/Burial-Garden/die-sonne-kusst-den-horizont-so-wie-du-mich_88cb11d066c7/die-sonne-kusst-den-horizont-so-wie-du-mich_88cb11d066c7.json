@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/die-sonne-kusst-den-horizont-so-wie-du-mich_88cb11d066c7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - I Don't Think Chickens Have Traffic Rules.flac",
+      "duration_seconds": 2347,
+      "sha256": "61ae0b9314d125924e98b0dc6e83dc8c2098bd7295bac1b35f564417bf8272f9",
+      "fingerprint_sha256": "88cb11d066c7cc74cf339192c954e6a2d1f997038f0ab38f31e0eeb176b0ae0c"
+    }
+  ]
 }

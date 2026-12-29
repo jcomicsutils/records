@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/carnal-denial_8090ea9daa8d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 CARNAL DENIAL - Carnal Denial 1.flac",
+      "duration_seconds": 1264,
+      "sha256": "44a8cc74bcd2ddbff88961227fc7881c965c7318ab9746d794ff3275df2b0468",
+      "fingerprint_sha256": "c13fc93abed9f962fac5285d7e1c1426d90fbd1ec010044289f2a909473ac667"
+    },
+    {
+      "file": "02 CARNAL DENIAL - Carnal Denial 2.flac",
+      "duration_seconds": 1264,
+      "sha256": "20a1dc181a9a7dcf1cc5c05316938014c9ee9d18ed236c90fddd3baa6e9876fc",
+      "fingerprint_sha256": "868ff45d4d0e4aa081ac1a18a3a7d40e430861aa925f54a7753238123140f0c4"
+    },
+    {
+      "file": "03 CARNAL DENIAL - Carnal Denial 3.flac",
+      "duration_seconds": 1264,
+      "sha256": "fcad84abcc2b6e9a4dfd8d476531c5b5ce82b5848a61f1bd207a3cdef4cd0129",
+      "fingerprint_sha256": "397904fa29aa87927aebcc17f8fe7ffe95d01aaf988a4a9f2bc3871107fd484a"
+    }
+  ]
 }

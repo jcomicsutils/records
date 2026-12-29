@@ -41,5 +41,20 @@
     "archive_org": {
       "url": "https://archive.org/details/044-heifers-head-from-trodden-earth-ocean-silent-dawn-so-still_c81758b6f69c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Heifer's Head From Trodden Earth, Ocean Silent, Dawn So Still... I.flac",
+      "duration_seconds": 21600,
+      "sha256": "cbc436890924728bdeceada928b7114fa9dd6aae1518cbc3a06730043198749f",
+      "fingerprint_sha256": "05e930b202a12e4a4f01197c7ac0725fe27e6ac9b1fb582d5532bb4d985e9ae8"
+    },
+    {
+      "file": "02 Piranesi - Heifer's Head From Trodden Earth, Ocean Silent, Dawn So Still... II.flac",
+      "duration_seconds": 21600,
+      "sha256": "3242eb32c38f46655620707d59cafdec85b44a3323598cfd2b7283e9f155e7c6",
+      "fingerprint_sha256": "a386b0428a41401b7cd9cd34ec9ab4eb55e8fabdc2344dfd90fcc2748f1e89f2"
+    }
+  ]
 }

@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/industrial-masters_d10f5d3daf42"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Viet Cong Industrial Massacre.flac",
+      "duration_seconds": 292,
+      "sha256": "6e09bd7705fb7c3d5be4b59e63bb8a15d8fd5857638fa0ce4569b802350bdf72",
+      "fingerprint_sha256": "9c479ea8f5b3c7c3826672f7658ab239b80e6f447c661ad3c4ba5269a9f3e965"
+    },
+    {
+      "file": "02 Prurient - Fire-Matter Sticking to Things.flac",
+      "duration_seconds": 520,
+      "sha256": "441a1c03703696695ab329690833755432fb087f69be8a2dcebcc6dc0ad8e2e7",
+      "fingerprint_sha256": "915df0c363ed6adf54e4521de930ccd378b76cae3240f92649195c43b16a894f"
+    },
+    {
+      "file": "03 Prurient - On the River Styx.flac",
+      "duration_seconds": 104,
+      "sha256": "8227d1e69f471486e6ccf4ed952e96486e36e7d39dea5c0fadb27febf46b3236",
+      "fingerprint_sha256": "ce53a549bd28ca02b88bab778f3d041cad4e75b8e550436c52fda44985779e3e"
+    },
+    {
+      "file": "04 Prurient - The Dust of My Father.flac",
+      "duration_seconds": 538,
+      "sha256": "c1c308228677cb1f4120b8326b2bd01755825496f488e4549d42c1a2f57c1407",
+      "fingerprint_sha256": "e7e6efc88bef94880a3381c2bbe03f501850de94470b29e4b89d255188c896a5"
+    }
+  ]
 }

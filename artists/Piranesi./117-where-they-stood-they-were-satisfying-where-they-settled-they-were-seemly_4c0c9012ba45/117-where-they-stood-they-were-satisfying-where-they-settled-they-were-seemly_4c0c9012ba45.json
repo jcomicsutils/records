@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/117-where-they-stood-they-were-satisfying-where-they-settled-they-were-seemly_4c0c9012ba45"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Where They Stood They Were Satisfying, Where They Settled They Were Seemly.flac",
+      "duration_seconds": 21600,
+      "sha256": "d9351baf3c8b95cdeab9b6430336512586e5db0df70f682a1492dad0276abf91",
+      "fingerprint_sha256": "4c0c9012ba45b3870ee69fb095af9aeadc8d4b641d510e4b75ef1931af2b0b85"
+    }
+  ]
 }

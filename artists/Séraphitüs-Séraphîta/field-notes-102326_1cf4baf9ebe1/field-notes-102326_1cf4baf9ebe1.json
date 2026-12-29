@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/field-notes-102326_1cf4baf9ebe1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 102326.flac",
+      "duration_seconds": 375,
+      "sha256": "d9698146aaae09e8d345319a9b7b26568721384a5a25e15fb130339af36397a3",
+      "fingerprint_sha256": "1cf4baf9ebe161a13771d803968c35eeb0ebea24882dabf6c999cdbad0dee312"
+    }
+  ]
 }

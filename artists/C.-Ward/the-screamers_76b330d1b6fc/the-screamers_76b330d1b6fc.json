@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-screamers_76b330d1b6fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + C. Ward - the screamers.flac",
+      "duration_seconds": 128,
+      "sha256": "fe4e33702177ce21296914421f066987c47cd62abdd8293ee1c6b81c706b7ec1",
+      "fingerprint_sha256": "76b330d1b6fc2ccfdf6ba51d1bd7d55d62eae41516cf68286d6fd4e1af530fdf"
+    }
+  ]
 }

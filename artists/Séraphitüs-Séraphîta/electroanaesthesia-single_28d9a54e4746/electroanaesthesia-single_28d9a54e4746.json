@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/electroanaesthesia-single_28d9a54e4746"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Electroanaesthesia.flac",
+      "duration_seconds": 677,
+      "sha256": "ff2bac3f5a06105aafa9011ea1ea7577cbb99c558cda9467bbb75d3a34013b17",
+      "fingerprint_sha256": "28d9a54e474618d55db4ffb2e43c66bc416b6af6343a8bb362fdc68de3650fbe"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/045-excerpts-and-quotations-from-the-works-of-later-authors_9f1f1b000afd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Excerpts and Quotations From the Works of Later Authors.flac",
+      "duration_seconds": 1294,
+      "sha256": "30f767fc362f76ee48d9e11b574f4d33468640cf7bdcf114bf9f9357e6402f3b",
+      "fingerprint_sha256": "9f1f1b000afd97d1b315da05e9a45820928f7ff28f42a3487a8d13d5dfc37bd5"
+    }
+  ]
 }

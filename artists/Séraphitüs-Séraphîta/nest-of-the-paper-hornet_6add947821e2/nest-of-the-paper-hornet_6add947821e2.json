@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/nest-of-the-paper-hornet_6add947821e2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Nest of the Paper Hornet.flac",
+      "duration_seconds": 3000,
+      "sha256": "a3a424d1fe3ba8507a5a7fe405f4abbabd137a051e6474e461a4a09486019a4f",
+      "fingerprint_sha256": "6add947821e20c0b39ef6dd909820dcf3223feeca2acd22859842d3dcefa8ca5"
+    }
+  ]
 }

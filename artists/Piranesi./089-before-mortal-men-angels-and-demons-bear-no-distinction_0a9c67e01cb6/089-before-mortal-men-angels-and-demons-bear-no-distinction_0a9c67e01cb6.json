@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/089-before-mortal-men-angels-and-demons-bear-no-distinction_0a9c67e01cb6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Before Mortal Men, Angels and Demons Bear No Distinction.flac",
+      "duration_seconds": 3191,
+      "sha256": "59510497ebe671a9402d88962aa5d4d958de640688392164fda7f81695f43eda",
+      "fingerprint_sha256": "0a9c67e01cb6893a98ac329cf9d9b0de7114702b1b3bb8a6e60ff4eb4e465fc5"
+    }
+  ]
 }

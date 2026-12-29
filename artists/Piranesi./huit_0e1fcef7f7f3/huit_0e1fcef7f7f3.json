@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/huit_0e1fcef7f7f3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Huit.flac",
+      "duration_seconds": 1800,
+      "sha256": "78073e82fe3b05089fd774d9afb7ef477f077cef42568d5d5435c1ac77f44133",
+      "fingerprint_sha256": "0e1fcef7f7f38313104662b2e5832c6f467cd79b42610a8362e0ebe3e45eda1e"
+    }
+  ]
 }

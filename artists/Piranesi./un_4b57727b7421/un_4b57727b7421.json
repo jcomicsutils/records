@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/un_4b57727b7421"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Un.flac",
+      "duration_seconds": 1800,
+      "sha256": "2613795e6981b6567ad31beaf586c2a9e1bf950232a7d16194efc6d3e8f66397",
+      "fingerprint_sha256": "4b57727b742174954fb705e8ffaeab013589565358a06450fa0fdad6f222742c"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/mundane_24691aacb8b9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sickness - What Is Left Still Burns.mp3",
+      "duration_seconds": 590,
+      "sha256": "f3967ddee997ee9ea70efb7963b9aee629c614ba621bd374e8164436d573b54d",
+      "fingerprint_sha256": "fec7d13bb82e400118d68ac6af6ec48fe90089411e28cb8b474835f6d1cb9eff"
+    },
+    {
+      "file": "02 Prurient - Pasture.mp3",
+      "duration_seconds": 607,
+      "sha256": "791d7422b4fde8f8e6ffd71c179ca251ec21e21755d3d22e97812c2ff3359467",
+      "fingerprint_sha256": "245a61c9b51b69accf9158ef38ba440607a9b0ff8092928e8c0c5f63710357be"
+    }
+  ]
 }

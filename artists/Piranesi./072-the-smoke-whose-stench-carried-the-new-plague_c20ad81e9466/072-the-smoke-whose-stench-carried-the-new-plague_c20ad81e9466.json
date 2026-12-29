@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/072-the-smoke-whose-stench-carried-the-new-plague_c20ad81e9466"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Smoke Whose Stench Carried the New Plague.flac",
+      "duration_seconds": 2875,
+      "sha256": "6be007e65836c9cd6ebab32d47b910a8d7e02f5ca1dc6e25410675017bf3df63",
+      "fingerprint_sha256": "c20ad81e94661ebbdb82ffc96fa9f79a3a89629a26d20975299705467ae1fb7d"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/nothing-missing_c4f08fb8c135"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - 3.flac",
+      "duration_seconds": 2153,
+      "sha256": "1c968945d18f1da8753c7d1e597652166ad3506449cda92eaa9c2d3e9fc28a47",
+      "fingerprint_sha256": "c4f08fb8c13527a1518ef571cf3406f094b02fb9c77027d078b16a0bc7f141af"
+    }
+  ]
 }

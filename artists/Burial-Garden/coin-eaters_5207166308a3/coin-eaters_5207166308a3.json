@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/coin-eaters_5207166308a3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Coin Eaters.flac",
+      "duration_seconds": 2145,
+      "sha256": "3ed4e2df679a7500380ec174a24240c76006988ef3884fe6e33c09a060b504bb",
+      "fingerprint_sha256": "5207166308a35259ebb87e01841a3b63266e9795739aecbd67420d6f12beeae3"
+    }
+  ]
 }

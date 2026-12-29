@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/094-a-violent-death_e40ff744093c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Violent Death.flac",
+      "duration_seconds": 1951,
+      "sha256": "f8dd6bf77fd4398c36eb2205226281280daaf5bb2de766c0199e19b204ea357b",
+      "fingerprint_sha256": "e40ff744093c972d88f640b2d65bb621c32ea98d793f4ce53a2da111adcd7cfc"
+    }
+  ]
 }

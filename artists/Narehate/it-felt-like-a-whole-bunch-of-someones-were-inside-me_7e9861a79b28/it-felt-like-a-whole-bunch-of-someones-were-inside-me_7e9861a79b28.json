@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/it-felt-like-a-whole-bunch-of-someones-were-inside-me_7e9861a79b28"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - And then, one of them took control of my body and it was like peeking into my memories while in a dream-like state.flac",
+      "duration_seconds": 2911,
+      "sha256": "95d0bdb0f8363991e5e2f2112eb4b16ec290cda90b6d07e5bc7b24d534966fa1",
+      "fingerprint_sha256": "7e9861a79b2835c06e3517d20946ba0a827f34e424a0ad5f52e01d6a055b1ea6"
+    }
+  ]
 }

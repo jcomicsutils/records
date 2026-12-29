@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/victorian-photography_8ecd2031c313"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Plantation Promise.flac",
+      "duration_seconds": 236,
+      "sha256": "bb7021eb88ab23aa1fdcb7955924337c93d631eaf6705387918ba62208380347",
+      "fingerprint_sha256": "5bfc297148662216ecb9754ab7b4ba8cacc4c3225c2cbd3d803085264f1b7ca2"
+    },
+    {
+      "file": "02 Prurient - Cottonwood Pledge.flac",
+      "duration_seconds": 278,
+      "sha256": "6e9abd29e0bab1960b5010a1a1e8a59682c7801f798f336b1a6f868ff2886912",
+      "fingerprint_sha256": "3ece11091b3db41a2d308f15f9644cb3b9e6f6630fb8db293e91c2183a8f7962"
+    }
+  ]
 }

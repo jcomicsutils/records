@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-flower-of-dawn-wilts-and-falls-in-the-afternoon-but-you_386b10910e26"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - No matter how deep the darkness of the netherworld becomes, you'll be fine.flac",
+      "duration_seconds": 3231,
+      "sha256": "96c591566e8695c50a3ce77a0b7b41f18997494e600e8366a479d45b06b8ade5",
+      "fingerprint_sha256": "386b10910e26fae19df0bceaebb09216f3feafc583661c33a71f6ce0251c3e2f"
+    }
+  ]
 }

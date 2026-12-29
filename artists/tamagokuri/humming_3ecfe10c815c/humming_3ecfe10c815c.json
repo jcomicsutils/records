@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/humming_3ecfe10c815c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 tamagokuri - untitled.flac",
+      "duration_seconds": 1100,
+      "sha256": "80c55ebdbe6c24f68ed9a1740e3b32f8869f0acb4bbf39752ef462d7bb620c53",
+      "fingerprint_sha256": "5964bfe2c9fc1acbe99b0640b0264bcf79c45e4d9d5ae0939c93557bd01c3413"
+    },
+    {
+      "file": "02 tamagokuri - untitled.flac",
+      "duration_seconds": 1004,
+      "sha256": "722840a01551755c507a513643fdd049c4a613f3040f27edc4ea60a040a6fb28",
+      "fingerprint_sha256": "bb5affe0a2d9031b2c53818828b7eff33bc68b1223186e2959eea3eb5509b49e"
+    }
+  ]
 }

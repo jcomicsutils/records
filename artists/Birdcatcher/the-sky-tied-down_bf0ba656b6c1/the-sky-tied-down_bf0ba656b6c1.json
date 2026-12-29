@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/the-sky-tied-down_bf0ba656b6c1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Birdcatcher - [untitled].mp3",
+      "duration_seconds": 562,
+      "sha256": "235550ccddb048b623f5d54673cfd42bc79bda56c6cf8e81833f5907a7537b17",
+      "fingerprint_sha256": "f24d7551e7b8251447c976b6cd9b9395fb52b71dd8d83460830fd133746770c8"
+    },
+    {
+      "file": "1-02 Birdcatcher - [untitled].mp3",
+      "duration_seconds": 1406,
+      "sha256": "5f0d2e8eff3c74a88578a03d99c426419bda7e2b344c8b4d693b195c6494539c",
+      "fingerprint_sha256": "59bf51effc659a542c751fb6dab676a6b1e3052e95ff860cefb65563b64b1390"
+    },
+    {
+      "file": "1-03 Birdcatcher - [untitled].mp3",
+      "duration_seconds": 456,
+      "sha256": "2a0bc22a4451023a62b6ad9909fbb522092eb63edecee32485aeacf28dbfb9d2",
+      "fingerprint_sha256": "a6819572a8af318580122979fdda12845d069600181a2055e7b81123a32259ff"
+    },
+    {
+      "file": "2-01 Birdcatcher - [untitled].mp3",
+      "duration_seconds": 2481,
+      "sha256": "31e64164da4611a3c439b12acaf6fbdd0d04039cee6945cb9d5c443e858db145",
+      "fingerprint_sha256": "e46cdf57852f4303283448c519fa6208c213d0073d43676ff22afd733fa9209e"
+    }
+  ]
 }

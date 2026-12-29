@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/once-lost-unknown-serious-shart_cf2391129e6a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - Once Lost Unknown.flac",
+      "duration_seconds": 633,
+      "sha256": "386bbb420402aedb98c785a8a575659d0852c19056a9bfd3b78290a6662a8a17",
+      "fingerprint_sha256": "2d75c5fb7f5c2769664cb72aadb99b2c13f0cb3b4d56cb19f9b8dc83173e554c"
+    },
+    {
+      "file": "02 Seth Graham - Serious Shart.flac",
+      "duration_seconds": 536,
+      "sha256": "9aeff641a1fdb9585862c2b9cdf08f84c3ad1c71e3e2357f2a289450cc4dc9d0",
+      "fingerprint_sha256": "22c63e6ee6761d8d61b77cca0869ea3c7c249de19abfa9470b425e0cf86e3fb7"
+    }
+  ]
 }

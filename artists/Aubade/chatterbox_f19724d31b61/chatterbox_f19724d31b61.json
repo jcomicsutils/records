@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/chatterbox_f19724d31b61"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Aubade - Peter Trains a Cat.flac",
+      "duration_seconds": 690,
+      "sha256": "ec2a435eb51ff29fc86d768c1509ecb44e30b4a5727327b3f41bc97e66504ec4",
+      "fingerprint_sha256": "e566d39947ab4db870ec963b76938c038248a82d8846d309d0f608713f748ff8"
+    },
+    {
+      "file": "02 Aubade - Watkins Oil.flac",
+      "duration_seconds": 768,
+      "sha256": "f7ba35b70aebe471fff9c3a6f654badbcb574fdb96e030f37d512366be48c697",
+      "fingerprint_sha256": "dda174a8412b898bb709f4356a2ec8234d0069acfaa7dcc9c302996add0c58e1"
+    },
+    {
+      "file": "03 Aubade - Guest Anatomy.flac",
+      "duration_seconds": 887,
+      "sha256": "e1b780d96eaad7fbb4513c1f82e57e8568e35710b4e24cbe923fe56e3ce499b4",
+      "fingerprint_sha256": "703220829086c7346435ad6ad4454e5336304f1fc90b94880537acb30e68da49"
+    },
+    {
+      "file": "04 Aubade - The Forum.flac",
+      "duration_seconds": 87,
+      "sha256": "f1791f67e09338cee2128ab26a434ac67676b955586f86de8a658cbe4f00a79d",
+      "fingerprint_sha256": "5e42e79ecd754c8260e74a06ea10c6dad3ee7bef09d8fe97f0af6198689677de"
+    },
+    {
+      "file": "05 Aubade - Julien Donkey-Boy Country 3 Pearl's Double Trouble!.flac",
+      "duration_seconds": 561,
+      "sha256": "79aaa3d57795eb8ae730e108185c732701b1b6031f511afe90ae7a82475f46b7",
+      "fingerprint_sha256": "b0354530ac08eeb25444c2ff80af60145e7759321e7f39b5f705f13ef6d768b8"
+    },
+    {
+      "file": "06 Aubade - Intitulada.flac",
+      "duration_seconds": 1314,
+      "sha256": "421419d15817cd8ff41a3b20a9ba9135f3abaf149169b0a7331a071bcd135e23",
+      "fingerprint_sha256": "687891d0424d5a651abbade1cb71aca1aecafd08f9505b2febb2e3b365c98565"
+    }
+  ]
 }

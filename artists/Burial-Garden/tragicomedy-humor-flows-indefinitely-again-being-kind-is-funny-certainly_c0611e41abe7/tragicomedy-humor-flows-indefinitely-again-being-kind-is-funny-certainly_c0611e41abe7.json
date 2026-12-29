@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/tragicomedy-humor-flows-indefinitely-again-being-kind-is-funny-certainly_c0611e41abe7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - You Can Alter My Course All You Like Baby.flac",
+      "duration_seconds": 2355,
+      "sha256": "9f7008912727d674f7a63f95125cad1c2cfffbde42e34bf33b8182152eae989f",
+      "fingerprint_sha256": "c0611e41abe75ba60852104b3828b58ed33dfd8555bdc4a1acfa9c7baf1f6c78"
+    }
+  ]
 }

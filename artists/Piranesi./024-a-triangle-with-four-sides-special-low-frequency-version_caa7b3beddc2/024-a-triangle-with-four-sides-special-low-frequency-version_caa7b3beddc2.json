@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/024-a-triangle-with-four-sides-special-low-frequency-version_caa7b3beddc2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Triangle With Four Sides. (Special Low Frequency Version).flac",
+      "duration_seconds": 2013,
+      "sha256": "1c61736f5490f9fa14db82b77b026b054e85322c0482f258600020185b2a1c84",
+      "fingerprint_sha256": "caa7b3beddc25e288c1b06635b11afabe22d8d30f7594d42dcce342e1a42efe9"
+    }
+  ]
 }

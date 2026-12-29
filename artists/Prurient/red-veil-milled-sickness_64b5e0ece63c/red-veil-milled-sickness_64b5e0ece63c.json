@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/red-veil-milled-sickness_64b5e0ece63c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Red Veil.mp3",
+      "duration_seconds": 213,
+      "sha256": "edfeb428081340894c87546eecdcf2cb27765896675b77f219f2938ad29e2004",
+      "fingerprint_sha256": "3e6f6b82031bc30bc1a3dc085b25f65a75266ac437b0003e9c9bcccec973718d"
+    },
+    {
+      "file": "02 Wolf Eyes - Milled Sickness.mp3",
+      "duration_seconds": 296,
+      "sha256": "a700673f5a5597f6853054f76f345336e5320ea368b37a5d874c871adfad6374",
+      "fingerprint_sha256": "ba1b828f76cc87502a7f48b2edd54fbebeb0709b99b4ba31aec80cb1445ff5d6"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/constellation-deformity_dbcb6d2021c0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].mp3",
+      "duration_seconds": 563,
+      "sha256": "60e92c174d7cbfde50e9e1059748154316cf54ee9e5251f97490fb1b0684702f",
+      "fingerprint_sha256": "52fc7ee06188fa605ad5df8720468db59a818512f1fe3026b35427d69d89173a"
+    },
+    {
+      "file": "02 Caboladies - [untitled].mp3",
+      "duration_seconds": 585,
+      "sha256": "25be40a18f2dd394a0609ec1b5da9d58d69b37b90381971726f0a571b191b512",
+      "fingerprint_sha256": "88a7b05336855d68608244897e5b98305d8c31bf93a5ef0dc3253a85bba603c7"
+    }
+  ]
 }

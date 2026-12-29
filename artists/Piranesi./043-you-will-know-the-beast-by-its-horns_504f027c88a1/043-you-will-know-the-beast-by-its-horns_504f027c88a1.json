@@ -34,5 +34,14 @@
     "archive_org": {
       "url": "https://archive.org/details/043-you-will-know-the-beast-by-its-horns_504f027c88a1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - You Will Know the Beast by Its Horns.flac",
+      "duration_seconds": 21600,
+      "sha256": "5c8790e35aee97c6a1a8289d31197b8daa62e477874de7ea8d08282715da24d7",
+      "fingerprint_sha256": "504f027c88a174b9117db2f2859de3dd8956debfddb002d4a1fb416fa08a5f05"
+    }
+  ]
 }

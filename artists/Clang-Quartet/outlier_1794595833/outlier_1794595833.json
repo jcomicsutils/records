@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/outlier_e08d97b2029b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Clang Quartet - STORM.flac",
+      "duration_seconds": 1800,
+      "sha256": "d1a75553488df5687a789a7825cf8445a266c5b5d2d6c28fbc94bfd4b7c0e474",
+      "fingerprint_sha256": "b4f4c32d000d9ca9687898a6c65b1cebe496fe31911282f771be0fe15b900c9c"
+    },
+    {
+      "file": "02 Aubade - With & Without.flac",
+      "duration_seconds": 1800,
+      "sha256": "8d8543a966674f4d0c7ae8ef600e3ad5a93539d6345cff5785a57425bedea535",
+      "fingerprint_sha256": "a898ea5758a69d69507630d4aee90ac56b62beb9f823c5db8896a5d74adea812"
+    }
+  ]
 }

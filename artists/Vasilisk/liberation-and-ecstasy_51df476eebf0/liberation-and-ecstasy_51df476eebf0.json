@@ -38,5 +38,86 @@
     "archive_org": {
       "url": "https://archive.org/details/liberation-and-ecstasy_51df476eebf0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Thorn.flac",
+      "duration_seconds": 185,
+      "sha256": "21c1e6032d5bef717f93ae6c7d77137547ffd5781bae380c7957ba67054ed4d4",
+      "fingerprint_sha256": "17e60a2d1562cbbecbc4b5f0df9b20924f78af13df55d5f3b08292c510c1496a"
+    },
+    {
+      "file": "02 Vasilisk - Awakening.flac",
+      "duration_seconds": 350,
+      "sha256": "d9c2c081dc062da0fb254cecbbfb9a7dfc523207686d5ddb279a274b13e31703",
+      "fingerprint_sha256": "e0368c37bf057b7a1fd7cdd42500cdb914e14b591553bb306d983bfe1a5f496d"
+    },
+    {
+      "file": "03 Vasilisk - Photongnoul.flac",
+      "duration_seconds": 185,
+      "sha256": "22959328f7c6af4dafe78424201ca8163394592aea730a7b1867f1f59f27f7ac",
+      "fingerprint_sha256": "85772b3bc149e5a229e33d19731be47f52e452839c72778c39a77a5a6e2beab0"
+    },
+    {
+      "file": "04 Vasilisk - Sacred Dance.flac",
+      "duration_seconds": 240,
+      "sha256": "4bafb9f0f146453905cd62fd6824f00381834bd7e668f23e40b6ddeec84129f7",
+      "fingerprint_sha256": "9943b3dbe83f11637f909be2c1069faf6b85415755163807c65c1af1ed3092c3"
+    },
+    {
+      "file": "05 Vasilisk - The Spirit as Ancestor.flac",
+      "duration_seconds": 456,
+      "sha256": "0f27009af1909bc1b0c2f5d307d8109878412eb7fde9b343ea172c44df09495f",
+      "fingerprint_sha256": "5a33e7e02135ea5a22557436a01f4f27fd84102ce59da84cab3b9a29e8aac934"
+    },
+    {
+      "file": "06 Vasilisk - Woza Moya !.flac",
+      "duration_seconds": 76,
+      "sha256": "49bc5aaa212eca3f9d1f66d550a52a1d03d8006b669e4cfebdb1f11fb9671734",
+      "fingerprint_sha256": "24cee1361a805b5355535f8966b00ee3d1a2d6c0ce1c6516490b5de162b8e862"
+    },
+    {
+      "file": "07 Vasilisk - Fangs and Claws.flac",
+      "duration_seconds": 245,
+      "sha256": "6e497598c40a8aec6d64a0a1932c8cc69d0a07971aa0c37876f40134a5de66c9",
+      "fingerprint_sha256": "72e12918f07e6e46deb705dbe8f908924cea528be461f0963e721f5758fb2ebc"
+    },
+    {
+      "file": "08 Vasilisk - Taksim.flac",
+      "duration_seconds": 175,
+      "sha256": "d9a88e4fbaa81ee600dc3aa18d68a87937b86d6798777120e96bcbf124d81b05",
+      "fingerprint_sha256": "a4bd9748d2a4344f8e86932aa7a8deda3b7573b1a841b2901bd1d90b4290e690"
+    },
+    {
+      "file": "09 Vasilisk - The Holy Mountain.flac",
+      "duration_seconds": 321,
+      "sha256": "568ca1be2a334c458cb58ca22f6d09c747862eb1789990694a58d3bb5f8deae6",
+      "fingerprint_sha256": "a9a62f528d55337fa20877748d37f7bfbe53f5df93e02ce515fe3851fec33afd"
+    },
+    {
+      "file": "10 Vasilisk - The Core of Africa ~ And in Dying Is All.flac",
+      "duration_seconds": 248,
+      "sha256": "15666891a91ffe4a93c9c48ad8d8ab2a28027761fe646a10012209af8e52dfa9",
+      "fingerprint_sha256": "84e636ceb46bedf2ec6481b7e00a39a0bfb09cdeafd4cbd6f76d3cd8a5492eee"
+    },
+    {
+      "file": "11 Vasilisk - Incarnation.flac",
+      "duration_seconds": 264,
+      "sha256": "08391a4b3665f98e4ff2a1a5699c2ace1bf3d5710306225f8c2b43fdb0faae1a",
+      "fingerprint_sha256": "ffafe7edaeb8a80a17b8e0d1c56f9e459200e1ee3a34011b5a7dff6f8476d780"
+    },
+    {
+      "file": "12 Vasilisk - Acqua.flac",
+      "duration_seconds": 436,
+      "sha256": "c93e9821d6fce160b5a0e856f2ab5d44997f4f6a5ddc46e76bc8cabb90d2e0a5",
+      "fingerprint_sha256": "8486a0639f7caa635bfdd94e458ae8e6701a0796023f87a2bd75c94bffe3c1b6"
+    },
+    {
+      "file": "13 Vasilisk - Whirling Dervishes.flac",
+      "duration_seconds": 1320,
+      "sha256": "7ff2c388e844117ff3d0553a82c758ea72fa1e83000c878075c060bfe5f160b8",
+      "fingerprint_sha256": "18143199ef7e8d1719356f921100e5cd65ed74586d5c663916c4393160d944f0"
+    }
+  ]
 }

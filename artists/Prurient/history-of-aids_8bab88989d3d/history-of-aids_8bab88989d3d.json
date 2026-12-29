@@ -40,5 +40,98 @@
     "archive_org": {
       "url": "https://archive.org/details/history-of-aids_8bab88989d3d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Precious Love.flac",
+      "duration_seconds": 457,
+      "sha256": "828807a5ad7a01f10c69896d9878434d6a1b6614239b743b960f04079f3de25e",
+      "fingerprint_sha256": "3d7c98d5804659da77e09986cd83586c00b78c595588a56fb3c5cc89990fdb17"
+    },
+    {
+      "file": "02 Prurient - Thorns.flac",
+      "duration_seconds": 62,
+      "sha256": "e23a0a51620f86706ff21b4062d9df2985dab079435ea55ed1ec48b80fc255cc",
+      "fingerprint_sha256": "417a6582172150d86a34e293a80fd7f1b27bd56f2baafb2248703a162fa4d9c9"
+    },
+    {
+      "file": "03 Prurient - Worries.flac",
+      "duration_seconds": 28,
+      "sha256": "d1badd7d03c3d899bd96bc07a4398c2cb3bd01fd30f1ad467da7709723a63712",
+      "fingerprint_sha256": "b4a1785c37a94509989323f857f72504ec06da03e1913e3ff9af035d998f2d42"
+    },
+    {
+      "file": "04 Prurient - Surrender.flac",
+      "duration_seconds": 22,
+      "sha256": "ebf63f68be2b73668c0b947b1eea3216e892e991815be87a64c6c7d309c677b2",
+      "fingerprint_sha256": "fd5bd7b5cbf5c8d9d05a5b8c264c52beb48e364de3a37b9bd7012124b23aaff9"
+    },
+    {
+      "file": "05 Prurient - Diziness.flac",
+      "duration_seconds": 49,
+      "sha256": "a21870bbe7942762d8bdc46b6c24a699fe9f9798bf34e26b9cb46efc895fc1c3",
+      "fingerprint_sha256": "aee92234028e98ec095b560f5cc592c411f5d0f926aeb37161a0687aa59e2f4d"
+    },
+    {
+      "file": "06 Prurient - Hallucination.flac",
+      "duration_seconds": 326,
+      "sha256": "58888d86dc53e59404501d7ee0e790c2b345e0da6b6a47b31107e88251fbdf01",
+      "fingerprint_sha256": "32e9fff58780236c9c6127c180c54fd392e38c2ea78e4cdf199d129b9e3be775"
+    },
+    {
+      "file": "07 Prurient - Vertigo.flac",
+      "duration_seconds": 313,
+      "sha256": "e5b3ae98bfd24aa455ba3d75ad5fd5e271dbd60e624c59c0d0bdd7ff14ab4115",
+      "fingerprint_sha256": "c94911100d6d3d9b0a9d8c1676b1a1bd3eff6aaa1e286468777c1f7bc57f4fc1"
+    },
+    {
+      "file": "08 Prurient - Bittersweet.flac",
+      "duration_seconds": 411,
+      "sha256": "3bd933c7557a0d965aca72dded841d11b53e7b47e3cdfa1cca618455fe2970af",
+      "fingerprint_sha256": "c8db27a519b0f62fc1f5a92f2c53d43008e36ec72d43914676a58078778fe939"
+    },
+    {
+      "file": "09 Prurient - Shawl.flac",
+      "duration_seconds": 58,
+      "sha256": "f3a40235c12e9477453d7d4788390ec615491f5a77b1b73d6ec3548f4b6f3d5d",
+      "fingerprint_sha256": "5ab7d0f5d9ac57d29bae798bcb22a9bc0a69c648db9cf1589de9b4fc98bc0f9b"
+    },
+    {
+      "file": "10 Prurient - Garden.flac",
+      "duration_seconds": 50,
+      "sha256": "f6191d6bd2be8535306c2811c28973579a1300805664514d0f6c7b9fe371a668",
+      "fingerprint_sha256": "43516e654d5734bc64006c43aed5a7670002e06cc5c62bd8ef215827d62cf890"
+    },
+    {
+      "file": "11 Prurient - Spinning Wheel.flac",
+      "duration_seconds": 63,
+      "sha256": "1ac02145f6c33f55069c7a21fcce9de31a83e6329ff987b1a34a21ba85d3abd0",
+      "fingerprint_sha256": "a52e78c1aeac34bfd365bbc450913f5a85d1fc8acced1e0c5f10813abf6c0efa"
+    },
+    {
+      "file": "12 Prurient - Nourish.flac",
+      "duration_seconds": 70,
+      "sha256": "0331ed7cee258d9b0c7433d2c18be7c49816fb2e02a8ea4b3093db8d8ebaff2a",
+      "fingerprint_sha256": "13e71e5dbb7bfb4860d7d6dd0b4630696a9a0d29975d27bbba0f9016eb85d9c1"
+    },
+    {
+      "file": "13 Prurient - Trap.flac",
+      "duration_seconds": 32,
+      "sha256": "852b3a0f665d54471fb2e359e83695c3d612ef9cc7f4be8eb2900997586f4305",
+      "fingerprint_sha256": "78e538c35ec817097314c32dd38c95c5d5b1ce0462551dc7a03b4d559e138c35"
+    },
+    {
+      "file": "14 Prurient - Wine.flac",
+      "duration_seconds": 196,
+      "sha256": "42c19d08641858a402a63fc7dee629966eb0d7418d9c4e343c95363f48eeac69",
+      "fingerprint_sha256": "a086cfeee7c6a34f94d6a7882399895c40a0265ccff1ef8f1ed618333a9238d6"
+    },
+    {
+      "file": "15 Prurient - Secret.flac",
+      "duration_seconds": 592,
+      "sha256": "5e0207a71fefef6684cd98aae0cabf3547f218171bf41d262a1022fe53910473",
+      "fingerprint_sha256": "5fa307d615f58561bbfaac115ff82f3a9217d088548b638867ed366f6b0a45a0"
+    }
+  ]
 }

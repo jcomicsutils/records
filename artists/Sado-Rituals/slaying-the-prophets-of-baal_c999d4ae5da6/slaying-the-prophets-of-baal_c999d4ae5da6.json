@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/slaying-the-prophets-of-baal_c999d4ae5da6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sado Rituals - Slaying the Prophets of Baal.flac",
+      "duration_seconds": 2684,
+      "sha256": "1333a9612cb097415ad7274735bbe798f4c4c529659a98106d859c824d1180eb",
+      "fingerprint_sha256": "c999d4ae5da678abd4b4f70f6b264d25d670fe9241cba007519d1a123cca32f0"
+    }
+  ]
 }

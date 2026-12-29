@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/sick-joke_9c9529b0a3d1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Just Ignore Me.flac",
+      "duration_seconds": 2160,
+      "sha256": "41e15f7ba422077a0488eaa0e5219277beb97899b1b839063651b5acf590d73f",
+      "fingerprint_sha256": "174b6bdaca03988c723c3982992890f0e459b8993646e68223f2b3614730175a"
+    },
+    {
+      "file": "02 Angel B - Everything is Fine.flac",
+      "duration_seconds": 2160,
+      "sha256": "e35ce39ede940575ce21b7f0e35effe5fbce1096c86be76378c1aa89d5fd6120",
+      "fingerprint_sha256": "06b3ad9509b6d469e5ff5e7ad3d70759ee206907d730ef3680888af2aab36710"
+    }
+  ]
 }

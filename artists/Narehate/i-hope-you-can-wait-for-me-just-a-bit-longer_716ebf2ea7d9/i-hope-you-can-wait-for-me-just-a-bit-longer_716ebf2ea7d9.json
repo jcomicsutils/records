@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-hope-you-can-wait-for-me-just-a-bit-longer_716ebf2ea7d9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3046,
+      "sha256": "cf38c813e5ba126ec8e39d1e70fd9049a898afab3c88227ca83361f17936a3c4",
+      "fingerprint_sha256": "716ebf2ea7d96b901c67cabeb4739a2387c5c54abc1387e1212bbf196aab2d66"
+    }
+  ]
 }

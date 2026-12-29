@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/hnb_f4f8de1d1c24"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 RDKPL - 251130_03.flac",
+      "duration_seconds": 607,
+      "sha256": "393c4283a7ec2a0b0f8038f660a38e614ebac9786e2a7c4aeac6c90034f12942",
+      "fingerprint_sha256": "962e7573ad09e58d59df0ae425b0f1b550398242aaac05c1a88d626997991076"
+    },
+    {
+      "file": "02 RDKPL - 251130_04.flac",
+      "duration_seconds": 627,
+      "sha256": "40497e2875c3a009e5897f5298bb0737280ecef79d1792ca835a87082cd1a8d8",
+      "fingerprint_sha256": "64122f5ebd3cfe99218353d10415800bfef0408cebd94e1c4795bc976e2223dc"
+    }
+  ]
 }

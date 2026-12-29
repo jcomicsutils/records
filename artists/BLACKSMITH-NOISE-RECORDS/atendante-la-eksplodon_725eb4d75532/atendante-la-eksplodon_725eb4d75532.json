@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/atendante-la-eksplodon_725eb4d75532"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 el_masmore - FAKE NOISE SYMPHONY.flac",
+      "duration_seconds": 321,
+      "sha256": "c771873f8598cbff13157aaa0300d5df8aaa67f1841579d565f6a352551ddcfe",
+      "fingerprint_sha256": "5778f05b599dd3355bfeeff3ef07f98ad2e6248275fba98ac24e53da5e2fd5c7"
+    },
+    {
+      "file": "02 el_masmore - LA ESCALERA MECANICA.flac",
+      "duration_seconds": 336,
+      "sha256": "35c483643faeec4212668331a198d687c03a0932df3bb391b4e41b8ac069d529",
+      "fingerprint_sha256": "ace447df042a2366441a100d1dbda7e0d541ff34c13736c34cb34f227a9b95ce"
+    },
+    {
+      "file": "03 el_masmore - NOVA INDUSTRIA MASINO.flac",
+      "duration_seconds": 356,
+      "sha256": "27d7c346c6d078502b6266646cef724b518b992e32e564c6433a81caa26b6aa5",
+      "fingerprint_sha256": "63213782c391bca5733e39a7e4b2b9c72b7b9eaf32c133a9d958201989c4452b"
+    },
+    {
+      "file": "04 el_masmore - PARTICLE ACCELERATOR.flac",
+      "duration_seconds": 315,
+      "sha256": "791aca3407f5206439bba080c19958bad0d80facacc6ff0ddfa47c8fb317bcfd",
+      "fingerprint_sha256": "a8ff3006a9e9a2495d9b7ae642763aee37110185175ed0f3ce34cfce3d681810"
+    }
+  ]
 }

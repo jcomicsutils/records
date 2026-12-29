@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/themen-aus-dem-gebirge_02d1fa6b9189"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Samstag Mittag.flac",
+      "duration_seconds": 1358,
+      "sha256": "c82fb7a125993a6d06745026d5e25135bf16abeff4afbb7c5c2be62aafbcefa2",
+      "fingerprint_sha256": "65567e3a665bacb7b61ddc4ea029eb70fd9084b726a69341a742e5a4e459b572"
+    },
+    {
+      "file": "02 Ewald Spiss - Volksliedstück.flac",
+      "duration_seconds": 1298,
+      "sha256": "de657d5ec766b9883e9dd312182520242c78cee445bb0f28222acac8181345a1",
+      "fingerprint_sha256": "5aaa9af11c86473d0fc3c90f88f0bb0e4c730d2073c6ba51f312b3752dbb3a9d"
+    }
+  ]
 }

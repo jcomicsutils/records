@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/boskoi_ed8f5d3fa090"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Boskoi I.flac",
+      "duration_seconds": 400,
+      "sha256": "0f1cc82d110ec78a440294962ec082e0fdd20f7b49a8d15418ff9d1d31e31926",
+      "fingerprint_sha256": "c2a6e40416c90c50358e53da7efba57f103b4aab6d3cef545678c8700c6ba86c"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Boskoi II.flac",
+      "duration_seconds": 347,
+      "sha256": "8562383e37f207ed568b13214a3ddfa80c5ee3f1c7cdb11889f7466f14f39d1a",
+      "fingerprint_sha256": "b6a9bad3cdfb281f02d9e38cb4ec406422596e158e0f68970c5d5941c2d3c536"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Boskoi III.flac",
+      "duration_seconds": 270,
+      "sha256": "7b3e2c76e00751cc1e545d2e4b1482b8690d353d2a9ee3dc65923cd8d0b51a11",
+      "fingerprint_sha256": "e1eee686efa4f416cca02d0548935cee6cdc0f52365fd2708464fcb75d50c498"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Boskoi IV.flac",
+      "duration_seconds": 523,
+      "sha256": "ae5190287b9fde87dad71581f64c653b065ee9486c0ef52e088dfbc23f3b6505",
+      "fingerprint_sha256": "bfef4301c5d0003acda18f58c19b4f1f01af10db9517a5642941c925d5ad8152"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Boskoi V.flac",
+      "duration_seconds": 256,
+      "sha256": "6873de4214a62cca97cc00c834ae44a23b8e3b295f9784fe1603a0f5e6b9aee3",
+      "fingerprint_sha256": "6e9cba02ca9455a6acab03881c7a7ebf4baf7a8c5656268cae3a44b0d84a92c1"
+    }
+  ]
 }

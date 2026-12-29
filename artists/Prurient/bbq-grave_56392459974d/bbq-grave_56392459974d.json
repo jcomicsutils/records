@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/bbq-grave_56392459974d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient, Agonal Lust - BBQ Grave.flac",
+      "duration_seconds": 672,
+      "sha256": "f38821cd46263a8bd4f5864f6dabf8d76486f2824019876f87892643b174bb95",
+      "fingerprint_sha256": "8e12d859bd3fbf8c4bb62c3e7ebf5f80e7c6ecf6bf2770ad97572bb231c545f3"
+    },
+    {
+      "file": "02 Prurient, Agonal Lust - Impulse Disturbance.flac",
+      "duration_seconds": 133,
+      "sha256": "fc31dd6f44a88718463b36b303fffa7be578a34734049cb1b04726b64ae5520d",
+      "fingerprint_sha256": "9197022d3b6271e5ee9c822544057692ab8b3754eff5a3db9b43120d6f10e24e"
+    },
+    {
+      "file": "03 Prurient, Agonal Lust - Relegated to the Shadows.flac",
+      "duration_seconds": 314,
+      "sha256": "a2ce85fdad5762792acf776dc593193ca0b6b63c0fbbf33f982a346514f88dce",
+      "fingerprint_sha256": "449ac167a1757e26899cb1c619c2c5cbd2e76ef2f881795a25357e28f0bc2177"
+    },
+    {
+      "file": "04 Prurient, Agonal Lust - Positional Asphyxiation.flac",
+      "duration_seconds": 401,
+      "sha256": "4b3a7e460f595e7bd4ae9adc2ce236495d6d5c2bd8a7d605923efb31c0f20311",
+      "fingerprint_sha256": "258514c4763097fac38584937d1bcebfb896661a26b68caa4ff67b3f1627ecbf"
+    }
+  ]
 }

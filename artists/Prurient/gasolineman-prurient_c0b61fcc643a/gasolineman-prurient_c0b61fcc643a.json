@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/gasolineman-prurient_c0b61fcc643a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Gasolineman - [untitled].mp3",
+      "duration_seconds": 190,
+      "sha256": "5850f8bed8f507666d231291815839028201d6c27d0bd68414042f43b4240580",
+      "fingerprint_sha256": "046a80394d95ca034da2b39ffbc518de67c46191cb45211b5d0f7f12647591b2"
+    },
+    {
+      "file": "02 Prurient - [untitled].mp3",
+      "duration_seconds": 217,
+      "sha256": "e6d7a400a463824dfd5b357f1f57aba9b22872711dbb66dd87a3216f93c73e50",
+      "fingerprint_sha256": "e02e19106fbad9265462ff5a008df3268dd96fe8b3d5e8d116c459cb2e0912d4"
+    }
+  ]
 }

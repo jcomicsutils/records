@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/trois_708dc989ab47"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Trois.flac",
+      "duration_seconds": 1800,
+      "sha256": "0286293e42c678d00080903c8d7521d10005c356e7d7762faf65196331957926",
+      "fingerprint_sha256": "708dc989ab47f190973c0f76a272b75d3e4f3625443f5cbf24a299fe90cc9c08"
+    }
+  ]
 }

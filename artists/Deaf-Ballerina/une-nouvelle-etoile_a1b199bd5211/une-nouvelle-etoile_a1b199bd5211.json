@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/une-nouvelle-etoile_a1b199bd5211"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Une nouvelle étoile.flac",
+      "duration_seconds": 900,
+      "sha256": "77acd54fb98eda02e5309102ca4a6cae2ca4ba106a3e9b21a73673236576efca",
+      "fingerprint_sha256": "a1b199bd52110747a47602f15a96188c336ebae107617864f0855d31975e9061"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/nothing-nobody_e89c303e3896"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 THE GOLDEN SPIRAL - PLEASE WAKE ME UP.flac",
+      "duration_seconds": 510,
+      "sha256": "bd203f1b338d0317d718dca6843f2f788640f3954122838dcf02985bc9635890",
+      "fingerprint_sha256": "9bea9820affdc95201b2c5ec571861d5bacdb6b7fdc8772a4b398d3d41104e07"
+    },
+    {
+      "file": "02 THE GOLDEN SPIRAL - NOTHING & NOBODY.flac",
+      "duration_seconds": 662,
+      "sha256": "5d81e1190c25ec0bf49680f2c2000f9878dc0f0cfd314c07b6cace60cce034cc",
+      "fingerprint_sha256": "ee7352e94c34fa2d276c48dcc7ce4bea19be3e0896887fd377b92d9140307c15"
+    },
+    {
+      "file": "03 THE GOLDEN SPIRAL - DIGITALIS.flac",
+      "duration_seconds": 1107,
+      "sha256": "99dd3ca7c3f44bf16d4b3d8cb480f6d4466ebea3d2aabe132e04a1a149f5dadc",
+      "fingerprint_sha256": "dc3c355482c6977e31999b1192bd45d97ce07c5ac6d2f13856f45688fc2336b3"
+    },
+    {
+      "file": "04 THE GOLDEN SPIRAL - DEAD INK.flac",
+      "duration_seconds": 568,
+      "sha256": "8bb62fdc3c59d5cf09566c8b42c427e1c2a7741ffc2c7a0f12faf9442ce295cc",
+      "fingerprint_sha256": "fc579ac725ba0bef51d046cf3cbbfe143f885c7588047200d42ee111a308e3d3"
+    }
+  ]
 }

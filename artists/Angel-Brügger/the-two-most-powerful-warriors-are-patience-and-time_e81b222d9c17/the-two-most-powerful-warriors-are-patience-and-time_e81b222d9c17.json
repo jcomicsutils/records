@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-two-most-powerful-warriors-are-patience-and-time_e81b222d9c17"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sebastian Tomb - Patience.flac",
+      "duration_seconds": 1200,
+      "sha256": "c1427ee55f841f4059ce0e29d3dfb646ecd74e5a6030b68c3929a7fbfca1306c",
+      "fingerprint_sha256": "5b4210e281801b4d9b02039000d9250885d8ceba27e2495074c982b41c0457f3"
+    },
+    {
+      "file": "02 Angel Brügger - Time.flac",
+      "duration_seconds": 1200,
+      "sha256": "6a3fcd4091dcf2d3354ca4756d7b73b802bc0bad89632e478fc35afaef0592e0",
+      "fingerprint_sha256": "04259458cd0eee04a1828af3d0674a9ffae84cb0eb7cf4e19923bc74c90d2f59"
+    }
+  ]
 }

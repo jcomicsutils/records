@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/korinokomori_671c6823a659"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Snowhowling - Korinokomori.flac",
+      "duration_seconds": 4800,
+      "sha256": "dfb76bd7c91b775af9439526f4ca314e0f219d7973176514112bb7b768db78bc",
+      "fingerprint_sha256": "671c6823a659d54696c1483bdd2bf010b46a280855f1c1804d17f01ea95a1559"
+    }
+  ]
 }

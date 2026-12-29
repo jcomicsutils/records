@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/three-legged-race-caboladies_1f47dca82886"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Three Legged Race - Live in Saugherties, NY, August 31, 2007.mp3",
+      "duration_seconds": 632,
+      "sha256": "9acc0543ad4fae8389680ee44e2deef8efe91158742d06ebec6349e3b8b6c09e",
+      "fingerprint_sha256": "5cde530d378e2aaa4db110f346d517f593f0b984c3d0aee424377b33fef90a86"
+    },
+    {
+      "file": "02 Caboladies - Live in Lexington, KY at the Icehouse, November 24, 2007.mp3",
+      "duration_seconds": 956,
+      "sha256": "f9ec9316f1d010ec8c5f9962f24761ad62b1c738d8afbfb563c80a45c9f7a2c3",
+      "fingerprint_sha256": "e67177d051c5bb5115774a42ee420a43642aafab9938cc4e8ba3dd4c467d3cc3"
+    },
+    {
+      "file": "03 Three Legged Race - Live in Lexington, KY at the Blackhorse Parking Garage, July 22, 2007.mp3",
+      "duration_seconds": 567,
+      "sha256": "4c1da5ec8469bd884c148d68793cf65d432adbc7c2454c6ef0c5e61c6374b772",
+      "fingerprint_sha256": "a4f3e5cf81135a8b70119899059c3fabba6cf780c0982c93543f19051f148f0a"
+    }
+  ]
 }

@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/the-politics-of-cultural-despair_22dbc75c573e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Politics of Cultural Despair.flac",
+      "duration_seconds": 580,
+      "sha256": "ae9a3b92e25fff983469113a44810486fe144ac9c5572616f76cd075fdb1472e",
+      "fingerprint_sha256": "709a43ddf9e6b6ce57dc46975ecbd2c00770d00b1abe64417a6a9e6bdbafb8f1"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Harbinger.flac",
+      "duration_seconds": 182,
+      "sha256": "2508f890d6950f5d910fa61a5910f50745f53b9d4e3754d0397c016c33c3e122",
+      "fingerprint_sha256": "dabd1784d0836fb4e89c2bff5d7e2fd435b6eec57f55b49d28d9b930c5d53799"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Betraying the Working Class.flac",
+      "duration_seconds": 226,
+      "sha256": "24f57efc4f91982c73b07f6875c9cc39dd6264d46f15b179839da1b74fedafc3",
+      "fingerprint_sha256": "a43addb0262ee11b9425940f4458fe2a9847a0aa61926a0f73df3b6e81091f4f"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Despiritualized Nihilism.flac",
+      "duration_seconds": 186,
+      "sha256": "b2f14e6fe9b1df5bfaf23ca62ef83fa16f03f2ae021bf8dec3c4ec913fc6b7e9",
+      "fingerprint_sha256": "36e1258f6ac33f91c864455f42390bd646e8bed5f035195cf12e93e225f3705b"
+    }
+  ]
 }

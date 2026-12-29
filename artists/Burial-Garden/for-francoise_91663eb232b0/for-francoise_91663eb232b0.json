@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/for-francoise_91663eb232b0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - For Françoise.flac",
+      "duration_seconds": 1655,
+      "sha256": "c4cf1ac1a38a2ff52118db79227580b9ab27d80596f9f2bffdc6588ca3ba150d",
+      "fingerprint_sha256": "91663eb232b0ca955eaa99b16a3a0a91fe9ea0e1070dd03908a61f80167264fa"
+    }
+  ]
 }

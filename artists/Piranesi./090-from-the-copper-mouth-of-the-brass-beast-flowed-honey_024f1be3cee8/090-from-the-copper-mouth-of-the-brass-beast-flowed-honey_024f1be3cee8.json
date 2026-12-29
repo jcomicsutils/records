@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/090-from-the-copper-mouth-of-the-brass-beast-flowed-honey_024f1be3cee8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - From the Copper Mouth of the Brass Beast Flowed Honey.flac",
+      "duration_seconds": 3310,
+      "sha256": "6d225c37bd88c0961567a18297725c12d1cddfb8b6e23891fee37bd0c45494fd",
+      "fingerprint_sha256": "024f1be3cee8ad195d53202e22bc9401219ede55eae6ebebf01011d4a1e5b80e"
+    }
+  ]
 }

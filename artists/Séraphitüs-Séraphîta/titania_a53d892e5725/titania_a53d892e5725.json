@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/titania_a53d892e5725"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 𝙸.flac",
+      "duration_seconds": 567,
+      "sha256": "767d88b92918fed9a86db3595f1d343ae3caa1d08556f9214188506de6f6ea39",
+      "fingerprint_sha256": "adf552f29c8caa3e29aa7e10d1e5a3ec08a9219287932a006776d9cb25ad056c"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 𝙸𝙸.flac",
+      "duration_seconds": 304,
+      "sha256": "f3ae9ea47f6824f6025d7fe667faa2a84b09673845929f61990aa44cd1afb433",
+      "fingerprint_sha256": "198bbcca3b58af0b572832543bf4d435d093d2300577977a906903ede9977287"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - 𝙸𝙸𝙸.flac",
+      "duration_seconds": 138,
+      "sha256": "be31dca3bf096afb6063400f1f584239614da7661a44fef7a9c8c94e30faf878",
+      "fingerprint_sha256": "0f3355196cc1a530c2b93afbbb8501ea9caf7d5c4b902eb7f4bace99a46298f8"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - 𝙸𝚅.flac",
+      "duration_seconds": 388,
+      "sha256": "785c83ad38d49e4d9ee8019dc75d93cc27c1a21eeee6b07cf92ce1b9a9c7c1d7",
+      "fingerprint_sha256": "431d5e813fab4dee1dd9ae1dc37eb12108b523e24447a546e86bc1293316b46d"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - 𝚅.flac",
+      "duration_seconds": 262,
+      "sha256": "a1f23d528341101f274cb51e6fb117bc74cbdd211a11fba63447a694d9468a38",
+      "fingerprint_sha256": "9444cf3a9c03aae8248b9729385776cab7030158bba3650c1e996d3ed0f92a7b"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - 𝚅𝙸.flac",
+      "duration_seconds": 285,
+      "sha256": "c2efb4d9219d99217aa8ba4f2a052e3e22a1d8f09d94906042c8071b5af7f167",
+      "fingerprint_sha256": "9bdb5d0e414e0ae4753ec690566d5bcfb58e1235d94134a8330771697543ad46"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - 𝚅𝙸𝙸.flac",
+      "duration_seconds": 485,
+      "sha256": "5724ef86479a1a64db20d7860dd6fdc726b596e992e6733ae4a1d80d0c8b9f5f",
+      "fingerprint_sha256": "49ce1beec61a28452ed21fd437a3e7defcd43630b5d303024e5c4807c40c24eb"
+    }
+  ]
 }

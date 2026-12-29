@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/destroyed-electricity_e830af0812bf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - December '78.flac",
+      "duration_seconds": 592,
+      "sha256": "ac0bec63e3363b6a18d9f33a7566a2a1e87c235c5773089bb9570380637f0a54",
+      "fingerprint_sha256": "2518d28de48d86f7d45fd305fb664201d731dd5f62d6d0405d2b34c9a3876489"
+    },
+    {
+      "file": "02 Prurient - Dark Flower Bloomed at Night.flac",
+      "duration_seconds": 499,
+      "sha256": "1abdf3177ec0ae7b3b0204cd020a901924266f267abadb6a5bd5a2bc7c2c4dd9",
+      "fingerprint_sha256": "e8f48af6ab381e203aa6e2dbaf7addd56ca55671c1a3c50147fcd3051705d6a8"
+    },
+    {
+      "file": "03 Prurient - Return to Necrophilia.flac",
+      "duration_seconds": 416,
+      "sha256": "c4c41c11323d9992828f3e7819f32a9c7eedb838d1076cf280c4c5579cf87223",
+      "fingerprint_sha256": "a46208c0952b1ffbe41e6566433232f8d57322e2c1eb884a0dc3f907115eb8ca"
+    },
+    {
+      "file": "04 Prurient - Smoky Bridge Between Men and Boys.flac",
+      "duration_seconds": 406,
+      "sha256": "8c434b28158fe5e67fdd16d48b11f60802422c0a55c9668b0d052dd95557e73c",
+      "fingerprint_sha256": "e0df5ffa1fdeae723748b3c425b396ec1806bcc2cbefde9d58c4241ea5f101e2"
+    },
+    {
+      "file": "05 Prurient - Books to Stimulate Victims.flac",
+      "duration_seconds": 331,
+      "sha256": "45e8dbb9ccb87d1dbc69a329c507f78bc4ff67620f1c531bfae66c2f2d06b168",
+      "fingerprint_sha256": "b6b79b6f8d33d4ed11bd94aff0914362ee5e46663508ee90499e0d20cedce363"
+    },
+    {
+      "file": "06 Prurient - Slay the Handcuff Dragon Inside You.flac",
+      "duration_seconds": 266,
+      "sha256": "94228300f23ef7c79231fdf5f681685f8dec46f0486a14da3dcb7458020462dc",
+      "fingerprint_sha256": "dead46ea72f70d15c3a504aae6fcb4aa12c8b527765c0e96eb233e3bd266e85b"
+    },
+    {
+      "file": "07 Prurient - Tollway.flac",
+      "duration_seconds": 522,
+      "sha256": "3df246496ab01006de7eb917ebcf9ca2c8d6e7adfea31d67ec49f5603fc79b75",
+      "fingerprint_sha256": "34c13ff3eb4d3dfa88889c4e48ebb94b5cbc6fda7e0910b38ad01ad225dadfee"
+    },
+    {
+      "file": "08 Prurient - Des Plaines Confidence.flac",
+      "duration_seconds": 540,
+      "sha256": "f08491ef8042c29860d4573330b12ba84fcd7e9f4842325182156fcf1224a5c5",
+      "fingerprint_sha256": "2bceddef0b80543669bcb147adc85a6b2619c5f927faf437326d9ea657a5b507"
+    }
+  ]
 }

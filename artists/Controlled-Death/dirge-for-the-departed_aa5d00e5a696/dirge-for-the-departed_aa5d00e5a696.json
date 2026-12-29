@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/dirge-for-the-departed_aa5d00e5a696"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].mp3",
+      "duration_seconds": 906,
+      "sha256": "4256a89f6084ce41fd6271ac90cd269436f07998ab91719d14924fffb00f6da4",
+      "fingerprint_sha256": "121232cd3fb3739f48b57d9571185f9feaa65d8b6a171e5d92bf21441b856d59"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].mp3",
+      "duration_seconds": 906,
+      "sha256": "efa98c500378f9808e63ca2f972a6aaf5111c0a506cd1359954b529c26842720",
+      "fingerprint_sha256": "53abb8fe673251ca8d77065c983295a04121557271902e83abea3f1be652390f"
+    }
+  ]
 }

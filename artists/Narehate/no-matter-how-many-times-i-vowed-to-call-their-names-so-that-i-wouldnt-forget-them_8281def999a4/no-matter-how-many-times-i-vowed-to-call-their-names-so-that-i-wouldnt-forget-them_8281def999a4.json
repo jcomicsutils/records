@@ -52,5 +52,104 @@
     "archive_org": {
       "url": "https://archive.org/details/no-matter-how-many-times-i-vowed-to-call-their-names-so-that-i-wouldnt-forget-them_8281def999a4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - Pienta.mp3",
+      "duration_seconds": 3600,
+      "sha256": "597f4e45cab05fd4fd95598e26133204ab26a776ad57743d3f059047077b2c50",
+      "fingerprint_sha256": "4fcdebd86115747bcfc8a2d57f96bfefdd8b13d715ae295c682ade0128daf235"
+    },
+    {
+      "file": "02 Narehate - Tsunafe.mp3",
+      "duration_seconds": 3600,
+      "sha256": "fac04d3e879702fad161ac6c5cb2b975ec28bc0df163203376f3a117f8614762",
+      "fingerprint_sha256": "210025a09fc713354662b384963a36f9539ed1390ed9381f4487be1699972e63"
+    },
+    {
+      "file": "03 Narehate - Kopuro.mp3",
+      "duration_seconds": 3600,
+      "sha256": "ce046c41e133dfff69bfe7ba2a39bf8d39a81086a62ec6642083c72b1c5bf03c",
+      "fingerprint_sha256": "9076b6b3e19da097d0432589ace29c37be31c49eb325faa3c6ab6310de407ade"
+    },
+    {
+      "file": "04 Narehate - Kati.mp3",
+      "duration_seconds": 3600,
+      "sha256": "a7bfb5ad0f5ce8b71a2436e9d68c536c79621fce85859e3aec7ec4edd1c7fb63",
+      "fingerprint_sha256": "b7bdeb05345a3ec073b4c3b35a069b58d2cf38f2b8412cecf12292f462c93c66"
+    },
+    {
+      "file": "05 Narehate - Kimiyuri.mp3",
+      "duration_seconds": 3600,
+      "sha256": "882be05ac3ac8036240c6aabe9c06c81d835f5ee2ea75659bedb545c3018a25c",
+      "fingerprint_sha256": "4ffae67cd79371a5f1c6861b906d3691f6dc8582e86cdd00bdba51ba84bb0b1e"
+    },
+    {
+      "file": "06 Narehate - Sorkoh.mp3",
+      "duration_seconds": 3600,
+      "sha256": "235c1bb9033ce1b7dd3dc75f3b43983925ce7cdfafb54c8f65f62f68fe10bb45",
+      "fingerprint_sha256": "6db9bd19f5c9271642ffb198f8429bf3f4441a5a2e823b14510d50b789e7a723"
+    },
+    {
+      "file": "07 Narehate - Tikmo.mp3",
+      "duration_seconds": 3600,
+      "sha256": "f08895747bc9a0ceac4eff89a5bdb87bcb11d1c829673869a96a55cbc5e520c5",
+      "fingerprint_sha256": "43575a39ad8b2a1dfcc4071da9dbee9ddd041f202490def2d536c4e7cf7639b6"
+    },
+    {
+      "file": "08 Narehate - Garafa.mp3",
+      "duration_seconds": 3600,
+      "sha256": "7f6551417fe99f3063cce839678dcd0cba6edf8c24405256c4ad5d739c175e87",
+      "fingerprint_sha256": "43df42fbbe4386ce89393bf061a00efc0e2a244187d342d503838a830b567723"
+    },
+    {
+      "file": "09 Narehate - Togii.mp3",
+      "duration_seconds": 3600,
+      "sha256": "5c6041c8264553a44bbd8e03858af39f039314630ed62b8e70d7f375d22f3fbe",
+      "fingerprint_sha256": "5c91614825ac419045b2a13f8533c330ae0111a4cd504c4bcb9e024781f1c9f7"
+    },
+    {
+      "file": "10 Narehate - Tepka.mp3",
+      "duration_seconds": 3600,
+      "sha256": "16efe99d9888711eb9b1787ec1b5e7d44172e124a3e23af5d6cf72542c494ebc",
+      "fingerprint_sha256": "a2c9d411dfa6ab22b4575d728cc37928b0cfe7ce83a46b9ac7a08e8adfea9826"
+    },
+    {
+      "file": "11 Narehate - Io.mp3",
+      "duration_seconds": 3600,
+      "sha256": "9f51559ab5436dfcdad695916433e95c5d6f6d6d94b0fb88f6f752a7e8e55812",
+      "fingerprint_sha256": "22434c16c5d7b5d7c682ba25e8f38d3fba6fba07c35c48ae505233d381f216b0"
+    },
+    {
+      "file": "12 Narehate - Nyura.mp3",
+      "duration_seconds": 3600,
+      "sha256": "460c1579ec64d3d8f2594122baa286d87ea3e85ddb6f36797ffba0fe0133f552",
+      "fingerprint_sha256": "171a97b08a6e95dded941ab83e71b273a65f0624d8d387c25a45477b3f3478df"
+    },
+    {
+      "file": "13 Narehate - Chitori.mp3",
+      "duration_seconds": 3600,
+      "sha256": "6b0cac837a0c13ba730984e8c3b174a87e73aacb29dae18a11aa0ef440564f36",
+      "fingerprint_sha256": "6adfbadca72af1dece911826a3c7111e16a31c5a7df7faa2cc45f6a58abae059"
+    },
+    {
+      "file": "14 Narehate - Naika.mp3",
+      "duration_seconds": 3600,
+      "sha256": "1d2c73668ddde88df456e2baf0e563e1d71bc6ae069c5f68fc270185116d21d6",
+      "fingerprint_sha256": "aadc3558a0a115781f3cccbf875c795e58c4abcc4ca5fe5a854c77b65bc4337e"
+    },
+    {
+      "file": "15 Narehate - Jeshi.mp3",
+      "duration_seconds": 3600,
+      "sha256": "89db6c927296b138ae902ec6a52e5c44a306c30d03e1c5100e7578e052f2d6a2",
+      "fingerprint_sha256": "b4c314fa0c3e9dcba4f5d07d31fcf0e3beb8acbf2c3367d23baf8e2ef37a2a51"
+    },
+    {
+      "file": "16 Narehate - They were the ones Irumyuui never got to call by name.mp3",
+      "duration_seconds": 3600,
+      "sha256": "842064bab2c8b4c4073ccbc443a73ba02f4fc2f8a7fe333b1a40f934457e9027",
+      "fingerprint_sha256": "0ff93bef03e569f328fe4dda226f3829b669141971b1fc9e8a60e537b2e546c6"
+    }
+  ]
 }

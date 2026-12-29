@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/storm-veil-desert-champion_0577a18aae1a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Storm Veil.flac",
+      "duration_seconds": 843,
+      "sha256": "7fb94be795f97142271166aedf4500528f872f4bda86518c84e14496fd92486f",
+      "fingerprint_sha256": "c276f6fb39e07b0b78ad743d19189b2ecee6d0aac2ab15d37e9209272524ebd3"
+    },
+    {
+      "file": "02 Metal Rouge - Desert Champion.flac",
+      "duration_seconds": 912,
+      "sha256": "241756163fc90abdbdc0ee0ad365c8bc5058a5d63a4c3fb04a443b11cb45ea26",
+      "fingerprint_sha256": "42dfaa0e92df65c6f7223dd0c59d69d344c16e407a0e77690559ef62730e4bc2"
+    }
+  ]
 }

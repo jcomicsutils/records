@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/belief-in-god_c5fd858139db"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Extensional Emanation - Belief in God.flac",
+      "duration_seconds": 290,
+      "sha256": "00d0c599c65324d41a8e747a63fa9690a21b08e99f0998b86964b7a47b333456",
+      "fingerprint_sha256": "c5fd858139db4440af2de55cf8119f08bd1a9e276832ca045c741a7bd325c42a"
+    }
+  ]
 }

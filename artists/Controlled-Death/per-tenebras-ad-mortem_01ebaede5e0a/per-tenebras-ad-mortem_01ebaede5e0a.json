@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/per-tenebras-ad-mortem_01ebaede5e0a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Black Harsh Death I.m4a",
+      "duration_seconds": 925,
+      "sha256": "bcfff9821c049e91fb2962a9b55eb794b6b57c86f840c6335dc8990815d2e398",
+      "fingerprint_sha256": "9ea9f43fbccb9e1f865cb4986234eff99a0e8e3188cef0bf947f9168d7857ada"
+    },
+    {
+      "file": "02 Controlled Death - Black Harsh Death II.m4a",
+      "duration_seconds": 922,
+      "sha256": "950649e67be723a72037fa848f83c2df3df22f944fecd35a5c3cd11bb8d91c13",
+      "fingerprint_sha256": "2785f5baa014af3d151e3543513075ca364ad522ec916e9f35370670aa1a8748"
+    }
+  ]
 }

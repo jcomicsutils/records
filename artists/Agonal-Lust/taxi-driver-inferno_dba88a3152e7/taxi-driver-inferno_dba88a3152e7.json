@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/taxi-driver-inferno_dba88a3152e7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Agonal Lust, Prurient - Blackout.flac",
+      "duration_seconds": 114,
+      "sha256": "a3050c95a3f80961f1d8a76a5b659ac59d506571bd558ba9d427f05b58451e29",
+      "fingerprint_sha256": "08c6657f2f002ab448b1ecd0debb1d33f131784c5a175631b19b228c271b95bd"
+    },
+    {
+      "file": "02 Agonal Lust, Prurient - Occult Battle Cry.flac",
+      "duration_seconds": 181,
+      "sha256": "a1826a24b5e41b863b5b7948514439dadac6dd895036a8e9fb870aaa42c73de1",
+      "fingerprint_sha256": "bf09c5c70ce05aec90e1f220bef599443027fffa6aa6490b4676e1bdcec6bef2"
+    },
+    {
+      "file": "03 Agonal Lust, Prurient - Fatal Ultra.flac",
+      "duration_seconds": 383,
+      "sha256": "b300e2067920b0b6564fb22011a91c318251fa10d34a8cff7b5d748745c8b8ea",
+      "fingerprint_sha256": "0eae25cc76b6fd2e042bb66b922b62bfe03976375cf79d2310a4586bf4298b2a"
+    },
+    {
+      "file": "04 Agonal Lust, Prurient - Lead Fumes.flac",
+      "duration_seconds": 157,
+      "sha256": "78e43f6aceaac708703c2abd17d2a42d2e8a88906a91092b3cee44450b3c9bbc",
+      "fingerprint_sha256": "907a0c249cb19485c864a78911d4e79e3794a58c5785c6b1d412a4ba0d7c5fb1"
+    },
+    {
+      "file": "05 Agonal Lust, Prurient - Motivation for Malice.flac",
+      "duration_seconds": 334,
+      "sha256": "a1e020356134acfb977b0936a920ab52eb7eeb21bc408a1814eeeed1eeb0d56c",
+      "fingerprint_sha256": "7b71c926b87099d1124ae586ab89923b47a9d46cd7c376d85f8466b94ff3efed"
+    },
+    {
+      "file": "06 Agonal Lust, Prurient - Whore Messiah.flac",
+      "duration_seconds": 231,
+      "sha256": "7a22cb4601527b02b7cf2a35fe34f028e926319edbc8acae4d5961cdcf470bc5",
+      "fingerprint_sha256": "5a994298c99cf6fcbe692e3fb4a35ee25be43f85f949b2b02294dca0a535292d"
+    },
+    {
+      "file": "07 Agonal Lust, Prurient - Green Summer Roads.flac",
+      "duration_seconds": 450,
+      "sha256": "fd7dd1be790f823dd4a0cc5720862afe82bd23d25b302d5300831bf08fc41a1c",
+      "fingerprint_sha256": "d9cbf71f1785427383ca32e89dda577b83cf87f17468b58cc095530e97d4b788"
+    },
+    {
+      "file": "08 Agonal Lust, Prurient - Precious Stones.flac",
+      "duration_seconds": 102,
+      "sha256": "2d198993ddfb66a76e2dd3f1927f8936f909d7c5be671efdf2db0b36afd0dab8",
+      "fingerprint_sha256": "1ac151cbb83ae4391d3bd08958be2cf7fffc8e38dc4dc3df5456b63a6d799f3f"
+    }
+  ]
 }

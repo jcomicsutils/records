@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/untitled_26c8b392068b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 guizhou drainer - untitled.flac",
+      "duration_seconds": 1200,
+      "sha256": "d07d991300043d5223daf253239a1cec697453793785c66452154810836f908c",
+      "fingerprint_sha256": "26c8b392068ba8644846d4579c71eee8bfc657d2bd737ad30ada12a599ee8b52"
+    }
+  ]
 }

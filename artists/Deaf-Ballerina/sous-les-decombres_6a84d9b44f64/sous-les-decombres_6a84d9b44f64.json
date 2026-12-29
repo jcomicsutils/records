@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/sous-les-decombres_6a84d9b44f64"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Les ruines de la morte-née.flac",
+      "duration_seconds": 1202,
+      "sha256": "8e430b8230cb8541b6ea33b72b682aa86c6cdd49f3011c3bb3eff4bcb15e3c43",
+      "fingerprint_sha256": "6a84d9b44f647a71a3a516ccacbc559803ac67abef2d9a6718047f14e5ea91ff"
+    }
+  ]
 }

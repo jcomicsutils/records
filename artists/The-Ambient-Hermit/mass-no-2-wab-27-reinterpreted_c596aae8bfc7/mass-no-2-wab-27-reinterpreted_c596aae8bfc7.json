@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/mass-no-2-wab-27-reinterpreted_c596aae8bfc7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Kyrie (Reinterpreted).flac",
+      "duration_seconds": 799,
+      "sha256": "bcf9c5e3994011d4c0beddc526563d756b7973e6335fdc6dc027becdefade19a",
+      "fingerprint_sha256": "22d46666fb827a28fde47c1d457421845adb2854a8ebe8899a4841f894d57169"
+    },
+    {
+      "file": "02 The Ambient Hermit - Gloria (Reinterpreted).flac",
+      "duration_seconds": 549,
+      "sha256": "443f2cf8b1ab480d35c4c8eb2d91f18f6593dec1ff8b2bb59701e9e6a2ba1135",
+      "fingerprint_sha256": "7592649701fd0919c3f14867e300caf8a6e4bffd423bd5100fbfa703aa91554c"
+    },
+    {
+      "file": "03 The Ambient Hermit - Credo (Reinterpreted).flac",
+      "duration_seconds": 913,
+      "sha256": "f2568cffdb66ba4059774d5386a7c6646af6d99819820f1839f6acbfc551f25f",
+      "fingerprint_sha256": "5d75a282d76439903c54bbe16669504d0f56a0cee7f3129b2ab324a41878b0d5"
+    },
+    {
+      "file": "04 The Ambient Hermit - Sanctus (Reinterpreted).flac",
+      "duration_seconds": 398,
+      "sha256": "29123158542618cc89085efd4f7fbfe5368dd86f0e3342e47ff0d91cd5638d50",
+      "fingerprint_sha256": "7f076c401a3f1dd5e9982ac205eade317b55e712de3ef0947be4db9386549b89"
+    },
+    {
+      "file": "05 The Ambient Hermit - Benedictus (Reinterpreted).flac",
+      "duration_seconds": 573,
+      "sha256": "68e6e11c4559511b4f62f731420269fd186ef2452d3892dcb47ab6f136797311",
+      "fingerprint_sha256": "8463598fda5bf541bbe45cf6a77778395a9fb482d1ed525bbe2138b7f072f618"
+    },
+    {
+      "file": "06 The Ambient Hermit - Agnus Dei (Reinterpreted).flac",
+      "duration_seconds": 526,
+      "sha256": "27dac6ec8f813e825a6af28da45fa77afb563a25a3d77dc1033e241cbe4a6c19",
+      "fingerprint_sha256": "2d957ef74f7f5178e11237d74b379b0d229fc9fb7c7c704c836772f983dbe29e"
+    }
+  ]
 }

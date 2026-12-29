@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/093-even-beyond-the-edge-of-doom_d3a6b9e16aff"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Even Beyond the Edge of Doom.flac",
+      "duration_seconds": 1838,
+      "sha256": "260f66e9b043743500c86d65612a5bb35e2841650eb799c828fcaa5c26aa8466",
+      "fingerprint_sha256": "d3a6b9e16aff888b63377b2e72816bffed8df03a16ea28e46fe66eeef2f602de"
+    }
+  ]
 }

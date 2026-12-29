@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/of-the-memories-of-friends_a6f3a922666e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - You Weren't Worth the Paper You Were Printed on (The Sun).flac",
+      "duration_seconds": 762,
+      "sha256": "87d10b0c3a0c7d5557c969d3940ecfcde88408659670e6af7a46ed3e1a428464",
+      "fingerprint_sha256": "99c5de38becd9273ec36ceb749aadc23b9172eb851bb3f4bc31ec7279d458bba"
+    },
+    {
+      "file": "02 Prurient - They Found You Shattered on the Concrete (The Moon).flac",
+      "duration_seconds": 760,
+      "sha256": "f7a897f1b90b86776c03116b46dd3d2993d3c65c79999788de66c15526d205bb",
+      "fingerprint_sha256": "194ce2e146dc7bf1bc8a125e8ae178706c0e7837c76ad36043a413fa9b2a468b"
+    },
+    {
+      "file": "03 Prurient - Two Golden Stick Webs (The Day).flac",
+      "duration_seconds": 760,
+      "sha256": "066e03c57546f6146440e3abfe3582777db2b794e13aaa12d48f426bd82057bd",
+      "fingerprint_sha256": "70e921cc0c3b84e8942131b4f0c202d50eaeea180c5408a07b9ceabef1622b41"
+    },
+    {
+      "file": "04 Prurient - Annihilation of the Vagina (The Night).flac",
+      "duration_seconds": 759,
+      "sha256": "61fcc695fab982b02383aa1ea4a49705719f6569d64c459d6af85dfd71d6c16d",
+      "fingerprint_sha256": "70dd6e2e072a819744ba8732c2a318f602ecbc3c3472d9edf3144f89c1a569d4"
+    }
+  ]
 }

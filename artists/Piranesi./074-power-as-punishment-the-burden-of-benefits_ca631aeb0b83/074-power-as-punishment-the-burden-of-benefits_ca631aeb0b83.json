@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/074-power-as-punishment-the-burden-of-benefits_ca631aeb0b83"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Power as Punishment, the Burden of Benefits.flac",
+      "duration_seconds": 48,
+      "sha256": "8cf7a97ec2a0bc35f8e2a0f77e29472bc41de52a1caa642ef594b9de73cf247c",
+      "fingerprint_sha256": "ca631aeb0b835f9e33790a307715cd95e687ba43c77c578e397b59482e1edb97"
+    }
+  ]
 }

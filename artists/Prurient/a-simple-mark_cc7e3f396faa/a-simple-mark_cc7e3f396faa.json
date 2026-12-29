@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/a-simple-mark_cc7e3f396faa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Exertion.mp3",
+      "duration_seconds": 370,
+      "sha256": "b7ca75b8e1363e2a57d3df91ca4b06a0051d96139830380b20b6078e193541e1",
+      "fingerprint_sha256": "89eaf017ab53dc8467ad22a691c05a5eb499ec1786fde62ca5ef0e91dd5bedc4"
+    },
+    {
+      "file": "02 Prurient - Generous Offerings.mp3",
+      "duration_seconds": 519,
+      "sha256": "b657fc76b07e7df81ce44d4e94457c22617eba74fedf9a18f57e7e00b83fe8f9",
+      "fingerprint_sha256": "ff1e11078aaeeb70e8eb60c4847f01f6a022266413ef01b0e8659b96bb34706d"
+    },
+    {
+      "file": "03 Prurient - When Warfield Calls.mp3",
+      "duration_seconds": 770,
+      "sha256": "e52f1be6ed06439a522e2db0dc52f631774df4c197f02872e3cf634639f4fdc4",
+      "fingerprint_sha256": "a90c217140872297222d73ef04f0e98eccb72eacd8242ac2f13845def9d690b8"
+    },
+    {
+      "file": "04 Prurient - Physical Fitness.mp3",
+      "duration_seconds": 59,
+      "sha256": "a7d3fb538f8bda8af6d0eff1c17eda509b9e59f159a07c9c5bf5c33fe0587956",
+      "fingerprint_sha256": "41f5dff86e3d546b5c8b855a5c030be4f3590a240155021513c130dddb56bf58"
+    },
+    {
+      "file": "05 Prurient - Serious Enough to Be God.mp3",
+      "duration_seconds": 210,
+      "sha256": "3d259ea41a0fe87de3ae6fff04aeb34b1cdb192b71544e3c3c932270e9dc6f42",
+      "fingerprint_sha256": "cc3c814d4c9bc4d2024b12ae9c6f56b4e183a0bce911825a61931636c1205bc1"
+    },
+    {
+      "file": "06 Prurient - Are You There.mp3",
+      "duration_seconds": 411,
+      "sha256": "fa1eb2fa3a585def12f0aed0cce56f001119f0308b15baf069f792cad764121e",
+      "fingerprint_sha256": "f30d6366dc6ba09eb94fb53b051fd5a3fcfcbc1f1a1c39920ebc4fb1d9ddac29"
+    },
+    {
+      "file": "07 Prurient - Symbols Bonebreak Voices.mp3",
+      "duration_seconds": 615,
+      "sha256": "92a6e2b19880a36c1dd1f457590cf02b0fe7f4173750306911eca60ea00c3ff1",
+      "fingerprint_sha256": "e174f64af1935c31b99256044a291185f3d0cc2ae40e439d26d5d9ab48abc809"
+    },
+    {
+      "file": "08 Prurient - One Giant Setup.mp3",
+      "duration_seconds": 321,
+      "sha256": "f66b11692c4950e169213e785a80cce661693c084c3d14274dda8c580387f872",
+      "fingerprint_sha256": "354ab8b1a02e8f8eb8dc183e09a392a8d37cf7fef0146b2b0e4b4ef8515f3e05"
+    }
+  ]
 }

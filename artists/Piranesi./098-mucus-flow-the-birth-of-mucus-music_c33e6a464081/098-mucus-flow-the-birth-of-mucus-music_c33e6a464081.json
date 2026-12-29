@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/098-mucus-flow-the-birth-of-mucus-music_c33e6a464081"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Mucus Flow. (The Birth of Mucus Music).flac",
+      "duration_seconds": 2054,
+      "sha256": "bab043c93b178474c2b5b0711001271656bbad204468276b3e3f7d53dc921a60",
+      "fingerprint_sha256": "c33e6a464081d652910d05bf635bdbb6d7384d96474c224d6cae15ee7892d877"
+    }
+  ]
 }

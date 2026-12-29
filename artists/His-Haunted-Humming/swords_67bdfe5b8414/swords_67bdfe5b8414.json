@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/swords_67bdfe5b8414"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Swords I.flac",
+      "duration_seconds": 1790,
+      "sha256": "67a87018de7e47e6c6cfd97065c303723b70d492bd844f33b19c29fefec14f68",
+      "fingerprint_sha256": "324340b065243878540cac9a845f1a5edeac331c6c9eb85492171a7b961c31ed"
+    },
+    {
+      "file": "02 His Haunted Humming - Swords II.flac",
+      "duration_seconds": 1790,
+      "sha256": "9e0f2b36c59f3c17892f64517b66422e7822db22d818105010785b1b8611e2cb",
+      "fingerprint_sha256": "94c4256cf98f59dc068cfd05d73a7904becf4c97da9d2ee13b1248fbe31e73e1"
+    }
+  ]
 }

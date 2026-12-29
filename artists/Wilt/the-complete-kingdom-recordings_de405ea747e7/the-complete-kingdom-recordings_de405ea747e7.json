@@ -42,5 +42,104 @@
     "archive_org": {
       "url": "https://archive.org/details/the-complete-kingdom-recordings_de405ea747e7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient + Wilt - Red Cross.flac",
+      "duration_seconds": 717,
+      "sha256": "3797c3ddadee2d68cd3d4a0b136126e8b594c014d938829d9a91e000061fb193",
+      "fingerprint_sha256": "aacb25f1cd66d525ec980f73208ba8614ff994d0de345c30741142c7b683a4a5"
+    },
+    {
+      "file": "02 Prurient + Wilt - Heathen.flac",
+      "duration_seconds": 1174,
+      "sha256": "95299c414898104b3dfbcdd1e5fb6e995b8c956317c1060d3e1078d5cc800709",
+      "fingerprint_sha256": "fcf6d695d1565f5e64399dc1026b1dc8c995d54eab9c6df4470c4921b3fdfb93"
+    },
+    {
+      "file": "03 Prurient + Wilt - Pure.flac",
+      "duration_seconds": 735,
+      "sha256": "402dbdb17d7fe2260d70e58e88ec37f882b9e493acd2c84c1b9fd99a3dd76175",
+      "fingerprint_sha256": "6e9976da57fffd70e965f188c540b6388eb3b8ed766b188b72f061e0692b4c04"
+    },
+    {
+      "file": "04 Prurient + Wilt - Secrets of the Archivists.flac",
+      "duration_seconds": 842,
+      "sha256": "7f3f7461c57170df0813af1eab937a7ff6319594a1389a7b2a3cb8065bce2fbc",
+      "fingerprint_sha256": "85f7a667f9700ecf57d7961d39a82874114fc56c82630c6a488681c9f30e2490"
+    },
+    {
+      "file": "05 Prurient + Wilt - Lamb.flac",
+      "duration_seconds": 56,
+      "sha256": "def5587e03d60a606550362bf995fbcbe95af888b247d401cea111d03cd5a41e",
+      "fingerprint_sha256": "786797ab0eb13fa38af3f0b807521698273bb005ef13851bcb4ebbb82e6946a3"
+    },
+    {
+      "file": "06 Prurient + Wilt - The Burnt Offering.flac",
+      "duration_seconds": 203,
+      "sha256": "53c972a44cbad2f05075b5585b3b19e3454be935f9690b52dc8241041faffcf8",
+      "fingerprint_sha256": "fc56c5f0bc3c46380a7b65841ed0adeb9ac1d1f4a71d21f8cf3a7fae45b2b918"
+    },
+    {
+      "file": "07 Prurient + Wilt - A Restful Odor.flac",
+      "duration_seconds": 885,
+      "sha256": "0955793f58a9f6ffaeba463d768bc28f67052fe590e043f4ce02696185df4c84",
+      "fingerprint_sha256": "6e879ba0c3566b0febeff4609df49fb453c3a7136789fefc5891abaf751a0e1d"
+    },
+    {
+      "file": "08 Prurient + Wilt - Providence.flac",
+      "duration_seconds": 508,
+      "sha256": "424a4aca88066c006a9a8a216741dabd96eee69a022bdd27157e70d05ca988bd",
+      "fingerprint_sha256": "e40b5467cc30d58191dee1614180891eecac303c18246cf74b77bcc032424621"
+    },
+    {
+      "file": "09 Prurient + Wilt - An Installation Sacrifice.flac",
+      "duration_seconds": 158,
+      "sha256": "9dd63e8e6f0660eb150208747b08423208b12de188a735f97081b4a78ccb3671",
+      "fingerprint_sha256": "f1ac5859e49596134c39ffc0d10a6b2950f65564418fe4a8959da1decfcbaa18"
+    },
+    {
+      "file": "10 Prurient + Wilt - Washed in the Blood.flac",
+      "duration_seconds": 274,
+      "sha256": "7587100dfe9c7c76c4d10af65b6990f83ae3d9ee4b142eb5b4d59370dc6c71bb",
+      "fingerprint_sha256": "b672581ede3337ee2623d2d235154b591a4d024f41fe4569910b6aef65c26d6e"
+    },
+    {
+      "file": "11 Prurient + Wilt - Vessel.flac",
+      "duration_seconds": 962,
+      "sha256": "4844291d4fd90b0eb98c0a00f0aa5545a61506aca76ae295bee82d243f130c61",
+      "fingerprint_sha256": "a5c02e4e03801ff3542d67cab19a47f01cc61bb9935c29fdec68c5b86192527c"
+    },
+    {
+      "file": "12 Prurient + Wilt - Seven Virgins Being Transformed.flac",
+      "duration_seconds": 266,
+      "sha256": "7e0e702faef453069175169b664298650d627ea7df5c6388746336c3324e319c",
+      "fingerprint_sha256": "b40f1e08ea250e0f8ac18e02e709f22d97c3fc347a2a1f4b603fb0fe0bc2ee88"
+    },
+    {
+      "file": "13 Prurient + Wilt - The Nature of Bacteria.flac",
+      "duration_seconds": 1894,
+      "sha256": "ed4eee8690d966182a9b8961c635b5ffc166b1c23d5cf87a6ff7f804444d896f",
+      "fingerprint_sha256": "5f3460598ea2c7d26049af3386e0a488ce3b767c43d20df04928e462a36fb8e0"
+    },
+    {
+      "file": "14 Prurient + Wilt - The Devil as Aerial Spirit & Ungodly Intellect.flac",
+      "duration_seconds": 803,
+      "sha256": "0cfab3d2fa40ffd169f4311880e6b074fddec61a12fde9ed8f9a3a0e25ab8999",
+      "fingerprint_sha256": "a71ce8f62ca0ce7187a5268065e80182f0592c3e432089ba6597cd206951ea95"
+    },
+    {
+      "file": "15 Prurient + Wilt - Leviticus.flac",
+      "duration_seconds": 184,
+      "sha256": "cec19156843ebe09f0cfdd9b208f8be600653d5b86123181bc9aef5b74970fc6",
+      "fingerprint_sha256": "bb33a9d384b81379c4afd8008200eecb4e2595718ff9339f0c1d1130e009c1a4"
+    },
+    {
+      "file": "16 Prurient + Wilt - Revelations.flac",
+      "duration_seconds": 901,
+      "sha256": "68826326edd275eb19785a22ecca3b13f6e6a1037dd5459409d80ecf967cdfc3",
+      "fingerprint_sha256": "1e8fcedc9101e8e02ce18ef45664ac11d2327404c8c649aa7095d96c30e2c803"
+    }
+  ]
 }

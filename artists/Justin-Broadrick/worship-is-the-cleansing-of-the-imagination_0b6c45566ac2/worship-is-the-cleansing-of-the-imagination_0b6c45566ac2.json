@@ -35,5 +35,62 @@
     "archive_org": {
       "url": "https://archive.org/details/worship-is-the-cleansing-of-the-imagination_0b6c45566ac2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Justin Broadrick, Prurient - Fear of Fear.flac",
+      "duration_seconds": 321,
+      "sha256": "acb8dc932b6bc29ef4b0ad9f4c550b4b878cb149f15400931428e5bb790712cd",
+      "fingerprint_sha256": "026426503c755d2f34b373dc6425a1b8ca0598343d32000cbab8de834fcad7e5"
+    },
+    {
+      "file": "02 Justin Broadrick, Prurient - Deceiver.flac",
+      "duration_seconds": 335,
+      "sha256": "5f2cccec92a015be4d575dc76db3482f9650eac35333a8d59086cbc635a505af",
+      "fingerprint_sha256": "06cc9a88ca8e4b126eaca53a4dff22e9a42f0ad26fcfa75373486fd7f4dc868b"
+    },
+    {
+      "file": "03 Justin Broadrick, Prurient - Obedient Automation.flac",
+      "duration_seconds": 326,
+      "sha256": "48e4f81f325b9a86201281e12ca7cfd694cbf43b64c267d843d049bb380b96b1",
+      "fingerprint_sha256": "ee2d822121460f1d4f08a854bf3e7dbbe791ac4943704de85403ab8724af9f0d"
+    },
+    {
+      "file": "04 Justin Broadrick, Prurient - Chosen Books.flac",
+      "duration_seconds": 352,
+      "sha256": "a473bfe498d4ca2740209dbaba028620f5a01d491b75740b99f3e9ca33b0ad8b",
+      "fingerprint_sha256": "1b23759db8078c4bbfeb7d27a58d4fe7e480244e6ac089873d3f1e23b7445c10"
+    },
+    {
+      "file": "05 Justin Broadrick, Prurient - Entering the Water.flac",
+      "duration_seconds": 275,
+      "sha256": "5896a978f4a9a92eac85cae2d452c7b6e5532c333e1e6ca4ce31548c1983be64",
+      "fingerprint_sha256": "1365fff696c0c6df4c1d2ee6a0bd861c309c531b41eff4de8ea58bd6e5138b61"
+    },
+    {
+      "file": "06 Justin Broadrick, Prurient - I Understand You.flac",
+      "duration_seconds": 440,
+      "sha256": "d6e4f36993741121c8f729a9b23fd7220a331e1bac4c63481285d5f0a7415cbd",
+      "fingerprint_sha256": "bebdd2e5da91beedf0610726572be68acbee4232dbd09c427977df0ed64413fb"
+    },
+    {
+      "file": "07 Justin Broadrick, Prurient - JK Flesh Merges Prurient 1.flac",
+      "duration_seconds": 420,
+      "sha256": "2bd92565beae8052dae67ff61b830998cb22c5f031b26e21e6540d8cb74c3227",
+      "fingerprint_sha256": "509ffa3c57d48892985f78e3200e711e23d31c903aa5f350409b79cb7b5404e1"
+    },
+    {
+      "file": "08 Justin Broadrick, Prurient - JK Flesh Merges Prurient 2.flac",
+      "duration_seconds": 323,
+      "sha256": "a455fb5827395fd5b6362684eb9ea7ffce7dabfcd79bc1080a2735057c5deb99",
+      "fingerprint_sha256": "16ead7d7b8dbd9bb2442fe6cf782ae96196bef3d3f2ec8262b0c01018c951178"
+    },
+    {
+      "file": "09 Justin Broadrick, Prurient - Mundanity of Suspended Anxiety (Prurient Remix).flac",
+      "duration_seconds": 473,
+      "sha256": "ee62f083bd2ea8707b5a6a02332ba9812378853f054dfcdb3598a310d69acd12",
+      "fingerprint_sha256": "5708d35f090373629899fc48eb3da22c71a2ec98549917f088b2eaf5da1ef52d"
+    }
+  ]
 }

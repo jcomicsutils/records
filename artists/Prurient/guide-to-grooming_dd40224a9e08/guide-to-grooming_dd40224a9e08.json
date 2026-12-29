@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/guide-to-grooming_dd40224a9e08"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Have Mercy, Lord Have Mercy.mp3",
+      "duration_seconds": 600,
+      "sha256": "748ab1e8dcccb286d8e611fe344730c8bc90d84957218a077f7bf6bbd02278ba",
+      "fingerprint_sha256": "eeada11a48640eb83ee584c5c29aa2fa38769d9d69bb853b5895e949da4f3642"
+    },
+    {
+      "file": "02 Prurient - Maji.mp3",
+      "duration_seconds": 227,
+      "sha256": "05be52a375a386ad594ecd39af64c4632210391c5e229319477c9b5c8e666c92",
+      "fingerprint_sha256": "8c6894684e306a6a3d3383bda0c589e1ed12a9be381d3cddd1394c282596a156"
+    },
+    {
+      "file": "03 Prurient - Arson Band-Aid.mp3",
+      "duration_seconds": 76,
+      "sha256": "39b0ed75e972c45f4d2a5318725e29bd2d42f5dd05313d779833bd840de44a0e",
+      "fingerprint_sha256": "64ef55d38fe86b5649fc59d7bf694b3b2e455f60d41844e6e5bade12857d40bd"
+    },
+    {
+      "file": "04 Prurient - Fire Alarm (The Language of the Body).mp3",
+      "duration_seconds": 274,
+      "sha256": "a4cf2fae7cc771ccf34c081a69d21001e7542b40dfadd0f01a83e7bc8375b520",
+      "fingerprint_sha256": "bc090c6c60d617589a859cf320999f1a96c6acfdcad23684d6190a00f6d95e2a"
+    }
+  ]
 }

@@ -34,5 +34,50 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/jym3h3ea.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 SUERO & ILLMAN - Zesck.flac",
+      "duration_seconds": 214,
+      "sha256": "c3bb533cb9a1ebac366c306b9ce2357d5a2b26dab088f2227b62345340539f11",
+      "fingerprint_sha256": "e4f485f58ef6534437c75cce1b2d3192e23d4422a35d9d9b4b8c30eb384a5ba8"
+    },
+    {
+      "file": "02 SUERO & ILLMAN - Flex your brain.flac",
+      "duration_seconds": 384,
+      "sha256": "d33ee1884e595453601fd7634dee7a48babe16373f0ffd7c046f20b5a83fe649",
+      "fingerprint_sha256": "e88866aa9a97d66fa0e64ca03f0a7f4486c2d241cf028564e01fc53b5d9c4753"
+    },
+    {
+      "file": "03 SUERO & ILLMAN - A Hole.flac",
+      "duration_seconds": 297,
+      "sha256": "dcf3b98a540c5203541278980ece899b92966ee25dbd2df49a6baf1bf545db8c",
+      "fingerprint_sha256": "2e41d2f79d5193b100733e457395017b1e5f611dcee537c1283deca07762f196"
+    },
+    {
+      "file": "04 SUERO & ILLMAN - Foolish.flac",
+      "duration_seconds": 332,
+      "sha256": "31a413b13a6b14f056987c4ce8d81ca3a6a660ced4c3232e0e04a68642c3c8dc",
+      "fingerprint_sha256": "b7242feea6b3e54fbd61d98ae29357792b2122b9d4dc27a891797f8d4ec92af7"
+    },
+    {
+      "file": "05 SUERO & ILLMAN - Zesck Enmioown.flac",
+      "duration_seconds": 344,
+      "sha256": "8f4fae390e928f0381092f8f75220cb6d20c19429819864f8e9ccc82b774fb09",
+      "fingerprint_sha256": "38706d7fe2af490a1f32302102e16887407886d17c024190c77adf990caca36c"
+    },
+    {
+      "file": "06 SUERO & ILLMAN - Final Stage.flac",
+      "duration_seconds": 575,
+      "sha256": "4079238b8303faa6940240339f54c1b73e2097d8f99c95bddef20cda8c7b73d0",
+      "fingerprint_sha256": "63c692ec7b1317da8e35b5042a5b097e91d7af6e1e8d6465ea15078e6d160c72"
+    },
+    {
+      "file": "07 SUERO & ILLMAN - Disappear.flac",
+      "duration_seconds": 473,
+      "sha256": "48b907b0d715bdae5bdfe28e866055e6adb437717a913f32d8c193f2229467c0",
+      "fingerprint_sha256": "5b4e82b94a56f88063b8e4d29132d7f7dab5377432baec6754347e1d5af4bb76"
+    }
+  ]
 }

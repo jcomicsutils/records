@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/as-long-as-i-have-your-love-i-am-immortal_c121936c24f7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3816,
+      "sha256": "c860d737ffe1ee569422e31a9554173a1c10538489854fd16c7c6da7ae05bf89",
+      "fingerprint_sha256": "c121936c24f79e07ef9aa5aaf5d4c0e418b9421d2ca862e2db745f0505084ead"
+    }
+  ]
 }

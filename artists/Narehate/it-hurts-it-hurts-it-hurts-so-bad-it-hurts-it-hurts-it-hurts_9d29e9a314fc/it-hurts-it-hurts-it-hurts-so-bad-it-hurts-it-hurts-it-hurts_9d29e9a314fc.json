@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/it-hurts-it-hurts-it-hurts-so-bad-it-hurts-it-hurts-it-hurts_9d29e9a314fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - AANH... ANH...!! KILL... KILL ME!! PLEASE.flac",
+      "duration_seconds": 2985,
+      "sha256": "856f433a011388d67072827d8ba80b6ddea1810c234655c8b70219235e9dfeef",
+      "fingerprint_sha256": "9d29e9a314fca3217b438acf53921f84b53d9010f89354544da76f5cc4fd4750"
+    }
+  ]
 }

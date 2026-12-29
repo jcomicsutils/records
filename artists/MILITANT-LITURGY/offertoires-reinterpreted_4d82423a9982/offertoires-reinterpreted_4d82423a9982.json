@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/offertoires-reinterpreted_4d82423a9982"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Offertoire (Reinterpreted).flac",
+      "duration_seconds": 4410,
+      "sha256": "037e20b733ee031ee41c09b61c15973a9fbe4116fe938e272a4b199977c20162",
+      "fingerprint_sha256": "36971b800df16826ed7042e05d8760d9aeb4bfd5290b2830b2903ea988892e0e"
+    },
+    {
+      "file": "02 The Ambient Hermit - Petit Offertoire (Reinterpreted).flac",
+      "duration_seconds": 4890,
+      "sha256": "707b981fae729cdf12e46f0d904b160ccc7463ddae4970dbf87eaaec0732de69",
+      "fingerprint_sha256": "09df6ff8382fefde8b8f29c189f1a3adec762892dd6f686bfa66316b15f5b371"
+    }
+  ]
 }

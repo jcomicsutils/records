@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/yoridokoro_77960df86f09"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Kogarashi.flac",
+      "duration_seconds": 607,
+      "sha256": "bf88f076ce89c138cfd5d49bb3de3b319bf384885fa86a6586d757a0bd2bb0ba",
+      "fingerprint_sha256": "930c6136242492ac2a9b5f77e04026a2022d9d25f691a814424fa0c0dc17b2cb"
+    },
+    {
+      "file": "02 Ivan Reash - The Good That I Would Not Do (Lyrics by John Newton).flac",
+      "duration_seconds": 187,
+      "sha256": "66b87c664d2e5d0031b168887c1ecf90c4d69988017043bed4e9cb9c6a9b5897",
+      "fingerprint_sha256": "b93e794c8f8d521701089aa63088ab2f5ec7999759088af9e28e8b18abdb2e7a"
+    },
+    {
+      "file": "03 Ivan Reash - The Old Man (feat. Woods Mattress).flac",
+      "duration_seconds": 1399,
+      "sha256": "a2e6763e89c50b739860d29e8e097827a9d6767dfc6ed97c56bd686d00f32583",
+      "fingerprint_sha256": "9a04232e398fbf6847882b4172509ad6ffc7fca51b3bc311e341664f5aa595de"
+    },
+    {
+      "file": "04 Ivan Reash - Little Black Book.flac",
+      "duration_seconds": 537,
+      "sha256": "8bab380a80d78a56d10c424ac15db13829f5b2afa210257febd8d4789b540636",
+      "fingerprint_sha256": "6d2f2efadb82b429bb954448c010cfb18cc637b53cb4645e9aeada7aca96cd53"
+    },
+    {
+      "file": "05 Ivan Reash - Apricity.flac",
+      "duration_seconds": 142,
+      "sha256": "5494b92796bfdca52908f794409186416d09beee74b9dc6ff3cd5112ed263afe",
+      "fingerprint_sha256": "1c613aec31a5ecafb8cf18faba009ce82b4495c8cfa568ca58efdd2e08fc17c3"
+    },
+    {
+      "file": "06 Ivan Reash - Rock of Ages (Lyrics by Augustus Toplady).flac",
+      "duration_seconds": 301,
+      "sha256": "39b4689cd5cc011a272271469fe3251e1a2b77157eb4447598f2c60e046504f9",
+      "fingerprint_sha256": "055a9b2aad609123a8479f83aaeb20c73c6905be1542abc43794489abfaceefd"
+    },
+    {
+      "file": "07 Ivan Reash - Author.flac",
+      "duration_seconds": 194,
+      "sha256": "0e21713ae80dde0bc706eb8ebdf5bca572c1b0038b28b4dfd68aaaaf67ef492f",
+      "fingerprint_sha256": "34305f8d04abef3d59287fb4a4f6f2888150b811c74bd52cb489e97c59cc8177"
+    },
+    {
+      "file": "08 Ivan Reash - Wisdom Tooth.flac",
+      "duration_seconds": 695,
+      "sha256": "ea4a72ec3ee38b144a31b1674b4c82fa7264f06b9bfecef64a33ac1803b63dcd",
+      "fingerprint_sha256": "c86aa2fe87adb13b6b2927288c3c0cfd4b21beb998fc51f4016c1ea37eb2ec40"
+    }
+  ]
 }

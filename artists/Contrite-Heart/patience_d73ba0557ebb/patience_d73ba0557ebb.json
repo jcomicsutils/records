@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/patience_d73ba0557ebb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Job.flac",
+      "duration_seconds": 213,
+      "sha256": "11fb0d3eaa4c8848614dd4e8f413e2ad02c8e3459d4e49f0c44dbe229bd9595d",
+      "fingerprint_sha256": "648b8711d842ca60fa41e82217cad837c1078a3a21beccb1db62fb7c0beaa6f6"
+    },
+    {
+      "file": "02 Contrite Heart - Rabid Dog on a Leash.flac",
+      "duration_seconds": 1110,
+      "sha256": "04a3b43cab0f2defc5dda7b96a9b6d1d91c8e2a574a7596a5bcd3b893ea48b2b",
+      "fingerprint_sha256": "4fd45beb47637f430f5dbcc748eca494897d44777f62da1c82dcc7bd9c395921"
+    },
+    {
+      "file": "03 Contrite Heart - Patience.flac",
+      "duration_seconds": 1191,
+      "sha256": "ef69b9fbdd2001cd8c9acb577d9f7af96c64d361b8a46c8f88052353d8d5ad9b",
+      "fingerprint_sha256": "5b97d6227c520e4a1e23f615458386ddcad031e732879098f7259a71bf10baeb"
+    },
+    {
+      "file": "04 Contrite Heart - Discourse With the Four.flac",
+      "duration_seconds": 1068,
+      "sha256": "540df4d0b2b98ea3ca9b881d8e5c73981ccfbfec3439494a4db307c68ce3ea27",
+      "fingerprint_sha256": "b8c4d75ee1d96e76fe774a295dd20b162c42a9f9b8ef88d97a5459c0ff9ffaf4"
+    },
+    {
+      "file": "05 Contrite Heart - Serenity.flac",
+      "duration_seconds": 294,
+      "sha256": "56f0669d62acf4e10de9bc0317290538f4911292e25f8ad35724bd2dfce1cd4a",
+      "fingerprint_sha256": "594d538eb6525c2ed462774ae1640f34688cad1deb9ac728801339930a14b420"
+    }
+  ]
 }

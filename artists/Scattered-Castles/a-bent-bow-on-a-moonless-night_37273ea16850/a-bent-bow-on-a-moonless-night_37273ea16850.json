@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-bent-bow-on-a-moonless-night_37273ea16850"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Scattered Castles - A Bent Bow on a Moonless Night.flac",
+      "duration_seconds": 2294,
+      "sha256": "e6d184a38e84a5d4d5fe1d48e235ce4e9624fca288c462a1243ef74efd4a06c5",
+      "fingerprint_sha256": "37273ea16850b3045a819ee8bdd90ba1551ef8e543805c1a81cb07ff0b3e323f"
+    }
+  ]
 }

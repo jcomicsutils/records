@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/jesus_d9a9deb22124"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Untitled Jesus I.mp3",
+      "duration_seconds": 436,
+      "sha256": "d3f24fc2ba184f228c10a2eb402ab40aa582040fb5d862b68065f7cf72f0aeaa",
+      "fingerprint_sha256": "5004f1a3bcb8c43aaf3ac3e0b73e2d8fc823cc79bc900d9c1e246e5f2846b8af"
+    },
+    {
+      "file": "02 Prurient - Untitled Jesus II.mp3",
+      "duration_seconds": 430,
+      "sha256": "245b567b5f33ece5cff243da6ce2dcc2419eec4a0b7e1e10d2dac8ae225a4a71",
+      "fingerprint_sha256": "87d7a628e69f6dbfb24a24bcdad9cf6bd99e10ee5d9e86ed24d5b7673d95e5ae"
+    },
+    {
+      "file": "03 Prurient - Untitled Jesus III.mp3",
+      "duration_seconds": 554,
+      "sha256": "5e8ea81b5ce6dcdc07f1e76bf10f9129453e8b0e771220e91e6981287817aadf",
+      "fingerprint_sha256": "ad442f26a42bfd6626c1d9c626a1d768c58e3bd13f946f63b2ea5ce3d888396f"
+    },
+    {
+      "file": "04 Prurient - Untitled Jesus IV.mp3",
+      "duration_seconds": 598,
+      "sha256": "a9cc091704518d501ad2592f9acd12f61ea5d1cc2dd7fcd965d9b5e44f534aa8",
+      "fingerprint_sha256": "cb0b41595756306f2b25bcee222f8eb7dd61bba5cbc360c3f95c016059735cf9"
+    },
+    {
+      "file": "05 Prurient - End of Jesus.mp3",
+      "duration_seconds": 1275,
+      "sha256": "1520a9123cc2d962cb57197e51d55e417e50ebc726874c59ed6a5fd550136ff4",
+      "fingerprint_sha256": "477945c384fb9f77cdc723e418c190d5f4a3f46d30dd48579595476075abd0d4"
+    }
+  ]
 }

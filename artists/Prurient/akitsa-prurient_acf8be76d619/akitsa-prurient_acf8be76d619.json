@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/akitsa-prurient_acf8be76d619"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Akitsa - Terre Éternelle.flac",
+      "duration_seconds": 894,
+      "sha256": "775f7fb9b04ffd8304abcd0b9df1788f701a038ae8f0e42ffd02949302af9ae0",
+      "fingerprint_sha256": "cb64b0e73af926d56ab3ea3f8a2ab9856e5d2330c3369a57923f9cefe633288b"
+    },
+    {
+      "file": "02 Akitsa - Goétie.flac",
+      "duration_seconds": 334,
+      "sha256": "b1404bf424e8cda905bcca1dbf4604b1d40063f635c711d23c25d9b1c22fc355",
+      "fingerprint_sha256": "5def4e73d884a391a8ab1fe712c32a10120dd8902a375947eaf9334102efa62a"
+    },
+    {
+      "file": "03 Prurient - Fossil.flac",
+      "duration_seconds": 1809,
+      "sha256": "1b580e6f3c71631442cf094c544c3b33b03cce85441ab793b91c9b26d22a7b36",
+      "fingerprint_sha256": "1e93d31fd9d393e87d9f4f040e2b845149e9663225cc399a46dd65974a0c15e4"
+    }
+  ]
 }

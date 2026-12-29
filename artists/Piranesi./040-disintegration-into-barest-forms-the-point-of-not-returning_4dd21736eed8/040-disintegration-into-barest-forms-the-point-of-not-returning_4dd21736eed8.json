@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/040-disintegration-into-barest-forms-the-point-of-not-returning_4dd21736eed8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Disintegration Into Barest Forms, the Point of Not Returning.flac",
+      "duration_seconds": 3661,
+      "sha256": "d9a5612d9d1dc602aa2b88d03dbbbb7f29ff58dd5b6e41dbef87bc9091f16b05",
+      "fingerprint_sha256": "4dd21736eed84ad4f50f12cd20997b1d8d5b7e88ffec9699a37e8e9b9d7634c5"
+    }
+  ]
 }

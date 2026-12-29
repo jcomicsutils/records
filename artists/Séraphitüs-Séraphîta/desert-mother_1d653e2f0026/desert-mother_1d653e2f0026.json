@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/desert-mother_1d653e2f0026"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Into the Desert.flac",
+      "duration_seconds": 1074,
+      "sha256": "a75e8ea815a548c9658357e263c67dce503ef235d8ecf205b8bb06a99f5eeb7c",
+      "fingerprint_sha256": "a24f59d21047c1995b7d52994f0e79eb66a1dcba2ceb36a28bc5a79d44e05b30"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Asceticism & Autonomy.flac",
+      "duration_seconds": 372,
+      "sha256": "ea1454e0163c3aec065806c2189af50f211ae44a50c1a6a663eb3b23867e928f",
+      "fingerprint_sha256": "e1d7e2821cea33524cdcdf9ca79e4a5536e2490f77494c23976706a3ba2f122a"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Martyrs of Antioch and Ancyra.flac",
+      "duration_seconds": 348,
+      "sha256": "3115bedec2e24165e0831014682efcf5c5dc8f512dba3ed5f0e19af9133202cf",
+      "fingerprint_sha256": "fb619d2259867d8ae844acf4c16201771cef46f5da0f00290e96d8d677d376ad"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - “I am a woman in sex but not in spirit”.flac",
+      "duration_seconds": 734,
+      "sha256": "01cbe7c40e3de6038a8b25f77974832ab1f0b0435f8a647c2529e492a1f38635",
+      "fingerprint_sha256": "27d187c9c4c5822142f9d3777e040a4955a53d71fa1f0228bd7230d2841b227d"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Disguised Until Death.flac",
+      "duration_seconds": 1269,
+      "sha256": "3e71ed49d3f2c30dc7fd3bffc0e2986d91c6dc28f6383e0b3f331d5ca0bc9c3f",
+      "fingerprint_sha256": "183c931867eeaee2137acf8bf5dca73188e3295f2714ad156a0ce54dea5e2094"
+    }
+  ]
 }

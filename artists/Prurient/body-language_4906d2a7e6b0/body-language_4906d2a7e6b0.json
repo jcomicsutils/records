@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/body-language_4906d2a7e6b0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - [untitled].flac",
+      "duration_seconds": 1180,
+      "sha256": "b4944266d43632400a35db728ca9fffb4b88d35ebdebb6bc7659235dda7c1ee1",
+      "fingerprint_sha256": "4404047e26eed7b0a0f73c7b4b03455d2db106210e3791943d10c87bc740b4f1"
+    },
+    {
+      "file": "02 Prurient - [untitled].flac",
+      "duration_seconds": 1135,
+      "sha256": "736c469def9a6fb1bdf91bee4bb944289f645d803447af56d65a0672f93bad5f",
+      "fingerprint_sha256": "6a56cc325687d7f6ac60bf4938d1ee5aad692bca1c7f086093fbc00972483a9e"
+    }
+  ]
 }

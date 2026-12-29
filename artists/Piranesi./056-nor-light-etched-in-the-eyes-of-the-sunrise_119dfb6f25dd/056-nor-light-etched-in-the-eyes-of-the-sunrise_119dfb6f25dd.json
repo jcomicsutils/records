@@ -34,5 +34,14 @@
     "archive_org": {
       "url": "https://archive.org/details/056-nor-light-etched-in-the-eyes-of-the-sunrise_119dfb6f25dd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Nor Light, Etched in the Eyes of the Sunrise.flac",
+      "duration_seconds": 12813,
+      "sha256": "6b265ce8468370389ee2d820874ce921e51754e904e78c08bc5516a20e9ec447",
+      "fingerprint_sha256": "119dfb6f25dd42423f61c44c7347b2a010f3d52450424e81f39754d2468a39cc"
+    }
+  ]
 }

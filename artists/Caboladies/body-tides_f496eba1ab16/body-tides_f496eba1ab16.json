@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/body-tides_f496eba1ab16"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].opus",
+      "duration_seconds": 468,
+      "sha256": "68b4c53a8fe96e6c94505ecdc7b2a2c4b75079c66bb2ed5edbf9333f9507ba31",
+      "fingerprint_sha256": "d0ee53f8456e142ce00993a1e26a382a719783afc5d5d173e01f8fff6f52c73f"
+    },
+    {
+      "file": "02 Caboladies - [untitled].opus",
+      "duration_seconds": 611,
+      "sha256": "706d6268131af0feba580bf09c445afa4e9b9105af321413df49af394f58dbbc",
+      "fingerprint_sha256": "dbe23d47064199d7da56f6fad704a05c038a3c243c16c05fa998e4dd87813a5f"
+    },
+    {
+      "file": "03 Caboladies - [untitled].opus",
+      "duration_seconds": 806,
+      "sha256": "c092a8ff0c531e5a6a93bdbd4163537b58924e5f27c6db92389e80b477d3ad3c",
+      "fingerprint_sha256": "a462d3341db77defa7cd73b25145e4f62516628a3a0de239de53f5c33cfd0e32"
+    },
+    {
+      "file": "04 Caboladies - [untitled].opus",
+      "duration_seconds": 689,
+      "sha256": "9c69ba596a911f4cb4adb290b6dfd4bc838cc050ad4bf488e0353fdb3b13ca1a",
+      "fingerprint_sha256": "9d20feb851af1302bd6cd5ac54ce2e33708e15946ec502487c57efe40390c13d"
+    }
+  ]
 }

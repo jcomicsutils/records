@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/nothrotheriidae_686eb43f7d24"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕀.flac",
+      "duration_seconds": 364,
+      "sha256": "0e1084fc13d09328541300888e995df54f79424f4adcd6cb9cd9d81a96129e6a",
+      "fingerprint_sha256": "4682f713ee43465a766662d43ec748ba8cba9abf777a293153bb12f58f98e12b"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕀𝕀.flac",
+      "duration_seconds": 218,
+      "sha256": "4047a638f45d4e1da6b11719573800e3e52e4fc3d64a7d6587b94b34e0fe9fee",
+      "fingerprint_sha256": "56852d7ea45363129d813b935a0cd107a9ae320f0b36a10a4f6f37661771ad9d"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕀𝕀𝕀.flac",
+      "duration_seconds": 516,
+      "sha256": "5afdccc62f0cac39648a0101f14d685d8161d62dc9a9594827798459413f1cd7",
+      "fingerprint_sha256": "b840d34030ec38812f31ca32a4e509d6ea3e5157b28b695cb721b9367a0683be"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕀𝕍.flac",
+      "duration_seconds": 185,
+      "sha256": "1a3a2f18856c83651dcbac2d338abb1cc1c13fc3e7ad56ab3005c077d40437dd",
+      "fingerprint_sha256": "dd666545f64787740b265845b936519394694a0ab218743563f4a1c667c19f4a"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕍.flac",
+      "duration_seconds": 353,
+      "sha256": "13f86aa1449a6cb0ee946933a3c76381efa00407908f9f90449bfe28ec1435f3",
+      "fingerprint_sha256": "0d46e114bb507984adf17c203926165aadd3d679c9583fc27f770ba4e99bdb97"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - ℕ𝕠𝕥𝕙𝕣𝕠𝕥𝕙𝕖𝕣𝕚𝕚𝕕𝕒𝕖 𝕍𝕀.flac",
+      "duration_seconds": 278,
+      "sha256": "17522c8f0485c20bf2f878b2d40007d50b689910f4c1c37971909995b854dadb",
+      "fingerprint_sha256": "31a507375b842f5e5235c74b11023a24bf327aae347df1aa69f87d0aaa8486c3"
+    }
+  ]
 }

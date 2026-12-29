@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/with-love-passed-down-to-me_12f4d82b886e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - How You Feel.flac",
+      "duration_seconds": 1935,
+      "sha256": "2b6a10ee1e4ed195359dc583ba35575995e8e156489d64ec54ee8e8558dbf835",
+      "fingerprint_sha256": "12f4d82b886e1645931afcf259713da728f84a72f1d16b25bc33aab50412290e"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/067-i-have-victoried-myself-away-i-have-reached-the-peak-of-emptiness_56291662f37c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Have Victoried Myself Away. I Have Reached the Peak of Emptiness.flac",
+      "duration_seconds": 4290,
+      "sha256": "52bba674b8aabcb74a9cedbe9dee664d94465b1fb140fcef9487db2e27326d18",
+      "fingerprint_sha256": "56291662f37c229ac076a65bb01446597a7773977866b3f8d9d42566b7bab3f4"
+    }
+  ]
 }

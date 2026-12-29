@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/floating_bb4e45130214"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sbarro - Floating.opus",
+      "duration_seconds": 573,
+      "sha256": "803219fb85070c1c069e08827fc52ad2558addbdd0e69a2a5a68a5cf811fd6bc",
+      "fingerprint_sha256": "22e259cb3ab89108f1661b0aa96128f92ff2563e6076226c60ef73db887a2d7c"
+    },
+    {
+      "file": "02 Sbarro - Tundra Babe.opus",
+      "duration_seconds": 584,
+      "sha256": "049d9c9a77df50f417e70516eb0eaac68b0b1dd1abd69fddaf76b9462b073967",
+      "fingerprint_sha256": "70ee6b3e244d53486d6ad5bcbc3757c0a4a566d728a3e3111101690fd087362b"
+    }
+  ]
 }

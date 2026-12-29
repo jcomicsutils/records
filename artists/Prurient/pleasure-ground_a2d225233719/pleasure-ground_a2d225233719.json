@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/pleasure-ground_a2d225233719"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Military Road.flac",
+      "duration_seconds": 648,
+      "sha256": "5c8b1d7571b0d8391ba754525b131bd6a3f09b94736fc533a02321d89c4a0e10",
+      "fingerprint_sha256": "694133d94abc65fc676a8ffbba7bb3fbf4693d3af03e3d8cc18e74274cbd01cf"
+    },
+    {
+      "file": "02 Prurient - Earthworks Buried in Secret.flac",
+      "duration_seconds": 683,
+      "sha256": "36dc1aa804e35fba9d30c4eb621017646aa1b7160da4a5fed0c7c4de1327519d",
+      "fingerprint_sha256": "84a0c7ba6fd49f6960d173d6d95e19d69c520c91d219c495f672d133dcf5cf3c"
+    },
+    {
+      "file": "03 Prurient - Outdoorsman Indestructible.flac",
+      "duration_seconds": 662,
+      "sha256": "73c5ae622f5a2c39ff08fcec1ec6be636f80ea954d52fc4a9092ed30835b887c",
+      "fingerprint_sha256": "0b112e58b98e6af03489b853878dd339ea08bb25a36cee9ecc8f3b8a9dcfefd7"
+    },
+    {
+      "file": "04 Prurient - Apple Tree Victim.flac",
+      "duration_seconds": 675,
+      "sha256": "cf69a6aad6cdc89bc0101896c443096165888e57b5e41df1cef4cd8d599ad6ca",
+      "fingerprint_sha256": "307f5e7f4fa3e890cacbaa89197f6ffc3d9f08f8148609590951e26c3c079ac0"
+    }
+  ]
 }

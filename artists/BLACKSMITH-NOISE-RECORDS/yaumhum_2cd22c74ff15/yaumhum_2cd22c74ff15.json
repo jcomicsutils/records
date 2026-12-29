@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/yaumhum_2cd22c74ff15"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Soloman Tump - ЯUMHUM.flac",
+      "duration_seconds": 1599,
+      "sha256": "72da3bc51532ca258ba2047ca8e6215d3fa606539247df4b6845d04c7a2fa853",
+      "fingerprint_sha256": "3ea1b40fb9080563cae08d678efe16698ce3fd9ec8f5e8b9c46cf27f6bce95b5"
+    },
+    {
+      "file": "02 Soloman Tump - MUHMUR.flac",
+      "duration_seconds": 1624,
+      "sha256": "2d17cccae90698442c72608bd34e1cb46089fa42cfbd4770b86892be82386153",
+      "fingerprint_sha256": "13568cbfeab06ddfafa59c3900aceba09cbb63d79424d4d015ffe522d614af00"
+    }
+  ]
 }

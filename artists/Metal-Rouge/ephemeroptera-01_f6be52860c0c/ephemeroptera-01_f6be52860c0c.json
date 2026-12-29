@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/ephemeroptera-01_f6be52860c0c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Nymph.flac",
+      "duration_seconds": 1152,
+      "sha256": "07187b9c6108175b3dffa1d402d070755bb26ca6cee8ddabf8b80b1a35e12e36",
+      "fingerprint_sha256": "76ae639548790f05e8f234feabfa52881f2255919e43b982820abc79584d9fb5"
+    },
+    {
+      "file": "02 Metal Rouge - Imago.flac",
+      "duration_seconds": 354,
+      "sha256": "e437378b57154343c28383aeb66945aadc8f18d6e019329c85e96cf1bf3e2dc7",
+      "fingerprint_sha256": "fb06657e8bea0d73c4e72a81ecd2d2a8c93ca8939c5e5f1128f1a04242e3c9a8"
+    },
+    {
+      "file": "03 Metal Rouge - Mayfly.flac",
+      "duration_seconds": 1086,
+      "sha256": "33590a78c17f5f80670069afd39c6911f5d0195233243244a9d7756a400e4ccb",
+      "fingerprint_sha256": "b1e6e5ecfe1de19b86c8a3a2a7c51b896b58788704b4728f7cc3c42b81013694"
+    }
+  ]
 }

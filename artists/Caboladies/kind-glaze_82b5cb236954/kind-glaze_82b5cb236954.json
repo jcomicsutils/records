@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/kind-glaze_82b5cb236954"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Kind Glaze.mp3",
+      "duration_seconds": 395,
+      "sha256": "fb6a7e81456eea3b66b65b5b77588209335ab75ab7292961047973dceffd0c29",
+      "fingerprint_sha256": "e27599ef814a1715bdb62c610ff13dc1c18851bb503243cbedfad1d701464041"
+    },
+    {
+      "file": "02 Caboladies - White Out.mp3",
+      "duration_seconds": 443,
+      "sha256": "136abc36d8a62e570932c3e8ce08a592f6a3ef0b24beb73c25f76133d9e4bd3b",
+      "fingerprint_sha256": "f1cbe1dbbb0422bbba44527d1115c51059f5c648e431c8b19de53c923dfb7dbc"
+    }
+  ]
 }

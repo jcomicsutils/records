@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/portraits-of-cain_a943e4c8d616"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Portrait 1.flac",
+      "duration_seconds": 502,
+      "sha256": "d44c2a05f31ab21c9a7bf46faa831ece6a13446f4b4e824529de5c09eb175f91",
+      "fingerprint_sha256": "c4fbb8e78d23241bb09b1c2cfe29eec7c3bf545600f04b754f3eaecf55794cf8"
+    },
+    {
+      "file": "02 Ivan Reash - Portrait 2.flac",
+      "duration_seconds": 165,
+      "sha256": "6a5cdeae3b4385bf34708a0d60f4f731a94ba95b32d1adc469599058baef498a",
+      "fingerprint_sha256": "d3686e0a6e5d59104bf5d2a60a65ebdbe8887fbb04f7c9150ba164861fef852b"
+    },
+    {
+      "file": "03 Ivan Reash - Portrait 3.flac",
+      "duration_seconds": 326,
+      "sha256": "42bc2bf1f8a0277586a911158777c1b683102fbebe67a0a70f5ab5cb75aac70e",
+      "fingerprint_sha256": "472834866fcc4e6df90785d8dd6bb642e4c29fd54a1cb43cf8f775b0a9ec14d2"
+    },
+    {
+      "file": "04 Ivan Reash - Portrait 4.flac",
+      "duration_seconds": 160,
+      "sha256": "8c6e9e19ea9367ba730c3742cebe2d6caf505effeeeab533986768883630625b",
+      "fingerprint_sha256": "5d57e70111a5e2b6631e8430fd7f92065cdb348cea1dcc1c1497235c40270ed3"
+    },
+    {
+      "file": "05 Ivan Reash - Portrait 5.flac",
+      "duration_seconds": 160,
+      "sha256": "2d3024976716e33a69da09b4da16b6c426249b1426f0164e6147630edb2c936d",
+      "fingerprint_sha256": "5d57e70111a5e2b6631e8430fd7f92065cdb348cea1dcc1c1497235c40270ed3"
+    },
+    {
+      "file": "06 Ivan Reash - Portrait 6.flac",
+      "duration_seconds": 341,
+      "sha256": "aa1134ebf019dce165e301f161e9a7da166a880f12408f1ebc7029cfa6635967",
+      "fingerprint_sha256": "ad1366f7f76a0b780fa7222f74e1359b727b373230aa05da803e1ae1dcfb9577"
+    }
+  ]
 }

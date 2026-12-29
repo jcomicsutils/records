@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/psalm-22_0753b39ca2e6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 STGLTZ - I - I Am Poured Out Like Water.flac",
+      "duration_seconds": 909,
+      "sha256": "575ba4bf8794b5e4fcfe5b74d76f85905b446ea7cbf3e0ecf7102acd8edc1541",
+      "fingerprint_sha256": "ab8f7a8370edf8449239fd85276da972f127afb26647a13564f0af2f70623118"
+    },
+    {
+      "file": "02 STGLTZ - II - For He Has Not Despised or Abhorred the Affliction of the Afflicted.flac",
+      "duration_seconds": 627,
+      "sha256": "eaa47b539c8fb8b30b003afffa4ceba52ab22414b0b973cfa37aff7964907d6d",
+      "fingerprint_sha256": "faf7a6b03c8786ddeca7321e9807960599b6cae2ffbbff0642fd21daea4e367f"
+    },
+    {
+      "file": "03 STGLTZ - III - All the Ends of the Earth Shall Remember.flac",
+      "duration_seconds": 283,
+      "sha256": "b8718cba64025137e75e658ef97106973bc54e75088b2352febef0e1778e3b25",
+      "fingerprint_sha256": "b2a75e4638ecfc6dbe824b184ca9453e7eab9a748fc3890121f0fd28a0e2b008"
+    },
+    {
+      "file": "04 STGLTZ - IV - But I Am a Worm and Not a Man.flac",
+      "duration_seconds": 1171,
+      "sha256": "05cd1f15ca4e69c9bf012e0580d40e05fa2391fe2f92facc13c9d51f94c53f3e",
+      "fingerprint_sha256": "4813b6bc2e1cd059eedcabb04addc3cec41e48df9aec99bfeccc03d1c5d06c8a"
+    }
+  ]
 }

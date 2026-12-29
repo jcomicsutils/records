@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/viiib-autumn-vi_e670caad585f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Zeffon - Maunorhbhhdubn-VIIB-2Ezajwajdub.flac",
+      "duration_seconds": 1368,
+      "sha256": "7d333531cb49e2a228e4bcef06a1406f6a81effd7ed84e8bd99847ce10026ac5",
+      "fingerprint_sha256": "10db8eaff708e6cb12d219d27649a0cd2bebb5dd70349bb5fa2a8141543ea1b0"
+    },
+    {
+      "file": "02 Zeffon - Spiriixrbhban.flac",
+      "duration_seconds": 2701,
+      "sha256": "72e05e6d681f1ba372faf5567db97be4f5abaec3b7c913a7717f2b7ce476a9e3",
+      "fingerprint_sha256": "a691fe77640d2d50c01c7ad7503a2cddcd7cb384344b91f58e08c3dbafd6066d"
+    },
+    {
+      "file": "03 Zeffon - Hidden Eye.flac",
+      "duration_seconds": 1695,
+      "sha256": "8107d41aa6c1e2038c76e2a166880cad25a574eb98c7634caea995c0afa1f33c",
+      "fingerprint_sha256": "166ed0f860a3c5640712a19a4146480c0af78a772ce4bed1b126f1b0558cafe1"
+    },
+    {
+      "file": "04 Zeffon - Onbbhhhundaumr.flac",
+      "duration_seconds": 1038,
+      "sha256": "e5a4613777bd8581962de74ba6718dec8360136cf05c87ca2c4cb8a0a1a3cb42",
+      "fingerprint_sha256": "e8f90ba78ccb4dbc6e775236bf442c5ae88efd6a54715f85a27f5e01f6001633"
+    }
+  ]
 }

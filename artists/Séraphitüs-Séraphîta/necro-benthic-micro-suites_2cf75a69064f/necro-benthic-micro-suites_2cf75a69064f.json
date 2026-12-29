@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/necro-benthic-micro-suites_2cf75a69064f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Marine Snow.flac",
+      "duration_seconds": 381,
+      "sha256": "b54d68d0cdddeeb8e8678eb59209f02f05ace64b688c9301ff9996b93d5610c1",
+      "fingerprint_sha256": "047562d8e1a52bf7a682daad0a864953c108d0c241e35e902c30858aadc13214"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Autolysis.flac",
+      "duration_seconds": 199,
+      "sha256": "a0de169035a71d67ace17992308bc6ee434274576ef7a188b4be0831188ff222",
+      "fingerprint_sha256": "cdec46784bcfbb01084439fe2435afadcf2f24838b8dc9c5723d321379940712"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Trench Rites of the Necro-Benthic.flac",
+      "duration_seconds": 578,
+      "sha256": "2537371fde02eb00b98a6bb7403b400cafd8e84bef01697252e681aee65dd33c",
+      "fingerprint_sha256": "cbbc2cdd370c6c13075b544881499ab9abcafed1dcb44e060f769d5f970543ca"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Detritivores.flac",
+      "duration_seconds": 187,
+      "sha256": "9d7786a5c964df36983a5f601984ad6a0f6579ac547c46072eb7939faad2d7fe",
+      "fingerprint_sha256": "4db8f7b2542b7949a7606a254b3ae11603e2f5cc1ca75e9d1e260aac0e374e98"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Necromass.flac",
+      "duration_seconds": 495,
+      "sha256": "67f9edebe18cfb1e5d6239de269b5e5622de52864a9c5b29a283fac041a620a7",
+      "fingerprint_sha256": "42e69227379aa0be7fcf182a0561bcd1f5f1020e1c62ddff0e16ba6a8a536339"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/teslas-war-of-the-future-a-sonic-interpretation_b50c3e57376d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Nikola Tesla’s War of the Future.flac",
+      "duration_seconds": 802,
+      "sha256": "2c18ffbfacef1d101c0887c7df85e8d83b0cd181d0300ee7aafa5a7b737767c4",
+      "fingerprint_sha256": "b50c3e57376d6430e48ca0b70dd189e996ff2bab59078193f3a2ada47d2dfad3"
+    }
+  ]
 }

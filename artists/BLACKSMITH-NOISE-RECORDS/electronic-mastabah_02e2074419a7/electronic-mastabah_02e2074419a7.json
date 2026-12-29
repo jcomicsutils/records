@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/electronic-mastabah_02e2074419a7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Biotroia - Risveglio Di Un Lamassù.flac",
+      "duration_seconds": 36,
+      "sha256": "4ea4512b1a8358d117b1fcc622ad9bec012dc6693ea1bfd8d980c24d383e4148",
+      "fingerprint_sha256": "6cc2160a00a7890bae001b15ff59be9d1a681a3bb81c05b5e5a82ba7f60aa53b"
+    },
+    {
+      "file": "02 Biotroia - Mushushus Running Around.flac",
+      "duration_seconds": 37,
+      "sha256": "fe30a9931e9891c0e8f2c72dfd895bcbb546715c7086ac7dc07b11edf99352e5",
+      "fingerprint_sha256": "d8718598a22956d0a282113ba65c6367c6b7311c5ab9b51c7e3a2468d54058fc"
+    },
+    {
+      "file": "03 Biotroia - Shamash’s Authority.flac",
+      "duration_seconds": 267,
+      "sha256": "51a0f20d22ff9a217664809a4fc9c197923004c3423bd42ec12e7026bb8be359",
+      "fingerprint_sha256": "ad3cc0c577e6c63a328f2eb2a0696a96f32e2f92f4033801c69dabac12420622"
+    },
+    {
+      "file": "04 Biotroia - Sand Dunes.flac",
+      "duration_seconds": 37,
+      "sha256": "03d6e064c4aa1c8af55708d03973fd56ef1020b93e31de71c4579f01d03b3a27",
+      "fingerprint_sha256": "cedb91977d7b0b439871138df54aee959b40afcb06d021e00e96bd84daf93595"
+    },
+    {
+      "file": "05 Biotroia - Assyrian Bas-relief Army.flac",
+      "duration_seconds": 282,
+      "sha256": "aacd0337acfd17bcf87a873b6a271207bd1601865415f4065c7ab8736ecb1926",
+      "fingerprint_sha256": "b19ab6678ee19c2ca390f8dbcecf2f6a9a4941fce5bddbf383b8b26253006b41"
+    },
+    {
+      "file": "06 Biotroia - Another Imponent Mastabah.flac",
+      "duration_seconds": 71,
+      "sha256": "f0f0d71114644d38d2b9fc116f99f93a5463bf4d7c591b676fa09097c4360ff5",
+      "fingerprint_sha256": "670e080c075f7e92e70e1873358f31df4fcd5e71150e53cf201e71db9cc3f041"
+    }
+  ]
 }

@@ -29,5 +29,26 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/jap7lavb.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 shivering fox - one.flac",
+      "duration_seconds": 2411,
+      "sha256": "b8cfa06cefeb9a9d83e0bd71e0e87fe6c24b9734e29cc9edb5db306a19dffd21",
+      "fingerprint_sha256": "b1fd956b5a404a820a04a5652313b3272befb5d9a7fd7e6fe24c02823e941463"
+    },
+    {
+      "file": "02 shivering fox - two.flac",
+      "duration_seconds": 1298,
+      "sha256": "003c697225fcad822c20a93a3edd2d9cefb926b5ded6b9c1b0a92e1e01157da0",
+      "fingerprint_sha256": "babcb21a131d21f52cd7e3daa9df5ee791e1011780788bc44f6d2c5058d2e96b"
+    },
+    {
+      "file": "03 shivering fox - three.flac",
+      "duration_seconds": 1728,
+      "sha256": "c532cfdf44ecd5b46ced9f113e558501f6050206697e1639d11aa40f22368f9c",
+      "fingerprint_sha256": "b25408e857f802f42cb17f9d0278e17d94efe09fa01a6615e7decdcc56e19228"
+    }
+  ]
 }

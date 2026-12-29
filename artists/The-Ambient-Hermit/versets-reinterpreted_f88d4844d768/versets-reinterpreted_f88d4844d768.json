@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/versets-reinterpreted_f88d4844d768"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Premier Verset (Reinterpreted).flac",
+      "duration_seconds": 3720,
+      "sha256": "6e58fcce5e7d7926cf1648954550ca1f46f6dfcff23b755851f80c559b7e9f5d",
+      "fingerprint_sha256": "1c09a71639bf45237f752603c4bcf77f476c9971b6f1441e0fa99a196d64e6b4"
+    },
+    {
+      "file": "02 The Ambient Hermit - Deuxième Verset (Reinterpreted).flac",
+      "duration_seconds": 3600,
+      "sha256": "f755acc0a9dafafd6fca493ab23d524b01c2eb9b1107a6c099cbcffcf7819638",
+      "fingerprint_sha256": "bb4b96d91bac64a2f900cbff90ebddab6aaf2cb3b8885a1a46d2a34a95889730"
+    }
+  ]
 }

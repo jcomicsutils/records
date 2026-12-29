@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/noise-for-halloween-night_2ca0d014da9a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Celebration of Mortality (Halloween).flac",
+      "duration_seconds": 226,
+      "sha256": "58a2de610b8b74a3312160eb26d42ca49672ee770a99a063d2cceeba1488120f",
+      "fingerprint_sha256": "cccb4650a168e0ccec78967d785927b8d76b0c11a4912900b8eab2138c1c9b9c"
+    },
+    {
+      "file": "02 Prurient - Home Invasion (October 31st).flac",
+      "duration_seconds": 291,
+      "sha256": "f4ff084fa1d42d92e8d507e69651d11546ae64cd4165be1db8c951820f7a5219",
+      "fingerprint_sha256": "1a538def069020d659d1ff9e9ab2cad3199ac40acdf792a1a2f748082a110f56"
+    },
+    {
+      "file": "03 Prurient - Hellraiser Electronics.flac",
+      "duration_seconds": 286,
+      "sha256": "a244f4c26bd96a4167036443f463786dd43dda4cb2ddf8aa636fcf8c9d4d77e9",
+      "fingerprint_sha256": "53fddb7956de93d45fbd151a0caecb431f943ed23ab48c019e59ac6af6409100"
+    },
+    {
+      "file": "04 Prurient - Transylvanian Annihilation.flac",
+      "duration_seconds": 270,
+      "sha256": "88a9a60a173eb8ba6fd4eda11fa6ec5a23044401bc0ce4fe68bfcf2995533ff2",
+      "fingerprint_sha256": "b0b5b81f93c1ad38c53043fb76c10b8843f424f90105880b5a3da7eb41d541d2"
+    },
+    {
+      "file": "05 Prurient - Incomplete Resurrection (Mary Shelley's Frankenstein).flac",
+      "duration_seconds": 246,
+      "sha256": "81b40d1e56ac1771d6d78786fa8b08b1c0b7d79bb64e318f296efe9087030c36",
+      "fingerprint_sha256": "59bf65e6a3793341cbf9cda20aea03884ca4a32731d8c433408831d99fdcae3d"
+    },
+    {
+      "file": "06 Prurient - Choir of Vampires.flac",
+      "duration_seconds": 323,
+      "sha256": "6e8626a77f95cb8b696d0b696c6ff4652688362659a44a4a975c59667fe70b47",
+      "fingerprint_sha256": "da4546dccfa076307e4506e2c6728517b0005ec1f96bb73cce74ac38a0f04b6c"
+    },
+    {
+      "file": "07 Prurient - Obituary Bright Moon.flac",
+      "duration_seconds": 365,
+      "sha256": "65512babfc4ae124244f41083e900fc2fdd3c8120499a4a21a03aa3f34070744",
+      "fingerprint_sha256": "d77ff2106b21ee6942599ab5345eb51a80095d39e7a3820fc97d526c066648e2"
+    },
+    {
+      "file": "08 Prurient - Graveyard Voyeurism (Dedicated to Phantasm).flac",
+      "duration_seconds": 205,
+      "sha256": "65a356266d037910f3b4031a11824e8fcc9a85afe43e5d61fba708b10cb81839",
+      "fingerprint_sha256": "0326827f746c20db76c16f7755a33b4d56d3f0068acd5a26af0776ab09b46947"
+    },
+    {
+      "file": "09 Prurient - Poison Apple.flac",
+      "duration_seconds": 317,
+      "sha256": "f473458536cabb99491605908b8c38bde709026770ab370b3f64d5959f7fc1c1",
+      "fingerprint_sha256": "5396b0c2cb096693f80a34b971d4dee3f61f6df3adca2458cc6b177195c2f873"
+    },
+    {
+      "file": "10 Prurient - Victims of Eternal Doom.flac",
+      "duration_seconds": 327,
+      "sha256": "4b2684f912653ab578dedb3a27faaa44b163810890fb27164324f872429ab30f",
+      "fingerprint_sha256": "9c213d08c97d741e0ae76e4b75853c1ba99702d19deffc0ecf45b12e0453fa8b"
+    }
+  ]
 }

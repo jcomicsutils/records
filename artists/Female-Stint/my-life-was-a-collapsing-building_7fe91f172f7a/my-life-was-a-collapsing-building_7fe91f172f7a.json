@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/my-life-was-a-collapsing-building_7fe91f172f7a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel Brügger & Hannah W - Freezing body, burning barrel.flac",
+      "duration_seconds": 601,
+      "sha256": "30ed80594c854b09f1ef18a384c3b7c8d200c77fc06542299b6990b222fa2f72",
+      "fingerprint_sha256": "3001d4c88576febadb74c4d2f4730cb8d613afbc9d89c1689893f9aaf5d4cbc0"
+    },
+    {
+      "file": "02 Hannah W & Angel Brügger - do you still need me.flac",
+      "duration_seconds": 601,
+      "sha256": "978e49b2efd8d98869627e5e8f5c1ca7e18957a598248de2294ff770eb9f7a0a",
+      "fingerprint_sha256": "2b545817ef73c4bfab987cf16142ac25879774d9c2826708ae7365a82bd5db9f"
+    }
+  ]
 }

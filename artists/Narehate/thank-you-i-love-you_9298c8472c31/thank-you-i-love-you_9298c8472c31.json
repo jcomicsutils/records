@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/thank-you-i-love-you_9298c8472c31"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - My very own warm darkness.flac",
+      "duration_seconds": 3626,
+      "sha256": "a2bd58026a4969f7ba26767a99113c16215f84883dfd2a21f0147bc8be99011a",
+      "fingerprint_sha256": "9298c8472c31555c105f2ccaf3b38b91ff15d599e05620cf74738fe3637e9131"
+    }
+  ]
 }

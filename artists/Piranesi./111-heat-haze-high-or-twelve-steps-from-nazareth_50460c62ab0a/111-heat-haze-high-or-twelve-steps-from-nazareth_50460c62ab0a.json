@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/111-heat-haze-high-or-twelve-steps-from-nazareth_50460c62ab0a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Heat Haze High, or Twelve Steps From Nazareth.flac",
+      "duration_seconds": 2760,
+      "sha256": "477cf616d7cda6dd4e3e339f3ef323a09ad64ff1e917772ac64be63a1ef66cfc",
+      "fingerprint_sha256": "50460c62ab0a90ef0dd7d23c755722e6de0352f052feef96e79a8d8f6a0106f1"
+    }
+  ]
 }

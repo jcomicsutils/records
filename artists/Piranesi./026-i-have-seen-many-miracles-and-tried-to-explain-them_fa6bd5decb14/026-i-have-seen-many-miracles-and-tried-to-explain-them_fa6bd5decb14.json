@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/026-i-have-seen-many-miracles-and-tried-to-explain-them_fa6bd5decb14"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Have Seen Many Miracles and Tried to Explain Them.flac",
+      "duration_seconds": 2528,
+      "sha256": "4e22a49833e2f9d04ca0e394906b1f984d1a4c21d18cd7cccbce5f826bddf640",
+      "fingerprint_sha256": "fa6bd5decb14b49f76f26de7f6c00fad41f37c644a15e745c4993d905ba74506"
+    }
+  ]
 }

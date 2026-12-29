@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/vishual_e3317cbf4411"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Zeffon - Dragged Down the Forested Trail.flac",
+      "duration_seconds": 3879,
+      "sha256": "cafb527f25ca18afe51f502addf2d4a7b68ff69b48b0a921ce849f54b1c9744d",
+      "fingerprint_sha256": "c639d894eee66615f44b4e62392054880548d0449515f4ff2935d7948feb0fbe"
+    },
+    {
+      "file": "02 Argon Beams - Apple Blossoms (Demonic Influence 4).flac",
+      "duration_seconds": 3006,
+      "sha256": "f4e0b1d2744bce97881357044950ab747a087dea5c907b2bd61b81949cd6784c",
+      "fingerprint_sha256": "f137a6829f557e0b7d07d99c444a68728187089b5d7471d687785dd379ad0cd2"
+    }
+  ]
 }

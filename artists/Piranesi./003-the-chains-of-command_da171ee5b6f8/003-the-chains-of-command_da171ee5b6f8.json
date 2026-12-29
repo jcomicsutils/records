@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/003-the-chains-of-command_da171ee5b6f8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Chains of Command.flac",
+      "duration_seconds": 541,
+      "sha256": "07e9b06c0f2e61cb6269df64f833f18b3834d6537f37392b9efb430ef1eea70f",
+      "fingerprint_sha256": "da171ee5b6f84faff693f0edea004cd03fdec393a63ab81fe9b65fac7539867e"
+    }
+  ]
 }

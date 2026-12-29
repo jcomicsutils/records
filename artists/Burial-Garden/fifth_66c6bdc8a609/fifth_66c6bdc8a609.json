@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/fifth_66c6bdc8a609"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Fifth.flac",
+      "duration_seconds": 1482,
+      "sha256": "1e508ce683692bfab622dcc48cb45dd56ce751cc04a1fcf6e8a5c8926043c7b5",
+      "fingerprint_sha256": "66c6bdc8a609cc0a8876a9ee6c4e6a58f715fe4dc6c28f191859befeca554662"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants-ii_d24bf05419ac"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 4 (Greek).flac",
+      "duration_seconds": 1731,
+      "sha256": "8ac9f09d9809eb3efbab8abb2a2bf3e110b578bb5da6f7c5c25451dd1c6142e9",
+      "fingerprint_sha256": "787c057844f391bc87d3b6c5b4fcff5e8d1e4de175c46ec63d93f0788b5d2653"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 5 (Aramaic).flac",
+      "duration_seconds": 1713,
+      "sha256": "bb99f65a4d585b323af14f58d46bbbe2661326c0c9b425c9d869fa5ce9d7a3e4",
+      "fingerprint_sha256": "40e817661b12126612ad1cd2b9bd1be9c43b3d418ac2fb638a8f9b0d977e39d9"
+    }
+  ]
 }

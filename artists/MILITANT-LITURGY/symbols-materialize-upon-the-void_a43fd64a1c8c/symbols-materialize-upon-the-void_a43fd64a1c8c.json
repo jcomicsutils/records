@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/symbols-materialize-upon-the-void_a43fd64a1c8c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 monk illuminating a manuscript - Monotonously, but Not Mindlessly.flac",
+      "duration_seconds": 1720,
+      "sha256": "f45d2404f5d4f99ed8c5def5372e06d8c1e2aaf0269347599f79d7e7b8a0da94",
+      "fingerprint_sha256": "9bda21566c9bbd31e6fe829aa44b008907cbad2c99a5ad24265a090e67dcf61e"
+    },
+    {
+      "file": "02 monk illuminating a manuscript - Tired, but Not Weakened.flac",
+      "duration_seconds": 1680,
+      "sha256": "c448d9ac52cf9cf66383089f49f716143c18a7410b361a0446bf7d32a7afc3cc",
+      "fingerprint_sha256": "bef09c7b7ba8b44d196607ceddcf6784e15e045c2cb5262c325e24875c377166"
+    }
+  ]
 }

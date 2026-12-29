@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/ephemeroptera-02_adbdd0c63070"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Water Strider's Invisible Tracks.flac",
+      "duration_seconds": 499,
+      "sha256": "be4c6ea49b2254b82e9ca5e589a53ee1a55e7c8b2cd26fdcf2f2debaaeb4f070",
+      "fingerprint_sha256": "898ba6abb192227ef480fd40ae30299266a9ee4998db21400d7fceae4fa158f9"
+    },
+    {
+      "file": "02 Metal Rouge - Boatman Raga.flac",
+      "duration_seconds": 289,
+      "sha256": "b5ee5b8048fea10dc98a2f1f8b4b80cf79c4e45ac93e7afd9fdb98845eea0c64",
+      "fingerprint_sha256": "0a2e2581b02fa8e248f95c86e5e1b2a32c847cc06b1d21a3e05067a047050bc4"
+    },
+    {
+      "file": "03 Metal Rouge - Larval Movement I.flac",
+      "duration_seconds": 323,
+      "sha256": "86037125630a2475374174441e47072517b43578ae747fde85421511565cb174",
+      "fingerprint_sha256": "fc212dfc85e195fdc93c81246694b98e968812187af727b1b462e981c5bec730"
+    },
+    {
+      "file": "04 Metal Rouge - Larval Movement II.flac",
+      "duration_seconds": 370,
+      "sha256": "81770c36e82bd8a3ed8ab0d3f03437b4b9bd3a4cd7ccf38de805cc048bf00886",
+      "fingerprint_sha256": "d933f0bc4456fd8f1019c822b545d6bdf043e7e43d03e6022e2892ec7960d47e"
+    },
+    {
+      "file": "05 Metal Rouge - Religious Breathing.flac",
+      "duration_seconds": 455,
+      "sha256": "4ad40ff630cc28f62234bebf971a0a3d7071b4a0251f0cc58d1f0ade6f684f3e",
+      "fingerprint_sha256": "a3189a6a3598a3d1cbb904a91972e98ae13273d95b8cccdebd5863f08026d0c2"
+    },
+    {
+      "file": "06 Metal Rouge - Water Boatman Restoratives.flac",
+      "duration_seconds": 625,
+      "sha256": "8bbd9085078d774fd1178fb28da135b71d2d6daafc26b6fae2854e346bc30aed",
+      "fingerprint_sha256": "102203b110b156898dba54a74135099c33c0138c49fac2be5c0d460575a8d39b"
+    }
+  ]
 }

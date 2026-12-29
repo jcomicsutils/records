@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/spectre-horsemen-pale-with-dust_7765f3284434"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Spectre Horsemen, Pale With Dust - Construct or Frequencies and White Noise.flac",
+      "duration_seconds": 300,
+      "sha256": "4cae066d774fd0005e464893f7ef7e68408a2827138b4c6bec7326223f737571",
+      "fingerprint_sha256": "ca8181f3e9adbc37c0bf838a5604c7d52de789b4c31f1f0d29eee2aa37ee41cd"
+    },
+    {
+      "file": "02 Spectre Horsemen, Pale With Dust - Parched, He Lay Down in the Ceaseless Dunes.flac",
+      "duration_seconds": 524,
+      "sha256": "882c701c23ad2126e92be9e4dd2a45e5749cef7d49cb7ef7b00d2081858a0f6b",
+      "fingerprint_sha256": "208223ed752b2506ff2295e1fb0cb00796ec0946b893559daee954b4b09eda97"
+    },
+    {
+      "file": "03 Spectre Horsemen, Pale With Dust - Devorado por la Noche.flac",
+      "duration_seconds": 507,
+      "sha256": "b91df4e88cfe2e12b18f8aac2fa022d1ecbc38ff120c7d1ab70128e765dd3b1c",
+      "fingerprint_sha256": "3f91ec46f6d9948b0e5580f70233b69d3ae5a1e01eb1b7fa3045f470ea2eec44"
+    },
+    {
+      "file": "04 Spectre Horsemen, Pale With Dust - Deconstruct or Substructure Interlude.flac",
+      "duration_seconds": 152,
+      "sha256": "fc48f76db111b09c904667630733792efc9677d39bdfddd7d547adcdcc419456",
+      "fingerprint_sha256": "fd757a523f71cbbc5a12c31f99b55a478fab38f3250833108bfc2eb8a2bc6913"
+    },
+    {
+      "file": "05 Spectre Horsemen, Pale With Dust - Oh My God, It’s Me. I’m Dead. I’ve Been Dead All the Time.flac",
+      "duration_seconds": 499,
+      "sha256": "9e3195cfa90b100cf64fcf1e303f7bc33877c47deb2c86c832b78464574f4856",
+      "fingerprint_sha256": "67d7ba81912cb5820dec5a50f5ad5ab7666dd989f1e03639ce6c314fe8f76809"
+    },
+    {
+      "file": "06 Spectre Horsemen, Pale With Dust - The Stars Gaze Back.flac",
+      "duration_seconds": 454,
+      "sha256": "f40cb291d7561633dd9f6623ef66b796068dce5a6c36a85b6cd8197985cd4d23",
+      "fingerprint_sha256": "c902a9db9d4606593468977f18939702b39ce07d510d3978cc9f4588dbfb77b3"
+    },
+    {
+      "file": "07 Spectre Horsemen, Pale With Dust - Reconstruct or the Ascension of Frequencies and White Noise.flac",
+      "duration_seconds": 280,
+      "sha256": "787842140786ec5916847485dd0062ce867294b0fe935faf8d9656b93e278006",
+      "fingerprint_sha256": "9f5f2bfbc2726a7f8df5257bdb6de287c4e8efb75730b5d4c00e9a97c81331e8"
+    }
+  ]
 }

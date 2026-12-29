@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/buddha-strangled-in-vines-1997_36cd483570b9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Rainbow Mirror.flac",
+      "duration_seconds": 1075,
+      "sha256": "29553b852d49d9beeedb50a9fa18ea2c1cedf7447eb85d6fc51e0fec203a291e",
+      "fingerprint_sha256": "01885ef2e076733d0eae02c5fdf1b2ad54c4af96aec3c02069a44f396be5b4d9"
+    },
+    {
+      "file": "02 Prurient - Buddha Strangled in Vines (1997).flac",
+      "duration_seconds": 127,
+      "sha256": "533a59082b96a5face90ac3c477bd762160e97262941e99e2ca2210ab2066ac0",
+      "fingerprint_sha256": "20b7e8264587180961cee9406526519d39b3e027722c75ba76f93a6e3c80790e"
+    },
+    {
+      "file": "03 Prurient - What Will Be Our Ruin.flac",
+      "duration_seconds": 715,
+      "sha256": "0e089f6b5ca6ac9e94f9c7a47face6e9362fbcd551948632c2a2e18e66b18708",
+      "fingerprint_sha256": "927ebcdbfb927327bff3caa48376fc17751f2a9794fd29e6686efcae745572e6"
+    }
+  ]
 }

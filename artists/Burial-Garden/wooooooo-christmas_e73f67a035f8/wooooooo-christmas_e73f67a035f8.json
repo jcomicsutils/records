@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/wooooooo-christmas_e73f67a035f8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Wooooooo Christmas!.flac",
+      "duration_seconds": 2153,
+      "sha256": "78db49e4fcd53fae4efe5e5733c0945da9a080ee5ebe6086ce5713671fc52152",
+      "fingerprint_sha256": "e73f67a035f8f48686cb7577e478235e480d3ce02142a3b7cec5938369bcf90e"
+    }
+  ]
 }

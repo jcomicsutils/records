@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/guijingsheng-zhaonofushi_293d0be7fd69"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 貴景勝 (Takakeisho).flac",
+      "duration_seconds": 549,
+      "sha256": "9df56f0ff693ac22c24df7842b31b0194cc8f150182c11f485b50d1e9207fd06",
+      "fingerprint_sha256": "ee2a936536143bc2d500fbe12f3237957b0d5aa01d0fbb36490e488f5a873247"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 照ノ富士 (Terunofuji).flac",
+      "duration_seconds": 918,
+      "sha256": "ba5c7820f25a57092bc63781a9a33838e1165c3018be8558aa4729d49c1dcbbf",
+      "fingerprint_sha256": "9ca54cb4f70ee484053dc0011f3a4b7ae71ea2067470b7d8a17a3e3c40a9c8bd"
+    }
+  ]
 }

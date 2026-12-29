@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/3939c11b468d_06c63fcb5907"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - …….flac",
+      "duration_seconds": 677,
+      "sha256": "5c801880ad7ea189128724cd66be8c20c1561e42aa21c9a3995d0557af414f2b",
+      "fingerprint_sha256": "547068497946bc5792757a4068e0b27962eb74596da4a1d491c3da36a3255d66"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - …….flac",
+      "duration_seconds": 516,
+      "sha256": "19e1ccb8a715c5542db45873c22c5242eb75eeb1ddeb3f53596d15da3fa44ded",
+      "fingerprint_sha256": "5b810e90e1daf0ce5c381a39cc6f0facce390e3aac5741b78151f22bae60c4f3"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - …….flac",
+      "duration_seconds": 301,
+      "sha256": "c7f5c47211d0a1ce30c94093b33053803f48040e413facb30a53beb237946b86",
+      "fingerprint_sha256": "e204f11391502bc4ba0432bc7c74925283c9092c30d3cbe9b05f9dd82a0f8da3"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - …….flac",
+      "duration_seconds": 434,
+      "sha256": "0b428868a71ec7bf7c37dcc6465d4a67df509f11212081f7a766813ac655c51f",
+      "fingerprint_sha256": "3a5dcbadd0a149c5f59dbadacfe5f735b52c85b18fb2e331f593e59815221639"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - …….flac",
+      "duration_seconds": 481,
+      "sha256": "f18e03ab1d29bf1dd928a65858985c90aba1c1e3ce98e6398cfcade876933126",
+      "fingerprint_sha256": "fd7153640535486455e5580eed07e240bb92b60e9fbdbdd8e3f8795139550c70"
+    }
+  ]
 }

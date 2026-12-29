@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/untitled_8fbadb6389c0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - [untitled].flac",
+      "duration_seconds": 900,
+      "sha256": "455eed06df2e1b1793bbe5249b80f2e6b9162111ad74d701e0df0986706dd6dd",
+      "fingerprint_sha256": "8fbadb6389c0473843d39c97ea0b93bc610d0840138e25f08a5ca9c64d7a6574"
+    }
+  ]
 }

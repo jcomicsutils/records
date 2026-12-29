@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/cocaine-death_137a53dbd4bd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Pretext.flac",
+      "duration_seconds": 286,
+      "sha256": "9fa4d81cef62346cbe2e807742e684a1934413551d9f6572762b7c1e496b4e92",
+      "fingerprint_sha256": "f70de84951e822d0f9579d78c7ef9567187a2fedea0f7f148f3cb91f09800e3e"
+    },
+    {
+      "file": "02 Prurient - Cocaine Death.flac",
+      "duration_seconds": 292,
+      "sha256": "07e7c1293d90ed2e61f6f250919086f830f6bda40cad9dd2d586e77cd51c24e9",
+      "fingerprint_sha256": "23f4f1df9a267c492f28ba890c4c03637527d36dcfd75230c250388fe169780a"
+    },
+    {
+      "file": "03 Prurient - Dog of Addiction.flac",
+      "duration_seconds": 288,
+      "sha256": "dc76cb84caa68225904a1d2217c35cdc9d577ad028f073df74605fee2019ca33",
+      "fingerprint_sha256": "7de14ba1d320e3a5eaf5a512f8dfe118b2d9ab618827eb36cac750e012cecf4f"
+    },
+    {
+      "file": "04 Prurient - Lay by Son.flac",
+      "duration_seconds": 317,
+      "sha256": "2ad749b0a05b159afb2000903cb77510d299914a566fccaed21d50cdbae1c36e",
+      "fingerprint_sha256": "746ec9a141d327d8fdaea21b3a6371c06742bcc3c513c2d6a561e756fc01fe17"
+    },
+    {
+      "file": "05 Prurient - Garden of Tranquility.flac",
+      "duration_seconds": 281,
+      "sha256": "a03eaf67bd1aa2c84e4c2e69d3b5cb0f0426ca33cbae94159665c3eb98545184",
+      "fingerprint_sha256": "e58090980180659554a744591edab9052d946ad63d17458b0212902760717d54"
+    },
+    {
+      "file": "06 Prurient - Eve of Adam.flac",
+      "duration_seconds": 308,
+      "sha256": "ac4bbe4922a7cca277f2bb7231213a8088a1fab4f73f548ea8402a11294b53e4",
+      "fingerprint_sha256": "0b037c1c04f0d4c8e8927c8fa9a2cc0777ff21ea39f0ee45ba9e7d171a119f6c"
+    },
+    {
+      "file": "07 Prurient - Historically, Women Use Poison to Kill.flac",
+      "duration_seconds": 299,
+      "sha256": "a73995f6546c7af3a212fa394bf18c45807f6e718d34cfc2dff1b8d44444763c",
+      "fingerprint_sha256": "a31c18083edc8195d138398a41a1785a7f2b9be2e95ccfaddf42d94f228c99c0"
+    },
+    {
+      "file": "08 Prurient - Postscript.flac",
+      "duration_seconds": 185,
+      "sha256": "5b877e0e603fef79357217fad4c6825728102ff7bc33aa2b3947a5f692982ff5",
+      "fingerprint_sha256": "ed5f11c865e080c4aaf8904c3fef86bc20b125f894928159e3b3a0da7f8931c6"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/016-in-the-wake-of-dreams-the-sleep-of-reason-part-iii_63ea90ef54d6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - In the Wake of Dreams, the Sleep of Reason, Part III.flac",
+      "duration_seconds": 2371,
+      "sha256": "e978e6cc90dc00cbe127fb8004c6a4d522d5c02add1abc5439e0f8d71fffc7ee",
+      "fingerprint_sha256": "63ea90ef54d6ef780d115daf77a5159b3fec481766c461bc4dc10e6868234f54"
+    }
+  ]
 }

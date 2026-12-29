@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/home-invasion_e88efbad4a15"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Wiosna97 - Home Invasion.flac",
+      "duration_seconds": 531,
+      "sha256": "d7173f3eb2dd4b018d0deb00e436fc7994cfe731e11dc418f406772d99e59caa",
+      "fingerprint_sha256": "a1802c353c45f6d7a8aa88a35456fe95c9367add015baf7f30677117420713f5"
+    },
+    {
+      "file": "02 Wiosna97 - Bloodbath.flac",
+      "duration_seconds": 512,
+      "sha256": "f607778d3e07a082884805985ea5de851a534f4083efdf04e0f738c685b2ce0e",
+      "fingerprint_sha256": "affbd3b95556317a0c8eee0bf97ca38bbc9d1cab96b3308d1190cdbee8b02a82"
+    },
+    {
+      "file": "03 Wiosna97 - Left Side.flac",
+      "duration_seconds": 454,
+      "sha256": "abb4ce2f8b0da2b56bfe48e61e60a1b4b32532d24a02285b8318c8ad2ce9190b",
+      "fingerprint_sha256": "ade26204eb2f0c1ed9f91decf242cc6b7053d586e6600667e7f059e64719cd7f"
+    },
+    {
+      "file": "04 Wiosna97 - The Killing Ground.flac",
+      "duration_seconds": 416,
+      "sha256": "aaf82629ed489499dc55c925cbdfcc235caa3c9fd1bb47e93667bb457da639ad",
+      "fingerprint_sha256": "5ab49808229dc5beba746cd3360e6e72a22d4b616451f3da77f8068320d2da88"
+    },
+    {
+      "file": "05 Wiosna97 - Apparition Of Expressionless.flac",
+      "duration_seconds": 330,
+      "sha256": "ee313423b5438aca8d3ed8ae69f72b2f3e6652f407d5740b4a6e359f037b243b",
+      "fingerprint_sha256": "80bb0c2707212f418209ddb1f4d28b1da33b4421a12111d7caf363cb490c153d"
+    },
+    {
+      "file": "06 Wiosna97 - False Reality.flac",
+      "duration_seconds": 279,
+      "sha256": "15258bc2a5e769bc459af9509d4be4287f815c602a95717990517efa7c274c64",
+      "fingerprint_sha256": "18a8d0eef672fbcf725c9e90d8b3b3f3645a6b8652367a1209dd6abd150f5087"
+    },
+    {
+      "file": "07 Wiosna97 - Exit from Monochrome Hell.flac",
+      "duration_seconds": 146,
+      "sha256": "4f41bf869c8da655f5c0219d9bc0e1f56c14861c37d53bc20cf56ff09cfcbc73",
+      "fingerprint_sha256": "133cf4446b34fa3658c2306772116527b83907081348c322b724eaf0b4f5b0ae"
+    }
+  ]
 }

@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/cave-depression_e6f9eac22c39"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Vanus Penis.flac",
+      "duration_seconds": 314,
+      "sha256": "017e077f51d9a5de10d979bf88958a600d5e5fd59cde4c9f8c58e83812e89895",
+      "fingerprint_sha256": "67f0d67fe370b653f619a6149b4a678fb88c7e4cb64dafd93002fcb3a432f8d5"
+    },
+    {
+      "file": "02 Prurient - Penis Vanus.flac",
+      "duration_seconds": 310,
+      "sha256": "02c37bf115c660ac982e51d7597997e01ad46543e2fcb179174f2f85e2c62c48",
+      "fingerprint_sha256": "07b91104fdd95929228f771d94e2495975c140f439458cf4b21128db586f1cf8"
+    },
+    {
+      "file": "03 Prurient - Atrox Anus.flac",
+      "duration_seconds": 298,
+      "sha256": "c5769dd8a58aa209a6bd6189e039ac2c467818ecf31f41c6ddcf6f17d243caee",
+      "fingerprint_sha256": "bd4add0e4b47138395e207070b786c4994d8399da503344720b53846467fb111"
+    },
+    {
+      "file": "04 Prurient - Anus Atrox.flac",
+      "duration_seconds": 303,
+      "sha256": "6d48243901551dd2c12be4d4559053071bcc207dc9c948364d4e68197730b6c6",
+      "fingerprint_sha256": "19e85fa65d84a092a15d8daf2b8e3f9cf760db87391b0094689a3dbeecb9ee41"
+    },
+    {
+      "file": "05 Prurient - Austerus Vagina.flac",
+      "duration_seconds": 310,
+      "sha256": "c108e2420c52e3cff30cdde92e13ae3ff8335bfd472ac2b59a330c620af95010",
+      "fingerprint_sha256": "b52a7b312ec7f097e29a3fc5f089c8a3cd58b945c8d7c5de3df87f41d8bd18bb"
+    },
+    {
+      "file": "06 Prurient - Vagina Austerus.flac",
+      "duration_seconds": 319,
+      "sha256": "73b025aebc9fd64180db8a2e0c7e85e1e423fd9f4bb4ac83a3b28bfec47965f8",
+      "fingerprint_sha256": "d2beae0791ee7c38b2bd679b5f77d076ae1ec896b6324d5dfb6a04157d8d39e2"
+    }
+  ]
 }

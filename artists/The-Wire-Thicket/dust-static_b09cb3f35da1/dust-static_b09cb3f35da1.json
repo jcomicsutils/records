@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/dust-static_b09cb3f35da1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Wire Thicket - Dust, Static.opus",
+      "duration_seconds": 963,
+      "sha256": "a145b21097739cc6842383d3239c4e5e9e757b3f04ce78f0141be05461da17b9",
+      "fingerprint_sha256": "45b77ee1d95e0539fc45cd43cfe25f3ebe39ee3bb49fe9e8eb9d5d80f5effbfb"
+    },
+    {
+      "file": "02 The Wire Thicket - Brilliant Dead Highways Revisited.opus",
+      "duration_seconds": 340,
+      "sha256": "ed891d85f363f7a69dc1224975db830e4cdeb288de100e47e27ef2a065687483",
+      "fingerprint_sha256": "88ce7528608a6b47a1fcb5b9a6dc197a9141e3fa38833afce5fb6d894d5d4b6e"
+    }
+  ]
 }

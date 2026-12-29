@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/pomegranate_dff6461cf2cf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - 7,800 yen in total.flac",
+      "duration_seconds": 2400,
+      "sha256": "a2e54783cf4bcae0d62a892e190681ed9800e37ebad2e6e468df705de67af202",
+      "fingerprint_sha256": "dff6461cf2cf4548a0125ee81faf7e38188fbedb27054c7987d2e1cb569a9a9b"
+    }
+  ]
 }

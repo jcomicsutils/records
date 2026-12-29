@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/troparion_731dde57dd36"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fritz Gessler - Troparion.flac",
+      "duration_seconds": 1559,
+      "sha256": "a0cc109bc27eaffe4f36336bd245872a031df6e8aaff4ee8b523403cdf93b823",
+      "fingerprint_sha256": "731dde57dd364d5e18fbaa7ceb511e955a1695a4e3912c138ab91d11f75db30d"
+    }
+  ]
 }

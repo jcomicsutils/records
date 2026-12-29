@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/mermaid-skeleton_4ea1f7e749f3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Body Fluids Are Unclean Waking Meals.flac",
+      "duration_seconds": 912,
+      "sha256": "396bc086a318841ab901df167ddd52385c71d2f19edcf33864fa449c43a73347",
+      "fingerprint_sha256": "9dc77f4887ad0fc5837283a3e4e873c30f0faf4620ed895482379a80474f2c6d"
+    },
+    {
+      "file": "02 Prurient - Strangite Animal Sacrifices Churching of Women.flac",
+      "duration_seconds": 908,
+      "sha256": "41f1a4f7eaf4d94dfaa2444259f6fe9ab17d25ac07596562c10d59d03bd2511a",
+      "fingerprint_sha256": "2c35a42afd3d4c78d0b008e630e015d629cc6330135eb48a138aad18680aa5c4"
+    }
+  ]
 }

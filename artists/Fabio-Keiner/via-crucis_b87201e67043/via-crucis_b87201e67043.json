@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/via-crucis_b87201e67043"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Iesus damnatur in mortem.flac",
+      "duration_seconds": 398,
+      "sha256": "3c6e2bcae4430536c071c500f8d19ad7e6b2fcb1a7f67b0e87b7437f9d9bfe50",
+      "fingerprint_sha256": "f58ab6939e7a0b4ca8dc79be0663e87b3d3bfc332620398624f6b80204b47c36"
+    },
+    {
+      "file": "02 Fabio Keiner - Iesus cadit primo.flac",
+      "duration_seconds": 446,
+      "sha256": "662344202d347ba5460965b6dfaaf256f6a5158f27b94639b3b5e24eafad867a",
+      "fingerprint_sha256": "d814e63871b9eb5977fc5cf32c9d78279c49884ea78660da24b691dcb92c0878"
+    },
+    {
+      "file": "03 Fabio Keiner - Iesus cadit secundo.flac",
+      "duration_seconds": 276,
+      "sha256": "df7cbe5b0477cbdffd538aa55cbb72ae2bf17a9e4dce492b140621f29fe241cb",
+      "fingerprint_sha256": "1d086664c21f31a7afed7ba56459daf606497f5b94ae1ea568b6bd06a56a822d"
+    },
+    {
+      "file": "04 Fabio Keiner - Iesus cadit tertio.flac",
+      "duration_seconds": 259,
+      "sha256": "4fcfd19df8789c867f1fa48ab4d786e1714b32d92d0e0ec54ecc778e405f7542",
+      "fingerprint_sha256": "94ca75ca1a97f5813cd34669bb7b037f3e827f54b95fc49b4653c204611c1a4e"
+    },
+    {
+      "file": "05 Fabio Keiner - Iesus affigitur cruci.flac",
+      "duration_seconds": 113,
+      "sha256": "a405bade29b2b807b7faf6aed6e4d38a67268062185a866abe2b9898c8172714",
+      "fingerprint_sha256": "97f58ef43628413a2764f3cee5b9e4f7230dda20a754adb16c861abbf5141af0"
+    },
+    {
+      "file": "06 Fabio Keiner - Iesus moritur in cruce.flac",
+      "duration_seconds": 247,
+      "sha256": "ced170da6f024c68481316cc9ae1a2149d6ecbbbaa0b3469003042a1fa352556",
+      "fingerprint_sha256": "83794379606b8250d83e9bee137300abb2c9c9a9cb87c97e51c61c89761ffaea"
+    },
+    {
+      "file": "07 Fabio Keiner - Iesus sepulcro conditur.flac",
+      "duration_seconds": 757,
+      "sha256": "5eea975b30757011879cfd36aabf64c530b1dbaf99c9c927adf3104e98e46d42",
+      "fingerprint_sha256": "c25b738a71f1566cc65c641d5c28b0b27f71c119ae382ed56c76fc82b376de55"
+    }
+  ]
 }

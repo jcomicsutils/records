@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/gotham-steel-gardens_751c62a4dca8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Gotham Steel Gardens.flac",
+      "duration_seconds": 1189,
+      "sha256": "ab1806c734ccd0916ef5d6bface34551c2117016a19ca61508f241ec2e452e4e",
+      "fingerprint_sha256": "751c62a4dca84b261e7f644a012d1564d31fbf76730fd012ac1af97a4b633a94"
+    }
+  ]
 }

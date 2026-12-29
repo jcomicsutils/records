@@ -30,5 +30,26 @@
     "archive_org": {
       "url": "https://archive.org/details/raw_3686464ab4fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Putrefactive Winter - Propulseur pour l'âme.flac",
+      "duration_seconds": 266,
+      "sha256": "dbf495b5049196725b3331620db5499b85aca6344d3ce0420d564dbe64160c73",
+      "fingerprint_sha256": "00be6f2d8f17ffabab7737a3e6fc422f5d187f9cbb3c5e68b2d43a35cd0f712c"
+    },
+    {
+      "file": "02 Putrefactive Winter - Engraving eternity onto a human.flac",
+      "duration_seconds": 428,
+      "sha256": "f2a2d10836423efef13558da3faaa08f9ddc0c529f7783c6d7c88b0cde6e9c89",
+      "fingerprint_sha256": "5c1bf39b28ef5c4036136e00745e6368231adc1275449d0eb5cf387f7c30fec6"
+    },
+    {
+      "file": "03 Angel B - Alamance Standard.flac",
+      "duration_seconds": 1800,
+      "sha256": "fa4256a8bb71b7bc8a91fb2b1181ac0233279570ba5747f1079374440bb107fe",
+      "fingerprint_sha256": "887e67d79d99efa8eb7b9837c6e2428acdae508e014999f51fd3f05fd1719d0c"
+    }
+  ]
 }

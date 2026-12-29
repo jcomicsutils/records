@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/tiger-smells-a-corpse_067dca938352"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Different Ways of Seeing.flac",
+      "duration_seconds": 956,
+      "sha256": "e2308bed10079223fe7cd4d75145f897d82f585d8cd9b50fab6bffee7c3ea269",
+      "fingerprint_sha256": "ef4a9d3493de428c1dbb2eb7ec14203815bd081505aa612036b8d89d3801ad01"
+    },
+    {
+      "file": "02 Prurient - Awaiting Execution.flac",
+      "duration_seconds": 957,
+      "sha256": "2081f9d868875822acb0810f29deb7fe670806ed6a33094082181fe9f49ebed1",
+      "fingerprint_sha256": "dca5f285adf36c786dc7c7e264ad73e9e19148d175755d92debb09b25c645abc"
+    },
+    {
+      "file": "03 Prurient - Yosemite Fulfillment.flac",
+      "duration_seconds": 941,
+      "sha256": "63911efcb0ef2b53b1af74fb15e66f3a4424f5d7a591bbf9b85c8bb1acd1896e",
+      "fingerprint_sha256": "e7ce72f0c7b27c05b5303be2bbc3db1f1c502f7e5e826dce694f6956c4c78baf"
+    },
+    {
+      "file": "04 Prurient - Dungeon at Seringapatam.flac",
+      "duration_seconds": 956,
+      "sha256": "ebe1f93cdb0328f00f1f8b56ee3eec660760c46ea8a927027d3a68f68fdcd70d",
+      "fingerprint_sha256": "1a0a4301de3c62e5f5cc7dac34646b5a2050fc23fc0c284254f23d18377c3ade"
+    },
+    {
+      "file": "05 Prurient - The Tiger Is Peculiar to Asia.flac",
+      "duration_seconds": 954,
+      "sha256": "059d5ae8ef56bfc92d7dfee067b545c2ac0cbaeb696920c5fdf7cac90ff3fe70",
+      "fingerprint_sha256": "f8176964f0972c680f85cf34719a6c7db8ed791a5e35fea0d6505e5a4f435015"
+    },
+    {
+      "file": "06 Prurient - Males Had Themselves Painted and Photographed With Their Feet Firmly Planted on the Skin or the Carcass of a Dead Tiger.flac",
+      "duration_seconds": 952,
+      "sha256": "60d89da256976c7b04e376bd8b2b8287d99dac710c995982ecb0f2e2ab898d21",
+      "fingerprint_sha256": "dafa73a94f495bdeeed82716f04eac7d691031bceeb69d890f313d13ca3046f4"
+    }
+  ]
 }

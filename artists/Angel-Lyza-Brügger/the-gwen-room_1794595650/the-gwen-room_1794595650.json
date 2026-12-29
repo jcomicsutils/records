@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-gwen-room_0af02fd95718"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel Lyza Brügger - The Gwen Room.flac",
+      "duration_seconds": 2400,
+      "sha256": "833152f7fba117acd18f8df7b3a7ddf78a91f5334b84d11aa764e22934b0cb05",
+      "fingerprint_sha256": "0af02fd95718401d598f04475fd9132dbff8f5f30a383d966fd27b0e86f56ae4"
+    }
+  ]
 }

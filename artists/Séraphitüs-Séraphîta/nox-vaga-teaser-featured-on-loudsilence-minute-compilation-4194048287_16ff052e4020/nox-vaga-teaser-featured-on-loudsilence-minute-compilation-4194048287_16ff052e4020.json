@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/nox-vaga-teaser-featured-on-loudsilence-minute-compilation-4194048287_16ff052e4020"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "Nox Vaga (teaser) featured on LOUDsilence MINUTE Compilation [4194048287].flac",
+      "duration_seconds": 53,
+      "sha256": "23db7cae9ca19d569656cc06fb173f4973cade80e6906af39403c3259fa6aeed",
+      "fingerprint_sha256": "16ff052e4020f1d5d573fb8c2fd9d1e31c66e1623b1b7d5a54fc92271bcfe8fd"
+    }
+  ]
 }

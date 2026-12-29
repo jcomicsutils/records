@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/tethered-through-static-and-time_b0eaaa4285fb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Teach Them To Weep (feat. Séraphitüs-Séraphîta) - Pangs of Conception.flac",
+      "duration_seconds": 147,
+      "sha256": "155b1a9ca792e336db85cc3844d2f635bf359e73e4688062f803cf16464212f6",
+      "fingerprint_sha256": "f16f6ffdfd2e1e85cae9690ff47235beb219cbb8d48c10962511d8de2cdb2740"
+    },
+    {
+      "file": "02 Teach Them To Weep (feat. Séraphitüs-Séraphîta) - A Televised End.flac",
+      "duration_seconds": 274,
+      "sha256": "42519753b843d7c0b6953d39e3b9d451e2e18a3600a7b615fffcb25b35bef7f3",
+      "fingerprint_sha256": "0558fe1ac9ee614eb3197293836ad877ed8ea63b134a103346591c85c2ed4aa3"
+    },
+    {
+      "file": "03 Teach Them To Weep (feat. Séraphitüs-Séraphîta) - Ether Engine.flac",
+      "duration_seconds": 340,
+      "sha256": "c35cda30afbc357f7f1711dfc5c8b1e3aa85e9b57f8c77b30cf08c0a7f2dc8d3",
+      "fingerprint_sha256": "b85b145671917000d0a54f8b7ad8270c932d8471f93ac7f09cc7ab8cf4f45207"
+    },
+    {
+      "file": "04 Teach Them To Weep (feat. Séraphitüs-Séraphîta) - Christ Of Gloom Star.flac",
+      "duration_seconds": 288,
+      "sha256": "fad67006a4e679b2fdb0c1cdee921ac5d7b7ed7b5a2039ae5b7b161669514c0c",
+      "fingerprint_sha256": "6aae22fd3378be17247c8a88e64b4bcf6dd85428724e95526892e7953dd2c513"
+    }
+  ]
 }

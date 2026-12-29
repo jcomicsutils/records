@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/three-for-malachi-ritscher_1be97be8690a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Anger, Awaken.flac",
+      "duration_seconds": 628,
+      "sha256": "9d97b5f31237195b79ec781b8007824bc01104305bc3ec8c827acc920dcd1db5",
+      "fingerprint_sha256": "913c3188af1db8e2d179561524885eb065936d3d015405ce003651c8a6bce97a"
+    },
+    {
+      "file": "02 Metal Rouge - Love, Awaken.flac",
+      "duration_seconds": 476,
+      "sha256": "b23fd4efaf5fb01ac08526841fb8f8d111dd5424d0cf9bf7faf0b1fb37e4c91e",
+      "fingerprint_sha256": "2b878d16cce39269b62ea64bfef7e553d16546577d45b1c0f7963cf563a7f223"
+    },
+    {
+      "file": "03 Metal Rouge - Sorrow, Awaken.flac",
+      "duration_seconds": 1300,
+      "sha256": "f34eca53093157f5a84798eabf80d4e9e35002be77ddfb7f9d817898f40c5df2",
+      "fingerprint_sha256": "7816743465faa892d90a624204873d04141b7f95fb2517e17ad636b5bcd14a57"
+    }
+  ]
 }

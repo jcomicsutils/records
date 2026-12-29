@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/037-the-sun-that-refused-to-set_228e9c3d9476"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Sun That Refused to Set.flac",
+      "duration_seconds": 2640,
+      "sha256": "e648e31a6b227695f55ccb8f94fa5b49f60abd73c63ecba91395053dafaf05fe",
+      "fingerprint_sha256": "228e9c3d9476ec4134e5d8936bc32eea2ffc5c9eccfed4acf6ed0d66664150a2"
+    }
+  ]
 }

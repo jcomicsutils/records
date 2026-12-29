@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/soft-erase_fd4e45ac668f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Take It.flac",
+      "duration_seconds": 396,
+      "sha256": "25682897e513713f8a7bda13b2a71e33119c06c3c3276c86765d835270bc4eaf",
+      "fingerprint_sha256": "f4ddc4b676ca2512046edf0eee9e2e89bbc75331185d184b6f1edf8f9ee5bc47"
+    },
+    {
+      "file": "02 Metal Rouge - When Will the Blues Leave.flac",
+      "duration_seconds": 619,
+      "sha256": "5da9a00245cea07686a889b71754757ce1dafb8e807f11af264151f52c41760c",
+      "fingerprint_sha256": "db8ab4189ff86bff1335ad6752b94c3e7f07ba1a16b8a6397ba083eec20e6c2a"
+    },
+    {
+      "file": "03 Metal Rouge - Dig a Hole.flac",
+      "duration_seconds": 382,
+      "sha256": "aad018949a4d56d9e949048332450a5c25a5dcd411e89bed35e7c7a4ce83f8eb",
+      "fingerprint_sha256": "e40f4cd375cf5c317019f886fc530028642c8339c776cd5a03978b433b269e0d"
+    },
+    {
+      "file": "04 Metal Rouge - White Cube Graffiti.flac",
+      "duration_seconds": 924,
+      "sha256": "4ad09d0d3508cbdf0ac712b8a3533c87b25e474a8e2ad8c71059ab00f0585fb8",
+      "fingerprint_sha256": "c1437068b764441bc97c80c92c291445168caa612bf55aa553863ed267f2a0f2"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/charcoal_ae3a5776ceec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Cailc - Charcoal.flac",
+      "duration_seconds": 2012,
+      "sha256": "52c283ed082c9d4bc4ea9f4541fdffeb1ada6e0c15eaa588587d6e209c976e18",
+      "fingerprint_sha256": "ae3a5776ceec6317447e7117030602cdf488490622594e5562ab6beee1c88ce0"
+    }
+  ]
 }

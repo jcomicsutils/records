@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/grey_d1b24024e2e1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 hannah w - regardless of how often you tell me you love me, it will never feel right.flac",
+      "duration_seconds": 1510,
+      "sha256": "4222a0eb26fffed4948499724500d6c8693ac84b769edfb363b9a7d2aaa184ef",
+      "fingerprint_sha256": "55405b0226cf9d26c346872228e8218139d0d0d1f82276108fbe794f9fbdfad4"
+    },
+    {
+      "file": "02 hannah w - i feel so sick without you, yet i wouldn't want it to be any other way.flac",
+      "duration_seconds": 600,
+      "sha256": "1ea1ee2760b1237213bf537ab41594f8f6cc7439c1c6a8008724665002e7c35e",
+      "fingerprint_sha256": "20b5c9856ad653f43a45d914fd9398542c35e3c23507bfb9146ebad03c268123"
+    },
+    {
+      "file": "03 hannah w - please never let this end.flac",
+      "duration_seconds": 1905,
+      "sha256": "abc87ebd03c06b31892e33405be58cb7ca4b76871adc52e468743a32aba88f8c",
+      "fingerprint_sha256": "ea0b730ee8b42c8b0197eb85c5bf208788a3a160d2727ea181ff5ba641d534ab"
+    }
+  ]
 }

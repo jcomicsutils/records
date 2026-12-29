@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/ipermahos-stratigos_ccc4b6f22487"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Ipermahos Stratigos I.flac",
+      "duration_seconds": 900,
+      "sha256": "c7ebddf26d3efe2d53027ff011df5c5700ffa9173aebd26d12a7caefad741a5d",
+      "fingerprint_sha256": "77f09980a07988f0e2064a9a30c47aa1614f9298925a29714ece2e6ec68dca4f"
+    },
+    {
+      "file": "02 His Haunted Humming - Ipermahos Stratigos II.flac",
+      "duration_seconds": 900,
+      "sha256": "b643ce337a83f7c7f6fafa4cbb39ac6a2337db9d84efaa7bb2678a94f24ea256",
+      "fingerprint_sha256": "9aabb326993f20c135bd96162afcf70b497ff89c96dd99f698ba569373eb199c"
+    }
+  ]
 }

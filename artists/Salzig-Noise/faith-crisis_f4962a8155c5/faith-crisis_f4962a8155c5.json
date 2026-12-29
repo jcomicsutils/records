@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/faith-crisis_f4962a8155c5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Salzig Noise - Faith Crisis.flac",
+      "duration_seconds": 180,
+      "sha256": "a7152ae42c32317953e63891498afeefc2f018ba0428da0d9087b63dc525e0aa",
+      "fingerprint_sha256": "f4962a8155c5d6ce46ec5802671dd8381fc2263ca519ee4774b247bb60f1a390"
+    }
+  ]
 }

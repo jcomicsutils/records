@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/les-chansons-de-ma-vie_703b72e336e1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 rikardfvs - La pute de la côte normande.flac",
+      "duration_seconds": 341,
+      "sha256": "0ff47fb55538bcc35c47abd805aaa7276c04605ab50bbc4522ef304d9842c656",
+      "fingerprint_sha256": "a6ac574ac661ddc8ddeb0f692a2e5af11d31068249b40094e8b09b5826c4d27d"
+    },
+    {
+      "file": "02 rikardfvs - Comme ils disent.flac",
+      "duration_seconds": 654,
+      "sha256": "789b01034812f5bfecd97aa7d23b8d185d98484c290337fe5ce5d8fcd19d8cbc",
+      "fingerprint_sha256": "e0f06a5faa6f90ad3f683a8ee6e729454a9bd77c78dcc2286e2c49face04018e"
+    },
+    {
+      "file": "03 rikardfvs - Café Crème.flac",
+      "duration_seconds": 537,
+      "sha256": "577833e1a1a08589ad5004f0345976a97ee071a1a0715dc0c4d45243142dacc8",
+      "fingerprint_sha256": "1204243b909ebb2930e00dc6cb4386b0a00a04c316fbe8055ead9b9606c93bdb"
+    },
+    {
+      "file": "04 rikardfvs - Ne me quitte pas.flac",
+      "duration_seconds": 453,
+      "sha256": "124de914a901d0d709625669ac2d9ad9cf5eff0ee2c322a2e458f5e525df3728",
+      "fingerprint_sha256": "5c8ee349194612df1cf78e9ef8bb1bd7ded348383b3c9c458ec610f473f7a110"
+    },
+    {
+      "file": "05 rikardfvs - Quillebeuf-horn-speaker-jam.flac",
+      "duration_seconds": 607,
+      "sha256": "871e853dead4b64ad1253c475cc6e4d26653e903fb7dad5331b8eeeb1c1d8331",
+      "fingerprint_sha256": "38cc110183fbfc89c3d8dca85f0cd5d2801b1d71d0e291775b025d4f742ceaff"
+    }
+  ]
 }

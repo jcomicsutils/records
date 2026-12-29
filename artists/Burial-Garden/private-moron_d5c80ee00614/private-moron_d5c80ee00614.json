@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/private-moron_d5c80ee00614"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Let's Make This One Spongebob Themed.flac",
+      "duration_seconds": 683,
+      "sha256": "adeb9eba4956454f69f19c5af4f610a310402e3e55bc7b5b7e8469e5ce889f0e",
+      "fingerprint_sha256": "d5c80ee00614d23738b2e5abcff94bc88c640aa06b3aff495039dd5bccad6d7d"
+    }
+  ]
 }

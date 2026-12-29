@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ela-nao-sabe-o-que-faz-remix_c654da96d443"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Eu queria que você pudesse se ver como eu te vejo - Ela não sabe o que faz.flac",
+      "duration_seconds": 648,
+      "sha256": "8376a6d1198e921d02b84013c0be5958dcf42e52e49ea3c4be389c405d755239",
+      "fingerprint_sha256": "c654da96d4438cb4cb1f6cfb47acec13beccdfe9d7cc5365f564ac5086787053"
+    }
+  ]
 }

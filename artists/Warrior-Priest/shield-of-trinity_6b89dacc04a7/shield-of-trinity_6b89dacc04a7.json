@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/shield-of-trinity_6b89dacc04a7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Warrior Priest - The Father.flac",
+      "duration_seconds": 600,
+      "sha256": "fccc336fc50941b028a2aaa4679dcddee4313379f66f72294ef03b83ab5c998b",
+      "fingerprint_sha256": "55cc9f23ca71f8b9c524b902704cd796403e19690fc6216d4d39018d24027def"
+    },
+    {
+      "file": "02 Warrior Priest - The Son.flac",
+      "duration_seconds": 600,
+      "sha256": "8f4337cc58aa2aa3d53bbde5a145d848ecd6d73f84ea33818d52d33c4f0c287c",
+      "fingerprint_sha256": "1f0c3ff244d2ccb9ea6536dfc953b3811c996cc9b2024d7d2836563c429b173b"
+    },
+    {
+      "file": "03 Warrior Priest - The Holy Spirit.flac",
+      "duration_seconds": 600,
+      "sha256": "902e543a513cd57d1e9651d5c8488e2ab1454bc9922c36040e759b59953824fd",
+      "fingerprint_sha256": "50058138e91e73ae7911b0cc5b82856220ecbacd6981e1a5fd6a79bc35b6d563"
+    }
+  ]
 }

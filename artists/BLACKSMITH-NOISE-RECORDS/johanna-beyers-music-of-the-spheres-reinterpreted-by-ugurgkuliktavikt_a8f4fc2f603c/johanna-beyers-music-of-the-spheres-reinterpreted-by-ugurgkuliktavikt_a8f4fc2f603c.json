@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/johanna-beyers-music-of-the-spheres-reinterpreted-by-ugurgkuliktavikt_a8f4fc2f603c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 UgUrGkuliktavikt - Johanna.flac",
+      "duration_seconds": 3000,
+      "sha256": "58c85ae834dcf1364e6abc7ee8adc4d71273967a7a860066b9d5a7e34603eaa7",
+      "fingerprint_sha256": "a8f4fc2f603cd1c82c9aa90a189cb5936ec1a8838d8daba4a593c7760d82739f"
+    }
+  ]
 }

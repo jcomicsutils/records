@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/eight-baptisms_932a8f0175ce"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Scattered Castles - Flood.flac",
+      "duration_seconds": 194,
+      "sha256": "bb2fff88b2b5c7f408259cb291eb9274eef5d41a7443289c439f894a68d841df",
+      "fingerprint_sha256": "f01f60a690f0be0fbb65c4344e9a93aa6412c573e4907c16d0039c1f466b6bfe"
+    },
+    {
+      "file": "02 Scattered Castles - By the Sea and the Cloud.flac",
+      "duration_seconds": 245,
+      "sha256": "20c0fb7e7ac6000d236796414a1184b7dfd5c7f9ecec25da7279c1c1052b331d",
+      "fingerprint_sha256": "1d9d0642a7619bea51e4ae10894255bffa49b1a6ba85f695279ba597d0f8d4b1"
+    },
+    {
+      "file": "03 Scattered Castles - Law & Ceremony.flac",
+      "duration_seconds": 188,
+      "sha256": "04a7ad84c1607eb4694fd12ffd78ab8c10f3325cb2d71642ae17f345e2e1ce94",
+      "fingerprint_sha256": "4888882822932d7d485cb6c3e85f427bf82c6d0a11075bca3bd9a45675481bdf"
+    },
+    {
+      "file": "04 Scattered Castles - Forerunner.flac",
+      "duration_seconds": 206,
+      "sha256": "f8cd250eb0114eae17fd8d20fdcf51495b42b687600a525207a59530e896c1d2",
+      "fingerprint_sha256": "15f05bf2a312399b10da78fc40f0633473e87644f9c57854cc1c7f35783e216d"
+    },
+    {
+      "file": "05 Scattered Castles - Theophany.flac",
+      "duration_seconds": 256,
+      "sha256": "a135a982af1c951add27a84cc7be2b4169c320af59615c20bf1b5f7b973b2ea3",
+      "fingerprint_sha256": "257a6456c3178f8c61934d10cd472a92fa51c0310edf93a0761008923f04cf82"
+    },
+    {
+      "file": "06 Scattered Castles - Tears of Repentence.flac",
+      "duration_seconds": 421,
+      "sha256": "1f28f99b45001aacfe9e8e4e02d61ca5eeb655ac6156a2380c2148cea8ca51e3",
+      "fingerprint_sha256": "b90e9f42f09a1b70dd86df1710cab313fb2877210935b13a58055f8c7b4ec3c9"
+    },
+    {
+      "file": "07 Scattered Castles - Blood and Martyrdom.flac",
+      "duration_seconds": 274,
+      "sha256": "509ed575cf414b93cf6cc0abe2d68d884cb9e736b356ac37e520831eb1b71e7d",
+      "fingerprint_sha256": "8d04f5022bdd427f552a08b09af8c40921dfd435fc43075895f64b7811abd9ef"
+    },
+    {
+      "file": "08 Scattered Castles - Gehenna.flac",
+      "duration_seconds": 292,
+      "sha256": "1c60bd53af3ac4617bb3ab8eb3b96e4a6489d5af55a56d95c9c637d8979ca53e",
+      "fingerprint_sha256": "a6b19e8d173ceb4c5fd7dfcab3abd5b7daea89723414a444ba9eece80ceaa507"
+    }
+  ]
 }

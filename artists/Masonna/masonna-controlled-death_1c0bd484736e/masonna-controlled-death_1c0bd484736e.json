@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/masonna-controlled-death_1c0bd484736e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Masonna - The Second Coming.flac",
+      "duration_seconds": 894,
+      "sha256": "9498d350ba3e6cd4dcbea32d1170b1d702421ce901b71fe0a0af992b20d7161e",
+      "fingerprint_sha256": "b80e61ec5103d36dc1895282c19b4a8532a2afca90534e3167a810601b69c3dc"
+    },
+    {
+      "file": "02 Controlled Death - Prayer for a Holy Death.flac",
+      "duration_seconds": 890,
+      "sha256": "f1989642bca009dd3c033972966b79a768bbcdba823a92f986c538c1fcfa1de8",
+      "fingerprint_sha256": "9d2b628d0c14cc16c6d9820039cc7282289d6c794a5a127e1bef471b35de682d"
+    }
+  ]
 }

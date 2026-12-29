@@ -33,5 +33,32 @@
     "archive_org": {
       "url": "https://archive.org/details/hate_af38061825bb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel Brügger - A Matter of Environment.flac",
+      "duration_seconds": 900,
+      "sha256": "5e94c3ac43b346dee6b96f247b9fa5e8b4896a26d4faae1c71731df222e57846",
+      "fingerprint_sha256": "d55c60d72539653bf68efd8e14ba6c6b2ca57bcf86df8f8297c230757828117f"
+    },
+    {
+      "file": "02 Sado Rituals - Things the Lord hates (Proverbs 6.16-19).flac",
+      "duration_seconds": 900,
+      "sha256": "a64c953a1408fe55262c260c9d73ed4964e241fa95f32b814481e1695fac208c",
+      "fingerprint_sha256": "cc4486df01973d1f5e1f975cbce6e4a60c8c423969c0851a8492aa15e8a32f26"
+    },
+    {
+      "file": "03 Olion - Like the Rap Sheet From Hell.flac",
+      "duration_seconds": 898,
+      "sha256": "28eed7453c4c20d7c0ad5a98e5ce1c199dd902c8be019b132ce5f5664d5d3be9",
+      "fingerprint_sha256": "93021d8eec694a6eb52077c5e4125649b1ffe5f7ce5769d3473094f685591565"
+    },
+    {
+      "file": "04 Silver Dove - valhalla is calling.flac",
+      "duration_seconds": 1192,
+      "sha256": "28b41dda6a3ecebe7e0861d969ba9e3c487ca2829e5ba8090d1eec040c3d296f",
+      "fingerprint_sha256": "a67fdec104d6ff184087a8124e90652b2130d5ed628a3cfa3273c1f0990e9bf6"
+    }
+  ]
 }

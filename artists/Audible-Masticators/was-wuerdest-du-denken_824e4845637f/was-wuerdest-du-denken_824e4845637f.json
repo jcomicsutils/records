@@ -28,5 +28,14 @@
     "archive_org": {
       "url": "https://archive.org/details/was-wuerdest-du-denken_824e4845637f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Audible Masticators & INYAN - Was wuerdest du denken.flac",
+      "duration_seconds": 2820,
+      "sha256": "2b309d82cc7df45fefbea2f9dec80961a51c6fee9b9d703ba4a4a20b0e680e47",
+      "fingerprint_sha256": "824e4845637f59c57344082e005061c374a20c2842597744acb2e53405978298"
+    }
+  ]
 }

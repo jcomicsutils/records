@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants-v_f7f6d7609ca8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 10 (Serbian).flac",
+      "duration_seconds": 1719,
+      "sha256": "9b5b98392da1e6aedbc3eb1fb7658c90142d270ee24179ae9925f27a4fc2dca1",
+      "fingerprint_sha256": "e8def9d660bac855a2ebab1fda0572a00e5eed20c0607a001c7a0097d400dc46"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 11 (Polish).flac",
+      "duration_seconds": 1551,
+      "sha256": "5572ec875c3ec083f1033fafaef16961d578e8f10c1892db955eb5fa945c38bd",
+      "fingerprint_sha256": "e800156ace15f17c400f20be091f83ade5f0a0cf2b7058915a9438395f9d927c"
+    }
+  ]
 }

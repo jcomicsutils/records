@@ -37,5 +37,68 @@
     "archive_org": {
       "url": "https://archive.org/details/split_963340c568ef"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 guizhou drainer - untitled.flac",
+      "duration_seconds": 601,
+      "sha256": "0957b31b3287e4a412d5c4c4d9525f3302a8b882f07792201f8ff4dca2ddc73f",
+      "fingerprint_sha256": "fdd7e3a5701ef27dcf22424f202d23abfccf908a40b83eb52caa88f653f496f3"
+    },
+    {
+      "file": "02 guizhou drainer - before i begin.flac",
+      "duration_seconds": 461,
+      "sha256": "a962e8f29faa2ed2ea1c6bf82a208a42d6a4ce5edb84c7ffcd1176133a198208",
+      "fingerprint_sha256": "a9fbba6e2713d72081ad8828eb7f9ecd5baab37a87a10038f105ce258b66d41c"
+    },
+    {
+      "file": "03 guizhou drainer - cosmogonic hunchback.flac",
+      "duration_seconds": 281,
+      "sha256": "a31a646d41c87cf30829f8eea416742ac9bd5442f0d1ce48b3d00f98011b6605",
+      "fingerprint_sha256": "efa7c23d506ee4d2e5b5c88a0920c302d1196d7bfe52c5a15cbf4777471682be"
+    },
+    {
+      "file": "04 guizhou drainer - baryonic and fermionic mysticism.flac",
+      "duration_seconds": 312,
+      "sha256": "9041ff8963bbc8d6a3c54ceaa9fd8c92c51e06329a1cc39047263ea205975ca4",
+      "fingerprint_sha256": "77c84b5dd36db4ce0f15796c918e0d915ae42b122234967a75848ae1a9f053f3"
+    },
+    {
+      "file": "05 livingmyknife - extremespeedinternaldestruction.flac",
+      "duration_seconds": 304,
+      "sha256": "e2f5879a831feceb1a468e750fd3fffac0f0bd7feb8b24f6507e5e61b9a247e7",
+      "fingerprint_sha256": "2fa2e545c055e989021b7345652441d22a84563a08b9d5d27282ab454d5b848e"
+    },
+    {
+      "file": "06 livingmyknife - localmassextinctionevent.flac",
+      "duration_seconds": 320,
+      "sha256": "3422c2ab77f6d8bf3804d7df9044a14608996501df21718e3d590efc51140a9f",
+      "fingerprint_sha256": "f2ae09482314aada08c97c51e2a0c9eb46e50872e9f06112eb04ca76753c81ac"
+    },
+    {
+      "file": "07 livingmyknife - rottingpovertybody.flac",
+      "duration_seconds": 256,
+      "sha256": "41dcf24619bac749f0a8f87bb6024ba850d43af317852b73aa2bb52e5a544381",
+      "fingerprint_sha256": "d87e7cb7bfd292250e0b3e303fdc417afe09c0259f8d0f5234dba94862817c4f"
+    },
+    {
+      "file": "08 livingmyknife - geneticpredispositiontodepression.flac",
+      "duration_seconds": 304,
+      "sha256": "2ba28b82d0fb076480883165d084a81b3f78aeceb0f2406c95c404917b47a25d",
+      "fingerprint_sha256": "867d8df7f4f458513627b3b8967e675392d0856df84a1ca4d6862a036197a52f"
+    },
+    {
+      "file": "09 livingmyknife - ecocide….flac",
+      "duration_seconds": 326,
+      "sha256": "9d5fc7c50fd32d8fa6ae8792797e99ba094bd9267ead15ce686996ea2fd1ad6d",
+      "fingerprint_sha256": "d7e86f3de07a6ac38c432827185f6b8edb305fc0e9c0fc7d659e405a02017082"
+    },
+    {
+      "file": "10 livingmyknife - aa!!+@.flac",
+      "duration_seconds": 240,
+      "sha256": "358dd9e0c2a33a40dda6a1eee59f026632d9d811769b899f917f60ef40a098df",
+      "fingerprint_sha256": "583ce193da4bddf4505de06b0a605c194d6e9efb3c20ef38321c08df70a5ae4f"
+    }
+  ]
 }

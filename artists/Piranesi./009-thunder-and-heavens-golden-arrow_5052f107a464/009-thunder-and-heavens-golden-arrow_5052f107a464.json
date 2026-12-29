@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/009-thunder-and-heavens-golden-arrow_5052f107a464"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Thunder and Heaven's Golden Arrow.flac",
+      "duration_seconds": 3548,
+      "sha256": "767373c6d9653739ef8f36af7d935ce4afdbdaf54568a8cd46a0ee13384c00b5",
+      "fingerprint_sha256": "5052f107a464d025fe90bfbc6fd2c18125f273fde8b6e487951dcf1878bdfbb5"
+    }
+  ]
 }

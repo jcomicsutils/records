@@ -30,5 +30,26 @@
     "archive_org": {
       "url": "https://archive.org/details/web-of-industrial_87197441d7b9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 nothingdreamer & Salzig Noise - Busy Industrial Morning.flac",
+      "duration_seconds": 600,
+      "sha256": "32bcf73867ae4b93459faa401caf15b4aea96138dc8bcc378fb36b02550ccebb",
+      "fingerprint_sha256": "886a990df6829c220d42ccfe4089187dec76fd521fc2a67fe677346e71ceefe7"
+    },
+    {
+      "file": "02 nothingdreamer & Salzig Noise - Exhausted Industrial Afternoon.flac",
+      "duration_seconds": 600,
+      "sha256": "d9beb6cd0c50c9955981b41fa29de0a995973630d1b275804d79dc4bc6e37e12",
+      "fingerprint_sha256": "1356a20762d17a1df05995f261dcdbb019fd7a15884d6a8cbc72b52c01fcf7ee"
+    },
+    {
+      "file": "03 nothingdreamer & Salzig Noise - Tired Industrial Evening.flac",
+      "duration_seconds": 600,
+      "sha256": "a6728482c9332698db54a12486c9c3dde82dbe4b2037a8e36a4856d2d61334ad",
+      "fingerprint_sha256": "96967a881c7bec8739885e15280564aeff604b1a3c3156e12745462ce23a5512"
+    }
+  ]
 }

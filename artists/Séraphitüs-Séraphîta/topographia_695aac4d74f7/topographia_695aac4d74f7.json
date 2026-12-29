@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/topographia_695aac4d74f7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Topographia.flac",
+      "duration_seconds": 1962,
+      "sha256": "51315f153d5dbdf4663918f87bdd35472af72fa0f9a7a8c9bc7fad9bcbdf3af4",
+      "fingerprint_sha256": "695aac4d74f73d68d751dc0d78e398bec8c047a53cb78fae97bb82ae30dfb047"
+    }
+  ]
 }

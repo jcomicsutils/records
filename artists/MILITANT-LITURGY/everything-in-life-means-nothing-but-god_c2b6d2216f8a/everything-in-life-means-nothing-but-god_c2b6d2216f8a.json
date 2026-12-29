@@ -38,5 +38,80 @@
     "archive_org": {
       "url": "https://archive.org/details/everything-in-life-means-nothing-but-god_c2b6d2216f8a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Christian Brown - There Are Wolves in the Shape of Lambs.flac",
+      "duration_seconds": 124,
+      "sha256": "20614ff279a877040511a96650a28f880fc8e5c8176feca35785ac7d5d07c0e5",
+      "fingerprint_sha256": "12ce0e2283fb1da6888e8e60d6822464f14fae5fa2ebeaef82105818e26fcad8"
+    },
+    {
+      "file": "02 Christian Brown - Hyperbloom of Natural Light All Around Me I.flac",
+      "duration_seconds": 174,
+      "sha256": "8e5497f0b0a52577ce599d013eda48f03dd2ac27323490b7e24f05ea3083fdad",
+      "fingerprint_sha256": "6eaef2120786a8ef0d2c344fc571dad74a1fc6d856a30854516e499a0cc3e862"
+    },
+    {
+      "file": "03 Christian Brown - We Have No One Here but God.flac",
+      "duration_seconds": 226,
+      "sha256": "d6153d27faf49cb0d665a9f8d3b4a2a6682c2e10b6bb6ea3a184d266c8cdb514",
+      "fingerprint_sha256": "0d18734cae7c13833d8b91ab5fde3b92763d79a91c0559f9a3d9837c95a21530"
+    },
+    {
+      "file": "04 Christian Brown - Hyperbloom of Natural Light All Around Me II.flac",
+      "duration_seconds": 208,
+      "sha256": "9dd8fc41a85b1e93e94dacaea54bcd153ef52cb24ace9344fa41db5a5f17d84f",
+      "fingerprint_sha256": "025f695bba5ee4ca7836a7eaa2522064e311bda058a063c6025514203d3c8504"
+    },
+    {
+      "file": "05 Christian Brown - Against All Darkness for Once and for All.flac",
+      "duration_seconds": 246,
+      "sha256": "2c091eb85dec019dc35c97e1f4fbf209906d08fc232f4b01269e23c4cda723c9",
+      "fingerprint_sha256": "0aac8d4b8448f509f4e93cd6b81decbe5ed5d823c135a7b8aa010594c3779257"
+    },
+    {
+      "file": "06 Christian Brown - Hyperbloom of Natural Light All Around Me III.flac",
+      "duration_seconds": 200,
+      "sha256": "faabc2b1c86e2188bfea3cdc09259e92359646063edfdc6b227335ddd6f9ef70",
+      "fingerprint_sha256": "424628eeb1cfc531f0343e8dcb9baf035a5018487572533adf6042bf607782df"
+    },
+    {
+      "file": "07 Christian Brown - Purify Me Lord.flac",
+      "duration_seconds": 220,
+      "sha256": "f64b88b218adc481a8c548321051d2f80a2cfa18c00c9c401cb34b0fd4b347c9",
+      "fingerprint_sha256": "45d5bb752f209345c1e3c9d0910d00e0495bc68bb7911497437a6cd5a494da1c"
+    },
+    {
+      "file": "08 Christian Brown - Hyperbloom of Natural Light All Around Me IV (Habitual Sin Being Killed).flac",
+      "duration_seconds": 330,
+      "sha256": "13ca6715dfe2f03015eedb79d01f7e012fa74a884e82460fddba0a648506bf4d",
+      "fingerprint_sha256": "afcc2c7f9f539bee493f62433bea3595d83d56b88d9cc30a88f8e0e776f9ae2c"
+    },
+    {
+      "file": "09 Christian Brown - Super Bright Faith in Dark Places Drenched in Evil.flac",
+      "duration_seconds": 320,
+      "sha256": "90dfe8a086f0118cb5f4b96ef88122a1f39d07aea5f2e41892ea882b6d7e0946",
+      "fingerprint_sha256": "7959ad8776ac0fd5e5ccda422d4ab66be463d3b27846b65ceb68697865ca33ef"
+    },
+    {
+      "file": "10 Christian Brown - Chainbreaker.flac",
+      "duration_seconds": 234,
+      "sha256": "f8a39119c85140e9be76a140c4edf7f22a780550aaa59c898eb604fbe8d3e521",
+      "fingerprint_sha256": "0408237749f5cb346bd090f1d8703b5cddbc9cbe78265994c97f49b4d6e1bcde"
+    },
+    {
+      "file": "11 Christian Brown - Demoralize Every Demon That Comes After You.flac",
+      "duration_seconds": 254,
+      "sha256": "eadcc71f2983bbd97f608f8a1ca6c44419cfeb061a0d17c81f17d8e90437b3f3",
+      "fingerprint_sha256": "192a78177a80bcba6e19d11ab86476b5ae82d9606a0110312531e0a829927e9b"
+    },
+    {
+      "file": "12 Christian Brown - I Will Lay Down My Life for You.flac",
+      "duration_seconds": 307,
+      "sha256": "59d72335af6ad27b6b33af1c644d429a4e076c55ddb8606a5390730a61e134da",
+      "fingerprint_sha256": "5da4d2b1c2b9c8207263b6d7a2202cf303f34e95a7408ce73c061ad8102ca81f"
+    }
+  ]
 }

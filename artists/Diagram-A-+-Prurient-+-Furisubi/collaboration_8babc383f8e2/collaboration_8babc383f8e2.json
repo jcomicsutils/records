@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/collaboration_8babc383f8e2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Diagram A + Prurient + Furisubi - Untitled (Live).mp3",
+      "duration_seconds": 1942,
+      "sha256": "ca5cffdd077813a09c8237644969ea43a02314bf67c9da9e4703cb428c8534c1",
+      "fingerprint_sha256": "8de6d4eaf4ba4e245d094fec0dacbf7111e1d076748f9d5c39ebdee5d9dcf0ac"
+    },
+    {
+      "file": "02 Diagram A + Prurient - [untitled].mp3",
+      "duration_seconds": 1242,
+      "sha256": "422f8e826ab1992d37757e19334326daaacbccd79d24a6d44dcebd5826aea92c",
+      "fingerprint_sha256": "68a7fc1d1b1007f1e3dcc3e65d980dd711e4654fbf4d90583b599f1780967a4e"
+    }
+  ]
 }

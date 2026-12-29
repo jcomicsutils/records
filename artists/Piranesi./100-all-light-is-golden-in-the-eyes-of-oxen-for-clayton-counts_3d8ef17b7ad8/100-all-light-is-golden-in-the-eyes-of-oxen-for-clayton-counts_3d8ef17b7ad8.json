@@ -52,5 +52,32 @@
     "archive_org": {
       "url": "https://archive.org/details/100-all-light-is-golden-in-the-eyes-of-oxen-for-clayton-counts_3d8ef17b7ad8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - All Light Is Golden in the Eyes of Oxen. (For Clayton Counts) I.flac",
+      "duration_seconds": 21600,
+      "sha256": "09e49598c9ea13c13b43a763f59096248d23ead1687fd175a0c8abf2bf80c088",
+      "fingerprint_sha256": "271bd6710734a5e1b163c6284aac3767ec1826c2ad1cb71390ffa523c3631dba"
+    },
+    {
+      "file": "02 Piranesi - All Light Is Golden in the Eyes of Oxen. (For Clayton Counts) II.flac",
+      "duration_seconds": 21600,
+      "sha256": "e5de0f8fff03aa5d1813329e2ef30a686f7442dc9b5ceaeb3a863a4c0ade8f8b",
+      "fingerprint_sha256": "df82ed5f2628a40249fbb429ec2769d7502520dc45c2b79506d5ae0cb149b0fe"
+    },
+    {
+      "file": "03 Piranesi - All Light Is Golden in the Eyes of Oxen. (For Clayton Counts) III.flac",
+      "duration_seconds": 21600,
+      "sha256": "4b6530cedec8250ee9a02a02933324feb7ab3ed235c43dea573ad3dd3bf6a7b0",
+      "fingerprint_sha256": "a412c19bcc40d23c2d4a3e0515f6b41dc30dbe01a7392299e28ea51c4881a720"
+    },
+    {
+      "file": "04 Piranesi - All Light Is Golden in the Eyes of Oxen. (For Clayton Counts) IV.flac",
+      "duration_seconds": 21600,
+      "sha256": "2118b7d1b0c2adf2cd3ed256a0e5c27552c749c44ff164331247f548478c1476",
+      "fingerprint_sha256": "1409de8fe25bfe8f7d28414148debffa1b2f36f601ff8e4ca5f47b7eef1830ba"
+    }
+  ]
 }

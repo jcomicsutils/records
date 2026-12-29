@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/devotion_3f29073cde07"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Devotion.flac",
+      "duration_seconds": 2142,
+      "sha256": "05262abd9d35b0e09895e7c25b4f30f37058439d695b62f5d740b9cc1e68ab17",
+      "fingerprint_sha256": "3f29073cde07191a7aa9c7831921c4c2a1f30636ced57d5f653e6fd275556d03"
+    }
+  ]
 }

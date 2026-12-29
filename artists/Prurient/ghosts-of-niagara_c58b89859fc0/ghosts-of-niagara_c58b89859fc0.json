@@ -46,5 +46,128 @@
     "archive_org": {
       "url": "https://archive.org/details/ghosts-of-niagara_c58b89859fc0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burning Star Core Prurient - Nightmare on Polished Wood.mp3",
+      "duration_seconds": 291,
+      "sha256": "12baa4ec4a0aeda27dd73e57982dabeded0a3ef575ed14cb82631cd1cd912f51",
+      "fingerprint_sha256": "9d0e43586953106b3a7c37b73e94ea363497cc3d690d874c5e542e0bda7e52e2"
+    },
+    {
+      "file": "02 Burning Star Core Prurient - Wheel of Fortune.mp3",
+      "duration_seconds": 286,
+      "sha256": "2d574fc8f596fac0613af1e74d967450b1092d59c08ecf07780448612be493be",
+      "fingerprint_sha256": "a056441eedf197beb2d1a791e1f3ce8d560715ea70273f6de09ce58eea0b5bc3"
+    },
+    {
+      "file": "03 Burning Star Core Prurient - Syrup Slave.mp3",
+      "duration_seconds": 299,
+      "sha256": "ed02595a3b027600d3908cf0208ea281d5009d0c2247cd4216f6d3988873a7ac",
+      "fingerprint_sha256": "f698ed9eebd724008041f35453d12b03e68f263a10c61dd3bde34cf115df0b4f"
+    },
+    {
+      "file": "04 Burning Star Core Prurient - Chains of Wisconsin.mp3",
+      "duration_seconds": 286,
+      "sha256": "04d3623a972ef3c614c1766c51a4c01e8201437f31a2876727fa127fb3c6665a",
+      "fingerprint_sha256": "7b02f1994ae6b14705342439537f04facd022e182810da22d5f1acca8917238d"
+    },
+    {
+      "file": "05 Burning Star Core Prurient - Border Control.mp3",
+      "duration_seconds": 308,
+      "sha256": "5bfd5ae0e41d9ac88dacad5b5ca84413c5f378173841c7c6be24b6b11134c9ad",
+      "fingerprint_sha256": "3d05bf663fab92b87739e3ea572d98cf0b4625be648d691949edf0e4b2cf59e2"
+    },
+    {
+      "file": "06 Burning Star Core Prurient - Confiscation.mp3",
+      "duration_seconds": 284,
+      "sha256": "b0e83652e20025ab9f7e329c92a5ccda92fdc24ed1627b7aa73dc4468a8d0de5",
+      "fingerprint_sha256": "1d7bf3ebabdb9fa1a51a58599d96ea61bb684982e05c76d64b32c9fec14287f9"
+    },
+    {
+      "file": "07 Burning Star Core Prurient - Shame of Niagara.mp3",
+      "duration_seconds": 300,
+      "sha256": "e78d35c7633fc501a7eacc76f026d6015847e9e8e5006c9768a73042fe08cd09",
+      "fingerprint_sha256": "1974188083703bf0657aa0d9c705a47053270b537f9fbf0e152f964e44ff24c9"
+    },
+    {
+      "file": "08 Burning Star Core Prurient - Hydrophiliac.mp3",
+      "duration_seconds": 290,
+      "sha256": "7c8c8a546e45e4a3884d25ce8fb84bb0d7e3f4f9998284ea2c17369b0ce0edd3",
+      "fingerprint_sha256": "aa9cfdc44119cce308c5e99af5feb79989cd2146e04c66b279d56f42e0ecd221"
+    },
+    {
+      "file": "09 Burning Star Core Prurient - Thunder of Waters.mp3",
+      "duration_seconds": 296,
+      "sha256": "f26dced7676b9b0992f0beb5e1a2deabafd47567974abaff1e1782d18e1107a7",
+      "fingerprint_sha256": "a5bc58adb8e8c028148a5fd8969d247b30c4a53aecac81f03ac026af7313a919"
+    },
+    {
+      "file": "10 Burning Star Core Prurient - Preservation.mp3",
+      "duration_seconds": 299,
+      "sha256": "4ee30b6d9dc53217af0557885b5d05216f833f9f99b7dc893ddc14a9714c50cf",
+      "fingerprint_sha256": "9d79bcf568fdf3fc621374023c346159fd7f0f1cc6fe9e21608c23099d546e08"
+    },
+    {
+      "file": "11 Burning Star Core Prurient - Dynamite as an Answer.mp3",
+      "duration_seconds": 304,
+      "sha256": "c8007148e92a9c0caa95baa17a1177c59b414d4d08361b94a56110f98db5e675",
+      "fingerprint_sha256": "c9d0f86c180e3ba2139a5cb33cfaceafb3a46f4f11e8358b7b0b5e0e32cbbe37"
+    },
+    {
+      "file": "12 Burning Star Core Prurient - Commercial Interests.mp3",
+      "duration_seconds": 284,
+      "sha256": "b8a84f3eadc541cca518b1a23226f8cd0bf9f294f3c0df9f03a077db654fb754",
+      "fingerprint_sha256": "4da00e0a0c75363fbf7e611f2f3aa890fa84cb2948dc30a1ba948e7e5771a302"
+    },
+    {
+      "file": "13 Burning Star Core Prurient - The Yankee Leaper and the Mist.mp3",
+      "duration_seconds": 307,
+      "sha256": "a6ddded3df42ac29b7bd37a89f30e9788e255728df7ea42fe862bb561d675a09",
+      "fingerprint_sha256": "a61258b3d549466e3d3cd39b222e785f7c195fab8236a56c81c51c3e717f3e38"
+    },
+    {
+      "file": "14 Burning Star Core Prurient - Bleeding, but Virtually Unharmed.mp3",
+      "duration_seconds": 284,
+      "sha256": "2d9c5b1318c918ebf96f3c6261e43c5f0d51ba25465b652c1b490c4dd7e5a1a8",
+      "fingerprint_sha256": "aa6a53200ffe02b0e0e8dde3bfbd67d8db832ac3617db63b4fbd5321f54fedc9"
+    },
+    {
+      "file": "15 Burning Star Core Prurient - Tightrope Voyeurs.mp3",
+      "duration_seconds": 300,
+      "sha256": "da0a36148dd8bebe095cf6ce77f3308f64bc64edaa713bbaabb0441d932557b4",
+      "fingerprint_sha256": "e43d78d75fc95d9ab777620556f65955445d39cca17b8dfdac71ec34d4cf26a9"
+    },
+    {
+      "file": "16 Burning Star Core Prurient - Super Natural Nature.mp3",
+      "duration_seconds": 288,
+      "sha256": "ca7438dcd58eb7cd707a58702b74db635db38d7054c873a7842263b3ea6c1182",
+      "fingerprint_sha256": "0cdcf5f3ded2f2cc0f672332d91a11796ec0e79304c2a42f341c18704bed963a"
+    },
+    {
+      "file": "17 Burning Star Core Prurient - Gambling Addiction.mp3",
+      "duration_seconds": 281,
+      "sha256": "8d7b1d5619e2ab80c755eb0b1c1caa855b9b210767985c5a21cbb4b04809b716",
+      "fingerprint_sha256": "3ece795176876b55c3cf5444471322a60390e5d0ed66afa4ba728d43c2365af8"
+    },
+    {
+      "file": "18 Burning Star Core Prurient - Spirella Corset Factory.mp3",
+      "duration_seconds": 284,
+      "sha256": "d2f08f9cb35f81524bb8cffe1401d9a5e68b64438afb89f5d248a80839adaa96",
+      "fingerprint_sha256": "0ef2a91a4d1fa5b6308f125c4b1feb6b4bd86264c3589146297b4da24c259151"
+    },
+    {
+      "file": "19 Burning Star Core Prurient - Quiet at the Bottom.mp3",
+      "duration_seconds": 275,
+      "sha256": "da8fe53b9a5991b9971cac02a4f160adf8cdacb31f511773dd2aae1919f49a3d",
+      "fingerprint_sha256": "42f84907dda2e79037cd3e7242f7a5062f6971e52e9c1ca8e663bded5190113c"
+    },
+    {
+      "file": "20 Burning Star Core Prurient - Wind Will Carry Us.mp3",
+      "duration_seconds": 287,
+      "sha256": "b09e95e1ec9d7ad5a928cc82ddec35c7250ca48e3b8b9fa22a611c46bf188985",
+      "fingerprint_sha256": "eb2b6acb67a41882c23f4a9d3976dd31d3a2281429f9257e1fc4a22f3d88c5f6"
+    }
+  ]
 }

@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/ephemeroptera-04_c589e2186299"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Madly Whirling Breathing School.flac",
+      "duration_seconds": 820,
+      "sha256": "aa436a59ffbdabc84db501e48b48ade951924ce43745bd75b88599ce59681b2d",
+      "fingerprint_sha256": "0fe29dc2339d7f4e124cd29c1484e95c2a8727379b80350413619a4db82bc7ff"
+    },
+    {
+      "file": "02 Metal Rouge - Seeing Below.flac",
+      "duration_seconds": 231,
+      "sha256": "fd93e160970ce0fb15e187e4e424ad800e143f12ca0494ab1616e21b5f6e2b07",
+      "fingerprint_sha256": "0bdbd0e597952095e6c1cb6a5f1c3957bfe7e1db5b1885e6719a41fd92702d14"
+    },
+    {
+      "file": "03 Metal Rouge - Leaving the Wind Tunnel.flac",
+      "duration_seconds": 84,
+      "sha256": "73fcfba1bd9af4cac6e6a42d4aa6803a56f9ee5be92b015591c8fff60d02644f",
+      "fingerprint_sha256": "aebf4ae8896db321d8276bb607eede6efa1a1ab6c0d221d3cc758638004cf229"
+    },
+    {
+      "file": "04 Metal Rouge - Seeing Above.flac",
+      "duration_seconds": 712,
+      "sha256": "526d1e8f3d9beec632f469ff3e8025f8c26c424b5a3faffc20e8b8d4681b66e7",
+      "fingerprint_sha256": "aea2d557bd08ad37a759a6697254781a1ce6786d6fbb02f9af36620be723410a"
+    },
+    {
+      "file": "05 Metal Rouge - Compound Eye.flac",
+      "duration_seconds": 596,
+      "sha256": "3d4d0258587fcdba31be08107a4944f44c893b2d6eedb2882a88d72d4dee3069",
+      "fingerprint_sha256": "19cc3a583c9f7d7ab8b4f0299e2ef4dacad6dcedd9b3dcd9e27c82a88a834c31"
+    }
+  ]
 }

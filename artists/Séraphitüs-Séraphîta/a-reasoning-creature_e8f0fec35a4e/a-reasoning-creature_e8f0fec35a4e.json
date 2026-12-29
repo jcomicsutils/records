@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-reasoning-creature_e8f0fec35a4e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - A Reasoning Creature.flac",
+      "duration_seconds": 619,
+      "sha256": "65d3aba956524e5f3102864a5deaff82ba3e7305760d78fc5ca9cc5678443697",
+      "fingerprint_sha256": "e8f0fec35a4e5fe4eeae86aa176aa58fa0a1307379b1a71d8fe786ef1f821860"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/african-division_8243a1fdef15"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Origin of Genocide.flac",
+      "duration_seconds": 296,
+      "sha256": "34c089da5044c53be9bf5bcb5b1781a5981521722a014c2f8e046ebbd7dd2d61",
+      "fingerprint_sha256": "d8d1e375296b165a00d9aac2027822dbeea14fb685b9cfdcef9c35665b23afe2"
+    },
+    {
+      "file": "02 Prurient - Hell Is Real.flac",
+      "duration_seconds": 291,
+      "sha256": "25a360b6c5fd34c46da37d25d22332ad9fada6047df848e546fe1650c5c83408",
+      "fingerprint_sha256": "146a0517f0643c020770a3a7a021833a5833b10dbaa89caa7038dded02a52bb9"
+    }
+  ]
 }

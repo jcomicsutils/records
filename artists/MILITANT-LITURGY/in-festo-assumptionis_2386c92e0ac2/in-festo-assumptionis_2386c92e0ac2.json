@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/in-festo-assumptionis_2386c92e0ac2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Dominus dabit benignitatem.flac",
+      "duration_seconds": 441,
+      "sha256": "f71a3736b871c47d357fceaa392764be85303424c5d5bc8bfa1c6300f37b764e",
+      "fingerprint_sha256": "652b255ea050e9135863222acb491c090f1276ec324226676e7f715768e05b90"
+    },
+    {
+      "file": "02 Fabio Keiner - Assumptio Beatae Mariae Virginis.flac",
+      "duration_seconds": 962,
+      "sha256": "0eb6c4c47c1fd00be5e2332fcee185fcfee5b60ed330b3f717fb5b4bc11cc8e3",
+      "fingerprint_sha256": "12c321c0d80626441649c1315af4ed5baee66eaec4a6e7290b68741f5f90fcfe"
+    },
+    {
+      "file": "03 Fabio Keiner - Domine, exaudi orationem meam.flac",
+      "duration_seconds": 413,
+      "sha256": "49fa56be9e251b3ba4dd0ff32498e52b46ca36536fed19332298776675b18fa5",
+      "fingerprint_sha256": "bee838f03f8b70419ae7ee7a7e368de5d24436c450d3ff19a864ab51f476f79f"
+    },
+    {
+      "file": "04 Fabio Keiner - Christus regnat.flac",
+      "duration_seconds": 382,
+      "sha256": "aa42b784dbdd8af669d92af1f1f6c12ceb5f181f1cae3eb37060757212b15326",
+      "fingerprint_sha256": "e7a2110604089a1c57333aedbc169e9132ff3b54ef92c9f4a3b4c6a2733aa95b"
+    }
+  ]
 }

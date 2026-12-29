@@ -36,5 +36,68 @@
     "archive_org": {
       "url": "https://archive.org/details/fresh-roots_3dd2fc64dedf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 MCL - Canvas Soil.flac",
+      "duration_seconds": 146,
+      "sha256": "069a3f5b5554e9499abfd9e367a6f48829872c2dca2197fe614e2ef780c90255",
+      "fingerprint_sha256": "9b9703b450680c447ed60b88100ac948123582b2b569e4336491624065159760"
+    },
+    {
+      "file": "02 MCL - Aeration.flac",
+      "duration_seconds": 182,
+      "sha256": "cd72e275e7905b747e6e9e1dabf3b7aad9c46a3d4095050f45e0014c4b1ed20c",
+      "fingerprint_sha256": "d03133e7b5aff13764dfbbce60c70612d44ca1b8d1a48d77069a11bfd353d858"
+    },
+    {
+      "file": "03 MCL - Weather Favorable.flac",
+      "duration_seconds": 95,
+      "sha256": "0b78f1100506ade3acd6e17cebd1788c5ab5afa0f9cb90d1809f7b96859d63dc",
+      "fingerprint_sha256": "262f4b58dd96fa4db22a14fff035c891b500e2cb0e34c8fc1294308f21b4dd46"
+    },
+    {
+      "file": "04 MCL - Canvas Rhizogenesis.flac",
+      "duration_seconds": 268,
+      "sha256": "9f67838ca6d69dc9048bb22e0dc4d16d51475076468e03a2c300de833c5435d6",
+      "fingerprint_sha256": "772ce7a522ff385343a8869d6cd7fbfcd41a2f153dd294949e74f73ab47364e2"
+    },
+    {
+      "file": "05 MCL - Gravitrop.flac",
+      "duration_seconds": 339,
+      "sha256": "685a025c2071a291799b957fc9e51f48b9b92b5da5b5cf36846cd13b685d081d",
+      "fingerprint_sha256": "b99d2a4452592bb457e1c2b07cf38b581716a3c0d403d9ae7dd12dc7d607f377"
+    },
+    {
+      "file": "06 MCL - Photoprop.flac",
+      "duration_seconds": 322,
+      "sha256": "6f9c99fb6e18636fa4edf08042f09d0df06810dda6372ca38c17d8c715d821e0",
+      "fingerprint_sha256": "71650cb93f2dfa8b19416a67bdcc0482be67057fefb023bf4b8e4f490d0403b3"
+    },
+    {
+      "file": "07 MCL - Thigmotrop.flac",
+      "duration_seconds": 502,
+      "sha256": "c9dce881b230ff1ce7795c09ed7ed55a7287f28dda4db9ebc589eb989175a1ec",
+      "fingerprint_sha256": "fdaf5e53900fc9546774e0fd1083a1e2e85c627a5eca5f81b9a81a6be73a1a7b"
+    },
+    {
+      "file": "08 MCL - Phonotrop.flac",
+      "duration_seconds": 98,
+      "sha256": "55f90f0b2f03697a92328c519ae7b2b782426e25fc500e3dca74bbb6b5df7fd3",
+      "fingerprint_sha256": "9a4df3582e8057e086768d33e6d089e5dc2ab1815e2b962d7a4528fe1e91b7c1"
+    },
+    {
+      "file": "09 MCL - Ceramic Moss Angels.flac",
+      "duration_seconds": 431,
+      "sha256": "6fee79efbeb04decdf0fa0e041e56df0ef8fdb9535f8aa6410885e35345e7b24",
+      "fingerprint_sha256": "d5cd2ebe2e861d05d5c7598180448796c86b768174737586733e8001302cf5f5"
+    },
+    {
+      "file": "10 MCL - Adventitious.flac",
+      "duration_seconds": 422,
+      "sha256": "e9991059169ddecac308c251d69c9ea6ec682a61a63066c65c5772dbccb79e66",
+      "fingerprint_sha256": "096fc9ea9477cff7abe9a2fb60ea8e53476b5375ea6a6d8f7f3ec55821a31149"
+    }
+  ]
 }

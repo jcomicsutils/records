@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/outside-the-world_e50544c055ee"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Forever.flac",
+      "duration_seconds": 318,
+      "sha256": "ad46d5d8f10f1108058fcbac8f04e273c90a69079ecf28350c97f8122fe8ca8a",
+      "fingerprint_sha256": "54bc196dff856a5401f703fb30851c044884c523c4641e4ebd340fd7a3c3871a"
+    },
+    {
+      "file": "02 Prurient - Orange Flames Ravage the Apartment.flac",
+      "duration_seconds": 290,
+      "sha256": "ab004b13bd2e4ac74e23582c7357cce8947f296056fbe4201d138ba670c83140",
+      "fingerprint_sha256": "12d22dab5b44e8a3424f5f0014bbd02a4f08dd02ac096184bbfdf8bbafcc20fc"
+    }
+  ]
 }

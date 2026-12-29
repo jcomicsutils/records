@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/eleonora_15aba174045d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Prologue Eleonora (Improvisation).flac",
+      "duration_seconds": 1007,
+      "sha256": "e8ab4d528c5813092dc6fa0b7542585001109dc4786e66e61e91a81b43c95c4f",
+      "fingerprint_sha256": "1fb77589f9dc9842af4961387980fa84fad01c746713b0eef4113098d12af34d"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - She whom I loved in my youth….flac",
+      "duration_seconds": 472,
+      "sha256": "380cc4a40504cc7ccaa29a35dce3d4113e1f3cc9f84ea82d92b0b5a612538682",
+      "fingerprint_sha256": "7c5333a2990479f6bcdf2e5929447b2ecf4ea8c0114ebb1451e6040ca56fc119"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - “Sleep in peace! — for the Spirit of Love reigneth and ruleth…”.flac",
+      "duration_seconds": 513,
+      "sha256": "92ce764cb5a73ae7529f860b30f2599bfd835f8819b6850a805699aa804956df",
+      "fingerprint_sha256": "afa10c0efe210b66bd3f3c0ebb3675fe540da29b4c8490ac1bc012d25a2d8f47"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/sedevacantist_8c6f1a788566"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sedevacantist - One.flac",
+      "duration_seconds": 1251,
+      "sha256": "223fc98d817c92f1e858c453abd08a8440e24327e4164091e5591537d28a6393",
+      "fingerprint_sha256": "1a852c5e2157ccdeeb3ed7673af57d12642ccb2f5291c93624974078f51954c1"
+    },
+    {
+      "file": "02 Sedevacantist - Two.flac",
+      "duration_seconds": 561,
+      "sha256": "2d4fef51f292fd7fb1c3074acdcc6486e6716bc060b8838e29ab3a4e418db6ed",
+      "fingerprint_sha256": "24079bb64a9d8b4f7e8d927565792fee72abefea6afc7dfa9f63944e28e35b66"
+    },
+    {
+      "file": "03 Sedevacantist - Three.flac",
+      "duration_seconds": 560,
+      "sha256": "6c94d8a98603d8cf3e1528b78b4db6207e31ba81462ea57cfee525f011e9d6ea",
+      "fingerprint_sha256": "48d35991a844de79cfc1945c6dcbc0d842e66bb9a24e0e46494993f13f5c5a79"
+    },
+    {
+      "file": "04 Sedevacantist - Final.flac",
+      "duration_seconds": 638,
+      "sha256": "a307b54c207a7265f8cd3c0fd4556bb105329259fcad7c5308d68d84724cb5d1",
+      "fingerprint_sha256": "ec808408c1e50f6760a4ca5bc6b891f7bbdbde27464c5a5d0c51c1b4c26cfc95"
+    }
+  ]
 }

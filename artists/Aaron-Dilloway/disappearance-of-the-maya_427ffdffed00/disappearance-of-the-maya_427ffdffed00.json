@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/disappearance-of-the-maya_427ffdffed00"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Aaron Dilloway & Prurient - Disappearance of the Maya (Side A).mp3",
+      "duration_seconds": 301,
+      "sha256": "a61bc7080998e96ab795cd3f2899d900791d1f1f71b013da90e5154590faaa85",
+      "fingerprint_sha256": "4514ade4a628f46d3eed844a19241d8bdc64f512bfb9538d45e12a835a1339a2"
+    },
+    {
+      "file": "02 Aaron Dilloway & Prurient - Disappearance of the Maya (Side B).mp3",
+      "duration_seconds": 300,
+      "sha256": "69b0236c3881976f57cdb6aa3af5090b114a6460dccbd523644f524ffa16a640",
+      "fingerprint_sha256": "3163ef54a9bdfcefd1fcb17b3125dea763c8743cdf5c19800648919cf59f3c59"
+    },
+    {
+      "file": "03 Aaron Dilloway & Prurient - Disappearance of the Maya (Side C).mp3",
+      "duration_seconds": 300,
+      "sha256": "125549dac318f02736e6ab4e8c2565f2c7908a791a4c1dc1467814e4b0b88165",
+      "fingerprint_sha256": "b34fc1f9245b1ecb5ec43b86c106ff06365ba6a1ff5e7fd3ae14a673f048ac5c"
+    },
+    {
+      "file": "04 Aaron Dilloway & Prurient - Disappearance of the Maya (Side D).mp3",
+      "duration_seconds": 300,
+      "sha256": "538e7f8f793515113a93c47332a59293b7335438c928734faf755659c0eeea0c",
+      "fingerprint_sha256": "542a18f8f6da61a87f11465d761d5e00ea9cb8987077e3e7a0301c57e4fb9022"
+    },
+    {
+      "file": "05 Aaron Dilloway & Prurient - Disappearance of the Maya (Side E).mp3",
+      "duration_seconds": 300,
+      "sha256": "32bf411209076972e508048246300efe2e7895e0e6ed900fd288a3ec3a586e71",
+      "fingerprint_sha256": "3f22b04358bb19a100e4e5a90f268b7cb715bdbb37dd9ac03a97a1fa85e31314"
+    },
+    {
+      "file": "06 Aaron Dilloway & Prurient - Disappearance of the Maya (Side F).mp3",
+      "duration_seconds": 300,
+      "sha256": "694e26cc37d8e432befedbbd625fc7dbc5cd29ee4b17c0c57f7d586560bfa985",
+      "fingerprint_sha256": "c668516ebf4149eafdbf9aef165a49509f9f0dc0f853aa3d7e4250578f8a3a13"
+    },
+    {
+      "file": "07 Aaron Dilloway & Prurient - Disappearance of the Maya (Side G).mp3",
+      "duration_seconds": 299,
+      "sha256": "3ca8bd9e354e456ff940711a24049d193223653d62cd54e389f2d07ed27ee207",
+      "fingerprint_sha256": "983e685aa788227b887210ebd23f8213361e1d5c39d2ab712cb305090024537b"
+    },
+    {
+      "file": "08 Aaron Dilloway & Prurient - Disappearance of the Maya (Side H).mp3",
+      "duration_seconds": 300,
+      "sha256": "0bf104b8baa04b46213da1716fe26d7a11189142b9d3aa1f370a52a4b1f9fd9b",
+      "fingerprint_sha256": "3e0121f4bf56a0220315941dafc7f083ca426cdc94534843843cd7733f85ab71"
+    }
+  ]
 }

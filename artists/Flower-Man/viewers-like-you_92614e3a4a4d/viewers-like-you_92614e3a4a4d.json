@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/viewers-like-you_92614e3a4a4d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - [untitled].mp3",
+      "duration_seconds": 858,
+      "sha256": "3b8be379b03b61cdb1162784c00bf55f55e7e95f734b0e05f522965bc5a8364c",
+      "fingerprint_sha256": "64ef402d73942549b79ccb90d3903a1097f8e32f173fa6843208d6c99c0c962d"
+    },
+    {
+      "file": "02 Flower Man - [untitled].mp3",
+      "duration_seconds": 811,
+      "sha256": "c7946c9eec7c1f04d4ee9c2cfb88c2955b9ddac7148c8c58b87ceb597a0f8cb2",
+      "fingerprint_sha256": "efaf7c0b57e512e8160aa4866f8866825e50d7a163cad16dd2014505fd326beb"
+    }
+  ]
 }

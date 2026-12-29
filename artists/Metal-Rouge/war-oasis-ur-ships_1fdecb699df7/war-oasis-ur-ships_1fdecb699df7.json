@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/war-oasis-ur-ships_1fdecb699df7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - War Oasis.flac",
+      "duration_seconds": 732,
+      "sha256": "7c0d996cec5751bdfa53d4456ac0857b974e095d1a3ed78d8d3f0b68cedba6a2",
+      "fingerprint_sha256": "c1765723ce0591d8df9cf06c9008957889152696902b8e1827f38b7c87624859"
+    },
+    {
+      "file": "02 The Strange Girls - Ur Ships.flac",
+      "duration_seconds": 701,
+      "sha256": "7a7316ed6c3dad4732ca9e8f86b17be9d5313548e7a55ad8f90a639c4640f853",
+      "fingerprint_sha256": "124701864e1843efd3af7083a73005c76bcfc988e35ffba2146975fa8de80dda"
+    }
+  ]
 }

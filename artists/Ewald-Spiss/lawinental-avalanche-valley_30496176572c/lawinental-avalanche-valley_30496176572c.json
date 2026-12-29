@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/lawinental-avalanche-valley_30496176572c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Einstieg - Entry.flac",
+      "duration_seconds": 138,
+      "sha256": "d634526becbac5e11db554682ac042aca5787d3bd3b152897de8adf3ce77425c",
+      "fingerprint_sha256": "ecf30c43e2785654aae0d90e2e4d199e4487353d52fb978eec1c37f16fee41f9"
+    },
+    {
+      "file": "02 Ewald Spiss - Beim Wasserschloss - Water Castle.flac",
+      "duration_seconds": 356,
+      "sha256": "98e3261e8aedc7011d48b7ada5e251e5a89f3679ca93c7470c1c5edb9bd3b426",
+      "fingerprint_sha256": "5c396531377975ebfac91f2c6bac93e36078113a73cb010d2c5e78b58bde113a"
+    },
+    {
+      "file": "03 Ewald Spiss - Ächzen in Den Bäumen - Groans in the Trees.flac",
+      "duration_seconds": 446,
+      "sha256": "89b035a1d22931b5b6ede05fbb3a35ea8a53d28a57c1ce5c00de7668dc3d6057",
+      "fingerprint_sha256": "380a848b8425c567cef0a027003a9782bb83bcc8990aa7ec680fbe3f324f5b56"
+    },
+    {
+      "file": "04 Ewald Spiss - Wasser weiter unten - Water Further Down.flac",
+      "duration_seconds": 180,
+      "sha256": "48a6efcf08cf0eef87b56b5157aadb51ebead38dd634738d2800a66a97ec360d",
+      "fingerprint_sha256": "746c9bb82af7814acc72c746bc8acd9524302bc581808a28e4228235a80dd39f"
+    },
+    {
+      "file": "05 Ewald Spiss - Von Blumen im Wasser - Flowers in the Water.flac",
+      "duration_seconds": 272,
+      "sha256": "533675e46741ec26b987879ed8278729e9fe9746f0350caf27c8098934ef94d7",
+      "fingerprint_sha256": "2b83179f0b73e6b80da398b95240d53765a034120bcb7252436430af29618e51"
+    },
+    {
+      "file": "06 Ewald Spiss - Von Eisen und Stein - Iron and Stone.flac",
+      "duration_seconds": 230,
+      "sha256": "7ab488f3b1a10849166a88310e717e8ceaf9fd08d17f358c8f09d82ff4ba6aaa",
+      "fingerprint_sha256": "5cf99bbcd7d93d01c26c44c88d91a5d1485125399561ab5bf18ee3ed53089d8d"
+    },
+    {
+      "file": "07 Ewald Spiss - (Geborgenes) Erz - (Salvaged) Ore.flac",
+      "duration_seconds": 234,
+      "sha256": "bc8a22827b08d83ea57dc5c13369dadddf1178e24e6fe65a6262e6e0921650b0",
+      "fingerprint_sha256": "9873378b351fbe238794dbc342bdd25a41b8bcfcc42026b68cdcf388d7a4fca1"
+    },
+    {
+      "file": "08 Ewald Spiss - Viermetall, Version 1 - Four Metals, Version 1.flac",
+      "duration_seconds": 351,
+      "sha256": "f6df2d31416a82d3140e62f1bca4a40e61d693ba6f71ab8fd18362af56af2f57",
+      "fingerprint_sha256": "af7ccf3dfe77aec564c34bfb5a8b96da66e01aaa167a9f12ce05bd57ba5321aa"
+    },
+    {
+      "file": "09 Ewald Spiss - Fiat Es Geschehe - Fiat It Happens.flac",
+      "duration_seconds": 265,
+      "sha256": "526473d2ed432d7833d0967e9af1db3a2125ff139817ea0240cdc8304686a9f6",
+      "fingerprint_sha256": "ec046c1901793f075513233bff787d2109ee1dededda418f5c84a06b9905c17d"
+    },
+    {
+      "file": "10 Ewald Spiss - Viermetall, Version 2 - Four Metals, Version 2.flac",
+      "duration_seconds": 481,
+      "sha256": "f7e9a560cfa962fd40d5339b06ea783bc39cd0911d2a7b95df002fa27b24893c",
+      "fingerprint_sha256": "e03e0fc4e41b41ba92aa487bc9fa43bc7a0fcf0104c13aff065ddb48f316a054"
+    }
+  ]
 }

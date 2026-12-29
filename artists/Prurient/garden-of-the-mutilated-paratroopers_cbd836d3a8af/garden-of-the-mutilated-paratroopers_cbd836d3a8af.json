@@ -45,5 +45,128 @@
     "archive_org": {
       "url": "https://archive.org/details/garden-of-the-mutilated-paratroopers_cbd836d3a8af"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Ocean Skin.flac",
+      "duration_seconds": 168,
+      "sha256": "93b3657528b753e8fc5f4c3f0a49b17d22487eb271976e00cb58643e9f0281b5",
+      "fingerprint_sha256": "3ab3bf13cd2e8fc26fe6a35ce27cb2d92d756d60b314188e67d64b08151017b4"
+    },
+    {
+      "file": "02 Prurient - Overlord Meeting.flac",
+      "duration_seconds": 88,
+      "sha256": "8604c31f450d6dcc86da8a989f44ede6a0e992fdb21377af46ceaa3b3f1077ef",
+      "fingerprint_sha256": "5c6f430b2262a937101a64fa3a275160ce5ee3b0f21ef8fa45217bc00e81085e"
+    },
+    {
+      "file": "03 Prurient - Sex History.flac",
+      "duration_seconds": 90,
+      "sha256": "ef507c8a95e086ac2b71891d01573c681556fd02bc1e95312b1e1ea6f0ebe31a",
+      "fingerprint_sha256": "d08ad1bd1362a3e49db8969a260c70ae1b04c8ad54e5523c2e49055a4c286486"
+    },
+    {
+      "file": "04 Prurient - Screaming Eagles Airborne Graveyard.flac",
+      "duration_seconds": 144,
+      "sha256": "f4f5b402a55759c05ac5eeb915126c8374e7940df412092f16566946e24e05c7",
+      "fingerprint_sha256": "3a074aac198ffaeb96fc1ea242445f88559a81fe344f9f45c7109b9f1f0dbb4f"
+    },
+    {
+      "file": "05 Prurient - Spreading Rotten Winds.flac",
+      "duration_seconds": 106,
+      "sha256": "c57669e504b6cb58f7cc1ec0c9347677f6924c5d9adabaa17517789c39ae08c5",
+      "fingerprint_sha256": "905b5fc12020bcf569d6d18fedb7b7399fc0f34c89e4f5c63406b068aad3cbed"
+    },
+    {
+      "file": "06 Prurient - Everything About You Comes From Him.flac",
+      "duration_seconds": 46,
+      "sha256": "8ca5b3a1fb23e1d7d840bba8e0e293892b6d65ece0ebe3e61f519c104d78aa65",
+      "fingerprint_sha256": "5ceeeef88ac89fc5d58555d2cd6fe9efd11976142381efc9cca8c03cd773a35e"
+    },
+    {
+      "file": "07 Prurient - Spring Birds Die in Uniform Pockets.flac",
+      "duration_seconds": 235,
+      "sha256": "b101840f18bcff15cd62d99e5cca2681b21dd3c012bf6b0cee0be10b9f628a32",
+      "fingerprint_sha256": "114b6e505c8386e20aa9fcc9bfb8442c469674efb1bb8cff711466053130ab7b"
+    },
+    {
+      "file": "08 Prurient - Soul Device.flac",
+      "duration_seconds": 85,
+      "sha256": "461b3815c70b82ec5dc38bf72258dee9aaf23662fbabe45d5d62978ac9492618",
+      "fingerprint_sha256": "2f2a97a84b5d9d2c6d9510cbdbb7815c1a24feacc0de5e3a50b85a7cc5a4e9eb"
+    },
+    {
+      "file": "09 Prurient - Deathrow Messiah.flac",
+      "duration_seconds": 147,
+      "sha256": "54e458a6e6aa8f3c55594cfc4da17b16b0ea824602e7e316c3cfe0d6b0deee82",
+      "fingerprint_sha256": "f66922c73a7133b99fa1c29fc13e677bf3c4b9b018c0e4bafcca40432d6b6920"
+    },
+    {
+      "file": "10 Prurient - Lie Detector.flac",
+      "duration_seconds": 83,
+      "sha256": "4676839d3c6bb25a6afd117d4e5a62072dbb34d7ad14852938e8b476b7a48b0b",
+      "fingerprint_sha256": "955aad5624f96378f3716b29d1c3a0a4bccd216e50c713646831024c5f57e212"
+    },
+    {
+      "file": "11 Prurient - Airborne Electronics – Breathing the Air of Dead Men.flac",
+      "duration_seconds": 114,
+      "sha256": "750d6f914d6f44f09bf7bdcca3435ef4f384fb76eb0c7107eac866832f6396b7",
+      "fingerprint_sha256": "26a897d50c14d70dcfd4a8cf2b079780f9f77cdca446b4912c7bffae5c4683b0"
+    },
+    {
+      "file": "12 Prurient - Die Continually.flac",
+      "duration_seconds": 66,
+      "sha256": "eda36cf9683e27fd61495f3c766a4cfd5ac0fe301d0692813e03a42c2ec4abbc",
+      "fingerprint_sha256": "1f6cc1f309a71b68f53569b1aaef314ccc2915a373404694c750a3b058553a98"
+    },
+    {
+      "file": "13 Prurient - No Ribs and No Dust.flac",
+      "duration_seconds": 133,
+      "sha256": "055e931f3a8f8c4d31c97f965f42d6479611e7b28bc84a2b78eded5f198624ce",
+      "fingerprint_sha256": "3d026c0164d46a1e8a63af5879be860765e93191e198255c4e18bebca1c5a74a"
+    },
+    {
+      "file": "14 Prurient - We Must Follow Where the War Goes.flac",
+      "duration_seconds": 138,
+      "sha256": "f7087c941e555c7eea2c71067992b9ba3b5ecbab363342d7584c94da58e2b884",
+      "fingerprint_sha256": "3b595e37ea5830c3620776f24827e2d4e4f396779a43c4fbded41d2d991ed42d"
+    },
+    {
+      "file": "15 Prurient - Consuming Mythology (I've Been).flac",
+      "duration_seconds": 27,
+      "sha256": "015fe6d0cb639622b9223cf952a60515291a3bffdbbf672c7bc77b663a65c627",
+      "fingerprint_sha256": "82d8551671b23ea34e507798f39c082df8ecdbd26342a4973c8db4bcba5e5e3e"
+    },
+    {
+      "file": "16 Prurient - Without Resurrection.flac",
+      "duration_seconds": 139,
+      "sha256": "97a10976f0526f25a113a123cf3cd077bd8e0a35966c0ab80e47d638aea105b2",
+      "fingerprint_sha256": "0b96c48bd26fa60475ba24327cf173dfb93c9529882852887c3c74ea574d5e7e"
+    },
+    {
+      "file": "17 Prurient - No Foreseeable Future.flac",
+      "duration_seconds": 131,
+      "sha256": "7245c88a8929f6de2b42392de9f0307e7eaec060eca42927d0de61b49d32b8cb",
+      "fingerprint_sha256": "515d83b99f897bc49fc399341ec0b794ecd67a83d391861806db550f3ba38c97"
+    },
+    {
+      "file": "18 Prurient - Franciscan Friars Hide the Body.flac",
+      "duration_seconds": 188,
+      "sha256": "220e6142147004c44fe93fff4e239904136038069c61384b4adc0b0d8d706bec",
+      "fingerprint_sha256": "7bc8c847faea380b9bcb12798de151cdb91e96c5323e1f0c9bb9655eeedfa2f3"
+    },
+    {
+      "file": "19 Prurient - Neptune Death Row.flac",
+      "duration_seconds": 168,
+      "sha256": "a7fe42dad79d452e80ba2b73a72886cd1771ab5678d15287c60970cc6140fea5",
+      "fingerprint_sha256": "0f9f5ee3c490ba4c2b07815721e84a4c9d6fea6df61f8c8f6eb8d0531460e461"
+    },
+    {
+      "file": "20 Prurient - Water Skin.flac",
+      "duration_seconds": 77,
+      "sha256": "ae371ab55d354170338f401ad58b551731fb344416575dcdaa6b41631d45bf24",
+      "fingerprint_sha256": "7a43407f516ed72b49df59dfc23afedbfbf944cecf57019167a6b2177c171d7f"
+    }
+  ]
 }

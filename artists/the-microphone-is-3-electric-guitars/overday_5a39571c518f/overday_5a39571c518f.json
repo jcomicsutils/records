@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/overday_5a39571c518f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 the microphone is 3 electric guitars - Overday.flac",
+      "duration_seconds": 698,
+      "sha256": "52260975c55a478d42226d20679e36da9fa9791174faccc3965f5b079758bbf4",
+      "fingerprint_sha256": "5a39571c518fdbe962b503b53ad4aba86b3cbad7eab5f1a13588c24569a32bec"
+    }
+  ]
 }

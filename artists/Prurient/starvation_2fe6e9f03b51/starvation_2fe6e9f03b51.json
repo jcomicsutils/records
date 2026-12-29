@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/starvation_2fe6e9f03b51"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - The Bones of a Saint.flac",
+      "duration_seconds": 301,
+      "sha256": "6803b2236ba4268cdc0dc22c404f28997abca5dfa83b717ede64c68e3befc43e",
+      "fingerprint_sha256": "bac622af856b27787e0380fa78dd35d043161bd9ab85cf4b816f3fbf8a35568e"
+    },
+    {
+      "file": "02 Prurient - A Very Small Person.flac",
+      "duration_seconds": 281,
+      "sha256": "68476829c3ea1e21071411731683e982a828e44af4f28eea15f912a13b6b1559",
+      "fingerprint_sha256": "69faede0b3d1c6e55c468ae72dd8adfc17a0a0a317f9c7c1f4b76ec75ec84a51"
+    }
+  ]
 }

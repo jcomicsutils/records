@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/sunny-side_3391076dc961"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Safety Net Bruise Recognition.flac",
+      "duration_seconds": 991,
+      "sha256": "3623ffb815ec44172c6647b63ed06e0013fcaa9a1b24e3f0e026df5611b6a9e3",
+      "fingerprint_sha256": "837eb6df78aa4cb61c4d0e133e64705b3e902274c470238fe88e76f618588fb4"
+    },
+    {
+      "file": "02 Angel B - Pretty Face Broken Face.flac",
+      "duration_seconds": 1227,
+      "sha256": "3ce54703b19ff714870c4c0eb6389955d957efda286b4546fa964e26ec835626",
+      "fingerprint_sha256": "3d4a97a57825af7e1d5f3933634c78738f1aab22f9dc5c0be4c13854dbc43eab"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-libation_09bdd9a628f6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - A Libation.flac",
+      "duration_seconds": 461,
+      "sha256": "9ae393bea3e259096d3e822d6cf4769527c00ed0bb4597cee0b14c768a577c1b",
+      "fingerprint_sha256": "09bdd9a628f67ac668b59a96ad5ddf325683920c22d183636dfce30d52ab871b"
+    }
+  ]
 }

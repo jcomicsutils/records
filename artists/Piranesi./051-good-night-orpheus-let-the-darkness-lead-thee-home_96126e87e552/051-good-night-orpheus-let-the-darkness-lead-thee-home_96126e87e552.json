@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/051-good-night-orpheus-let-the-darkness-lead-thee-home_96126e87e552"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Good Night, Orpheus. (Let the Darkness Lead Thee Home).flac",
+      "duration_seconds": 2591,
+      "sha256": "5ba91dc026115be0363dc65685e29526969dd592fce8385a00febb194dd225ff",
+      "fingerprint_sha256": "96126e87e55257fe4eee0e3eb4978cd86d5c8478c9ef69a4b16404df7c7034fe"
+    }
+  ]
 }

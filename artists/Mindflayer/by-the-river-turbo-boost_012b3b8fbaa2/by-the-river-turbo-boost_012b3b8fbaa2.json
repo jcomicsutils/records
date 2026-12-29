@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/by-the-river-turbo-boost_012b3b8fbaa2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - By the River.mp3",
+      "duration_seconds": 244,
+      "sha256": "646877bb5d88e5ea1b47409a407880d7ceca45ae1ac44418cd098583b78cd676",
+      "fingerprint_sha256": "41538f58181ec9aa85ad19081815ddc993b1827423001ef1d9c76e54d2657f70"
+    },
+    {
+      "file": "02 Mindflayer - Turbo Boost.mp3",
+      "duration_seconds": 208,
+      "sha256": "a8a7efd2e1870a3beb7b2f07cf22e52226cb86ce81fb9aea952d87fbde77ae78",
+      "fingerprint_sha256": "37f3d7ed19351e05eeb56e451e5b5073ba0f36175d558dd4cbbd781b272cd132"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/fulfillment_dc6a9296b054"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Fulfillment I.flac",
+      "duration_seconds": 1790,
+      "sha256": "8e92d69bf0c712f7a70d3bef61e70ff535c9dcb35607e2dece6df3bea43ecbbf",
+      "fingerprint_sha256": "3ea9f93209ccb38d3a63d28653cab5c136ada25a1dbdcd73ef50d56f4d753dac"
+    },
+    {
+      "file": "02 His Haunted Humming - Fulfillment II.flac",
+      "duration_seconds": 1790,
+      "sha256": "971efce0520443e3daf0bedbc536056c0aa67651faabc1e085a2d1f50c11c7ba",
+      "fingerprint_sha256": "7a02e245b5773fcf543d6b2b1bafae0a3f98f1b723c320a1bd7b58edec03be47"
+    }
+  ]
 }

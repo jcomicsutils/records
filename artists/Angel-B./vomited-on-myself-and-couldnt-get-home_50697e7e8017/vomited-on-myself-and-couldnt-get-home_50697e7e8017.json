@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/vomited-on-myself-and-couldnt-get-home_50697e7e8017"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Incapacitated.flac",
+      "duration_seconds": 1591,
+      "sha256": "e642461851c822646b7f682d64aa6eef1c61fb212849f92e5b8aac24608c7fa5",
+      "fingerprint_sha256": "0a61cf8a73ba3e8bb7d5b7f286db7d8bcbb258f2706dfc7083f82ce9e74b642a"
+    },
+    {
+      "file": "02 Angel B - Self-Destructive Thoughts Are Winning.flac",
+      "duration_seconds": 1476,
+      "sha256": "b24261f3af1ba8986af3bf68c2b9d8cf00e551ddd151b027212458afef47b90d",
+      "fingerprint_sha256": "827a8f725a7950f62336b7fc3a2e5c73f14198cf383e4264ebf7a60f95a6dedf"
+    },
+    {
+      "file": "03 Angel B - Vomited on Myself and Couldn't Get Home.flac",
+      "duration_seconds": 1880,
+      "sha256": "4d7b04e1c22d43cd9df4551b628d70e4f4631907e2e9593b506a85af180c74f4",
+      "fingerprint_sha256": "63ba184189857eb1d69f89a7ee670a8e71254a3e978b752bbcced7ca4008509e"
+    }
+  ]
 }

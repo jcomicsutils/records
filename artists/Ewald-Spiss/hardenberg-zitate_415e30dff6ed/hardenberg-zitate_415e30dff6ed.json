@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/hardenberg-zitate_415e30dff6ed"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Zitat 1.flac",
+      "duration_seconds": 931,
+      "sha256": "2c2d1934c014d98c16be49a7ea987a7afff608c16c8b8f1ea47d155a1ef2d153",
+      "fingerprint_sha256": "3bfbc5287b7462753e4aed0e7a61be65ab32f22a0ae303a8093973ceca9fcfe8"
+    },
+    {
+      "file": "02 Ewald Spiss - Zitat 2.flac",
+      "duration_seconds": 724,
+      "sha256": "ba8f68c5ee57ff638a35bac40c6bbb0809c81e4e7f04bba57436188538a9328b",
+      "fingerprint_sha256": "8e98e294d4e6ec7a2b9aa4bded14a2e77e6bcac92a6e422a6e2a35f0d94ead8d"
+    },
+    {
+      "file": "03 Ewald Spiss - Zitat 3.flac",
+      "duration_seconds": 462,
+      "sha256": "c53cb413674f3c59603f83c1f4c21680fcb6f84c975c08424586a03d0d5c7e57",
+      "fingerprint_sha256": "bc9f497f237cc2da35c900a2c576113de5fa9b369bf374f2dbc39e4febc9fca3"
+    }
+  ]
 }

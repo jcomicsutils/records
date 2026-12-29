@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/failure-to-resurface_6c9990a96b4e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 NIGHT PORTER - SIDE 1.flac",
+      "duration_seconds": 615,
+      "sha256": "c57f5d353cc562d0f2ec92e5763bd6f88d2f382c1b138775e5d27f6e484adb55",
+      "fingerprint_sha256": "178f649895be70e4d513a96418c9a64e69a1881aea60661bb6def95e056c91f8"
+    },
+    {
+      "file": "02 NIGHT PORTER - SIDE 2.flac",
+      "duration_seconds": 602,
+      "sha256": "0b6ef87a5f3ea8c620b314ce3026d59d0e1e6d2adc74e1c44984399bbe1e95d8",
+      "fingerprint_sha256": "df3ff48b2cf9f2f6543e982aa7f5a7540cd6f1e750355fdbc2889d2bdd61bf0a"
+    }
+  ]
 }

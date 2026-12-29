@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/republican-trees_778fa0f28d67"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Perfect Failure.flac",
+      "duration_seconds": 1051,
+      "sha256": "eccb5e83afceb4720dac982f7ab984f90362ebd7002b148093e25eaf63d240c8",
+      "fingerprint_sha256": "c2072f48bba27a79f897e86b8836369559ab3eac380de7300d1ff4208c59cc2f"
+    },
+    {
+      "file": "02 Metal Rouge - Sea of Ohkost.flac",
+      "duration_seconds": 355,
+      "sha256": "be8b7fc62129fcaa81cd1ffe2fddc65dfe899db5e242d60186ee6c8e086ba67a",
+      "fingerprint_sha256": "1c09aad756ceed6b3cbe96315fd24f8b9144b68828a9ed0c392806bc3a9fd14f"
+    },
+    {
+      "file": "03 Metal Rouge - Lite Storms.flac",
+      "duration_seconds": 756,
+      "sha256": "65ef3757f667ef81f5ec5a111e1bd5b8a082c7b0ac151c2e93892262148be6bf",
+      "fingerprint_sha256": "7d1531bab15b2fa8e6adf6c282264ee047a5b6e20d70a0543cb142658e5b2452"
+    }
+  ]
 }

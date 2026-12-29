@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/annihilationist_a4d84e35e217"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Fallen Shrines.flac",
+      "duration_seconds": 659,
+      "sha256": "dfa4e187ac7e7ea5355f304001932b2c3ce3464b22d7fbd7e25d9251f79c0a20",
+      "fingerprint_sha256": "50299be44db413bfac6bae13f087777641111deed972d4410ab9b478313e470b"
+    },
+    {
+      "file": "02 Prurient - Figures Stand Out From the Background.flac",
+      "duration_seconds": 658,
+      "sha256": "07237e367f0c73415cdf78172687da7a3541b10c734b31fa43262af55cbff1e7",
+      "fingerprint_sha256": "b9b6ef99c24a50fe8eb561d3afdd8e541fa72f7703a48cc0f5881a1c32023ba9"
+    },
+    {
+      "file": "03 Prurient - After-Life Pyre.flac",
+      "duration_seconds": 645,
+      "sha256": "b23a0a0f79414e44114e662188b54c9b1889f008b730e414b8feb7db9caf3422",
+      "fingerprint_sha256": "9c8d25fcf3dfd9ca6644079020d33540bf40d712ba21e39544cc936dfa90b6ab"
+    },
+    {
+      "file": "04 Prurient - Personification of Eternity.flac",
+      "duration_seconds": 630,
+      "sha256": "49582136e131882caf0388770775f2e6884b773c0c85d70f12f282126c947910",
+      "fingerprint_sha256": "38a7345665bd518d7371992f0633a545654a96baf62099e0cb2e8da4f523f601"
+    },
+    {
+      "file": "05 Prurient - Subordinates Erected in Niches.flac",
+      "duration_seconds": 479,
+      "sha256": "06f7efc5970c022aba626824f3d5444dbfdd0e5043c4d9ffc1faebd01e73c12c",
+      "fingerprint_sha256": "b7413afe5f4c56b4d384ce986fd205f5f8aa859dcdce88b5fe806fe2a8c09095"
+    },
+    {
+      "file": "06 Prurient - Vines Grow Through Columns Atop Successors Ashes.flac",
+      "duration_seconds": 293,
+      "sha256": "5898d7f555574e438ae5e775aab32425beaf03f54d477641cd779826202ecdc6",
+      "fingerprint_sha256": "4ec126f4cc8df0561f124250fa5465b7e3fa902d3b549d8dbb1c6ef60085c7ae"
+    },
+    {
+      "file": "07 Prurient - Emperors Corpse Enclosed in the Plaster Wall.flac",
+      "duration_seconds": 235,
+      "sha256": "a1348a8898da48ce4bdbc7fb5b666cb56b8ab803e8c5bf84373e46d6b7387971",
+      "fingerprint_sha256": "32481329bb81e034fa13080ae41702b859ac2ff128cf2291391fbada2b723ae5"
+    }
+  ]
 }

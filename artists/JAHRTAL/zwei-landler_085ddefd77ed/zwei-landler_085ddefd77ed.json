@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/zwei-landler_085ddefd77ed"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Der Kugelete.flac",
+      "duration_seconds": 297,
+      "sha256": "f5614c5243691e443cc6ba183ef3dac0aac6c4c0ecb3db192cdf47066429b67f",
+      "fingerprint_sha256": "21d0cc551b29264b2ed3b2a04d30697204808654c5c1186a5cac1a100070344d"
+    },
+    {
+      "file": "02 JAHRTAL - Der Stricker Landler.flac",
+      "duration_seconds": 349,
+      "sha256": "57b73159bdb2e4941d0d1fc14785bda2f639cddafca54baa6a3c764c4b289bb9",
+      "fingerprint_sha256": "ab368616c0246e221ed6456bb24aa3bcb8c8407db5fedc94e42785da62950c35"
+    }
+  ]
 }

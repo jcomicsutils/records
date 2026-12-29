@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/ocd_45a5bb8338b8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Pen.m4a",
+      "duration_seconds": 1954,
+      "sha256": "5233911eebfe69afb51dfbd39945209d538e1b4a060d6a2ecb18546a79748924",
+      "fingerprint_sha256": "35b90315294802ecf423ad5eac193945663c435aa26c78b8ee4410abd5b3427c"
+    },
+    {
+      "file": "02 Prurient - Dryer.m4a",
+      "duration_seconds": 1953,
+      "sha256": "7e1646bdc9e263058bf1818e24dd021721788791fa64d3a8d516de5fb8ac3ae2",
+      "fingerprint_sha256": "c4f72c9817d57e88f2ce086255cd05644123d8cd6aa286914b71afa01729f07e"
+    }
+  ]
 }

@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/under-the-volcano_bf8bce30e8c2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Only in México is Death an Occasion for Laughter.flac",
+      "duration_seconds": 104,
+      "sha256": "b0093f55d56122beaa23fb5c00954a4f4b8f7ee247de9c6c3fbc8dc22d98f04b",
+      "fingerprint_sha256": "beb18ee6ede3387b9e6402295e5e377894e5b6a64c057368a17c9ed4801f804a"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - One Man’s Drunken Descent.flac",
+      "duration_seconds": 413,
+      "sha256": "1ff3b01b6f77cae7d5c412da82f0a338093885d1d5bb87d3bb81f0cb53825c23",
+      "fingerprint_sha256": "06ce7b5c471c95cb3432e9d5285a757b0de7a9e8a87e9825c7539ba4a53e154c"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Noche de las Calaveras.flac",
+      "duration_seconds": 166,
+      "sha256": "9993a399af561857ebd1cfea3e6ede13d1e872f9b56c240bfa5a74769870a89a",
+      "fingerprint_sha256": "8dba4f9167e5ca0ac203f6138c18580dbed99a235d664531c00de40b725a51b5"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - The Abyss of Too Much.flac",
+      "duration_seconds": 141,
+      "sha256": "872c48d86b03ea111bbc46b29ab27a464156084a54ee2c0590382bb53ba420b2",
+      "fingerprint_sha256": "935429d4880befae78f289bc5bd004722e1769f98b6a9fd7a0e9a8a8a650f1ab"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Under the Volcano.flac",
+      "duration_seconds": 639,
+      "sha256": "9c69c3e46ff3a03f10b49cef4c058509716a09e5bbb9f15ac9ead5a04ff024a7",
+      "fingerprint_sha256": "9d1e3f2fccd758a4c35c900aefb8284b9762b9372f50a6406a038aef084b4c0d"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - Hell Is My Natural Habitat.flac",
+      "duration_seconds": 449,
+      "sha256": "8dbe948f9c384935f787d053655c63e56938e909657b91bd899eb2249b51a22e",
+      "fingerprint_sha256": "ea2003c08d78ad910702e986fe70dd731c2c06d4a83672569caa9e9efc023f63"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - What a Dingy Way To Die.flac",
+      "duration_seconds": 183,
+      "sha256": "a91081f49efec3c8ac8fadb53953ff72d2bc4cdc674beae924ceae3bb1e0cb39",
+      "fingerprint_sha256": "5759659edd2cc4ffacbdd928defe2656a6b6b91ca8fc95810c97304e9880f07e"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta - No Se Puede Vivir Sin Amar.flac",
+      "duration_seconds": 82,
+      "sha256": "ba4ba8b5c2866d5441500047ba863d44ce12cd23299ef8a6602f3b634b1567d9",
+      "fingerprint_sha256": "14accd66525c8dfe9bf0e2df453648b69b6e7a30bf7f621ee60dd19e788ee9b7"
+    }
+  ]
 }

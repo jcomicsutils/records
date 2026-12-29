@@ -35,5 +35,62 @@
     "archive_org": {
       "url": "https://archive.org/details/r-u-i-n-a-t-i-o-n-loudsilence_28241e80b32c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ I.flac",
+      "duration_seconds": 272,
+      "sha256": "71b7e0f5e2809ca5d2aa46a573ce0226196f20bc20db9ad137c0b4e83d3bfa20",
+      "fingerprint_sha256": "78831006d84209bc0401de0e35179694f596b9339881bfcc78d96cec7beae32d"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ II.flac",
+      "duration_seconds": 799,
+      "sha256": "6a091348674a27e9c950d2bcbc54b34b37ad87f2ee7846cd10b374cd001d573f",
+      "fingerprint_sha256": "e016db072aa5eed996ea8b2cdb218787ea275c31da0ec3cd473e315c262ef226"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ III.flac",
+      "duration_seconds": 211,
+      "sha256": "66008a01415281ae270ab79007e536b674bd172976e566b2751dbc8c9f694eca",
+      "fingerprint_sha256": "4dad7e4115ba65412320a4c6951474b89766255f70290b613fa5f4e0dfd458c9"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ IV.flac",
+      "duration_seconds": 144,
+      "sha256": "1dcc6c0865d11dbd9fc8b73366b599774b52e3b5e1b5cc0227dae98a30e490f3",
+      "fingerprint_sha256": "d139fe1f29e91bd6f7ad3f95213d5ee3989611097ec6b12de35cbe1719f29570"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ V.flac",
+      "duration_seconds": 1630,
+      "sha256": "394a2ec0ee9d22024dc9b4aabcc59eec1a2f571bc3622720db425380a5d73ac2",
+      "fingerprint_sha256": "b22c9972c205de273dbab313cc9d10cf7a2b7b19386a8c0577ce74c015dd0d68"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ VI.flac",
+      "duration_seconds": 310,
+      "sha256": "408c5d0c678794693db3084f150b427180852a9018d59eb2e998572f2dad5143",
+      "fingerprint_sha256": "7e653b3e1ee773740f7bf94c40362919e27fa9a6a72f3d68d94a9e124a861734"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ VII.flac",
+      "duration_seconds": 544,
+      "sha256": "910b445b4952b748cfae11ab704e36d83fb00d4f75c64ad98e4d04cbcc5e57f2",
+      "fingerprint_sha256": "f1a7e65089e8d3f7519dc282321d089ae4ffb0f8670456b42dfcec9d0a19ea7d"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta + UgUrGkuliktavikt - R U I N A T I O N ⊹ VIII.flac",
+      "duration_seconds": 984,
+      "sha256": "6e7c14caf102e77ff0c12af4faa3e48df80380661169a881fd9ac039b3dee150",
+      "fingerprint_sha256": "9a2c79f1d24bdea479a9a26e03b923da827b59daea2086883532359193792552"
+    },
+    {
+      "file": "09 Séraphitüs-Séraphîta + UgUrGkuliktavikt - B E Y O N D R U I N A T I O N… There’s a Light Calling Your Name.flac",
+      "duration_seconds": 1993,
+      "sha256": "90baeffcedbc752a94f8dddb28be4fbd8e077aed14468273fcd303721bc9f019",
+      "fingerprint_sha256": "66e9b43b2d3d93cc195cd43c1f05adb8e64e06b3bb23b757b00ee43406709496"
+    }
+  ]
 }

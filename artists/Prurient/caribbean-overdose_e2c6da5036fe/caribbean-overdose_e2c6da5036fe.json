@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/caribbean-overdose_e2c6da5036fe"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Lay by Son.mp3",
+      "duration_seconds": 276,
+      "sha256": "2d5be0ba75bb9a7909934b3307447e5ce9b82f10a7f1d37b72076a1b159bd35c",
+      "fingerprint_sha256": "68b3d87a2a8b7f37a1f3c4cfc2d93a0471695758a871de7b5e06bdf0ae260055"
+    },
+    {
+      "file": "02 Prurient - Garden of Tranquility.mp3",
+      "duration_seconds": 273,
+      "sha256": "27e9601f7994bc26f45b43c9de54aa7de3958973844937da9a0f2740f609d48a",
+      "fingerprint_sha256": "ed7358996ec5e7145ae7a1ef11ff81e16235821984eaf777abb00c9cb944371a"
+    }
+  ]
 }

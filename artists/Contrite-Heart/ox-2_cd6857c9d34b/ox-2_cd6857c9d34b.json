@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ox-2_cd6857c9d34b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Contrite Heart - Ox 2.flac",
+      "duration_seconds": 1107,
+      "sha256": "32b3b8707da53e5d97a90cbec8f24a7e4aedfd0c42c8d3230503f01ef9245b96",
+      "fingerprint_sha256": "cd6857c9d34b8ce92150dba753bf98004395187c925dfcb123f6648f20114605"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/aguirre_ce33075a3355"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Wrath of God.flac",
+      "duration_seconds": 344,
+      "sha256": "d22cf37bef6b2b04962a5415ca71f05c473319634f6a74d84eade02cfa7f1fc6",
+      "fingerprint_sha256": "ce33075a33552a0a96f8602eef8593a9f3bf464d40cfb04255f5899c519c2d27"
+    }
+  ]
 }

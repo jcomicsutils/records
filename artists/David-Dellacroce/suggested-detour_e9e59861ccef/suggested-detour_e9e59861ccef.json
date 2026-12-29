@@ -36,5 +36,68 @@
     "archive_org": {
       "url": "https://archive.org/details/suggested-detour_e9e59861ccef"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 David Dellacroce - Vacancy.flac",
+      "duration_seconds": 131,
+      "sha256": "b292d147f3cc668634e7db776d45a2116c587df9dabe252f4b899db7a4f767d6",
+      "fingerprint_sha256": "109717cadd71c3281e96952a2ef17c1ff9d66872018b5dfdeaf82c056895fafd"
+    },
+    {
+      "file": "02 David Dellacroce - Silt.flac",
+      "duration_seconds": 152,
+      "sha256": "982174a1c39f8114bff8da9c252c0f4c99536b0f8d4e84a48324f8d86c099682",
+      "fingerprint_sha256": "f191ccf6106c257245b425a89195d4735af19706981153f5b411a9bf2ea914e4"
+    },
+    {
+      "file": "03 David Dellacroce - Veil.flac",
+      "duration_seconds": 207,
+      "sha256": "1efebaf7023ce8740cccea0f8d751bfe5f29d8a51467dc677f4b8148fbf7f15f",
+      "fingerprint_sha256": "a34ab3f76ee8f1d62b30d0cc3515584de6c04c9904e2e6b4241477b033e4540f"
+    },
+    {
+      "file": "04 David Dellacroce - Hollow.flac",
+      "duration_seconds": 138,
+      "sha256": "be781a14618d2f069ceaaaf7cc0f3fdf176033db5eb5233a13d63b62c85bd751",
+      "fingerprint_sha256": "121ed7233b9f34bf6d9596edec3b48639b13b9e0f916efc8890dfc805a3f1b57"
+    },
+    {
+      "file": "05 David Dellacroce - Tide.flac",
+      "duration_seconds": 305,
+      "sha256": "ab38a79a955df294b37264124e18a3af3809ea57d077964b808a668ba6d931ed",
+      "fingerprint_sha256": "f241c7069091299470098ea2c75e5795a7af84f66403d73bcdcfc62343c7e855"
+    },
+    {
+      "file": "06 David Dellacroce - Absence.flac",
+      "duration_seconds": 141,
+      "sha256": "98addeab11fa10e7f2bec62154ba43de3cfa11c0833caedbeebac3c4afff2e70",
+      "fingerprint_sha256": "12579ecefd6f4272338216c3decafedab7baa034cd8bb62696106203a24e86b2"
+    },
+    {
+      "file": "07 David Dellacroce - Ashes.flac",
+      "duration_seconds": 441,
+      "sha256": "fad793409e9c50fbef40144fe64445881e695644e839a5560ce9c33f1252203d",
+      "fingerprint_sha256": "ef6ae35da01acb5168000f233cae55928ce1bf211dff44b66edfe259e5f5611e"
+    },
+    {
+      "file": "08 David Dellacroce - Dawn.flac",
+      "duration_seconds": 221,
+      "sha256": "be4a2e86e6997c429ae2b1e88f6db022127a357c2f05d7c1d2fc76d0ae3602ac",
+      "fingerprint_sha256": "de6729078164b5d5b0d2385db2678d7894c939f7b21cd27e615b9ce63e17e3cd"
+    },
+    {
+      "file": "09 David Dellacroce - Orbit.flac",
+      "duration_seconds": 318,
+      "sha256": "5af956f52d40e7ead9efbb508fed6f9032c302af5f65eedafcc2de4ddadfb63b",
+      "fingerprint_sha256": "d68746a98624c60e78a4feb79ff266994a18e03aad922e7a34d78cd71a6adae6"
+    },
+    {
+      "file": "10 David Dellacroce - Endnote.flac",
+      "duration_seconds": 388,
+      "sha256": "e5c48fa52559f87e985e398034f871c98e894d31ac639dc55c1e3a5fe2a56708",
+      "fingerprint_sha256": "e4fbc9387d50e7e43a01d8fcf131a59f120d4218201ffde9aafde7523f5e2f6f"
+    }
+  ]
 }

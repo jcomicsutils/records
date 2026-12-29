@@ -34,5 +34,14 @@
     "archive_org": {
       "url": "https://archive.org/details/116-imbued-with-terrible-splendour-adorned-with-holy-horns_bd80f3cbb82f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Imbued With Terrible Splendour, Adorned With Holy Horns.flac",
+      "duration_seconds": 14400,
+      "sha256": "51d8592187c067f8f5a2d937fb45c3cbd9216e8e1c7cf96343000e88c39a3188",
+      "fingerprint_sha256": "bd80f3cbb82fe52e317e8b74d4e06433bda99c0f71c3fef87b4b29ab23efde2d"
+    }
+  ]
 }

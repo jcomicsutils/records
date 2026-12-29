@@ -32,5 +32,20 @@
     "archive_org": {
       "url": "https://archive.org/details/scope_6582bc88dd2c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sergey Pakhomov - Scope I.flac",
+      "duration_seconds": 1500,
+      "sha256": "9e1f8da312ffba4165d6cfd8df940c4d553b2b697910e72ab56ddd0335a28111",
+      "fingerprint_sha256": "15377b2e9ae82c093876e141b5c2c324e1148bb347716e00b2566654f426977c"
+    },
+    {
+      "file": "02 Sergey Pakhomov - Scope II.flac",
+      "duration_seconds": 1500,
+      "sha256": "b75aa25faf6bf9243764082ed5f2f500ffe09e4f65af15ef680e9225e877e5cc",
+      "fingerprint_sha256": "c2c3a568fc2c396548d1d81e207f5a4bbe36f8b23f04ac6e71e22cfa1a3f3fb8"
+    }
+  ]
 }

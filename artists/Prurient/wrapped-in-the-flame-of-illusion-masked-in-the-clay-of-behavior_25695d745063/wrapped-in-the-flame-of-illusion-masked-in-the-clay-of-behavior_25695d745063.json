@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/wrapped-in-the-flame-of-illusion-masked-in-the-clay-of-behavior_25695d745063"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - God Is Truth and Light His Shadow.flac",
+      "duration_seconds": 255,
+      "sha256": "da65642ad0e498f42f124bdcfc148057a8a109e2d31555750c3e8700ce8c6f0e",
+      "fingerprint_sha256": "73081e2c3b51e8f2130869c66584bfb25dcdb174d27ddfc14e3efece001871d2"
+    },
+    {
+      "file": "02 Prurient - God Is True and Every Man a Liar.flac",
+      "duration_seconds": 228,
+      "sha256": "ff42952d9305412044d6b808364563e1f534d296a4f1c8ae190a8740c9354766",
+      "fingerprint_sha256": "728925b946445466108f1847d24ab48f3fc82d5f627a38ea693e69b731af0fff"
+    },
+    {
+      "file": "03 Prurient - God Is Truth, the Way, and the Light.flac",
+      "duration_seconds": 221,
+      "sha256": "369f93310fbd5f273025c35d611bba8af047b145cb805d1ceb2c8e3e282af692",
+      "fingerprint_sha256": "49132217e853f75a7a5b8a8ad438cc7e388ecf4de0d8ee093738e85b8c145587"
+    },
+    {
+      "file": "04 Prurient - Judgement to the World.flac",
+      "duration_seconds": 249,
+      "sha256": "acfc1b970659dbde1882e0d19d4fc0e6aba3359601f376bc5e2c8f48ea7209d4",
+      "fingerprint_sha256": "7a59dcb1930eac83dd3d475e0b780359834be8ad26eda8097006c12d711a7496"
+    }
+  ]
 }

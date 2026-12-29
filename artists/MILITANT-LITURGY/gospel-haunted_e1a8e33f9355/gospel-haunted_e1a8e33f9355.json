@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/gospel-haunted_e1a8e33f9355"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Lars Haur - Rugged Cross.flac",
+      "duration_seconds": 336,
+      "sha256": "7221bbf478c2b2aec643fa192f6c0e8ff8304d148c6688e358531e5d93190ec3",
+      "fingerprint_sha256": "65ae7324f51c366f3d8b857eb17581292c89ffad1ed62474b8d84b535efcde6b"
+    },
+    {
+      "file": "02 Lars Haur - Mother's Prayers.flac",
+      "duration_seconds": 308,
+      "sha256": "27f1a1d0685c46f79c0a92cf382dfc386fba4e9a33bcd16357333ba2a851b8c5",
+      "fingerprint_sha256": "caacd3dbdfc8002c2d8ee46d70860a58bd988e0bade9a84c82fe44e1770465b4"
+    },
+    {
+      "file": "03 Lars Haur - Gloryland.flac",
+      "duration_seconds": 306,
+      "sha256": "586c9f4bf99ba6fb7519e2be14df9166f8fd4ec97055e45d55e9bcf72fc6603a",
+      "fingerprint_sha256": "ff411e6e43b739995152eee84954557f4de8b62dd307ce46b130ec24bc7688f2"
+    },
+    {
+      "file": "04 Lars Haur - Roadmap (Path).flac",
+      "duration_seconds": 428,
+      "sha256": "775e78f348e81d185d052e9efbf7fc6c5339b60800ea9ae614be6c86e6da633f",
+      "fingerprint_sha256": "618ba0e0ee8a9fd501e31a67d4756bdd738a04e9bc082089f2da39d504c94ca6"
+    },
+    {
+      "file": "05 Lars Haur - The Years.flac",
+      "duration_seconds": 328,
+      "sha256": "1cc634dcaf6fff69473482f59999e94a8ef97f5b85ef9fcb4fe4ca637d31c9fc",
+      "fingerprint_sha256": "5620c42d9c0b7a7e3fdecb7180bc9cc44d4958d29b73efd7540749df870e14a0"
+    },
+    {
+      "file": "06 Lars Haur - Grace.flac",
+      "duration_seconds": 389,
+      "sha256": "ebc6a4263a04fcb150a28a769f4204d750a1f3a7b8ef008410a47b11418b5dc4",
+      "fingerprint_sha256": "15cf131d973fbd299cd5739e4a07d29948a7bdbf084de29f2f7d2442ef90a232"
+    },
+    {
+      "file": "07 Lars Haur - Thou Art.flac",
+      "duration_seconds": 318,
+      "sha256": "9e833b0f45922a510471e92c3e4cbabf19f072bece3ecec3e9061980404e5e2e",
+      "fingerprint_sha256": "45b9241c513213082ac68e3bbd332ab0194d39ed3d193d5c7a1d9bb01c47e295"
+    }
+  ]
 }

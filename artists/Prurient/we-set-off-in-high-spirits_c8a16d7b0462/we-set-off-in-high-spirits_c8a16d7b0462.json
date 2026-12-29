@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/we-set-off-in-high-spirits_c8a16d7b0462"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Tension.flac",
+      "duration_seconds": 602,
+      "sha256": "e30f57b4f25b0e775c113bb53499ede625e40a5aba7deaed00e615b9655ac772",
+      "fingerprint_sha256": "7a4c377d6b4776b714e14c9e6b2fe67fea29655fe03c9ac74dcec79a116e98b5"
+    },
+    {
+      "file": "02 Prurient - Signals.flac",
+      "duration_seconds": 599,
+      "sha256": "1851db81f6852b6aead8c6bbe7cbe7f848a0d7bef98012071532437aa9879ebf",
+      "fingerprint_sha256": "ddac7fdabf114e877ec5b5771130b7c3b7ad5435c75feea6e25d33b6f455c7ac"
+    }
+  ]
 }

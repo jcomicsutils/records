@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/all-are-guests-in-the-house-of-the-lord_0ba491e831a8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient & Kevin Drumm - First Memory of Pain.flac",
+      "duration_seconds": 323,
+      "sha256": "01661c9febe897d3696f9721a2cdb249342695d561278bab49ce9e5f59cc8241",
+      "fingerprint_sha256": "093799ff0e3cfe3ebbcf64ce712cab002053c88b21c0a9d2189ba0687537228d"
+    },
+    {
+      "file": "02 Prurient & Kevin Drumm - On This Slab.flac",
+      "duration_seconds": 398,
+      "sha256": "a9c8c49d57fdbf28ac3810ef547735a3c8ced689be7afe8287e11862d8d0d142",
+      "fingerprint_sha256": "bd85355c21565e4aea6c3813b89e696ad8c143f62077076c3291493d98be187a"
+    },
+    {
+      "file": "03 Prurient & Kevin Drumm - There Died Venus.flac",
+      "duration_seconds": 281,
+      "sha256": "1051cd2802113854e314f4cb4fc2434bf730f9a7f74d3619ba9f5af751ba9e82",
+      "fingerprint_sha256": "49974bc396c4d37713ad0341dad0c4265ba26b2fd4a7db8fc3bcfbf764070c9e"
+    },
+    {
+      "file": "04 Prurient & Kevin Drumm - Though the Apple Is Rotten.flac",
+      "duration_seconds": 218,
+      "sha256": "a3cf35a3bf8039eefaf1573e82675cfe724e7a4de33653b7d41d9dd588a6de92",
+      "fingerprint_sha256": "a0fa65d4579c1840db1e70fa5f890b3c1e6f74669fd2cd94e7399b42ff0ae441"
+    },
+    {
+      "file": "05 Prurient & Kevin Drumm - In Long Rows.flac",
+      "duration_seconds": 608,
+      "sha256": "9a8a5f3a778970c900091e8a092342b2996414ec05e4f5ec57b4683b36f6faa0",
+      "fingerprint_sha256": "19c2ba7532dd48eaea8d5088b60775ceef1dd735a4323cccdc79c14750d2e30a"
+    },
+    {
+      "file": "06 Prurient & Kevin Drumm - Comes Another Brood.flac",
+      "duration_seconds": 463,
+      "sha256": "9c61f322da9ee75257c70f192435ca6a0688b429b342eb5ba5277a27edf29d8f",
+      "fingerprint_sha256": "a64a656e44fe0917cbfad947f1408de7056f5953a613af2f00b79ceb207431e7"
+    }
+  ]
 }

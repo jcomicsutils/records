@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/show-me-on-the-doll_447127013650"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - If you think this is about you, it isn't.flac",
+      "duration_seconds": 2401,
+      "sha256": "1126e61550f05fe82a11c6f543f9a9d14e42c1c1d0699bd39f35a6db82e2ed2c",
+      "fingerprint_sha256": "4471270136503b17ccfa4c2617a1ad90d1f4e625ba43cd68d410b3222bb937e5"
+    }
+  ]
 }

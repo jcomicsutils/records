@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/observer_381ba535e514"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - I Want to Kiss You While I'm Burning.mp3",
+      "duration_seconds": 698,
+      "sha256": "7403cbddfec2430193088249e868dc50dc6f8f42fc4f33feeb384e02cd5be631",
+      "fingerprint_sha256": "d03f6f897471d9b7bf9a2d3fc268501f989a9530c5d8317678f36c6eeb1a90f0"
+    },
+    {
+      "file": "02 Prurient - Trivial Matters.mp3",
+      "duration_seconds": 1070,
+      "sha256": "4d7168355f3a76ed22c7e7c2465345ecf8dd127e3b051db6536dc91c1a502aa2",
+      "fingerprint_sha256": "0358123204dfd739fc3490b4aa285d6ce722d28544ab2d3180eff9946656d711"
+    },
+    {
+      "file": "03 Prurient - Next Door It's Quiet.mp3",
+      "duration_seconds": 838,
+      "sha256": "f7c8178f0f2862ccb8d9b8c3d432d1dd946d8c35ab0ef9e6f0da9a11eeddbef5",
+      "fingerprint_sha256": "c2bdba123b9e6758fb4b726aa88a31d35deb6c652d9905ab3f82cd69637d7705"
+    },
+    {
+      "file": "04 Prurient - Beauty.mp3",
+      "duration_seconds": 911,
+      "sha256": "f713522508edfa555b773ac9acde322b11c181638828ef579749d0ae10c33218",
+      "fingerprint_sha256": "a89573a0842929fa1a259dfa3c896ee23eb2bb46b320246e7c3d7842e6458d4e"
+    }
+  ]
 }

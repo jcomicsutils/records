@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/bermuda-drain_ece3d2c95910"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Many Jewels Surround the Crown.flac",
+      "duration_seconds": 166,
+      "sha256": "03899e48b18a960662fed7300147cfbb6b8923890ea89380eeed52123ef232aa",
+      "fingerprint_sha256": "9745cf59ff8c9325925d1ccb090fd8aa1489e08434a958dae943efefff39f7b8"
+    },
+    {
+      "file": "02 Prurient - A Meal Can Be Made.flac",
+      "duration_seconds": 138,
+      "sha256": "09809964c1279a7c61efe25be3c739e0a677ea7fc7e5159d394992211e268e49",
+      "fingerprint_sha256": "377096a506a074444775ae99dd5c5486a2e916cb20d58e4da93bbaf02e4bc6d1"
+    },
+    {
+      "file": "03 Prurient - Bermuda Drain.flac",
+      "duration_seconds": 189,
+      "sha256": "564fd35f918240c8a717fc26fa97304ff1f178d7b01c30158cf43a749bf7abbb",
+      "fingerprint_sha256": "9229fc0edcf242963a2a36f398fc3d01004f3d19c5b052b1e9d6d0aaab843552"
+    },
+    {
+      "file": "04 Prurient - Watch Silently.flac",
+      "duration_seconds": 204,
+      "sha256": "7a2af9c5dae47ba379566fdad0dcbd05c82164dcea6430e53987b37796634e66",
+      "fingerprint_sha256": "08c37a39e64f6c0a0b74867211c3b4aa48a9b4581b83e077667aa0b3ef02bf74"
+    },
+    {
+      "file": "05 Prurient - Palm Tree Corpse.flac",
+      "duration_seconds": 321,
+      "sha256": "003904606917fe7ede9fee2a9f5d500476a5f38d90ab682e71a5978e0c1cf7e1",
+      "fingerprint_sha256": "84e7015381cbbf3b9e52230e868288300cc0ff36959f31f24a2ec469f7aa24ac"
+    },
+    {
+      "file": "06 Prurient - There Are Still Secrets.flac",
+      "duration_seconds": 234,
+      "sha256": "cf1dc360579a784ce073862b066e90b736e85e141b03ccb1a6506a1385427ab0",
+      "fingerprint_sha256": "7203ea3dc2b79e331a5d4701f98d894369702d982464885bb7faad6120564360"
+    },
+    {
+      "file": "07 Prurient - Let's Make a Slave.flac",
+      "duration_seconds": 274,
+      "sha256": "4b55a10b4227e5f2a49eb71f62e8363886f645ad14a2088b3508a395c004e7e7",
+      "fingerprint_sha256": "8cf19ac1ce22ec253a398d4fc4098809a4f49cb18fd83cc443efb6eb63bbe367"
+    },
+    {
+      "file": "08 Prurient - Myth of Sex.flac",
+      "duration_seconds": 267,
+      "sha256": "ec9d3f3dedaabfbd855207e66a955e98fcf21386e3090d55040b9f888c5d632b",
+      "fingerprint_sha256": "271e404433b043ccf94dee9a83299757a2d3ad336b712160a486e6618e4aecd1"
+    },
+    {
+      "file": "09 Prurient - Sugar Cane Chapel.flac",
+      "duration_seconds": 339,
+      "sha256": "413696fbbfc10a27465191b1a81be9edbbadf2f10db798d5c8a7e88242d5b7cc",
+      "fingerprint_sha256": "f9338b9e29c976a83ee81b2c9271b5934c467cc2cd6282ca91159c078b2dc6cf"
+    }
+  ]
 }

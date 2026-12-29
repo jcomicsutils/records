@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/066-they-wore-caricatures-of-human-affection-like-veils-in-the-night_3c414403b52f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - They Wore Caricatures of Human Affection Like Veils in the Night.flac",
+      "duration_seconds": 1830,
+      "sha256": "44c2ca95b07fd227027ef23cb634fc6a13f46ba6e01946dc31a469ccf437de2d",
+      "fingerprint_sha256": "3c414403b52f0505d48b3e5e0dd1676b1441a39001e70126042e1076c73a5a56"
+    }
+  ]
 }

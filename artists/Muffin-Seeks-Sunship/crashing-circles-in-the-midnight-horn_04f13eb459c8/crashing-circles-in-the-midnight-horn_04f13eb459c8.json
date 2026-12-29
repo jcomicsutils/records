@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/crashing-circles-in-the-midnight-horn_04f13eb459c8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 1017,
+      "sha256": "14222a4616d6b5a0a57f0de196bd0af11d6fccdd06dae5814720de277fff09c5",
+      "fingerprint_sha256": "75e7a7d19e3bea4a544a4cd680dacc157ecaab6874507e0536a8fdc1db47267e"
+    },
+    {
+      "file": "02 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 357,
+      "sha256": "8f0a4984df523e13c21c484120e2b0838123644dcb7f4a6b000b81cd1c635869",
+      "fingerprint_sha256": "c9fab87b7fe26471fa52c4475ea6359fef30d137978b3fc4cb9bdab279282a13"
+    },
+    {
+      "file": "03 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 621,
+      "sha256": "49533cbd32cbdc9b92177496e6aad78d77e776a16bb92a1382ee920185ed52a8",
+      "fingerprint_sha256": "936137da1d1a8c0da4694ed92e17fb28612647aeb902f8671bc950650a5e70c3"
+    },
+    {
+      "file": "04 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 314,
+      "sha256": "b108ac0b5fb98d226dbd05ae21039f371ec772db5ee86b58095a59d5935fda95",
+      "fingerprint_sha256": "6595101d559bf14a771ef8d1feec6e70eb24756791aabba9167e589457a8f30a"
+    },
+    {
+      "file": "05 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 424,
+      "sha256": "53f88a7bad1ba06190f31759312645b4ee5dbc7373934f466e6472d4c597edfd",
+      "fingerprint_sha256": "4959f5c4b29686c3c460c780366cdcb9092aaae804a87272b1d6b04f6aa27d0f"
+    },
+    {
+      "file": "06 Muffin Seeks Sunship - [untitled].mp3",
+      "duration_seconds": 278,
+      "sha256": "dd4e57338dc7038a4aed192862277121a3e469d608fa8bb2a76866e7a845e12a",
+      "fingerprint_sha256": "9a3bcc35653a34bd898efed2e3440e9a062ca0554769110176c88ecfa25f849e"
+    }
+  ]
 }

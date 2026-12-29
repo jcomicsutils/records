@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/prurient_b5922239cd6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Superstition Nymph.flac",
+      "duration_seconds": 978,
+      "sha256": "cbe718c8612f6aae1ea2a7419feaaac1d1a6a847d401f65b652b14f23bec49a7",
+      "fingerprint_sha256": "bfa0a09642e458d392bd4a5166da2fdd125c0b062883f05ff232b814fdaed335"
+    },
+    {
+      "file": "02 Prurient - Smoke I.flac",
+      "duration_seconds": 225,
+      "sha256": "ea29de8bf894dab1033909a80b7b0eb16e8e557724424b71de6f92b93ac35f11",
+      "fingerprint_sha256": "06978b1545358084cafc0f88bf1c48ba04727b276119a3bc2df1f80937fcf284"
+    },
+    {
+      "file": "03 Prurient - Scrap Me.flac",
+      "duration_seconds": 246,
+      "sha256": "2e0a17e90013f9a6f34225f8b60b9330ccf622222ac7f6722e4a307ad285d308",
+      "fingerprint_sha256": "ae65567e7ff9f4b3e23349b241e93cc4f398698153f810e3e0e07397e087043a"
+    },
+    {
+      "file": "04 Prurient - Stranger You.flac",
+      "duration_seconds": 244,
+      "sha256": "f2a4df10ece30fa3a5d108bceaf06b1ede729e970a4ace50b15851812e056bda",
+      "fingerprint_sha256": "86e525220a8ec8db282d6731af1020665a79d07af6d28b9f53f4e40920ad708d"
+    },
+    {
+      "file": "05 Prurient - Stranglehold Baptism.flac",
+      "duration_seconds": 259,
+      "sha256": "c3e6e8b52f108fce99272c26c4082a7ec73dc114cdcdd81e161e041c11a9afae",
+      "fingerprint_sha256": "b3baae6f606f41e18827ae67ba6d350fb8a60ce2b852133bfbcc1ad134076aa1"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/039-nocturnal-industry_52a12ad99cc8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Nocturnal Industry.flac",
+      "duration_seconds": 4872,
+      "sha256": "55b25f7a02283c6b49020336801c41d965ceea3ba3e7438589f19932dd185e41",
+      "fingerprint_sha256": "52a12ad99cc84c72532b4bc073cb4f5efc9d08b95d5180c0930a135f80843811"
+    }
+  ]
 }

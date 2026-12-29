@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-music-of-josquin-desprez-reinterpreted-volume-4_669a449346a9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - O virgo prudentissima (Reinterpreted).flac",
+      "duration_seconds": 2520,
+      "sha256": "225756562a3b619839a3af3e1da62ab914d58d09fa3109589c9fd280c96abc75",
+      "fingerprint_sha256": "e915c3f5ae66cabb47dcbec39a1c6c9694069bdc435b624d7e3c41fba23dbf98"
+    },
+    {
+      "file": "02 The Ambient Hermit - Absolve quesumus (Reinterpreted).flac",
+      "duration_seconds": 2250,
+      "sha256": "e54cc04914a3f598279c5a6134d1c885d2306de84c5ee871ec38f0fc12aea134",
+      "fingerprint_sha256": "b15d3dee0d519be0da50a72ebc3b4aab8e5a262216cddab546027a28662ca3cf"
+    }
+  ]
 }

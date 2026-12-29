@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/and-still-wanting_95d03472ed6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Memory Repeating.flac",
+      "duration_seconds": 181,
+      "sha256": "8ea466a8c5f38f83b1a0ad130a0ac34ee258956d15dcb3243e656e324ccc7ac3",
+      "fingerprint_sha256": "b1a093dbddecc02eff0a877076205bb7c66dd9c1d16071a12445967c1dd5ed63"
+    },
+    {
+      "file": "02 Prurient - Returning Truth.flac",
+      "duration_seconds": 220,
+      "sha256": "0d72e017d7d63894eb93b5a77af60a8cc912ede4c79d81bc3f353e79d2c487a1",
+      "fingerprint_sha256": "4b6704f8db8458dfcc8bd37545d7003ad3054e3bb5336cdea795f3ef6980e7a7"
+    },
+    {
+      "file": "03 Prurient - Subject.flac",
+      "duration_seconds": 210,
+      "sha256": "f23ab9e64cdafe0fdbb712237a03767928e252aac46c744a44a55602ac2ded51",
+      "fingerprint_sha256": "c5d35abe6d8c908cd0b673f8b4dd20a34980b1d8d2e739983d7f358871ca986e"
+    },
+    {
+      "file": "04 Prurient - Lust End.flac",
+      "duration_seconds": 341,
+      "sha256": "26d285f1a2237d62cefb722f616f232c471709cf4ccb94b5aca167f40943a991",
+      "fingerprint_sha256": "4301866f71c162564b8ecee739eb0b1a348c60fb29b3f32fdcc0f70e2480d01b"
+    },
+    {
+      "file": "05 Prurient - Total Terrorism.flac",
+      "duration_seconds": 414,
+      "sha256": "09a317446a66cd0fd9a4fd88d485f4e7548d8c33a2bd66dfebae217d870e75fb",
+      "fingerprint_sha256": "7f972272263f2e5a179ef68ab9a31fa9d856271293b49069253ea738b85408fb"
+    },
+    {
+      "file": "06 Prurient - Strict Ideas.flac",
+      "duration_seconds": 462,
+      "sha256": "4ebc1717339589a2b95095e553a37912a961f6d6abf2f9ad9567f2d0fd676e08",
+      "fingerprint_sha256": "8dd7bf6c55450abd4616798e1b6ccea2383f1ac471d8ce8d709052622066116f"
+    },
+    {
+      "file": "07 Prurient - Incense and Rubber.flac",
+      "duration_seconds": 604,
+      "sha256": "d95e87b96bfab09e97b1568a325a4df76d8644b8285d3d0b3a4d4907a8a9d0a3",
+      "fingerprint_sha256": "ba7c98d6ce1271a308413230b12b209d6ce4c3ec5b5e86f387a9c03f53cba22d"
+    }
+  ]
 }

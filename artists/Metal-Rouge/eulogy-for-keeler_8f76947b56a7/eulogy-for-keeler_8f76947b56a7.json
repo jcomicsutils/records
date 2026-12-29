@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/eulogy-for-keeler_8f76947b56a7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Unwanted Wood.flac",
+      "duration_seconds": 1073,
+      "sha256": "48ff32b8d4dfd06fc97a8b8ef34c5a1789f7f47b4c2b9dc02cb78ea18caff469",
+      "fingerprint_sha256": "fa560417c79ef05be3acd3788104a5c58b717fdaf567b553dbb5bd3d24a68c06"
+    },
+    {
+      "file": "02 Metal Rouge - Buy a Ghost Town.flac",
+      "duration_seconds": 1753,
+      "sha256": "7d8f8532be0eae2b16cb789167683baeec67b09cabf78eb7777df7a3d03a0ffa",
+      "fingerprint_sha256": "bcb878903943a6cbc8e2fc2f5dde25453b21aa5f8dfba696795e4bbf59fce6c4"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-final-moron_e52fa92e5e57"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Walking.flac",
+      "duration_seconds": 3977,
+      "sha256": "957a19e32405d0170887446631faa60003c50561e2c9b60a0d05c6e19259d31a",
+      "fingerprint_sha256": "e52fa92e5e57725487acae45dcbda00c7643cd7461386513c4be260ae8b6894f"
+    }
+  ]
 }

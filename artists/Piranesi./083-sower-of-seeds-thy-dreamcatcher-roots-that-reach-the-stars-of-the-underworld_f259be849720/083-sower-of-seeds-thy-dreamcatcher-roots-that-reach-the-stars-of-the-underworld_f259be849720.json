@@ -35,5 +35,20 @@
     "archive_org": {
       "url": "https://archive.org/details/083-sower-of-seeds-thy-dreamcatcher-roots-that-reach-the-stars-of-the-underworld_f259be849720"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sower of Seeds, Thy Dreamcatcher Roots That Reach the Stars of the Underworld. I.flac",
+      "duration_seconds": 13320,
+      "sha256": "58670f255e756dc1611f89fd91058afab33a3adf5ae9b99eb75eec47a5be3170",
+      "fingerprint_sha256": "3f5e238cd83d335f8dadee089bc26d3fca8083c145b11def9837f635548fff5a"
+    },
+    {
+      "file": "02 Piranesi - Sower of Seeds, Thy Dreamcatcher Roots That Reach the Stars of the Underworld. II.flac",
+      "duration_seconds": 13320,
+      "sha256": "a3426b1ec65299ef6cf655c20f6a7e7595e0dd4d7f0075e78828f82582abbcef",
+      "fingerprint_sha256": "1d2756e31dc9cf83c4843a69fba7145cb4478786c9ee7fa1499a6d193850b44b"
+    }
+  ]
 }

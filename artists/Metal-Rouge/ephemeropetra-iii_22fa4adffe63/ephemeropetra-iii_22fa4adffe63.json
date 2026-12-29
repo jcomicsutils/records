@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ephemeropetra-iii_22fa4adffe63"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - A Birds Paradise I (For Sonny & Linda).flac",
+      "duration_seconds": 2400,
+      "sha256": "0e9457418435c0e8bbff241d04c6cae55cbbd4a956eded153158c2aa7cb6f3bc",
+      "fingerprint_sha256": "22fa4adffe63faa028cee5d131cd0d225c18fab83e4f6fd29b471b97573f6a6a"
+    }
+  ]
 }

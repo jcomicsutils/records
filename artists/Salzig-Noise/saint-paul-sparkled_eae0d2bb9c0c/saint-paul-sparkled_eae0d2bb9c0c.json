@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/saint-paul-sparkled_eae0d2bb9c0c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Salzig Noise - Saint Paul Sparkled.flac",
+      "duration_seconds": 720,
+      "sha256": "4769d0e489490497badf78b1a93f1b514dc11961fdbd22f7b13e429803512b4d",
+      "fingerprint_sha256": "eae0d2bb9c0c069a073547f9032504c5c6fbf53b30920187cf8a09f0a4003d94"
+    }
+  ]
 }

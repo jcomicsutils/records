@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/you-see-people-around-here-dont-really-believe-in-god_18d6bc9bc5cc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 1801,
+      "sha256": "7eef03e9a62e94555ba4fbb66670eafa0a1da6498bb706ddaceed2d778b5d0b8",
+      "fingerprint_sha256": "18d6bc9bc5cc4a159a07d2c3edcf373c45e127eee9c39cb060f412f6713de108"
+    }
+  ]
 }

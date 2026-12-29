@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/digital-theosis_cb6c53e1d619"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rave Exorcist - Digital Theosis.flac",
+      "duration_seconds": 658,
+      "sha256": "62b32e9e6a4aae4f4ec5208b7581f00422a9edeb681d5855f19c6ab2f9648d67",
+      "fingerprint_sha256": "cb6c53e1d619743ca425743a1ac01cc16e936958a757a3fa4f7401523676ba20"
+    }
+  ]
 }

@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/times-arrow_e6c4941ead5d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Time's Arrow.flac",
+      "duration_seconds": 458,
+      "sha256": "f0b1f14eb52aebb422806d87c14cbeef1016839648a47b63a36e606870f8053a",
+      "fingerprint_sha256": "291550e761545482b73e702152be297f4d4856b432559fd7466ed64610447c09"
+    },
+    {
+      "file": "02 Prurient - Time's Arrow (Unsolved).flac",
+      "duration_seconds": 245,
+      "sha256": "ea8fb84ba885c817f5f3135cb483336d1794e59a8b1939aff8e4c3711544f343",
+      "fingerprint_sha256": "ede12b11146210205151f07144beaa258126f18da8ab10d029f99cdfaa96d3fe"
+    },
+    {
+      "file": "03 Prurient - Let's Make a Slave (De-Shelled).flac",
+      "duration_seconds": 115,
+      "sha256": "f7a34b04c0a141269ba2454de3b38b1d70eba543a87c7fcb90df3dcb1199bcb3",
+      "fingerprint_sha256": "797902c74bdd3ccbb80b659047f90e6bd7d8e3f3d29ccbe950c11333ff9e7a49"
+    },
+    {
+      "file": "04 Prurient - Maskless Face.flac",
+      "duration_seconds": 187,
+      "sha256": "963b734fa894404e11068b6d055a7bba7e0ee7976d545159ffdf3ebcf0191825",
+      "fingerprint_sha256": "0c58402509c336924d62d27303cec672b73bc768bf2440d044836c36bc6501eb"
+    },
+    {
+      "file": "05 Prurient - Slavery in the Bahamas (Instrumental).flac",
+      "duration_seconds": 395,
+      "sha256": "edb752fa0bc2cf70dc3dd5540f15b10794ecde4077dd137b4c175af1429b3333",
+      "fingerprint_sha256": "a49232d3ae0371986884ec6b9adb7e776ba87537432535c7512ca32b2dc61bd2"
+    }
+  ]
 }

@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/staring-at-pictures-of-things-that-wont-come-back_8ed28915180c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Muybridge - Horses Ringing Bells.flac",
+      "duration_seconds": 1800,
+      "sha256": "803672793767a9164798910def1eb035dd2e3e50a79cd142a58db1adede097db",
+      "fingerprint_sha256": "3700cbca633db31ebb0b1ea69bc9bc2a05b8bbeaf1abf3efe7c8b20753aac104"
+    },
+    {
+      "file": "02 pinniped - what i feel for you can't be put into words.flac",
+      "duration_seconds": 1800,
+      "sha256": "4ea173e7cbbbd74862182f6ff4bd39bc83de3a7039684e5d2839505a4875a5b5",
+      "fingerprint_sha256": "438615d46dbbb4bc13efece5a576d9b7e2f1ac17976a84b159b2aee714492170"
+    }
+  ]
 }

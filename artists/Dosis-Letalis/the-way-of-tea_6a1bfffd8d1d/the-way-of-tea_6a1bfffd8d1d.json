@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-way-of-tea_6a1bfffd8d1d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Dosis Letalis - Chado.flac",
+      "duration_seconds": 1010,
+      "sha256": "a9373f26a90c1c5525303a874fa724e703b23f16b810e39d939d757322b939da",
+      "fingerprint_sha256": "6a1bfffd8d1d1c86bf807a821fb68f88ab87937ea141742e68682008bf3fb30e"
+    }
+  ]
 }

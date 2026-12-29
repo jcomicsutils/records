@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/head_eb3b23476a8b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - Grosvenor, London UK, 04-15-14.flac",
+      "duration_seconds": 750,
+      "sha256": "f20712102bb4406de801461baecba04324d747e59f693e2c8378e02193c5f528",
+      "fingerprint_sha256": "b0238dee12a38f284d4851c2b3541af0e77d42118fc650a0ce2d6e3e9bf81bb9"
+    },
+    {
+      "file": "02 Yek Koo - Audio Foundation, Auckland NZ, 11-26-15.flac",
+      "duration_seconds": 220,
+      "sha256": "1062034b07b93a879b4860c87f3ecc5fca7164e508679862c0faa12020371921",
+      "fingerprint_sha256": "6cf05881990ea847a302068ec2eb29eb36d782560f439dce60fd51cb6a9dd256"
+    },
+    {
+      "file": "03 Yek Koo - Spotty Dog Books and Ale, Hudson NY, 06-27-15.flac",
+      "duration_seconds": 244,
+      "sha256": "0b2b02e462409d8028f54585b19aa54449bf62b220941232df03c89a5d355ce9",
+      "fingerprint_sha256": "0bf7395e3e6954d265aac453c0be1580147ff5722ab9154de2c0838ef1ae8df0"
+    },
+    {
+      "file": "04 Yek Koo - The Auricle, Christchurch NZ, 11-29-15.flac",
+      "duration_seconds": 444,
+      "sha256": "f94554b478e4aea5c6589cd3735566da9fdfb09f059193bcb9223503164fb831",
+      "fingerprint_sha256": "6b1d1eda5c9f9e3b79144cffe2e124ba0387776aaabe6477a3ce26f59fc5a281"
+    },
+    {
+      "file": "05 Yek Koo - Deep Thoughts, Boston MA, 07-06-15.flac",
+      "duration_seconds": 117,
+      "sha256": "5668ff92707af397c2ca11d82288f5cdea6f53dc5c51eb9a3342b10ed9da4206",
+      "fingerprint_sha256": "6511b429a1c2555ff1fd44ded04dfb15a8cbe53327ffef83776822614eaa2cca"
+    },
+    {
+      "file": "06 Yek Koo - Purple Rain Retro Bar, Dunedin NZ, 10-30-15.flac",
+      "duration_seconds": 90,
+      "sha256": "f1542699964cc47e7a5b1b16189c731413fb3b58457021d6d1f25485498106e3",
+      "fingerprint_sha256": "87507b009fe5efc1baba726d4680f8012734fee3834a7d7c4c02dc54f88a0de6"
+    },
+    {
+      "file": "07 Yek Koo - Jon Doe Jr. Record Store, Greenfield MA, 07-07-15.flac",
+      "duration_seconds": 262,
+      "sha256": "66942d7739e4aa89c3fb9fc71853a52caf17962fa459d53f6bef1b620ff4364e",
+      "fingerprint_sha256": "a65846a6b5b517637294f3413db7201b571d50bd7f0cc10da62a8cbfa881bbb1"
+    },
+    {
+      "file": "08 Yek Koo - Upstate Artists Guild, Albany NY, 07-08-15.flac",
+      "duration_seconds": 304,
+      "sha256": "150fd16af060ac898fe47d188022c92b88e346f28c02731386b5e21b5d187d5e",
+      "fingerprint_sha256": "8d8eca90422e566fae3be57d73498aad11c0c90abf160d5b77b140ee46ebf520"
+    }
+  ]
 }

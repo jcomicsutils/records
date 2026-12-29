@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/government-controlled-shrines_3b52787d6b0a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Linekraft, Prurient - Why World Do Not Crumble.flac",
+      "duration_seconds": 310,
+      "sha256": "0b7b4198c9e88d718e1ce1734b791917f49daaad74fe2a80a4d5b13925b3b106",
+      "fingerprint_sha256": "5a89f7c6e91db16f9e923f5d7a0c59f06d8c9ecae566ca63cc1e2b041cc012b2"
+    },
+    {
+      "file": "02 Linekraft, Prurient - The Night Before Shatter to Pieces.flac",
+      "duration_seconds": 295,
+      "sha256": "1110c86865d6be6cbcfcd7a4b8e77b71d1e05bf9bea5bb26235610ac9bfd5afc",
+      "fingerprint_sha256": "66c251cdfaccb29cfa1057a79658bbc3ad2ee1d47f0c962411914ebf1d25f4dd"
+    },
+    {
+      "file": "03 Linekraft, Prurient - Container of Souls.flac",
+      "duration_seconds": 358,
+      "sha256": "0fb29bc7873b37f1fd85e915c23ca0006d323fcd5a05f1ecf265a22731670648",
+      "fingerprint_sha256": "48f2e2bc0cb83d45e8743eeaf96544458db230c5e8f8c740ecc1ee30c86be2ab"
+    },
+    {
+      "file": "04 Linekraft, Prurient - Zero Fighter (Metal on Metal).flac",
+      "duration_seconds": 310,
+      "sha256": "214f9d46427a3f71679036595ec15b8deb8bd437a38b2d48b49c08b1fdca3869",
+      "fingerprint_sha256": "50f5ecd5d2cc335340648a8ce1e08b07bb0647365e1690f67ed33b37da01ea4f"
+    },
+    {
+      "file": "05 Linekraft, Prurient - His Majesty the Emperor Is Dead.flac",
+      "duration_seconds": 122,
+      "sha256": "125a236402e72474348c76ee1bca6e9e00e218a22a325da9c789f2ce941bdd20",
+      "fingerprint_sha256": "42f15a336293509edeaf8ae79ab8d14ced70f0038e174cc4e24ada6904d40e7d"
+    },
+    {
+      "file": "06 Linekraft, Prurient - Arson at Shrine.flac",
+      "duration_seconds": 124,
+      "sha256": "d91c578cfeae29a836ede90be1b281d039508441c1d1ed92a7f363d21eb84066",
+      "fingerprint_sha256": "542ace2cb8bee579f78d154a0be7aa959cb0ac2f744949bf39f2af87615d7871"
+    }
+  ]
 }

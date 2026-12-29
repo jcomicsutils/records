@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/let-us-pretend-that-we-have-no-place-to-go_cc561b4914a2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Behind Every Image, Behind Every Word There Is Something I Am Trying To Tell You, Something That Really Happened.flac",
+      "duration_seconds": 2451,
+      "sha256": "0f6db63ed2223d6d2f090f28e020ce9861724754ebaf7e9cfb0e9d4481dfa604",
+      "fingerprint_sha256": "cc561b4914a2e36ee4e85da240391662b00b7162173db844b1a10f7c96634dd4"
+    }
+  ]
 }

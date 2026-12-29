@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants-iii_21666b6fc27a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 6 (Greek).flac",
+      "duration_seconds": 1683,
+      "sha256": "ee4e0d09fe38366911179fe880b03fbb4b5314ca00ab18c9cb9954ea391ca34a",
+      "fingerprint_sha256": "f319e0bbba15cb3663c57915777efbbcbf572a9ad352982c9a56da2c1b312996"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 7 (Polish).flac",
+      "duration_seconds": 1785,
+      "sha256": "b9e1e61fbb535e94df1ad73f1867fce16026b1a4ef5503c4d2ea60205d7c8926",
+      "fingerprint_sha256": "12f126ee28de3f8f655beb041c1ceeacde3f8e57d260f0afd55c4baa869634df"
+    }
+  ]
 }

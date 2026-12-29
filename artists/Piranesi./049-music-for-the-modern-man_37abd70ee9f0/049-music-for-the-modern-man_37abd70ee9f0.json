@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/049-music-for-the-modern-man_37abd70ee9f0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Music for the Modern Man.flac",
+      "duration_seconds": 1924,
+      "sha256": "a8bf0b0d35e5d95b2266083a18b63298a114fb14f5f399b034e170c85ebae7fe",
+      "fingerprint_sha256": "37abd70ee9f0655e3d19c3409b572d1da65d2e28c89bc7d45924d7ec406ddcbc"
+    }
+  ]
 }

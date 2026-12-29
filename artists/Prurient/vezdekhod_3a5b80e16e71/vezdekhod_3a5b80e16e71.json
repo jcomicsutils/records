@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/vezdekhod_3a5b80e16e71"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient Carlos Casas - Target.m4a",
+      "duration_seconds": 262,
+      "sha256": "08d44bf146205db2609a9a4bff3b5703d30097e9689887312b1aeb0f176dd722",
+      "fingerprint_sha256": "13238d80c4915334110ae6fe1e5faae4e24964eef8d8e60a924d13ae460b7044"
+    },
+    {
+      "file": "02 Prurient Carlos Casas - Awaken the Soil.m4a",
+      "duration_seconds": 225,
+      "sha256": "8155672f082090d0aef206e945b7c5fc4b654f3b98cb811f6cd27117d8d4d0ef",
+      "fingerprint_sha256": "2f8d3927b94c71732cafa858dcc937505d8d62caa53d782bffd5db5ad1f0b7cf"
+    },
+    {
+      "file": "03 Prurient Carlos Casas - Industrial Tank Tread & Grinding.m4a",
+      "duration_seconds": 226,
+      "sha256": "da918f425e5cb31fa06a2ca0699375d542094754d7155cee2b82ee548d23aebe",
+      "fingerprint_sha256": "1e3570fdbd22a2c5de479beb50bacfcb9825f6b5aab90afff3ede1b42cd66678"
+    },
+    {
+      "file": "04 Prurient Carlos Casas - Acoustic Dead Torture.m4a",
+      "duration_seconds": 225,
+      "sha256": "01132924eb7e5d4a8f6cecfc8cf6df116e79b899e7867be28cfdced3fc933489",
+      "fingerprint_sha256": "2c85ba3e38c5a690bd9c22a219d2f21bae0f88cb8f03fd472fa09964c7f91f3b"
+    },
+    {
+      "file": "05 Prurient Carlos Casas - Wash and Surge.m4a",
+      "duration_seconds": 414,
+      "sha256": "10ae083aef02e47c07bef983215edb3a04402dee2f1ba177a6c01eaef641e68e",
+      "fingerprint_sha256": "df72e6e5e64b6a0110e0dfaf8f2884a759acb169d4ef9b6e97206f052538f7fd"
+    },
+    {
+      "file": "06 Prurient Carlos Casas - Tank Soul.m4a",
+      "duration_seconds": 494,
+      "sha256": "876f6c8b5799897b185726b9c5c0bd5e9638b017683c09f77ae2d4dfa0d006d5",
+      "fingerprint_sha256": "5d47080b2848fd125df656efb57149a1d55979744467dc529f285af373df4881"
+    }
+  ]
 }

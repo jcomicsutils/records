@@ -46,5 +46,116 @@
     "archive_org": {
       "url": "https://archive.org/details/magnified-healing_7fc0e5b76348"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 T.E.F - Entropic (Cold Comfort).flac",
+      "duration_seconds": 278,
+      "sha256": "e2acb6fbc03d106cde8b779b3d2ed001134aa7885e71b54d16405eb9fce22ea8",
+      "fingerprint_sha256": "3b57bef075281be23b5022c1749b44c4830f82fcdf530ad56b0463d5397234df"
+    },
+    {
+      "file": "02 T.E.F - Contested Sidereal Influence.flac",
+      "duration_seconds": 189,
+      "sha256": "20533b89fcc14fc03119427df813836146b50bcbcfecd5f697ca717b7638e010",
+      "fingerprint_sha256": "a58413ae6055372d3dc1c92e6e577da7dda12a6d5fb45b5b18d41ae32e82d418"
+    },
+    {
+      "file": "03 T.E.F - Headlong Rush Towards the Infinite.flac",
+      "duration_seconds": 217,
+      "sha256": "a05547d839f0afdb828790ef5e1647d0634e43bb2c2387e6440275e15cbb3cf4",
+      "fingerprint_sha256": "98494e024de70cd879d99a986c80d4fa81cbadcdcf6260be4884317407104387"
+    },
+    {
+      "file": "04 T.E.F - _ _ _ - _ _ _ _ -.flac",
+      "duration_seconds": 533,
+      "sha256": "dc3081fe00f86a4916f19780f332861f9c23822722d746af1f5f82e7855ad0fc",
+      "fingerprint_sha256": "8934cb901e53b2d067929fc3dd57ad15e96a6f94310b73552ab4269a76786d9d"
+    },
+    {
+      "file": "05 Prurient - Saint Francis.flac",
+      "duration_seconds": 594,
+      "sha256": "b5b53a3973c5f45f530f7753c054eae43bf4b024b202cf320ea403402155f710",
+      "fingerprint_sha256": "2c1c760695d26c105699634cef18f1f551177a9dee21771dc401e9001b6db8c3"
+    },
+    {
+      "file": "06 Prurient - Chicken Little.flac",
+      "duration_seconds": 87,
+      "sha256": "73a17dfbc1315b685126b62340af542e2adc3edcbd3ec6a724f242df7fcc2f99",
+      "fingerprint_sha256": "0ae7608a6e910a64d3849ff872473cd1ae851375081310f6389d67bb7ac40243"
+    },
+    {
+      "file": "07 Prurient - Inebriation.flac",
+      "duration_seconds": 119,
+      "sha256": "ff84bbb633a65804ba458cd04f3309999e47254ae1e79a856af8457dfa5f3198",
+      "fingerprint_sha256": "2fafbab5b1a9d850c95d7562102bf7931e2d0b248f20fdb7cd99b1a0311243b3"
+    },
+    {
+      "file": "08 Prurient - Clammy Brow.flac",
+      "duration_seconds": 26,
+      "sha256": "b34a6b6aeb4987c21e1995b5a4ca7911709347197dab362fdd95943b28fe9bf4",
+      "fingerprint_sha256": "4c92f54c6bf076aa9a9f512e65baedb2eab837408b37eab41a8fd185de72e0a0"
+    },
+    {
+      "file": "09 Prurient - Time Heals All Wounds.flac",
+      "duration_seconds": 237,
+      "sha256": "392584ef1c5af02bc8e1116c6a469a13453ffc773e4371dfcec5e05cdcccc0ee",
+      "fingerprint_sha256": "198d46b56e44df81552c1070b78ffb9f349222a29ee9964961fa49b8ece61682"
+    },
+    {
+      "file": "10 Prurient - Ghost Snuff.flac",
+      "duration_seconds": 68,
+      "sha256": "9180eaf0e07d97881ba7a98e793d0011f078196b042b23fbbd661af10304851d",
+      "fingerprint_sha256": "4e5a3bd88444d6dc5808a291cdf4aed09b4cce5254567af5e46288a7800051e8"
+    },
+    {
+      "file": "11 Prurient - Snuff Lore.flac",
+      "duration_seconds": 59,
+      "sha256": "6cde0602f84f982479ab81575e0ef6d88d018044e08b67dbc1f47ad2ada59cbe",
+      "fingerprint_sha256": "92a0fc5966afc26fb5c72e9d9df1e1247d11c93ce63feebaf3893a0318629472"
+    },
+    {
+      "file": "12 Prurient - Babayaga.flac",
+      "duration_seconds": 9,
+      "sha256": "6c0610bcaf5c2f7dabc5aa8834a5b972cc9772a4585f5cf36b44b19859e86e3a",
+      "fingerprint_sha256": "b6ccd312747ae4817e8253b16a5f2b48183e700a181e15192b3cb06d5370b45d"
+    },
+    {
+      "file": "13 Prurient - Abayaya.flac",
+      "duration_seconds": 32,
+      "sha256": "0fdaa3db479d371f404524ad9302cc29b8167a3a6a5ffe0a569dabdd2e2d5af4",
+      "fingerprint_sha256": "4c1fa7f12e7b573ee363d559efdd21e63a3173c7a03f93ff945b606da45a302e"
+    },
+    {
+      "file": "14 Prurient - Ignominy.flac",
+      "duration_seconds": 63,
+      "sha256": "df81d6314ac034de04e4e61b1ab695c27f1c211802759cfa463ed80aa736349a",
+      "fingerprint_sha256": "aa6b30064db33973115ccde1db7cf3d77b08ccfeedb29847275ea98a950a6c23"
+    },
+    {
+      "file": "15 Prurient - Iodine.flac",
+      "duration_seconds": 19,
+      "sha256": "953f14534ffd99b95e2b6aea29fb2a7e8c090e6204cc2fd38d6f85f552e48e37",
+      "fingerprint_sha256": "e3cb064e28c5cb8453808361f60bc99cb3e119dbf430e1f0ae3573e8ebc3a5bd"
+    },
+    {
+      "file": "16 Richard Ramirez & ze'rØ-sum - Begin the Revelation.flac",
+      "duration_seconds": 481,
+      "sha256": "9db73457983aab56d0e41f26f8589ea2439a800fe15266ee769b82fe265f95db",
+      "fingerprint_sha256": "d3ac1d555276ec45d932e78c6c7051a5a29bbf0c10902164114b17b5523f436e"
+    },
+    {
+      "file": "17 Richard Ramirez - In Red & Black.flac",
+      "duration_seconds": 633,
+      "sha256": "884ae9ab893b2b0ce2b5979412a50be3f84537af234c9f6b89dd040809462648",
+      "fingerprint_sha256": "dc92999c7333b91d1bc611cb4adaed9af65f949094a947a5f0df46ede1ad093b"
+    },
+    {
+      "file": "18 Richard Ramirez - Still Capricorn.flac",
+      "duration_seconds": 302,
+      "sha256": "86b15eb94f38bff3248cfab0c81189c2bf68711d20a8fe98944a6ff9ede93cfa",
+      "fingerprint_sha256": "819f9a31895df46f1cad549dffaedee446272f50c7820c1e06755fcab825f56b"
+    }
+  ]
 }

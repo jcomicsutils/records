@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/hearkening_ae26abf15465"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Dreadfully Nervous.flac",
+      "duration_seconds": 531,
+      "sha256": "a0703dda1edc4d769b2f3645048bc92c9cfec0aa7fdc1d55f82d26e58bf6fd9f",
+      "fingerprint_sha256": "da22d9f3fc36035a41cfc5ed82155000f6ce7ef86ef21444db16e8d76dd5ae8f"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Sharpened Senses.flac",
+      "duration_seconds": 200,
+      "sha256": "617a9aed82225e6d91d5eda2f94c3485cbda47fa4531dcf5387287c8be71d20d",
+      "fingerprint_sha256": "14bfbd2810adfba8d624923a029a5fe28808f221b79c588f38876543224d7097"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Disease.flac",
+      "duration_seconds": 369,
+      "sha256": "0eeaa5b41e1441641e28dfd977a801d245cf256f6b4cffa2401e4b408e32932f",
+      "fingerprint_sha256": "a2793c3f1e0cb6a0a5ba13adafc40c57610dc56de9175903a31c38a5c6e3dd5a"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Epilogue Improvised.flac",
+      "duration_seconds": 225,
+      "sha256": "e4d75c365c54f3e924d6d7fd7c49bb7518e202321f572365d52a30850f5df310",
+      "fingerprint_sha256": "ee1ec2203db8d30ae3e8f7214cd38782d78c6e492de4260109306589d4d9de8f"
+    }
+  ]
 }

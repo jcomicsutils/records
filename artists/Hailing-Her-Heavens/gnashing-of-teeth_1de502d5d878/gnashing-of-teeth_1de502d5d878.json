@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/gnashing-of-teeth_1de502d5d878"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - Gnashing of Teeth.flac",
+      "duration_seconds": 1563,
+      "sha256": "f49d9a3891755f6dbb2ae6126df454698d007363d628e051ccfe3a605ea0799a",
+      "fingerprint_sha256": "1de502d5d878c74d9151203d6b1ea08064cfa82cecae53322f399d6117c0be9d"
+    }
+  ]
 }

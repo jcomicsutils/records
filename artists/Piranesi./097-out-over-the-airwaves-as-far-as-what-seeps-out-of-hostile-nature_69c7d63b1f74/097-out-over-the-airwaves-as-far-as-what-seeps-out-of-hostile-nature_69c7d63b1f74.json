@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/097-out-over-the-airwaves-as-far-as-what-seeps-out-of-hostile-nature_69c7d63b1f74"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Out Over the Airwaves, as Far as What Seeps Out of Hostile Nature.flac",
+      "duration_seconds": 1873,
+      "sha256": "aff119192ccf459442219c08ec67e6fdc87d5da2de51d496f5c208fff6d2e802",
+      "fingerprint_sha256": "69c7d63b1f74933c9cd81e62a28dc399e628a71efa87c9150e6e6ff9e5dd4c0d"
+    }
+  ]
 }

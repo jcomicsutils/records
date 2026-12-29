@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/frequency-ghosts_959b473690ec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Substak - Dusty Dial.flac",
+      "duration_seconds": 456,
+      "sha256": "bd35309857e69e51d18072ae506eeef7e80c9d90b67c5a040d0e76eda81021d0",
+      "fingerprint_sha256": "67f32d5fec7fd1e5a07db9d440d059b4e53805d9e13a5df931b2c694695d24db"
+    },
+    {
+      "file": "02 Substak - Broken Coil.flac",
+      "duration_seconds": 480,
+      "sha256": "03afd42e6ddb4948af47de9060822f7bd873823cf56529bfd056ffe821c05189",
+      "fingerprint_sha256": "b0d4210175ab8e010d7fe5108a582b92056b3956c806f21e6d51ce4c942867f7"
+    },
+    {
+      "file": "03 Substak - Static Weave.flac",
+      "duration_seconds": 486,
+      "sha256": "4c655c9b283f54df33de5436d3a28ceab13651e2d5c84ed946b633cec33ccae2",
+      "fingerprint_sha256": "1280231a61bc183271b145130129a2ec61b84dd6d4352736927539b27327c1c9"
+    },
+    {
+      "file": "04 Substak - Crackle Logic.flac",
+      "duration_seconds": 542,
+      "sha256": "da158fcf05760d8039a19ea80996673561c6d7b7eb58a994aa4e73c007ca537b",
+      "fingerprint_sha256": "fe2229444804aa5f3c1e4c33b898a65eb0628fef4291939a4689cb1933093d5f"
+    }
+  ]
 }

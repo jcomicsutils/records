@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/burial-garden-sado-rituals_24c0b7b937a6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Im Walking Until My Heels Bleed Just Trying to Find You.flac",
+      "duration_seconds": 1855,
+      "sha256": "ffe761c6394d3147e982c581bee8a5df97648bfc1dbc05960d0d17c968d1d053",
+      "fingerprint_sha256": "3e0c398db0641bd0fc135cae96ded5653b8e5bb9909caefc0902da155f15a532"
+    },
+    {
+      "file": "02 Sado Rituals - Misled by False Freedom I Wander Through the Debris of the Very Last Hope to Reach Your Divine, Healing Touch.flac",
+      "duration_seconds": 1796,
+      "sha256": "550064663d6cf683451d8c5d74c845c3134df7615d07b0711685eafcd4c5e5e6",
+      "fingerprint_sha256": "baca26454e83375441bb96b59524e587e3d00d418a3fcc87169f1efda25b66f8"
+    }
+  ]
 }

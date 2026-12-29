@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/commitment_a1b4b14e53f8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Commitment.flac",
+      "duration_seconds": 1749,
+      "sha256": "7211486887ae711be625930b7d0a9d07ba5f9e1c8d23b501fdc1430063ed1526",
+      "fingerprint_sha256": "a1b4b14e53f816abaeeb5c7c360da6ee88ad35e1f87ae606d44aa0a79102153a"
+    }
+  ]
 }

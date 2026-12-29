@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/c-a_e67ff4c47597"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 cazadoras - 3d custom girl.flac",
+      "duration_seconds": 1368,
+      "sha256": "e51fd12db907b4f2e8d0ec2b63a3b8d1c0ba7a58d81fdb56bee1cba879c14e4a",
+      "fingerprint_sha256": "250b891496fe12053df6f74154d47b239a5e34322ace44f67211e137f1ce3e03"
+    },
+    {
+      "file": "02 Aubade - For Cindy.flac",
+      "duration_seconds": 1476,
+      "sha256": "ba67096d48adc95bdddd58bc50a917e030ac894deaeb5fe9c5b97a8fcf5457d6",
+      "fingerprint_sha256": "c632a50002fad19639c59f5f7910da3293f80915a42c42d834427fb4a81a59dd"
+    }
+  ]
 }

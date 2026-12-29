@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/hasselt_9a88c09c01b1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Enkidu - Hasselt.mp3",
+      "duration_seconds": 4061,
+      "sha256": "0e4a9589cc4271d0b00d94670c595ab18e2a901120a669f54e8484eb1187f4f6",
+      "fingerprint_sha256": "9a88c09c01b13d6cb50e401f3b46767fbb18ab2bb9253a8abffb5efc3e9e5c29"
+    }
+  ]
 }

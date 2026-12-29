@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/ill-go-home-dreaming-again_452e79b5bc25"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 drifting away - and how much i know i'd let you down.flac",
+      "duration_seconds": 220,
+      "sha256": "8d154b36e3e3b3717303973044952549fdb081b9cdcc58aa0fc3b86daa0fed5f",
+      "fingerprint_sha256": "f2e6c56702666ac579b65babf10cbe4665275998ebef9369ed8fd49baa19d336"
+    },
+    {
+      "file": "02 drifting away - black cats inside my house harvest moon outside the window.flac",
+      "duration_seconds": 223,
+      "sha256": "53318912fbec458dc25b4e204b9f6f668444406c68d52adee0db826269918d7b",
+      "fingerprint_sha256": "b6a59b36c97525e9d5c5ef77d00b242f1fe3e98f41c4e468e51bbf6bbfe30c17"
+    },
+    {
+      "file": "03 drifting away - winter stars on high.flac",
+      "duration_seconds": 319,
+      "sha256": "cc23b9a90bc947cca652bfa4deabfbbefe37e54de5d1bd1e99feece7e142178f",
+      "fingerprint_sha256": "05f4fb4fc25f418e237749bdb0bb0098465f565c19db9dd97a4c1d6118d3db18"
+    },
+    {
+      "file": "04 drifting away - holy night.flac",
+      "duration_seconds": 402,
+      "sha256": "90be67045bb46621784702cf1986a3461c38264f50b031e8c1963d6e0e3aa93c",
+      "fingerprint_sha256": "c1c9b805c5d1441932bdb3fc6ac3510ef9cf738350d2c22f420255b2e87c3644"
+    },
+    {
+      "file": "05 drifting away - phases (everything, forever).flac",
+      "duration_seconds": 403,
+      "sha256": "c66bb2ad8e799ab5af7013cd7ce3956818926fa1d6eb8d900c81b024db1d3010",
+      "fingerprint_sha256": "08ecec3d14a295ae9b427c4679a1c9757fbf0ca68bee29f6761d33e26e4e577b"
+    }
+  ]
 }

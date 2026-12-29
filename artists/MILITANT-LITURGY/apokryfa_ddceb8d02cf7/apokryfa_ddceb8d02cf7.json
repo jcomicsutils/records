@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/apokryfa_ddceb8d02cf7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Егзорцизам - Απόκρυφα Апокриф.flac",
+      "duration_seconds": 544,
+      "sha256": "3da44cbc5a817546cf3984192e35a34d220f3f5bab1574ab2aa6973e3f22c1d3",
+      "fingerprint_sha256": "b8e4cb5464f89c81ce4c4446640d020852ef9075daf62264a592642c2fa8fa13"
+    },
+    {
+      "file": "02 Егзорцизам - λείψανα Мошти.flac",
+      "duration_seconds": 631,
+      "sha256": "ba539d847abd8ffbbfd4640758a8abb25b6635c6957ab36722707be200fbf89c",
+      "fingerprint_sha256": "b76206ad9091c5effc196cf065afe93959049864f1f349a09b08384a4c617b1a"
+    },
+    {
+      "file": "03 Егзорцизам - Προσευχές εξ Ἄθω Молитве са Атоса.flac",
+      "duration_seconds": 655,
+      "sha256": "082add39ed9ceccca5586ffe6c2a0f7cf31dddf31a3ed54f4e23f80388509c51",
+      "fingerprint_sha256": "ecbe9c99170dcea7540c3e3b08e02b270469157f3d09bdd2140a1cfeb4401961"
+    }
+  ]
 }

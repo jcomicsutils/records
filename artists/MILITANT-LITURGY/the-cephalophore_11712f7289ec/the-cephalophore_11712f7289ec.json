@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/the-cephalophore_11712f7289ec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 monk illuminating a manuscript - Christ as a Jugular.flac",
+      "duration_seconds": 1800,
+      "sha256": "b92d1adc3fede8510a9cb7a79322a2ac324591110b7341d72406b9a3da721e33",
+      "fingerprint_sha256": "29bf094c97cc2641dce8e05ce364e75401a9f126607f8f0bff3975f00f18278a"
+    },
+    {
+      "file": "02 monk illuminating a manuscript - Halo Positioning.flac",
+      "duration_seconds": 1800,
+      "sha256": "338540e3b81ddb87451fac7cd95bf15a4f1353151ad7d5db0d4e353035db5372",
+      "fingerprint_sha256": "b9f0242ab179e7ef2d290c6e13c868f7c98504d78d526268ece7cbd14ddbb81b"
+    },
+    {
+      "file": "03 monk illuminating a manuscript - Furta sacra.flac",
+      "duration_seconds": 1800,
+      "sha256": "55a2fab1f3d86c2671a759b3a6b4b880683616945249a099c7b76e213087146a",
+      "fingerprint_sha256": "8eb10c622a21c930c3d7c0cab0e65b93c71ee4402a24847b883fc828790bfda5"
+    },
+    {
+      "file": "04 monk illuminating a manuscript - And in Thick Darkness the Light-Sources Were Escorted Out and Beheaded.flac",
+      "duration_seconds": 1800,
+      "sha256": "336c0283a34f9b31d63f10438c95147a6f1b5de7e92a30f4a4eefabeaaaf42f3",
+      "fingerprint_sha256": "baa659ce2f8de5fdd57115621e7263a5d385272e9777a7e6958e08c0b907b75d"
+    }
+  ]
 }

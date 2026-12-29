@@ -38,5 +38,80 @@
     "archive_org": {
       "url": "https://archive.org/details/the-gordon-buss-collection_b4ccc71548c7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Gordon Buss - Black Vinyl.flac",
+      "duration_seconds": 131,
+      "sha256": "a1e02a273d30c143fbaf7210437c1615a0062aaf0af55b81076f186c00c47ed2",
+      "fingerprint_sha256": "f5bf3606a6d9e3a2f63797f747a8ddec8d9d0dc6e71e179d6d7ee9c07d032a7c"
+    },
+    {
+      "file": "02 Gordon Buss - Spinning.flac",
+      "duration_seconds": 159,
+      "sha256": "f2e8c2a33a2711ec781debc05738ace8b28ef8cb068f09461de4f4e1a7077d11",
+      "fingerprint_sha256": "5a2e8354d61a27f6a23d99f003ad639e7bd2ad5d6229a70efc41c64ab1aaae80"
+    },
+    {
+      "file": "03 Gordon Buss - Hello Dark Church.flac",
+      "duration_seconds": 141,
+      "sha256": "7c9fd47a4c888bede39e03ccb624e1604d245b0d1b4d7d1bb8efa0055f430699",
+      "fingerprint_sha256": "a1d7a11424d62fb42db48fe2c2a4aeb15d52465a3ecb3569cc3bb929650a20fa"
+    },
+    {
+      "file": "04 Gordon Buss - 16.4.25.flac",
+      "duration_seconds": 196,
+      "sha256": "bb6c87b061bab3d6a9e5aab9abff0d5ddf55d9264025c11370761e18773bb35c",
+      "fingerprint_sha256": "a3f99535ad8c8475553834d50d3de2cb1b3bb124b186ee76aadf10c7762938c2"
+    },
+    {
+      "file": "05 Gordon Buss - The Oxford Trilogy.flac",
+      "duration_seconds": 298,
+      "sha256": "996a22833975709933b97dac14c6d7476885256ea43f66d592cbc149dc9d6272",
+      "fingerprint_sha256": "6aadba035f4768367a2da9e8130e3e0c4265970aa39bafb7d9b9bd23cd844913"
+    },
+    {
+      "file": "06 Gordon Buss - Second Four Minutes (from Twelve Minutes One Morning).flac",
+      "duration_seconds": 240,
+      "sha256": "15b1b8ae61f5d4fe1266ac0a6aa0b386a6e588ce8f917c72bef41aba320d4155",
+      "fingerprint_sha256": "8e07376c8efe8d66ebb007ae05811de3ee018af472ccbaf241a6d6500f6a0e79"
+    },
+    {
+      "file": "07 Gordon Buss - Sealed.flac",
+      "duration_seconds": 209,
+      "sha256": "623ae7a1c968189da8e81343a1c2b305db9b1b093127bd2f3ea20a1cd96276f5",
+      "fingerprint_sha256": "2e9eefac71dc0b5f3d2a83fe61550cb5b3b231ac0137eaccb60024ab03338dfb"
+    },
+    {
+      "file": "08 Gordon Buss - Soft Skin in a Concrete World. Improvisation #7.flac",
+      "duration_seconds": 466,
+      "sha256": "5c69a83d723fed0167e00b4dc2a9f1fc723a0487320beed91ee8af8f215bf7de",
+      "fingerprint_sha256": "cd72b2b63eb126272bea11eac8e42916fb468e8f325650af4ba9c13313f3d2a1"
+    },
+    {
+      "file": "09 Gordon Buss - All The Unheard Voices of the World are Deafening Me.flac",
+      "duration_seconds": 205,
+      "sha256": "a3dd7a369014789b566369d8b5813a6c0555fa1af7404956a6bef4262402809b",
+      "fingerprint_sha256": "446eea16ef94f99ddec4e52de0078cacf971c2d74a6805dc9bfa63cac864202b"
+    },
+    {
+      "file": "10 Gordon Buss - Stone Pick. Improvisation #24.flac",
+      "duration_seconds": 365,
+      "sha256": "744186bac1c6dd4f53e992557119d311b33072d632c206a2d5729a95d54f95de",
+      "fingerprint_sha256": "51ff4652c1a24c3bbc6f6116219637029d9558fb50eb18a083d70f434f600ff7"
+    },
+    {
+      "file": "11 Gordon Buss - Improvisation #21 Into The Woods.flac",
+      "duration_seconds": 610,
+      "sha256": "fab4a2ca0d37a5eb550f656d09ff50da29a24a6b67767470b100638f368f81a3",
+      "fingerprint_sha256": "0bfed7b117d9d113014772e4b0c54bd542e8d40576a7abaa2ebeda0a8d18b97c"
+    },
+    {
+      "file": "12 Gordon Buss - Fresh Water Pearls.flac",
+      "duration_seconds": 151,
+      "sha256": "53401557203db022d5708c4c702444e0aef1e06a5485fbf18c9bbeda64ad7110",
+      "fingerprint_sha256": "a2cb1a8a43ac04c8fe9280fe562e810b1ae996b5993ce022ad5a3f5484b651be"
+    }
+  ]
 }

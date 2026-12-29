@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/gift-of-life_659e1566985f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 EVE - Gift of Life.flac",
+      "duration_seconds": 328,
+      "sha256": "050c7c3256238a11d4e7a846c95ffd67d7d721673634d9f156f13ebfa68b777d",
+      "fingerprint_sha256": "9eea8c4673b2e98201df1862947a10ae1f080130fd62c4f7fa3a3bbdb91e5683"
+    },
+    {
+      "file": "02 EVE - Miracles.flac",
+      "duration_seconds": 375,
+      "sha256": "a8ed5e34376ca066bcb17d5c987111534b6ceae561038f0c09b0029f3b72ba6f",
+      "fingerprint_sha256": "fd20e2383a6a7ee036266a5764187e02af27cba4981737ce96746e9f256e77e2"
+    },
+    {
+      "file": "03 EVE - Water of Purification.flac",
+      "duration_seconds": 461,
+      "sha256": "d23ff89a8343295e105871271686844c8e6995fab157f616e087b5748d2b42ba",
+      "fingerprint_sha256": "e66d56c76bc520dadf3e14f731dc8b7ea149ca881700778b1fc195b4907c2647"
+    },
+    {
+      "file": "04 EVE - Meditation Under the Sorm.flac",
+      "duration_seconds": 307,
+      "sha256": "02a96226c6e415983ceb71c51543fc47d9ac7183bbd6966b7df7aeb23d12a0c3",
+      "fingerprint_sha256": "3a6fa719b1a860cd5612c037e287f7ec0930dcf15039dfe9f7506a232d2c6ec0"
+    },
+    {
+      "file": "05 EVE - Spiritual Essence.flac",
+      "duration_seconds": 384,
+      "sha256": "d5cef106355b245df507dcb1a7bec33fb7ebd40413a7ba6066bb79c0528e3041",
+      "fingerprint_sha256": "e33bddbff138186637f070eac242d82b98f46473f6d5d6c54f57266701fb5f5e"
+    },
+    {
+      "file": "06 EVE - Omnipresence.flac",
+      "duration_seconds": 360,
+      "sha256": "e953cae1741545dd2270634c714a12c1bf12161698941d305fd47879e2909482",
+      "fingerprint_sha256": "e407eb8356eac9de450c0707cec974f364f4810faaf14036cd5361388dc41a5f"
+    }
+  ]
 }

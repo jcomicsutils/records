@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/sick-silent-summer-slum_ebbd443ba706"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient & Sickness - Pure Pestilence.mp3",
+      "duration_seconds": 345,
+      "sha256": "98256e7fc2ca80297c38a253972391754bf35b56004b7b0d4f57d49a58e4bda0",
+      "fingerprint_sha256": "4ade9f684e23037045c31958dfb42e42e116a304fc23092f7b59119ba06fd8aa"
+    },
+    {
+      "file": "02 Prurient & Sickness - I'll Miss You When You're Gone.mp3",
+      "duration_seconds": 339,
+      "sha256": "73d7cacd78683ffc0af7d0e8629ec43d7574bc40198f650f6b1322b00505fbdb",
+      "fingerprint_sha256": "791a80ee84b06a5fc7abf3256a8f137c0617dfde58e459271e151f544f1b4611"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/allegory-of-the-treacherous-torment_cdfb7412f9d8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 infect this pink server! - cocytean.flac",
+      "duration_seconds": 1214,
+      "sha256": "1a899ba0f61573afd7ea2b57dadf1afd5443bc6be3f35ba8d23a60d209f51706",
+      "fingerprint_sha256": "afb8da3cb82918d7c25bce5767f94c84a2bb737f040de9dbb40a1e13838f0092"
+    },
+    {
+      "file": "02 infect this pink server! - chains of judecca.flac",
+      "duration_seconds": 1233,
+      "sha256": "437621b25730d7611a2199c23a38940ec6a3e618710a2a6829d58af724d7caf2",
+      "fingerprint_sha256": "17b15bdb010e34eba18b99cfb820baa14b177fa79e90c5498c43978c6c4aea7f"
+    }
+  ]
 }

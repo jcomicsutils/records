@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/well-always-be-together-okay_1021984e8443"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 4928,
+      "sha256": "15b62252c869544b69dc9489df6b6ff68b77f23e94c1c84b19c7a08c95797efc",
+      "fingerprint_sha256": "1021984e84437c5488c1ad7166696e98aae349cfeb5340cd9ae66ee7f8a7f1c9"
+    }
+  ]
 }

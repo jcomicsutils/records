@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/055-pathological-prophet-liver-eater-eulogy_ffd96c0713ce"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Pathological Prophet. (Liver Eater Eulogy).flac",
+      "duration_seconds": 3315,
+      "sha256": "34d2e07e816d509dcefad392310eff909ec923dda6ef7b893b3719dc0467b73a",
+      "fingerprint_sha256": "ffd96c0713ceeb2d1c22698097a0b92281694312f551946a605216d88f64cb33"
+    }
+  ]
 }

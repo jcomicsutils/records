@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/neuf_24e7729434ec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Neuf.flac",
+      "duration_seconds": 1800,
+      "sha256": "8b843a8ebf4f4b6ec0b1e52ddb7ebe59d5df1ccd9d19018be9620b53458ec439",
+      "fingerprint_sha256": "24e7729434ec56df6aab3ef98fab859d947de21045e21f29c460ed9d82793131"
+    }
+  ]
 }

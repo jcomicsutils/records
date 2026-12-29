@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/cold-beers-in-my-kitchen_9c367ce63d53"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - We Played Plushies.flac",
+      "duration_seconds": 1303,
+      "sha256": "3a1fd9c9ae2cba97ae5b3b8e21c754a2d4f4e7c9f21873727eac637938fd9778",
+      "fingerprint_sha256": "9c367ce63d539e13597818fb123b5072d9d11398dc85891006df47e4667f4de4"
+    }
+  ]
 }

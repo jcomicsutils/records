@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/062-in-spite-of-the-danger-fall-into-temptation-and-the-flowers-of-their-rain_a1bc19670363"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - In Spite of the Danger — Fall Into Temptation, and the Flowers of Their Rain.flac",
+      "duration_seconds": 1385,
+      "sha256": "73dd05b66a0bba19ae76973abed77d20057305dde08fd3e9f7b2a22c5824f3f9",
+      "fingerprint_sha256": "a1bc196703630cce065d0bef1ca74fc5db41025faf3d8bea6543b2760a9fcfe0"
+    }
+  ]
 }

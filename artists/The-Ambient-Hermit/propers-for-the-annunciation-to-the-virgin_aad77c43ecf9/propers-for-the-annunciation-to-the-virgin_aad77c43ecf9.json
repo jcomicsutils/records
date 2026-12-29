@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/propers-for-the-annunciation-to-the-virgin_aad77c43ecf9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Vultum Tuum (Reworked).flac",
+      "duration_seconds": 662,
+      "sha256": "cccf56381b9f16e85f2cebdaa3b0e1567089cb0e730113fbcac295708116e4d5",
+      "fingerprint_sha256": "50241e8c24c7fd6cd40be95911964eb3b5656b93ea4ca9280c2adf4ef3ca2f29"
+    },
+    {
+      "file": "02 The Ambient Hermit - Diffusa Est Gratia (Reworked).flac",
+      "duration_seconds": 910,
+      "sha256": "8763dac515f86c9dc484cb4622924d68fdfa9e1a26e8ca47955e4d7823f1caa8",
+      "fingerprint_sha256": "dc0bdfa96999f66822133482405fa60bff7c79a64d312b5345a85379d046798e"
+    },
+    {
+      "file": "03 The Ambient Hermit - Ave Maria (Reworked).flac",
+      "duration_seconds": 570,
+      "sha256": "da5ebfa0609bd50f45951bc9b681979142d0c368285fa564dab3beb947a4f10a",
+      "fingerprint_sha256": "fe183795eabde004c872786829a6cea2ab2a8b6e7657e5f73d9c0ac970139297"
+    },
+    {
+      "file": "04 The Ambient Hermit - Ecce Virgo Concipiet (Reworked).flac",
+      "duration_seconds": 531,
+      "sha256": "da2f9f967a8814ab21420deef2e44fb27ad0ec8a373336e43c7948e4d23cfb59",
+      "fingerprint_sha256": "0ecabd468834e86592728d77df4d57957f3710b73aed93c685c09a73c0955c71"
+    },
+    {
+      "file": "05 The Ambient Hermit - Memento Salutis Auctor (Reworked).flac",
+      "duration_seconds": 304,
+      "sha256": "c3f1240de583655b0961a5de8030bfbfa98479698c99deb366aa2b5e040bf196",
+      "fingerprint_sha256": "a82515dd43297210d072103d6301fe65fd6fb4b26080c225415299812871e4fc"
+    },
+    {
+      "file": "06 The Ambient Hermit - Salve Sola Dei Genetrix (Reworked).flac",
+      "duration_seconds": 361,
+      "sha256": "971211b91b1d46eeef3d67ef5a1d7388b26c78f1ffadccbb9e7460866ab6bcbf",
+      "fingerprint_sha256": "0362b24b1884b103e1dc481324e562a12ed167c2f9300c98d124c8c0a70e58c0"
+    },
+    {
+      "file": "07 The Ambient Hermit - Ave Maris Stella (Reworked).flac",
+      "duration_seconds": 999,
+      "sha256": "766e85f52d33d56d1795d79648361db5198e6239f233153ff3ee6be719918eae",
+      "fingerprint_sha256": "7407e28a8b3f4069ba1df65412aed6c35b865baac715ebd576b286ecae9a328a"
+    }
+  ]
 }

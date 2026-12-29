@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/istok_fc124f267e83"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Волот - Исток (Source).flac",
+      "duration_seconds": 1027,
+      "sha256": "b2b2dea798f3498e63a8fdcb5b6f22b86eba8699947f0067b5a64cd8f9f56dc3",
+      "fingerprint_sha256": "fc124f267e83a95fd0422ad25d088095bb3f3af1fe2bf285c4a6cd9c24ea02f3"
+    }
+  ]
 }

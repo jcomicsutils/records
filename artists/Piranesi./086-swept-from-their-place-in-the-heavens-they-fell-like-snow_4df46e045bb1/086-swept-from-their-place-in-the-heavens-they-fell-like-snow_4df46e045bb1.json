@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/086-swept-from-their-place-in-the-heavens-they-fell-like-snow_4df46e045bb1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Swept From Their Place in the Heavens, They Fell Like Snow.flac",
+      "duration_seconds": 2442,
+      "sha256": "db9eb2ce3b0b9cf8a2a8936aa66f0ac3b95169445671d698e0cc2a7789fd3c4c",
+      "fingerprint_sha256": "4df46e045bb130184ed6ed3ce3fc8031c7e54d95cc600da6857463dfa8b29f91"
+    }
+  ]
 }

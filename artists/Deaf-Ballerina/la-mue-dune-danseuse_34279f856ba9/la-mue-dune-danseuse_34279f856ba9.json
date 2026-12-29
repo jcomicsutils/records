@@ -39,5 +39,44 @@
     "archive_org": {
       "url": "https://archive.org/details/la-mue-dune-danseuse_34279f856ba9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Elle s'éveille.flac",
+      "duration_seconds": 1200,
+      "sha256": "25731c5e7e106ea6e37f2e10f059b37d01aef251e9f769f3ec9de598d361456b",
+      "fingerprint_sha256": "8c719f9b0f626bdd72df14dd441642dd022603d57aca11fb037c0a1a5238020b"
+    },
+    {
+      "file": "02 Deaf Ballerina - Elle s'étire.flac",
+      "duration_seconds": 1200,
+      "sha256": "4b3b1eb751fdf9c7bf3186fab37c43381fa1583d84b99bec45b7d08a0b8f9c1a",
+      "fingerprint_sha256": "6b20c7c9ed94aba1e3932fb815cb89982be6e8807b1a9c9cffa6a6ceb8a45ff0"
+    },
+    {
+      "file": "03 Deaf Ballerina - Elle s'élève.flac",
+      "duration_seconds": 1200,
+      "sha256": "9c4257f1bc24b193edafbdf43bcdedc0de2161df4cf60c1043db9ec93dcbff42",
+      "fingerprint_sha256": "56ef609dda37fec088b41c2c4115179d9bf0e8d3c0260d6911af48056e56ef04"
+    },
+    {
+      "file": "04 Deaf Ballerina - Elle hurle.flac",
+      "duration_seconds": 1200,
+      "sha256": "b8e6f9124a144ef0c1482bea22754ec62d3ac3dc47c5d720a7553fff1fd756c5",
+      "fingerprint_sha256": "8ce2210fa0bc9e6dee22aa4f38e05051568bcec9e24a8c97d2483a6b86adceff"
+    },
+    {
+      "file": "05 Deaf Ballerina - Elle gémit.flac",
+      "duration_seconds": 1200,
+      "sha256": "62bd1e9755040b2186ffa206a905219def31a3386fd196c5dc0448d291348e90",
+      "fingerprint_sha256": "3cedd027aa05456017717868311fe3b0de14840a42c9d761e92f5808fc4e275e"
+    },
+    {
+      "file": "06 Deaf Ballerina - Elle fane.flac",
+      "duration_seconds": 1200,
+      "sha256": "570dae0761039dcf0e4518e5bd9239c22ed042f55022a82935c3e755b7bcc0ce",
+      "fingerprint_sha256": "bd152af0c676de310c443fa6075ddec9acab26906b31ed976c03a2ec8b0d9b42"
+    }
+  ]
 }

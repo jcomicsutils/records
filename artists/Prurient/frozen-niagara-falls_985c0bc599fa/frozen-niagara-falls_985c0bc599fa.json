@@ -41,5 +41,104 @@
     "archive_org": {
       "url": "https://archive.org/details/frozen-niagara-falls_985c0bc599fa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Myth of Building Bridges.flac",
+      "duration_seconds": 617,
+      "sha256": "f6f05f841c552a9c5ebb8d1ba5f251a7b5afdab4cb905845354637a6df53cfc1",
+      "fingerprint_sha256": "3297841a25cc6ebfc22cf15413f53e68ec96f75b732ce59988fad49aa308428e"
+    },
+    {
+      "file": "02 Prurient - Dragonflies to Sew You Up.flac",
+      "duration_seconds": 319,
+      "sha256": "2dfc31f80689ad8cb1d3b8e76d04a7c6c70203316b98aa396d7da7540ea64651",
+      "fingerprint_sha256": "141028b609a56fb2cc1987f63f1860f1ecbd92a661edd4c93b4a438a335bb56c"
+    },
+    {
+      "file": "03 Prurient - A Sorrow With a Braid.flac",
+      "duration_seconds": 293,
+      "sha256": "4fcb3f79a825e1ee4d98735475c2ae800bc6bb9cfcc8d4227a05f8ccbfdbae3e",
+      "fingerprint_sha256": "352547c744fd4a8ae91cb95b9d35ccbf2579d2e3c86767c19498bdfcf6acd044"
+    },
+    {
+      "file": "04 Prurient - Every Relationship Earthrise.flac",
+      "duration_seconds": 194,
+      "sha256": "8476357be4b3342d339835451d739ba258b23a19abd3de98a0f7a90e71cdf9cf",
+      "fingerprint_sha256": "4a64bfe95de7ac767e21aece02b53b0f554ee4bfe1b2c084d404357a4911f3f6"
+    },
+    {
+      "file": "05 Prurient - Traditional Snowfall.flac",
+      "duration_seconds": 316,
+      "sha256": "ee83522a8066517f1efae1a0ce39984f8b64d1d587fd2c1744c1c28437b4b64e",
+      "fingerprint_sha256": "3f41a3f81ddb9748c18731e253aa2540eedf023ab07f0d8e9e7917ba0f463046"
+    },
+    {
+      "file": "06 Prurient - Jester in Agony.flac",
+      "duration_seconds": 435,
+      "sha256": "f41352d1e8d4af92dbc6d38e2a8ecb59294120fdc087f0ffb62c5e880d82f545",
+      "fingerprint_sha256": "7c8e96f8eea62c44db36f603784bb9b42c69ae88fb9961021041372784801980"
+    },
+    {
+      "file": "07 Prurient - Poinsettia Pills.flac",
+      "duration_seconds": 196,
+      "sha256": "442f0d2dd92618325e3d4c86cb5a18221ff82b008d4f95e829763f73f3446439",
+      "fingerprint_sha256": "843349574b9619080456a77d92c6cb5a9b147682168a42fe179db433a491b276"
+    },
+    {
+      "file": "08 Prurient - Shoulders of Summerstones.flac",
+      "duration_seconds": 316,
+      "sha256": "0f8a348c3fc9287ceb88d81737e4c73301d5afe2f524d727773a08ea9f9884dc",
+      "fingerprint_sha256": "792d02e5520a372ceac54954106153cd7b7d53d4034c637e0ec9a9c3dbe68aee"
+    },
+    {
+      "file": "09 Prurient - Wildflowers (Long Hair With Stocking Cap).flac",
+      "duration_seconds": 38,
+      "sha256": "aee3c6ce352029ec69e5ca34960389cfaab094ae9d47974ff268030b8011a5b7",
+      "fingerprint_sha256": "833d0cd9ca7173861fc06044ed1a30b0ec6917727113824315e3d74ff85098be"
+    },
+    {
+      "file": "10 Prurient - Greenpoint.flac",
+      "duration_seconds": 610,
+      "sha256": "1d102dd78370cbd7d14a2d12899652e8f582ceb495360cc9271879696dfb4a9f",
+      "fingerprint_sha256": "8e8172896d09da0f9af7bc56e53e392a5612b4a648fb06f751d34cf076bc57a6"
+    },
+    {
+      "file": "11 Prurient - Lives Torn Apart (Nyc).flac",
+      "duration_seconds": 204,
+      "sha256": "28ffc52c9db6a4e5ceb9864f45f2d6a6aabfbd3ef7d4e016a4b5bb0ea912188a",
+      "fingerprint_sha256": "b5391ce2bdc0c21125aa81d52c05e3872a7b44f05a510c0575f72f16b31d6cfd"
+    },
+    {
+      "file": "12 Prurient - Frozen Niagara Falls (Portion One).flac",
+      "duration_seconds": 423,
+      "sha256": "4a711887ba033463053c80b4844737c07ecd986178e3444e081c9cd10a07bb07",
+      "fingerprint_sha256": "cbfa0c0458e7593251be48be026957e30a91a87b34efef54991aeef202c679b8"
+    },
+    {
+      "file": "13 Prurient - Cocaine Daughter.flac",
+      "duration_seconds": 301,
+      "sha256": "e24bdaee59b1b4ab28db6dc13c46ae487d6bba64e5b0e36a375fb5019c9bcb0c",
+      "fingerprint_sha256": "ac692808094f4e6717b32a9c6ba1e8f453623eb9b8306de503f300e1e8c13559"
+    },
+    {
+      "file": "14 Prurient - Falling Mask.flac",
+      "duration_seconds": 117,
+      "sha256": "9779b637b4a095dacc30cac92065a714858f87ae977b9aac3cf571611c51519b",
+      "fingerprint_sha256": "615f8546d68a17490fb42d1611a2ded1527507203d6868f4f66381d1037ce03c"
+    },
+    {
+      "file": "15 Prurient - Frozen Niagara Falls (Portion Two).flac",
+      "duration_seconds": 439,
+      "sha256": "b3e2d693e1711c7cbf169a1b4529bb7d2a4b3f5c56c806161cb4b949b2dbf750",
+      "fingerprint_sha256": "d5cf65dcb7efc0847ef4f81ca857047f45974f2e06da265936be679764458749"
+    },
+    {
+      "file": "16 Prurient - Christ Among the Broken Glass.flac",
+      "duration_seconds": 682,
+      "sha256": "9d5db60fea040c98d38d8ebc604aae683cc8dfea203c4f5644d5898431921cd6",
+      "fingerprint_sha256": "1b9b4b1b867b64c9506c642923021ae3f65146f3f1be3fc0e2ecd00248fd2370"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/107-life-in-turmoil-romance-of-the-fallen-flowers_6dbcbf05bbbb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Life in Turmoil Romance of the Fallen Flowers.flac",
+      "duration_seconds": 6252,
+      "sha256": "532cf8ad34a89dbecd77764140efda43ccf3051baf79ea5c1ed4d19f1de577be",
+      "fingerprint_sha256": "6dbcbf05bbbb2c2388510d578a7cebb967e2db1a864baac06f4fc13b16ec6fc3"
+    }
+  ]
 }

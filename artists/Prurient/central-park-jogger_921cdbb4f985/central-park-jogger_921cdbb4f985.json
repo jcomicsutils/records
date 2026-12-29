@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/central-park-jogger_921cdbb4f985"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 FFH Prurient - Reveal the Identity.flac",
+      "duration_seconds": 86,
+      "sha256": "52960c1a7d7b2cd9b6892900882c62c6b0c59871980432194cc253c30cc865c9",
+      "fingerprint_sha256": "4a49f6964a891309418679309f85e77057d46e6c0e57fcd65fd9f3377ce9de0d"
+    },
+    {
+      "file": "02 FFH Prurient - AM. KR. RS. YS. KW.flac",
+      "duration_seconds": 576,
+      "sha256": "96f8572dd348304d4ba82c6b60c4d40fe922da9fb36591fee8a2a1fea925d8a3",
+      "fingerprint_sha256": "40efa47eb28fcb5e0085cf665205b30505d7b5563979a6f032fb3887419bc90e"
+    },
+    {
+      "file": "03 FFH Prurient - Abyssinian Baptist Church.flac",
+      "duration_seconds": 657,
+      "sha256": "809aecd5a6ba9f90ebedc892a457424a3510e79ec1fef410c10daa05356c8339",
+      "fingerprint_sha256": "388515c5d65f45df6513432c829036789120eb283c552ad56733de3bbf866433"
+    }
+  ]
 }

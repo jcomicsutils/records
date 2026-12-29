@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/outsideintattooos_d3a7e644ce98"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].opus",
+      "duration_seconds": 795,
+      "sha256": "8d820c5ab72694dc42fb221b6f9f7d378118fd4c5ca7754ea7dfde6a725ce94e",
+      "fingerprint_sha256": "8599528fc1ace99492ca98dcbff9573ef0d90cd4775965117160c8ac53786740"
+    },
+    {
+      "file": "02 Caboladies - [untitled].opus",
+      "duration_seconds": 579,
+      "sha256": "bdfe8b72d6799deb72da4e0c7a170db4666c2f112bb4fae84c8c6078b5e26eab",
+      "fingerprint_sha256": "128bbae27be3ca8b07792d0dc05d8d301881c0904192bfbf9ca1cc71b5e479e2"
+    },
+    {
+      "file": "03 Caboladies - [untitled].opus",
+      "duration_seconds": 905,
+      "sha256": "de345ebd224159a8aa0bd7d1cc225574b4d93ec1ba4c80ccfcb04e03fd23bd55",
+      "fingerprint_sha256": "464dbc0d5730f664b7f0ef7b02dbd167e4661725a426e2cb73dd7a6ce4b4216d"
+    }
+  ]
 }

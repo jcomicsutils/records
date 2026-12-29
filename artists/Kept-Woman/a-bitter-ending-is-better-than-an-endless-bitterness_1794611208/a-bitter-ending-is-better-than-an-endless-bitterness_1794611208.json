@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-bitter-ending-is-better-than-an-endless-bitterness_e7b98ece24e0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kept Woman - A bitter ending is better than an endless bitterness.flac",
+      "duration_seconds": 5047,
+      "sha256": "7d1f1bd88494107ae3b87d678887eb26a9adfa9ae8554a004ea2f870593a108f",
+      "fingerprint_sha256": "e7b98ece24e066e1dcb4d3e0ff547f8923d9819a33bd420055d459b890b4cbce"
+    }
+  ]
 }

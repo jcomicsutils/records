@@ -35,5 +35,56 @@
     "archive_org": {
       "url": "https://archive.org/details/the-hidden-family-white_9f3c32d4042b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kites - The Hidden Family.mp3",
+      "duration_seconds": 537,
+      "sha256": "da0d34e5035bf71d01e08306fa6ff753e2ea95153778cccc49e3617b5c5ae884",
+      "fingerprint_sha256": "04a42f5232f9d258a970a06dc309dac09315cb102288d8b09288fd94eccd4ac5"
+    },
+    {
+      "file": "02 Kites - Screw Style.mp3",
+      "duration_seconds": 157,
+      "sha256": "7772c5f7373d32f09cdfb0ef55eb4cac5c2f6f19203b8af193bd10d3406d823f",
+      "fingerprint_sha256": "cebbd79092eb0a48821b7a1ab5551dc0e04f7f4c3147e2ce5ec6fd4f884172eb"
+    },
+    {
+      "file": "03 Kites - All the Jesus Shit.mp3",
+      "duration_seconds": 52,
+      "sha256": "7c47b48cc021560edee73d0ce451113d6cc1497234ac733e53caece16e2bdd05",
+      "fingerprint_sha256": "3fc4b3b043e5b672db50e56b3cb19665f457e4445c3deff66aae3ecc88b1dcde"
+    },
+    {
+      "file": "04 Kites - Tears of the Youth.mp3",
+      "duration_seconds": 122,
+      "sha256": "c6e6a5544595501b85c4f35c1a87c9ab986574025e16f0081172898786eb541a",
+      "fingerprint_sha256": "fa199c702ae177632ac7a9ba70c4054a2ed2a25fedc4b4bdb57715d43981ff14"
+    },
+    {
+      "file": "05 Kites - Footsteps on the Path, Animals in the Trees.mp3",
+      "duration_seconds": 207,
+      "sha256": "4f528ec2ee9f5012f58b7908b14c9e2ab70d6249413d36c915db5ecd633aeecc",
+      "fingerprint_sha256": "0dec9b3e999ecbb76eefffdb59dde0eca42f6cc9c2b7e1917fedc2820939c16e"
+    },
+    {
+      "file": "06 Prurient - I Lay Down on the Ground in the Woods and Fell.mp3",
+      "duration_seconds": 127,
+      "sha256": "af95ecfc2adc126abb78190a57e8247f7365ebd0b4285668f8fd75f8651efecb",
+      "fingerprint_sha256": "ffe644d217814e9049f6c606f034b90f3c9a26417dba343b238343f827feb54e"
+    },
+    {
+      "file": "07 Prurient - Spanish Moss.mp3",
+      "duration_seconds": 596,
+      "sha256": "b0fefbea70698448362d62fc9607f80dcd1fefd7ff87cb8b87befe51a2c958cd",
+      "fingerprint_sha256": "55cf5f7817d4a26aa8354e3a65470f0a3e6cef2b9151b1b054968feeb75e46a8"
+    },
+    {
+      "file": "08 Young Lords - Young Lust.mp3",
+      "duration_seconds": 370,
+      "sha256": "bee82cc630cc4d8d6db058a0336355dcb4473dbc264050ae74ed46a5e09a8a06",
+      "fingerprint_sha256": "39fd84c730a25113fe3007603c1ef68cff88948b59f8fbceb4ac6a1df6ced48f"
+    }
+  ]
 }

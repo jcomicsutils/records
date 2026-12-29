@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/arbitrary-witness_115714b2c6ab"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Side A.mp3",
+      "duration_seconds": 1806,
+      "sha256": "5f98368b96d4f34327151c49d834dd1c3c2f70fceaf30a0e717af1872bacdf30",
+      "fingerprint_sha256": "fb9a37d74f9dcb4630b1461e6b840f1b758b4bf7f77d3f1b56da74ae746e2469"
+    },
+    {
+      "file": "02 Prurient - Side B.mp3",
+      "duration_seconds": 1414,
+      "sha256": "020b01aa144bea4173f3f65bb0a71efbe1c0920863aaedb8bd0637b1f8a573cf",
+      "fingerprint_sha256": "fcf5d0a5505618f2b83972c17b19e5330d39fd36f9ecb88509b3641b39dfe323"
+    },
+    {
+      "file": "03 Prurient - Side C.mp3",
+      "duration_seconds": 1802,
+      "sha256": "76d75746a3f3d72a6ea2a0611c3c8c0686a5a9164420e365e3ecb818010e82d6",
+      "fingerprint_sha256": "5892e118a94eef3b6e92ebfc8bc85398d5c0469836dea5cbd8b4ce280600ce37"
+    },
+    {
+      "file": "04 Prurient - Side D.mp3",
+      "duration_seconds": 1764,
+      "sha256": "5f812143eed4298cc401de56d716bec528959248048460e548917a7d68d3d346",
+      "fingerprint_sha256": "a468ac18272b7c6357a138525ede94f7cfef0e6ce283321faf7b9c69bba28c97"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/entrepreneur_8ff5353c230a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - I Manage.m4a",
+      "duration_seconds": 2035,
+      "sha256": "6ba93d08289228f98eb6865fdc5f240085eecb27f9a2b59eddaf567aa5a0faf6",
+      "fingerprint_sha256": "53f0effa7852c388c7c212fef8c9111938892de8b8a0c487d5f7d154bce7432b"
+    },
+    {
+      "file": "02 Prurient - Changes.m4a",
+      "duration_seconds": 1771,
+      "sha256": "3baef19f248f9dcb054fe9cd4f4609c0a4791e33203b6aee1bba9a826ca18b1a",
+      "fingerprint_sha256": "8cd310e61d5de52ab6df196806dc7d487d407a0be75803ec0ae082db5a042fd1"
+    }
+  ]
 }

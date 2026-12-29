@@ -26,5 +26,14 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/ftzxn1b1.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Eric Lanham - Blowing Up the Workshop 56.mp3",
+      "duration_seconds": 4448,
+      "sha256": "ac1b7e1fa45ebbd67a86d129b5bd30d0e5d149d343849708b931789a3b3a196d",
+      "fingerprint_sha256": "629e12008c5440e7703fed897a35555b9f53c3259ccd2335f947e00ba5fd7c3f"
+    }
+  ]
 }

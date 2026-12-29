@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/two-crowns_d60077049246"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Crown I Purity.flac",
+      "duration_seconds": 1791,
+      "sha256": "dbbbd53c334b9fd6347a8abda00082def7adf72af7840a8c9fb77cafe5a30971",
+      "fingerprint_sha256": "81605393c19bfe1857a2db2e46815fd9d8dc280ffa8b79c9cc57a5b2b58a0ac2"
+    },
+    {
+      "file": "02 His Haunted Humming - Crown II Martyrdom.flac",
+      "duration_seconds": 1791,
+      "sha256": "f60bac50c9730db29cd57fec7c23eae230f93612ce0c581004e577e4e26f0a7f",
+      "fingerprint_sha256": "c7a3b63a156cf4eb2e7bcb765f1456f7c336169b8e58646e3ef4106fd0e298b9"
+    }
+  ]
 }

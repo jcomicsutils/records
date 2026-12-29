@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/die-augen-sind-nur-perlen-einer-kette_e662d89b6343"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Viermetall IV - vier Jahre später.flac",
+      "duration_seconds": 221,
+      "sha256": "9e3e989660545be1b1199fcfe14a678138c2cb4353691306a5a52dadb486b0fc",
+      "fingerprint_sha256": "d7693122e05b1afd4cc89818efaab31d56fa767e5b7d861fc85972500ebbe05d"
+    },
+    {
+      "file": "02 Ewald Spiss - Blindflug.flac",
+      "duration_seconds": 585,
+      "sha256": "582307c3818833764b6232e2199ced0dd9d6d6f07d96b45ee19e417f9e801e42",
+      "fingerprint_sha256": "a74285543e91363efc47e29f7ab1081cd7d73e866a09ef3900aae219afbb7040"
+    },
+    {
+      "file": "03 Ewald Spiss - Glocklings.flac",
+      "duration_seconds": 350,
+      "sha256": "85320069db57e7d656e302965c54527b4e0d2043fa5db68b698561c08b9d36be",
+      "fingerprint_sha256": "83201f3028f14431ea824d87758ab260a5bb25e6423be1dcb3311df43ed35106"
+    },
+    {
+      "file": "04 Ewald Spiss - Schuttraum.flac",
+      "duration_seconds": 715,
+      "sha256": "a7e6ad1ddcd3d07f585ac8ee87566291dcba449d8752ef72edf2d745c9910f39",
+      "fingerprint_sha256": "96a72607c77ad45180ef90066625ba3b0552d30b41f8f87643c2bd137caf7840"
+    },
+    {
+      "file": "05 Ewald Spiss - Zur Lawine Gehen.flac",
+      "duration_seconds": 659,
+      "sha256": "64be7bf6dbc4daa16566f53b38b966ece82131cd67ffa37f8df11504056a2f73",
+      "fingerprint_sha256": "ac211841fc5d344384a4d86e2922e426586dfe7856473cba346369e8d72f9a43"
+    },
+    {
+      "file": "06 Ewald Spiss - Gestrichen und Gekrochen.flac",
+      "duration_seconds": 616,
+      "sha256": "64f2c6564930e5c86f34e093b7c586fb68bb3853e81ad7533e4af272944d0700",
+      "fingerprint_sha256": "7c5c5a785db1b0022da8333151b705394ae4eb6236e5abf3f964d5918a1658f4"
+    },
+    {
+      "file": "07 Ewald Spiss - Tromglok.flac",
+      "duration_seconds": 116,
+      "sha256": "b1657187d878ab40b335e8c8e19bf062da3fce37d33de689c971f3252f965db2",
+      "fingerprint_sha256": "278b5f11f90e3da9bdacf931571e37e37f27933b9eaf1559c7a803e06674b4c9"
+    },
+    {
+      "file": "08 Ewald Spiss - Fluperk.flac",
+      "duration_seconds": 175,
+      "sha256": "4b0a3e25feb750e3d292dd912fb1751bcafd7cc922239ee5ce2644ddae21c47c",
+      "fingerprint_sha256": "32782d5f4be9c817485ea5eaf64743adf91c186c2b73ec1ce3d21406dc38859d"
+    },
+    {
+      "file": "09 Ewald Spiss - Abgang 1 + 2.flac",
+      "duration_seconds": 300,
+      "sha256": "bed061056fe14d3a70cb87bf39fef7121b53fc9ebe37063b009bd7605340419e",
+      "fingerprint_sha256": "58d8429e7901bfa8a3a9dc79fa85c6d5834c9a66e956699a54865a66f15b9fc6"
+    }
+  ]
 }

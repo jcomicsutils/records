@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/pipsqueak_8b83ceb96926"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Pipsqueak.flac",
+      "duration_seconds": 2496,
+      "sha256": "6a65c606da6efd0f483161a42bbb655294f4123e4fd06f67947563a8babaa3f0",
+      "fingerprint_sha256": "8b83ceb96926be1b75abf0ae13d5db9649a4bce8436a708a768e3e9178541cc2"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/a-christian-bedouin-on-christmas_8f7b3949d220"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sonic Archaeology - Walking on the Shores of the Dead Sea on Christmas Eve Night.flac",
+      "duration_seconds": 322,
+      "sha256": "c3659c9fae10336f5c6d57f57e68828db986516cb9848e6e7db9762d677345a1",
+      "fingerprint_sha256": "08980fff45ef1cd64c292c53c5d8460d7cac3ccce4aa9698954c4ece615a7385"
+    },
+    {
+      "file": "02 Sonic Archaeology - On the Outskirts of Bethlehem Christmas Night.flac",
+      "duration_seconds": 303,
+      "sha256": "eed8d5362151f3014a3caa7650adb57bc0e831129150194f68cc0420d4e0ec76",
+      "fingerprint_sha256": "4e170ed5e5ff936793ba92302675823949a0fd35b1c452d356b9bf800ec7fb00"
+    }
+  ]
 }

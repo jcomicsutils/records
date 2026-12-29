@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/women-pissing_8e300f830533"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - [untitled].flac",
+      "duration_seconds": 242,
+      "sha256": "24b67a7d8cb3bea02a32d267ea7f22d485e540aacb2ca31a7ee4862542a82e96",
+      "fingerprint_sha256": "b5a1b57d2a89455182fcfaf251dc60effe827151e40ff12e91c4d44cff1e9623"
+    },
+    {
+      "file": "02 Prurient - [untitled].flac",
+      "duration_seconds": 246,
+      "sha256": "5acd19c57f1d38f8b682b08c1fbd783df8c82c53ee204be4c0144ac523c2ad9f",
+      "fingerprint_sha256": "186873463ac9cb068ba96fea52f396f1b89cb57a7523f9c8bb9472db7a20ff8f"
+    }
+  ]
 }

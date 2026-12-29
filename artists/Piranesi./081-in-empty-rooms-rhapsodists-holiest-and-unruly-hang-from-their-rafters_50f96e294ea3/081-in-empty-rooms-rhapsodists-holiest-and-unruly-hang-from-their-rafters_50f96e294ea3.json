@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/081-in-empty-rooms-rhapsodists-holiest-and-unruly-hang-from-their-rafters_50f96e294ea3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - In Empty Rooms... Rhapsodists Holiest and Unruly Hang From Their Rafters.flac",
+      "duration_seconds": 5205,
+      "sha256": "086a58553c26250e5ae399dbe70a938cbfc2bf2fb811673c61b784b23807e9c2",
+      "fingerprint_sha256": "50f96e294ea3275492e559c949de268d10484440c4b60289745fb6ce8ca5e5a7"
+    }
+  ]
 }

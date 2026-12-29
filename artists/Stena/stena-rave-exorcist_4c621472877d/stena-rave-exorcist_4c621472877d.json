@@ -25,5 +25,26 @@
     "archive_org": {
       "url": "https://archive.org/details/stena-rave-exorcist_4c621472877d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Stena - Wallfall.flac",
+      "duration_seconds": 1148,
+      "sha256": "5118bb4bb4b45c528f97a1e6772e58139359877714719b209a50698ce8f53327",
+      "fingerprint_sha256": "e86867421ae495e9e41c189780aee4cd2bdf625055710f07298a082827d19ddf"
+    },
+    {
+      "file": "02 Rave Exorcist - Techno Religion - Way Of The Future.flac",
+      "duration_seconds": 442,
+      "sha256": "28654bfe041274b82ceb1d1b29324580674e6fbafb46b2abfca1d13ad92c3af2",
+      "fingerprint_sha256": "483b827097480e9992d24d712c87a9d713a7b26375f0846007e197356994ea31"
+    },
+    {
+      "file": "03 Rave Exorcist - Alignment Problem.flac",
+      "duration_seconds": 211,
+      "sha256": "1af4828688e5a44637b073ad0e5683de808d2b67f7aa7e51e08afff16aa51b33",
+      "fingerprint_sha256": "1eb81aa2f8327b1233ad0a8c889d40d743d0c74330018e1450a213bbd2041b83"
+    }
+  ]
 }

@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/salt-stones_10a63e8d0b70"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Aligning Mud With Salt.flac",
+      "duration_seconds": 699,
+      "sha256": "3322c9d32e13536fdebc75f1b5818dcc5e6e5bd0f4e3ab323d9db9056c71283a",
+      "fingerprint_sha256": "3a30a79c555d4757451971f69aeaea2e58771294b8edf77cb6ba1df05654ce4b"
+    },
+    {
+      "file": "02 Metal Rouge - Embryonic Bird Zero.flac",
+      "duration_seconds": 1305,
+      "sha256": "072e9bc741de621b4d49879624941ba215e5bfa7489923a0e4a010ff4d83ac1f",
+      "fingerprint_sha256": "dd1e4cd18fb2e3a7d9642c98d8bc3b855fe2fe57eb44ee4e640c340ca6ce2d0c"
+    },
+    {
+      "file": "03 Metal Rouge - None People (Live in Milwaukee).flac",
+      "duration_seconds": 835,
+      "sha256": "66097105c912140d174c91a634896ca1a32feb854c5d8c9d3e11166b70ced273",
+      "fingerprint_sha256": "19aa72b0549b0aeb0bc9c20877708dd9c7438cfae4f3d27b9dbb794df26b5909"
+    }
+  ]
 }

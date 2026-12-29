@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/a-cloak-for-fading-eyes_5a19eb73bb3d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Birdcatcher - Telescopic.flac",
+      "duration_seconds": 195,
+      "sha256": "db15b884c206cbbf6bd13f0ee69ee58a9d64dd615d83e2cd7841bff146305ef8",
+      "fingerprint_sha256": "0976364716a940e3f1ba03f212fa5fc0f657252c44a97b93c572dfb7c7365b91"
+    },
+    {
+      "file": "02 Birdcatcher - Mantle.flac",
+      "duration_seconds": 658,
+      "sha256": "2e1a17de4da5b232977f83d195ad1dfb0c03924fe7aba1079ac0726de35b4120",
+      "fingerprint_sha256": "8584853a1c137c781b604a9493e14c95c219b4f25a5206bf6c4500f41c95f299"
+    },
+    {
+      "file": "03 Birdcatcher - One Speck Creek.flac",
+      "duration_seconds": 334,
+      "sha256": "acee21448d2c6080af62b98e937d499485a39f0468c51f449b83c96bf94779bb",
+      "fingerprint_sha256": "02fd536790236e82d4604beff9e7be795f37b17dc4aaf5edf0f56530d56063cf"
+    },
+    {
+      "file": "04 Birdcatcher - A Cloak for Fading Eyes.flac",
+      "duration_seconds": 472,
+      "sha256": "ea6c81a832efe42a75960c4cdfadecae1d2cb102ad9f2c0a221953cebe442088",
+      "fingerprint_sha256": "93e73aaca4ede4fb5d9db5b3da5a8636a3c8e1adcc9b1234b925103d3649f3e9"
+    },
+    {
+      "file": "05 Birdcatcher - Black Wing.flac",
+      "duration_seconds": 319,
+      "sha256": "4fc66b49539177812592ee0b81a5ca4ba2605a57768e9fff466e3c1027252c49",
+      "fingerprint_sha256": "24ee8f9e3a89b6476d65ba91415711840735c8076f4ebf3a95b790977bea79da"
+    },
+    {
+      "file": "06 Birdcatcher - Cumulus Slow Edge.flac",
+      "duration_seconds": 350,
+      "sha256": "7d49636ffeae5263e000666a278e7929f66d5926e2810c8e19eddda2071e3f13",
+      "fingerprint_sha256": "b343cfc5615d519ef5afdad64652495599ed7835a0b74fde87ed3b29d5a66e16"
+    }
+  ]
 }

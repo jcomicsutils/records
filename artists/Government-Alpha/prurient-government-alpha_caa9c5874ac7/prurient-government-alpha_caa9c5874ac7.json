@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/prurient-government-alpha_caa9c5874ac7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Government Alpha - Thrombosis.mp3",
+      "duration_seconds": 382,
+      "sha256": "973ae7c47bfb4cec3ef28316daf3c80e3172c37a8663794f3a986fe14a42115f",
+      "fingerprint_sha256": "2933e8bcd79e9d2e2336597eec75ed0ec9ccb01c626c07f2fad99e4d5e12dd9b"
+    },
+    {
+      "file": "02 Government Alpha - Bloody Phlegm Beats.mp3",
+      "duration_seconds": 416,
+      "sha256": "38d6fd82b7488f018b344567d6bcc3060bc2507910ba464ae113404b7923080c",
+      "fingerprint_sha256": "cff3ea3dc73ddf3a4cefa86ee5c23503cad8d1375c75fdd767e80050b9a8e1ed"
+    },
+    {
+      "file": "03 Prurient - Adjunct.mp3",
+      "duration_seconds": 870,
+      "sha256": "942a7fb69b21feb408e835a17dae1f122372dae2a2bc35dd924a260146a50279",
+      "fingerprint_sha256": "6b20c09de617571a427a2b3bf21850095afc228e23ce9b53fe84ca1f6a7f7237"
+    }
+  ]
 }

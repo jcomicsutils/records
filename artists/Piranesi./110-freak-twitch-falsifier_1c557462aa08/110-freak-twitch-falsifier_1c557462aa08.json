@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/110-freak-twitch-falsifier_1c557462aa08"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Freak Twitch Falsifier.flac",
+      "duration_seconds": 3111,
+      "sha256": "9a22f00dedc874c6368711d511c87b5a77300c9fa8c0d326ac5f5e5796e996e3",
+      "fingerprint_sha256": "1c557462aa080ac35fd7c48759adec787e88d7f0a7e6c8633e0cde2c76225f76"
+    }
+  ]
 }

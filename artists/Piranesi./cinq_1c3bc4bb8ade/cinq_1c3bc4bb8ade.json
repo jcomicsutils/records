@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/cinq_1c3bc4bb8ade"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Cinq.flac",
+      "duration_seconds": 1800,
+      "sha256": "5894d0e3b4f04071afc39808696a7bf95dca611a22592634472c19dc8a69b87a",
+      "fingerprint_sha256": "1c3bc4bb8aded0297fdf3257b4247b5c4d05e30a817b5bc8726b479ad642d448"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/034-and-then-what-is-there-left-for-them-to-give-they-have-no-thoughts-no-dreams-they-h_8bfe3b38d1a9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - And Then What Is There Left for Them to Give They Have No Thoughts, No.flac",
+      "duration_seconds": 1500,
+      "sha256": "40d98078d322f6f9deb8823cd2fc1c125a982137e0cef7adcd837473b4876870",
+      "fingerprint_sha256": "8bfe3b38d1a9b349d10ad034d14eb92abed1273b8e315245aba9a01ee6517578"
+    }
+  ]
 }

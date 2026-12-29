@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/acquainted-with-the-rain_cfe2783e02c8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Acquainted with the Rain.flac",
+      "duration_seconds": 809,
+      "sha256": "f0f935254f974b7317a87785878ce431274bded7f82bc6bcafee3e2a918049b8",
+      "fingerprint_sha256": "cfe2783e02c81336711e99bec3e2996453aa24156149b4be94e3966d306934c2"
+    }
+  ]
 }

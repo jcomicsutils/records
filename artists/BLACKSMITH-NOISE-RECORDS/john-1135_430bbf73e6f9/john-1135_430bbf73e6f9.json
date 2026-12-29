@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/john-1135_430bbf73e6f9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Alta Silvae - Laughing Chance.flac",
+      "duration_seconds": 204,
+      "sha256": "4a8a88042742b18ba9307544ea080ef33a927ac42c23671d0dddde9e3c37358f",
+      "fingerprint_sha256": "7956adc101c262399aa37a6dffb027b03bf47ab64656e1444e08923276083f03"
+    },
+    {
+      "file": "02 Alta Silvae - Pendulum Itch.flac",
+      "duration_seconds": 128,
+      "sha256": "e82ce2fa4c593c058fd3cc7ecfe156c80f533a2ed52a211aba978105c3724f92",
+      "fingerprint_sha256": "1ae5a8121be07a9618ae6fa928c90c0b025090657f0491e664069f1ed4cdb4dd"
+    },
+    {
+      "file": "03 Alta Silvae - The Hollow.flac",
+      "duration_seconds": 308,
+      "sha256": "9ceb58aaaf487541e8f698b7d9da8acc49893a484d80c7147178ab6dd63a7fd8",
+      "fingerprint_sha256": "0d8b5ad14bb44169ed80942504e1e0595b8c7b116b43d1eb3855e372b511fd2e"
+    },
+    {
+      "file": "04 Alta Silvae - Sweet Lazarus.flac",
+      "duration_seconds": 152,
+      "sha256": "83303e1b0865d0c3abb0671e19b0558db6106cdb198ba150e28d47aac0ca8de2",
+      "fingerprint_sha256": "68379afb21c4309d6d60eed47feb4eb720ce10ce81c4e1b71db5c9ef7e0c9105"
+    },
+    {
+      "file": "05 Alta Silvae - Time.flac",
+      "duration_seconds": 283,
+      "sha256": "e16c57763d166bf8e24d4fc84825f99684fa958aefad3d67034c7353275e5470",
+      "fingerprint_sha256": "6d778e3dd496f17a25806a7c4a416adeff5eef43ea0880543f106051a4362d1c"
+    },
+    {
+      "file": "06 Alta Silvae - Open Stone.flac",
+      "duration_seconds": 202,
+      "sha256": "8429eaa7a75758827b77293d2771f4a88ae7b6d5580766f6e5ef1ba02e55feb3",
+      "fingerprint_sha256": "d16116f815607bb6c1bc3c68850eda500e35da55d1355f84b4d82b9f4ae187c4"
+    },
+    {
+      "file": "07 Alta Silvae - Rows and Rows.flac",
+      "duration_seconds": 247,
+      "sha256": "2e6c9bd48a4b9b11f5185b10cd0daa2fb22f17d5e4c45b86245ca0692e761f57",
+      "fingerprint_sha256": "ba99d65dd8f97fe0c724300fb9c7c5f719c47a812e8efa6b04be7ea495184b89"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/pleasure-of-ruins_2e82569f84e3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - [untitled].m4a",
+      "duration_seconds": 909,
+      "sha256": "791adb0f3c40e4f88ff66f407e3393536aa935c7c053fc5f1861941b246759f2",
+      "fingerprint_sha256": "2e82569f84e378c984298bec23dcc5fbc0c40881a4ccf4ec20084e1779a2fe84"
+    }
+  ]
 }

@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/lamentations-for-holy-saturday-sabbato-sancto-reinterpreted_7910a2b27f20"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - De Lamentatione Ieremiae Prophetae (Reinterpreted).flac",
+      "duration_seconds": 2280,
+      "sha256": "494534d775f3890e0c6e16594558972658d9f7ec96581878ae6498697457b8d0",
+      "fingerprint_sha256": "b3c1edcfc1aa2c740cb8278ee9ff276782c32952f206f8e9a06c9b6ce9c8213e"
+    },
+    {
+      "file": "02 The Ambient Hermit - Aleph. Quomodo Obscuratum Est Aurum (Reinterpreted).flac",
+      "duration_seconds": 2040,
+      "sha256": "cac26659fb7b9efb112565fdb6be2d687f546139612223d393250b1151542b38",
+      "fingerprint_sha256": "e6ef16dcbcaffc61cd2d61dc91be7904cfb3d11902c92bb9848eeff9c643d4b8"
+    },
+    {
+      "file": "03 The Ambient Hermit - Incipit Oratio Ieremiae Prophetae (Reinterpreted).flac",
+      "duration_seconds": 2340,
+      "sha256": "93c987a30e91a7d4248f551f61ceff1a1e37c94ec5a3952c1e091eb253c7600a",
+      "fingerprint_sha256": "ae9d3de42adaf8a5c5c0b61c231122144b20d9d39aaddf72866bd0daa58dba0c"
+    }
+  ]
 }

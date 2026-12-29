@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/063-in-sight-of-a-sudden-end-never-to-see-that-wretched-dawn-never-to-find-home-again_c1f6f1d73d99"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - In Sight of a Sudden End — Never to See That Wretched Dawn, Never to Find Home Again.flac",
+      "duration_seconds": 1385,
+      "sha256": "108e3e4c420ea3d40fcaf61833210e46f1a1085e8feb97f53cd2860fe0b23775",
+      "fingerprint_sha256": "c1f6f1d73d99dbfad64bddbe4449524914524814a747e86f82be033ff6b3aea6"
+    }
+  ]
 }

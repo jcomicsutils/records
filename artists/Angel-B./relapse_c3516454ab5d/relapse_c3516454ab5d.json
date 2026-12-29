@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/relapse_c3516454ab5d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Relapse.flac",
+      "duration_seconds": 2400,
+      "sha256": "27ad23ed4c80ea5325ef630a145f33c393332a32244a9378b7ed16442039121e",
+      "fingerprint_sha256": "c3516454ab5d30291b83474153240e5310e6dc5763b5cc1e0972bf55204b4f9f"
+    }
+  ]
 }

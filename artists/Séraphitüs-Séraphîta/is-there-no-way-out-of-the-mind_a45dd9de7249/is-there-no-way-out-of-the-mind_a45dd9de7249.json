@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/is-there-no-way-out-of-the-mind_a45dd9de7249"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Is there no way out of the mind.flac",
+      "duration_seconds": 1212,
+      "sha256": "e65150e26c24f1411c86a6a64a770906cf82c93a6c3d6693322ffddda4d63df6",
+      "fingerprint_sha256": "a45dd9de724982683c5832ef33a0aea109496170f2001bb17fba9235c316dd49"
+    }
+  ]
 }

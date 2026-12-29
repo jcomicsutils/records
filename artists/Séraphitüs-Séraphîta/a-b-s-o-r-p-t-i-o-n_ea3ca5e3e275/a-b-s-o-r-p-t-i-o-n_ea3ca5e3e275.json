@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-b-s-o-r-p-t-i-o-n_ea3ca5e3e275"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - A b s o r p t i o n.flac",
+      "duration_seconds": 661,
+      "sha256": "9480b2e95329663f6dc6093a317db60a2098922091e396b71a860ea0dcf36d1d",
+      "fingerprint_sha256": "ea3ca5e3e275c3048e19ba0788a7192fc24935e72e5f9f4a6a0894f0eed45477"
+    }
+  ]
 }

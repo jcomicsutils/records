@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ive-become-so-terribly-afraid-of-even-hypothetically-hurting-the-people-i-love_fa910c16a545"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - I hope you all know the only reason this wall exists is because you've all shown me such boundless.flac",
+      "duration_seconds": 3180,
+      "sha256": "f7ca591963c4df5fabf24887ddefeaa8e1288b1c9ab307fb71e2d0e0a02e965c",
+      "fingerprint_sha256": "fa910c16a545a27e204158c13cb6924ec5e30cf91a16b91e6f96c1dac4df44c4"
+    }
+  ]
 }

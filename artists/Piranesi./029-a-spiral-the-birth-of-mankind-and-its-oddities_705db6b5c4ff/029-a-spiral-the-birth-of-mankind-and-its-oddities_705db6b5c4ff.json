@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/029-a-spiral-the-birth-of-mankind-and-its-oddities_705db6b5c4ff"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Spiral! The Birth of Mankind and Its Oddities.flac",
+      "duration_seconds": 1140,
+      "sha256": "1a3cc70ee493da767610fbdccfe98f06af3038e966e65552cd6f9aa56a55348c",
+      "fingerprint_sha256": "705db6b5c4ffa508d8318fb670226598aac7a8627e1119e0af91eadaecce052c"
+    }
+  ]
 }

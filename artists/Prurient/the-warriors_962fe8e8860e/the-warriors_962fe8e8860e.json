@@ -39,5 +39,86 @@
     "archive_org": {
       "url": "https://archive.org/details/the-warriors_962fe8e8860e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Wolf Eyes - The Terror Tank.flac",
+      "duration_seconds": 1006,
+      "sha256": "3bf3b7bd9f8d956c903926d134db0f0c7e8c46d5a1cb78d48555adade4b73ede",
+      "fingerprint_sha256": "28bd4188447059ea4d7ca0e6c4e67a2375f6a85f7b8de0060cc4cda76c634a97"
+    },
+    {
+      "file": "02 Wolf Eyes - Human Animal.flac",
+      "duration_seconds": 690,
+      "sha256": "d4811dbde93d539152e64a0eceacee1dea96a0ff3aa6f640fa2a516104374621",
+      "fingerprint_sha256": "360f15954ac0c6ebdc04c9f5c4161ade7353b0e19e58f4f9f97953396a0cf46b"
+    },
+    {
+      "file": "03 Prurient - Straining for Air.flac",
+      "duration_seconds": 153,
+      "sha256": "03653c476fd9d5c07f5cf816cb7fdbd91a859356c9e803bcebdc14f5eeacb800",
+      "fingerprint_sha256": "9ab6f8279b9e3b93ee1f5857f23962bb26050f25f88c32fe4b35b5fcbb62a2a1"
+    },
+    {
+      "file": "04 Prurient - Rhythm of Shovels.flac",
+      "duration_seconds": 44,
+      "sha256": "8370b40257bb4fd1de7c00a2ce57e58327b382d79633927549f0200e935f6991",
+      "fingerprint_sha256": "331c1503428f72e237a1302c31485bd252872e1a39207ce91c7221f774efa120"
+    },
+    {
+      "file": "05 Prurient - Lime.flac",
+      "duration_seconds": 151,
+      "sha256": "25be2790bf51ab23b3b66d02b208d8b60ce245e2dc11b881fcd9d970dba40088",
+      "fingerprint_sha256": "4fdef8fa47bb2d8500004dceceed94f2c05aa6a3ca2b4b62877327f40f653fb3"
+    },
+    {
+      "file": "06 Prurient - Trapezoid Spectre of Death.flac",
+      "duration_seconds": 87,
+      "sha256": "c7a3c31dce319fa970fc6398168a012ff54429d914191511ce468c936027801b",
+      "fingerprint_sha256": "d2b7838926625fdc105c61d32fc27ea34c5104c86014f012927855c5f13895c4"
+    },
+    {
+      "file": "07 Prurient - Delirium Tremens.flac",
+      "duration_seconds": 243,
+      "sha256": "cc843e4427e5b73b300022e8e53861e2de655ba39e276013b843e1073e59f500",
+      "fingerprint_sha256": "b1b86a7011bad6f32ece3a86abbd9776247b16b32de01c4cb4d9373ac4a65f92"
+    },
+    {
+      "file": "08 Prurient - Ashen Morning Glory.flac",
+      "duration_seconds": 102,
+      "sha256": "d24ac59a6d2fc9bc6cbc9466e205752bcf74648822845fa7d1b47d04b31a82c8",
+      "fingerprint_sha256": "ac58fcb7340a69114ed49ea695f3384adc042306188ba17db5f898cb2d63ad77"
+    },
+    {
+      "file": "09 Prurient - Afternoon Light on Sapphires.flac",
+      "duration_seconds": 102,
+      "sha256": "0b15914d2265fe14d8ea73fca8a25e413248df4d341a0153ecae8121bb9e2873",
+      "fingerprint_sha256": "6b1dbb3958a8e9892b3dc1f98ba855c98149616777f7e52dbe1b9c3961ec90a4"
+    },
+    {
+      "file": "10 Prurient - Sulphur.flac",
+      "duration_seconds": 127,
+      "sha256": "c6d6466099c0ddd1c042461b7396a210db124388f50ae23ee931d892765f29a3",
+      "fingerprint_sha256": "4c4cd1e711b2052d350dcf0c580990803de568869518fa53b83ffeccc169a72f"
+    },
+    {
+      "file": "11 Prurient - Early Morning Rites.flac",
+      "duration_seconds": 66,
+      "sha256": "ef21806428887ba6d17cabbc384585d89231ba675a0ddf4dd44696e6eab92224",
+      "fingerprint_sha256": "a2069d28ca4677e948bcb2d038b9c4295a5ecdfe0425f1417ffda6c616612389"
+    },
+    {
+      "file": "12 Prurient - Black Cowboy Boots.flac",
+      "duration_seconds": 429,
+      "sha256": "16c5613b4ac7a89250f8e2ebc28f716fa516489f370181bda5dcb3d0d342ae13",
+      "fingerprint_sha256": "db37dfe7e1dc3e858bfe21e88411b40faffbabfd9519242d4ed6af7a9e492418"
+    },
+    {
+      "file": "13 Prurient - Striped Swimsuit.flac",
+      "duration_seconds": 187,
+      "sha256": "87e4ffb563b0e7d982c9457520a229639d42264cb5704efa827f1f6a7180a12d",
+      "fingerprint_sha256": "16d0624cc8428ae6ca00e46fa2d8b9c1e8eb61047604c1eb9d376a318eb40d8e"
+    }
+  ]
 }

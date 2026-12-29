@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/at-the-end-of-time-there-is-only-one-thing-i-know-now-and-that-is-that-i-want-to-go-whe_a0a7aa58306d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - I know even to say that is to risk.flac",
+      "duration_seconds": 3483,
+      "sha256": "21b579b9bc4d30b29618689b5c7ec98bfd1d75f717cfe5b0731ad2185ba3704c",
+      "fingerprint_sha256": "a0a7aa58306de22fe0d77889fcfc6597d4cb5f8ee94218fbcf146e6448871f59"
+    }
+  ]
 }

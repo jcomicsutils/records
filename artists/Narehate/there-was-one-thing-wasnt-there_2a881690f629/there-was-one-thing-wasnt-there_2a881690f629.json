@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/there-was-one-thing-wasnt-there_2a881690f629"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - One thing I decided on my own.flac",
+      "duration_seconds": 4361,
+      "sha256": "c6350058150ef577231418a95b95594d0120f9adbf982e0637e9ac4a99bb78b1",
+      "fingerprint_sha256": "2a881690f62967691a6e54c2e367543971c0f05376bb8d28d667eabf281db1e4"
+    }
+  ]
 }

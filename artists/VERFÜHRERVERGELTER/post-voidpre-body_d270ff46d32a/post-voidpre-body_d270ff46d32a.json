@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/post-voidpre-body_d270ff46d32a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 VERFÜHRERVERGELTER - Synaptic Drift.flac",
+      "duration_seconds": 289,
+      "sha256": "6fef72c5d9f79c676e21c1d54fc551e067afd58b30f54e51cec72b04ba1a10b6",
+      "fingerprint_sha256": "dbe9b708ad8b26b378d46775534fe7c577468e3e617520cc7616d69d1a222870"
+    },
+    {
+      "file": "02 VERFÜHRERVERGELTER - Post Signal Debris.flac",
+      "duration_seconds": 135,
+      "sha256": "78d1727aea917585c07a78f74b83919cb363d3a9d1dc42569362cd6235b6acb8",
+      "fingerprint_sha256": "67d75288ab1618645cc237bcdeb53f8f2fc45074d9fdf78618d86a8879603031"
+    },
+    {
+      "file": "03 VERFÜHRERVERGELTER - Error Transmitter.flac",
+      "duration_seconds": 502,
+      "sha256": "9fdd98cfaf63809c09459bce8c2dda52e4f94ea4ec74c960c3128e0059f3b276",
+      "fingerprint_sha256": "7d6ac63d83b2de85b4843be5f3b454b00479b989ebf085c28d7ef263d0a1dac1"
+    },
+    {
+      "file": "04 VERFÜHRERVERGELTER - Collapsing Flesh.flac",
+      "duration_seconds": 349,
+      "sha256": "2d15791571517ab03c39e38b8fb01c6da96e48a4dacb8cbb3bdc6d89b75066cf",
+      "fingerprint_sha256": "ac318fedb463e091cf4c82299ecb2b51cae4543d3922422689ff8ef2e0019817"
+    },
+    {
+      "file": "05 VERFÜHRERVERGELTER - Soft Tissue Reboot.flac",
+      "duration_seconds": 124,
+      "sha256": "b1952535e7e509f120db3a887781e152397ae9c98aac8fc43f47e96fdbe09bc9",
+      "fingerprint_sha256": "5b637e5175a237c9b5948e6465ecad2d3df2bca2d40e60045f4fdf1588765fa8"
+    },
+    {
+      "file": "06 VERFÜHRERVERGELTER - Singvlarity.flac",
+      "duration_seconds": 513,
+      "sha256": "da2076bff6393a887e310e0ab71c00452aefb5fce627bc749fbeec8e25aaad85",
+      "fingerprint_sha256": "c808ffa5836add1a219f9f0999d2c5765ff3c533baa8e657e1f8a4b069795ea7"
+    }
+  ]
 }

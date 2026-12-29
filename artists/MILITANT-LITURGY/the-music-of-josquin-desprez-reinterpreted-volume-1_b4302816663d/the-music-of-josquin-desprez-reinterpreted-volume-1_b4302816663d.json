@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-music-of-josquin-desprez-reinterpreted-volume-1_b4302816663d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - O virgo virginum (Reinterpreted).flac",
+      "duration_seconds": 1919,
+      "sha256": "f84141eb36340a6059c3998a98317a2d26a1ea2741d516dff4168f0988b4db83",
+      "fingerprint_sha256": "954c048768100ff8003d233950723e0a8fc6b454f2588c4e43859c0c1f300211"
+    },
+    {
+      "file": "02 The Ambient Hermit - Pour souhaitter (Reinterpreted).flac",
+      "duration_seconds": 1260,
+      "sha256": "f0c21bb2e94b8dcfd897d238bfe2a11f30969f3c61ba0a7bcd5b34b2e76594d8",
+      "fingerprint_sha256": "3a8017d212c85abb4a6c0b234568823151b343357510a2febb1060de3112e310"
+    },
+    {
+      "file": "03 The Ambient Hermit - Voud ne l'arez pas (Reinterpreted).flac",
+      "duration_seconds": 1320,
+      "sha256": "a48172769bfe9fa3b4034dcabd282f851003806df81ad57bfe86fd4a8f339438",
+      "fingerprint_sha256": "9db33f05981309055bff605d83689923bf80de670ccfdb1be80586f64592f876"
+    }
+  ]
 }

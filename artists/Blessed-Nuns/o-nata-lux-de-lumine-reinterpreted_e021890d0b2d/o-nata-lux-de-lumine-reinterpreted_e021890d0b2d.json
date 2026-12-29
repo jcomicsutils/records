@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/o-nata-lux-de-lumine-reinterpreted_e021890d0b2d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Blessed Nuns - O Nata Lux de Lumine, Part 1 (Reinterpreted).flac",
+      "duration_seconds": 1948,
+      "sha256": "f5075a3d59914bc2656447bbc7ae13f38192d0ee1528ef1d234157328b231ef7",
+      "fingerprint_sha256": "16b2f459ca5ca440c37e39504388c72fcd4ec028a3261a76ba3c3c585768ecda"
+    },
+    {
+      "file": "02 Blessed Nuns - O Nata Lux de Lumine, Part 2 (Reinterpreted).flac",
+      "duration_seconds": 1517,
+      "sha256": "b68310f0634b4ee16ef0f840194f34ec9b11c875c8642d6aa42c4ad276b78bd2",
+      "fingerprint_sha256": "b47b2de4449eb1f13b61cce91def0a2a4def7d162f18b9443033f1ed7d674275"
+    },
+    {
+      "file": "03 Blessed Nuns - O Nata Lux de Lumine, Part 3 (Reinterpreted).flac",
+      "duration_seconds": 1906,
+      "sha256": "a834682b90dffa3299aaa157a88697407eeb2cf78740b3924966a3b47a3a1522",
+      "fingerprint_sha256": "8a11df7ebf0a2d1f9e339d41ed61fc4440a1c39d992ac755944955df6be2b4c6"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/music-for-the-death-cult-church_b00e98c7898f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].mp3",
+      "duration_seconds": 1405,
+      "sha256": "d3f02dca98f61ed3975bc4e45a232f42a9d02eafae7caa2adb000f6512171442",
+      "fingerprint_sha256": "9fecacbfb454f776b17399aec95f7d9f8932b418fc1a86c1085529c3de81a00f"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].mp3",
+      "duration_seconds": 1393,
+      "sha256": "9d0df0808fbab0d5cab89d30bf56ce4780916dc2986ac8b44bbe47801ab73c41",
+      "fingerprint_sha256": "8ed94175d4acae14df0fecf56acc90c59c4a7c99112a280ca0cb472209f4b9d3"
+    }
+  ]
 }

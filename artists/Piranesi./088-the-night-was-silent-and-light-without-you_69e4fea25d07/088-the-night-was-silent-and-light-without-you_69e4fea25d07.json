@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/088-the-night-was-silent-and-light-without-you_69e4fea25d07"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Night Was Silent and Light Without You.flac",
+      "duration_seconds": 1009,
+      "sha256": "cd4f3bff65ae0d4807ff4456470ed09152f0bd88c7434b716f3384b5b2e5a372",
+      "fingerprint_sha256": "69e4fea25d07a2b419a474ef3e7e11c188b5e8e38b912d645eff7a71e2135648"
+    }
+  ]
 }

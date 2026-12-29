@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/019-origin-of-insects_d64df3031688"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Origin of Insects.flac",
+      "duration_seconds": 880,
+      "sha256": "8f9141818f57752f5357aa3fce13d044adbb78eebdd0e89e839756d297213135",
+      "fingerprint_sha256": "d64df3031688c6a139d24f9e40c38fb218f2bb353bc87aba63ab6e5884624444"
+    }
+  ]
 }

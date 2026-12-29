@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/heavy-rain-returns_01659e11cbf0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Carlos Giffoni & Prurient - [untitled].mp3",
+      "duration_seconds": 920,
+      "sha256": "e54545366dbac70d24daf14f75d1186d134c6dccf2a3f82026e5cb2c80d24a6e",
+      "fingerprint_sha256": "04a641ce4b347e842a67c7ede3565bb111e168b8b0d13c93f7fe3c1aed5651c2"
+    },
+    {
+      "file": "02 Carlos Giffoni & Prurient - [untitled].mp3",
+      "duration_seconds": 1098,
+      "sha256": "77ece154c4a2e3ae21816dcf6264d51de6177a2d91ccc46801a198449df66ea6",
+      "fingerprint_sha256": "6e9b91abaaa3ce7f616fdc643299b03c7fe6190aa7ab4823fbefe8c7ed664caf"
+    }
+  ]
 }

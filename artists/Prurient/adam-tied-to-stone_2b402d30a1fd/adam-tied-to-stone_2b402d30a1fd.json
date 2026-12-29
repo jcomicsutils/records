@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/adam-tied-to-stone_2b402d30a1fd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Adam.flac",
+      "duration_seconds": 877,
+      "sha256": "c8da05aefa37583e23281a44ae53b8604c2f958c7b6a4cec8b21b8f8e3b6777d",
+      "fingerprint_sha256": "e4b533fd26f9bea46d4c296e9ac0c3e4f432b273528a651840d302509f4afedb"
+    },
+    {
+      "file": "02 Prurient - Returning Rape.flac",
+      "duration_seconds": 570,
+      "sha256": "081774b1ecc5f2af4db84b9391efd7b15594a1d431bee97c67fc17ee692c805b",
+      "fingerprint_sha256": "ed088ca2cdb309f404adf9772bdfbbc4e71dd618026bfb9f1a656e6bc3caf499"
+    },
+    {
+      "file": "03 Prurient - Tied to Stone.flac",
+      "duration_seconds": 292,
+      "sha256": "c6022dda5841aef8ba0b79bf7cd4c3679a555a420bb6843dd56a583da34c8099",
+      "fingerprint_sha256": "543722118c9628cb4138483ee51d728f9fa3995437f7307caf58e4cab4419196"
+    }
+  ]
 }

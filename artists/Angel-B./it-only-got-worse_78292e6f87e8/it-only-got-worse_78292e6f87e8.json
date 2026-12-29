@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/it-only-got-worse_78292e6f87e8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - It only got worse.flac",
+      "duration_seconds": 3466,
+      "sha256": "67aa9494e75dd4b68e40dfa8b28d4e0e06bfa0acc35ecf16f82efa42c247039a",
+      "fingerprint_sha256": "78292e6f87e8ab70bc828542abae3d450d99ea9639e7f56bf6c4fd4a0f0f7bbb"
+    }
+  ]
 }

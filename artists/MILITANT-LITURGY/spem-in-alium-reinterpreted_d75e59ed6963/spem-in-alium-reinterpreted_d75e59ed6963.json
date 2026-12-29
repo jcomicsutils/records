@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/spem-in-alium-reinterpreted_d75e59ed6963"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Spem in alium (Reinterpreted).flac",
+      "duration_seconds": 6354,
+      "sha256": "c129e45eba98b0198590cb3f677ca8b4fa1e44680b6558834f953d36c0d31505",
+      "fingerprint_sha256": "d75e59ed6963fa0d2a94522019587555b240190d6562ebb4aeebb9bf6be8fc37"
+    }
+  ]
 }

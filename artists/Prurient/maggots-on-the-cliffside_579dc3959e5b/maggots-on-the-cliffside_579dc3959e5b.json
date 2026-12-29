@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/maggots-on-the-cliffside_579dc3959e5b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Genocide Organ, Prurient - Maggots on the Cliffside.flac",
+      "duration_seconds": 525,
+      "sha256": "908121078aac3ea7a39d54ce6cfca925a095cd6767b78119c1d626b72e774860",
+      "fingerprint_sha256": "b58706eace3e525ef3a06ec4fa88894f408178dad75cfb6544d040f4da0adbea"
+    },
+    {
+      "file": "02 Genocide Organ, Prurient - John Wayne.flac",
+      "duration_seconds": 371,
+      "sha256": "c25de65410383a37d0ba1b26ec7388ecfb4f1958a1795beb34b2fc98fedb955b",
+      "fingerprint_sha256": "1561e8ca03f1032276c81c0abfc45699c01b81fd53088d2e1acc450f178a26f2"
+    },
+    {
+      "file": "03 Genocide Organ, Prurient - The Holy Lance.flac",
+      "duration_seconds": 680,
+      "sha256": "f7fde11af0dff4af6f9c220637b4737b5015133e47150a8631daa8619de2ff9c",
+      "fingerprint_sha256": "d2b8d58b9e59a770e791397aaccb104d3087ab5c686741d96770701bd11adb1b"
+    },
+    {
+      "file": "04 Genocide Organ, Prurient - Ear Necklace.flac",
+      "duration_seconds": 559,
+      "sha256": "bf0572387dabfe7f109abd060a47c806cd6fdd6a220636a385eb3b330df440e3",
+      "fingerprint_sha256": "a47bb22a614e4d523a5f9e6a67f1888b07e965b9b8b0b828c1591f20cd72c84d"
+    }
+  ]
 }

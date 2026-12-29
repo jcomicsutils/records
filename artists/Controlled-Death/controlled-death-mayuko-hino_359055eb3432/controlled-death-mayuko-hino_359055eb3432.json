@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/controlled-death-mayuko-hino_359055eb3432"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Devil's Sacrifice I.flac",
+      "duration_seconds": 254,
+      "sha256": "cbf827aaf44bfd47eabfda3bcc29917efe27a322ca59dbf8c879e86c68561689",
+      "fingerprint_sha256": "bb975453f0456ec2e52c207ed48137b84034ef5f5de3a15dc22e4bf4733f4f5c"
+    },
+    {
+      "file": "02 Controlled Death - Devil's Sacrifice II.flac",
+      "duration_seconds": 170,
+      "sha256": "ae84d236568bada7919fa15687b22b0a06c2664f8140121d87b89b582245cf75",
+      "fingerprint_sha256": "4bb005bda2ddcb32fabe493e0e6f0e6cd50390316c3a7c9f19a8a8278658b215"
+    },
+    {
+      "file": "03 Controlled Death - Devil's Sacrifice III.flac",
+      "duration_seconds": 180,
+      "sha256": "65b5787b4b3a2d850572c015852f44866bd8ee82bc6b1b951208ace14a19b48f",
+      "fingerprint_sha256": "833a8dd24180b9176d3ad54ea43d71c4e571ff3df9b598c75c3dc3fc5c7128a6"
+    },
+    {
+      "file": "04 Controlled Death - Devil's Sacrifice IV.flac",
+      "duration_seconds": 132,
+      "sha256": "33dbc61464bb29573b8d012289dba9ff3b0bfe79a476fe19bb1c7557309e4718",
+      "fingerprint_sha256": "e804ab02030de5e6d9a682deee9dfc673307d014cead947af31e7fe610de48d8"
+    },
+    {
+      "file": "05 Controlled Death - Devil's Sacrifice V.flac",
+      "duration_seconds": 173,
+      "sha256": "d9c8b6ee67ab261a9ceafc6dcdc63954e46554da90a954541932d3dacf2f621c",
+      "fingerprint_sha256": "f92177bae4a269cbc8deee19c1297a0bac625e7b07933da40b32aeefa9d5b794"
+    },
+    {
+      "file": "06 Controlled Death - Devil's Sacrifice VI.flac",
+      "duration_seconds": 215,
+      "sha256": "84bed195b086170cff0275f93fd5bc37b05decfe8472e6cf417442a252f615c6",
+      "fingerprint_sha256": "d422b5b003d0aba0bbc3327ecd44b8f10ae5aa4c31bddd6471665d16c089af3a"
+    },
+    {
+      "file": "07 Mayuko Hino - Metaphysis.flac",
+      "duration_seconds": 561,
+      "sha256": "014fd3fdfccfdaa5de1515485b193bd2639d03e3998b1138a5a6c2f39e6ca305",
+      "fingerprint_sha256": "3fd27726516d6881ca09af0bd8b36fa5966218c59a401c5e10c4550ae3b64f0e"
+    },
+    {
+      "file": "08 Mayuko Hino - Bone Memory.flac",
+      "duration_seconds": 575,
+      "sha256": "aadae7ea62662fdf0fc99b9cc51d1269cc1f2041454bfa2b7a04008e82db436b",
+      "fingerprint_sha256": "1c0bb78144f2e23d6848f9111077589cca075d1ecb0dac6308ceb9aff8483580"
+    }
+  ]
 }

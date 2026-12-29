@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/desolation-peak_64c6a09f9daa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - F-E-E-L.flac",
+      "duration_seconds": 186,
+      "sha256": "519b7a49c7b2cef44f03020226ce05947b9bd91cc659a18321a401a082afee57",
+      "fingerprint_sha256": "b8d48378e8109c64338c0f886ef2e9113d008a5f2f5d1104f6df54a6300326f9"
+    },
+    {
+      "file": "02 Yek Koo - I'm a Pure Wave.flac",
+      "duration_seconds": 249,
+      "sha256": "1321d9e2b879b84b11f37dab6f20dc069031fb8c99ff4d3989fdd6f17f85fc45",
+      "fingerprint_sha256": "2b87d1d9fdcdba36c5141c59d455dc4556121b66fdf6020280d5b6a75c42ad10"
+    },
+    {
+      "file": "03 Yek Koo - Minor Characters.flac",
+      "duration_seconds": 245,
+      "sha256": "17f2a210fcd85d9f11734ab55d9a8a09a8122a7b53601323bedd02e29746679e",
+      "fingerprint_sha256": "4083637023986371612ae2630036f64c6f5316f5607cfc115e59e55aad4861e2"
+    },
+    {
+      "file": "04 Yek Koo - BB Mountain.flac",
+      "duration_seconds": 176,
+      "sha256": "059090bdbaf6e3b6a8087b035c9f5f3a87c804b2fd752a8c068bd82eb28096bb",
+      "fingerprint_sha256": "67761189cb44f0a8bb7f939ea748d8976cef234044eeb3d821f2e944c615230f"
+    },
+    {
+      "file": "05 Yek Koo - Future Outlaw.flac",
+      "duration_seconds": 66,
+      "sha256": "8e8d3a1cc78c6a065ad671a834a60102fc3a495a54ce8da84bfe06fa8922e5a2",
+      "fingerprint_sha256": "2c605947acd0112ceba19979eb9d49443f1ca9fe70224ea2e9f0bed7dc5bf9b3"
+    },
+    {
+      "file": "06 Yek Koo - Sound Of.flac",
+      "duration_seconds": 112,
+      "sha256": "fd267c0fdd770f8b8b13c9ef11d2915b827d83f143e5a1e9c60be9162a071983",
+      "fingerprint_sha256": "5b7663aa7fd45aee0c15e5ba1e0c6a35f9dddc9eed5f3a71afdef97c8d5f45f7"
+    },
+    {
+      "file": "07 Yek Koo - Billy.flac",
+      "duration_seconds": 207,
+      "sha256": "1f02399c36d52acca3b244b4bf52165eac46647612ff41bb12ce204f5c8009fb",
+      "fingerprint_sha256": "db711b4e0dd0be5a5c55dfced414917192d12cf6390dc5003fd132e118c3e1c1"
+    },
+    {
+      "file": "08 Yek Koo - Dirty Earth.flac",
+      "duration_seconds": 167,
+      "sha256": "68464845b6e452e7a98edb1667daa03579642fcc0e080b675c15d3255c42037a",
+      "fingerprint_sha256": "4c8e5f176b453e63059cbcb7ff3f71802d6beeb2c1dda99fabf422cbba74b7cd"
+    },
+    {
+      "file": "09 Yek Koo - No One's Land.flac",
+      "duration_seconds": 459,
+      "sha256": "dfb888bf947272f423b35d1dc90319894156f54b49a3a783ea297f2d1be70c10",
+      "fingerprint_sha256": "8a5685569a06fbdf61216a8e8581277b0d6a87ee52b6470dba6f54ace35b4529"
+    }
+  ]
 }

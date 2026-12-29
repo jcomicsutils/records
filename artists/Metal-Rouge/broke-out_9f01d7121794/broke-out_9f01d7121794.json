@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/broke-out_9f01d7121794"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Leo.flac",
+      "duration_seconds": 221,
+      "sha256": "78bdaf27a599125eb2cfbde3ea04460eccd9f71162cb9493351cdb8a6c0a9ab5",
+      "fingerprint_sha256": "2088955349b1240ddc871c4113e703d0ce62b14e25e33c1ef48f2fe88c94a01d"
+    },
+    {
+      "file": "02 Metal Rouge - Generation Feast.flac",
+      "duration_seconds": 413,
+      "sha256": "ad37fa33b4e36ecd081c0b1550c5daf5f1c0e473f454555bd2ba6f1e564fa4eb",
+      "fingerprint_sha256": "6dcf4c106f3502feca29d078715e6efe363354239436b9a8a1cb37519125fc7c"
+    },
+    {
+      "file": "03 Metal Rouge - The Sky Took Him.flac",
+      "duration_seconds": 503,
+      "sha256": "1b230fbf9da13b8a74c4feb9097d1146c36882acca74403ee788db71b9bf3b0d",
+      "fingerprint_sha256": "5eaf2b8c1383f26c1c8f746eabb3f47b0f640474b8e0ed51e2cc65e388893e12"
+    },
+    {
+      "file": "04 Metal Rouge - Venus of Pleasure II.flac",
+      "duration_seconds": 460,
+      "sha256": "868cd4abcc23df53cebf4537c67430f683bb393976a3eb3ade504cb2db8a041d",
+      "fingerprint_sha256": "e0ae1192979381e83a2eb1e5468b582ad689d406b8cfe7921e4d8a967fb72876"
+    },
+    {
+      "file": "05 Metal Rouge - Make It Gold III.flac",
+      "duration_seconds": 293,
+      "sha256": "9db5d42bf3dd20d4d18d8310b295e89f5532641714e7d63e2f59e23537798b44",
+      "fingerprint_sha256": "acac4ab3d997ace4c2a1fd398d49d617ba5d4b2e0fb381187f4b0f1cb5241a09"
+    },
+    {
+      "file": "06 Metal Rouge - Bouvetoya.flac",
+      "duration_seconds": 357,
+      "sha256": "d05b07da869c2aff9e9c888be256135f47204332745a33c28e758fb1ccbff1d2",
+      "fingerprint_sha256": "605d6617bf77bce46cfaea249a787f7009c34fdbb57a252d9cd43713ad36483f"
+    }
+  ]
 }

@@ -42,5 +42,62 @@
     "archive_org": {
       "url": "https://archive.org/details/black-table-with-the-two-griffins-attacking_992c3893bea5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Without Fear.flac",
+      "duration_seconds": 533,
+      "sha256": "0d9a2e93c41cc88363271ebe3f26ce07bfc7a0ac8a43f3f60283e2b5fc7b0e26",
+      "fingerprint_sha256": "930f174bb9f8ec169b9b126e1ff0edb8faedc834de848d9180591ec3e8ff30df"
+    },
+    {
+      "file": "02 Prurient - The Shrine Suspicion.flac",
+      "duration_seconds": 1019,
+      "sha256": "978fcd4a69b3bf79aa882376b51a355b357aee90d7d7e7bb22568e8cc815011a",
+      "fingerprint_sha256": "d05666a4e9f54ab6ded8c1e82b92847534cb3953e9c351f93295894385f49f07"
+    },
+    {
+      "file": "03 Prurient - Satisfied People.flac",
+      "duration_seconds": 1467,
+      "sha256": "b5d9eb6193bf131c6400b1d11fe20f0532c320f3058cb9faee9473feb956f575",
+      "fingerprint_sha256": "f91c7cbfbe21de02b4fec6c39d566ffbc997f98ac51e0aec21fa29be4c2606ce"
+    },
+    {
+      "file": "04 Prurient - Inside the Ballpoint Pen.flac",
+      "duration_seconds": 934,
+      "sha256": "15eabd6dcb1d7da172783c41a1fe6779f98a0137095c012338f5b52bed448a58",
+      "fingerprint_sha256": "6ddc2ac9be253532262469bf719a782171e8ed4c10855827f40f74c3245aaafa"
+    },
+    {
+      "file": "05 Prurient - He Painted the Skulls Grey.flac",
+      "duration_seconds": 1041,
+      "sha256": "0ce8d895615f95cc2526cc6a24f22c7b89c3af298df10ba3a247e25965f50dd4",
+      "fingerprint_sha256": "af7484c5077ecd2ef3cc28b139f1eb9dbed881c3a629ec57ef72da5d69d72943"
+    },
+    {
+      "file": "06 Prurient - The Temple Attraction.flac",
+      "duration_seconds": 970,
+      "sha256": "1ee85fe11e1c1593c02d84463b0d19f354c8f52fe71b21b9baaffa65e3f96ab2",
+      "fingerprint_sha256": "8baff3bf7186c271b51c2e37e1884c5b6e51b534748053d6322a5559933a475e"
+    },
+    {
+      "file": "07 Prurient - What Gives Men an Erection.flac",
+      "duration_seconds": 837,
+      "sha256": "79ed71a4f168272118392457ff733aeb554b57ec16be054299266a828478043e",
+      "fingerprint_sha256": "e8558045577f538b88abf905f15017f3a78f8c211d6f09a98cbe34809bc831da"
+    },
+    {
+      "file": "08 Prurient - Power Incense.flac",
+      "duration_seconds": 429,
+      "sha256": "4847f3de574653bf44666e407bb0a10d9d88e1a999e9881521257bd9b7d36b59",
+      "fingerprint_sha256": "efc5c7a9fa88cdbafb65b428c0836f27783a3cd984ab1e01c09da5c5038efe7d"
+    },
+    {
+      "file": "09 Prurient - Creation (Black Table With the Two Griffins Attacking).flac",
+      "duration_seconds": 516,
+      "sha256": "8117c7c9d22dea55e7176feb9bacde6a94fc0ac2bd2aa6b30fe5db36544a41f0",
+      "fingerprint_sha256": "9596f730a46488e26999ddaf5ecc3a03b231ad2487805372caebf08b776175ea"
+    }
+  ]
 }

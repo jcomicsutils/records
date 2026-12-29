@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/rat-patrol_73ce71b1037c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Rat Patrol.flac",
+      "duration_seconds": 2184,
+      "sha256": "f289445972c3d7fe3d26236e2ed0aafe28a83297d4f8baa550614e0593ea1c12",
+      "fingerprint_sha256": "73ce71b1037c4601fe975423d58dd476c0f23dc03af863bdc42f90b9fc2b60a4"
+    }
+  ]
 }

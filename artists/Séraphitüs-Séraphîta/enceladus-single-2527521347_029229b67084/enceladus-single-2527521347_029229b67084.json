@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/enceladus-single-2527521347_029229b67084"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "Enceladus (Single) [2527521347].flac",
+      "duration_seconds": 223,
+      "sha256": "eaba130b7c25f7d747684a3e2d50c2fc5b16396be23e791c7e197ec4d979ae8f",
+      "fingerprint_sha256": "029229b67084a1d9d18779a937a9c54334cbd59f84d4af092099b71af728d56b"
+    }
+  ]
 }

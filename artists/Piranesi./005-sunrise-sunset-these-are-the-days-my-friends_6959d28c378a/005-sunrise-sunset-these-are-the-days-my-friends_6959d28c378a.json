@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/005-sunrise-sunset-these-are-the-days-my-friends_6959d28c378a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sunrise, Sunset. These Are the Days, My Friends.flac",
+      "duration_seconds": 3206,
+      "sha256": "06c626200ccbce2842415489fef45d3e642a389c2eb7a49fad911e685d2a9e98",
+      "fingerprint_sha256": "6959d28c378a847f8250aaef91a5998dfc1dd22faa3240507e38fce610ebbe2a"
+    }
+  ]
 }

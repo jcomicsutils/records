@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-sorcerer_6e9f1576b448"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - The Sorcerer I.flac",
+      "duration_seconds": 900,
+      "sha256": "0975d9c7c1128b0ae0082029fdb03a09f9fedd87add27db9c2b5b5b5a82ac2c7",
+      "fingerprint_sha256": "482d246f2fe7c2e907bded8df7f948e66c0170d36932772fc1d3a70ee22e19d4"
+    },
+    {
+      "file": "02 His Haunted Humming - The Sorcerer II.flac",
+      "duration_seconds": 900,
+      "sha256": "114c241d287fa0c746883045e5069724e71d59d8401af7da9046ddb50320b984",
+      "fingerprint_sha256": "1cbff7ea47b66e1a2f2fcf91fb953e7ca60c642e4232ac943a60a455ee8dcf64"
+    }
+  ]
 }

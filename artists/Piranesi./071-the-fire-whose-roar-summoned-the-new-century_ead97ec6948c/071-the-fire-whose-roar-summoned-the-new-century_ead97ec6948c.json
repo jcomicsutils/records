@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/071-the-fire-whose-roar-summoned-the-new-century_ead97ec6948c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Fire Whose Roar Summoned the New Century.flac",
+      "duration_seconds": 2875,
+      "sha256": "8d67bd7364bf679f066517f94fa858b1ced17adaa48ee4b0ebd58ae89cdc9239",
+      "fingerprint_sha256": "ead97ec6948cf1b6a6c05f7e148d616af09e30cbf227b190b90a1c6c501089da"
+    }
+  ]
 }

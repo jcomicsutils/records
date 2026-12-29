@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/scyliorhinidae_ec17a667b79b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Scyliorhinidae.flac",
+      "duration_seconds": 1800,
+      "sha256": "066af9f75f8cc791e02ebb46057c74554b7a2482a8c44adf9a28a404b2a1d763",
+      "fingerprint_sha256": "ec17a667b79b4268fcaa382bb9e75182489e4071cda8fc34865b4b76d49f67ae"
+    }
+  ]
 }

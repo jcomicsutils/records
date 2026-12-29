@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/conquering-the-passions-of-the-flesh_0f01e23637de"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sado Rituals - Conquering the Passions of the Flesh.flac",
+      "duration_seconds": 2400,
+      "sha256": "85eade46fdf43d85475a7f12e36cc05c653b4e5de9ff61e05fc65f238bb7a236",
+      "fingerprint_sha256": "0f01e23637de4ba134b59c15260460c96be04e86eb4046b8745c69d52979866e"
+    }
+  ]
 }

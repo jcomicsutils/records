@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ive-seen-off-all-kinds-of-people-setting-out-on-journeys-they-wont-ever-return-from_e0759b4c0929"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - But today is the saddest I've ever felt.flac",
+      "duration_seconds": 3864,
+      "sha256": "49ff20c002bb6a7938a34336de798c0f6b7229b019832ee5ce472b4868a48dd4",
+      "fingerprint_sha256": "e0759b4c0929861f13c39dbe47f05c5a38cb56221bb7008b6349375644c7f57f"
+    }
+  ]
 }

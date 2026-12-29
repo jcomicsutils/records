@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/047-their-elders-still-roam-the-earth_b36b71cf6083"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Their Elders Still Roam the Earth.flac",
+      "duration_seconds": 4764,
+      "sha256": "7e814e521e34b61bff6f824208081f313947bc0d4ea5fa24e2197cee24a3897d",
+      "fingerprint_sha256": "b36b71cf60830fa3645959d94a7068dcf08f9e4492d2e08ce3cc86070eb9883e"
+    }
+  ]
 }

@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/meeting-of-eagles_bc79b2dc2421"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Tied Backwards in the Chair.flac",
+      "duration_seconds": 36,
+      "sha256": "9349d69e3fd973fe15774c9bf3d386d7d08bc5f06a39a47cafaef8e716cd9def",
+      "fingerprint_sha256": "715e39f14dd16bf8e04605e59477ca6958575a852a8404ec8be3718137bdbdd0"
+    },
+    {
+      "file": "02 Prurient - Save Skin.flac",
+      "duration_seconds": 146,
+      "sha256": "709e8e84b9d1177ebd3b05218e9d758935b632588fe12cd8cbfe9dcca12e8dfe",
+      "fingerprint_sha256": "84e234f67ccb1cd1fa2410e24cce13e591cc3c1de21d0428659735728093d478"
+    },
+    {
+      "file": "03 Prurient - Criminal Energy.flac",
+      "duration_seconds": 72,
+      "sha256": "52f1fd91f51c4692f1ef328de5ff07291840f6aba7d95fb2e7a0e4101a4f7783",
+      "fingerprint_sha256": "630cd0206161eb8c3f2a1dcb7e5263b0947fba4a0671703662ca1b854ab72530"
+    },
+    {
+      "file": "04 Prurient - Wine Bag.flac",
+      "duration_seconds": 24,
+      "sha256": "66df2db96c971687195a444a0e01889c26a619d8f8c55540475c7f31f8962433",
+      "fingerprint_sha256": "a2663bd572bcd70efd64ae7f439818a63cc9f81088cfcdc9945be465bbf22016"
+    },
+    {
+      "file": "05 Prurient - Corpse Behind Bars.flac",
+      "duration_seconds": 80,
+      "sha256": "3fbc945baa8600ea373bafe2910db7127b21c49b40983731b98832f3c4591dd3",
+      "fingerprint_sha256": "fe20a26c7caf84d6f85e311e61060f201335fe10801942c673a077ab078d4df1"
+    },
+    {
+      "file": "06 Prurient - Working Towards Him.flac",
+      "duration_seconds": 26,
+      "sha256": "26077f38db2b07def0e23ccae3563bca516f3b80595ab0d3077d800b83b8d85e",
+      "fingerprint_sha256": "79e85b76f7db4004a163d4d404a56d0b4866def0464a2cb5ead3f348fcac50ed"
+    },
+    {
+      "file": "07 Prurient - Generations of Adam.flac",
+      "duration_seconds": 76,
+      "sha256": "3ee920d81f9ade975f57ed0aea846b156f832cc5a58c98e1bc4f12d20f2d1796",
+      "fingerprint_sha256": "3067b0833db4b5bf01a3912ea91d65c7c75aeab6e05c38eedc0955849ce7531e"
+    },
+    {
+      "file": "08 Prurient - Marsh of the Missing Paratroopers.flac",
+      "duration_seconds": 15,
+      "sha256": "eec0d11659f87f05cd278812a174c44177fcedff864aba70b1961e99093fcac1",
+      "fingerprint_sha256": "b9e4e0754a8f8f38e6bc8666286ff7c5ae88fef65da0f8e81b40d239fab36418"
+    },
+    {
+      "file": "09 Prurient - Station Mutilation.flac",
+      "duration_seconds": 56,
+      "sha256": "611d16c01554d615a13f1863eabfacdd89953fb91280007f76ce1270769e19f2",
+      "fingerprint_sha256": "bfc0f9d7a5157f6f3ae6b83fbcda6fd7ecb56bc3508190c5a349be143a1ed7b5"
+    },
+    {
+      "file": "10 Prurient - Screaming Eagle Radio.flac",
+      "duration_seconds": 98,
+      "sha256": "8fb9e9b8a844df8e752eba945f62058dd9c4dc498809cbbed36a6df07defe516",
+      "fingerprint_sha256": "2e042818d8f23329425eaa0d3cae1a7918d9c29eac1aeed6511222925b47e999"
+    },
+    {
+      "file": "11 Prurient - Eclipse of the Wearer.flac",
+      "duration_seconds": 164,
+      "sha256": "b432d4052c84f5f7681c800164dcb6434c8d71560a839308db5e667b49305931",
+      "fingerprint_sha256": "4f4575859b304f04575fbe6f298d8c7bbfa53673289e8a6d86652285f665d593"
+    },
+    {
+      "file": "12 Prurient - Marriage Crown.flac",
+      "duration_seconds": 100,
+      "sha256": "89e28aff06aaf91ee9d230471c46e362dbd66f42286a71b9fdd2b52a49f63892",
+      "fingerprint_sha256": "e54c94d3e03ce5d0836e529809d79a8882419addc09ff0d77497e14be9f29bc9"
+    }
+  ]
 }

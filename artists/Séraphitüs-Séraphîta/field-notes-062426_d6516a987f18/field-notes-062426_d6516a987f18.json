@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/field-notes-062426_d6516a987f18"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 062426-1.flac",
+      "duration_seconds": 482,
+      "sha256": "fe28d6a79cd759ec3714dd4b863538a44d1efe9f6739c58116215aa9d603e57f",
+      "fingerprint_sha256": "cd553922870177022e787ba29a8aed6fec2f81413f6943f644522a8d7feadfb0"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 062426-2.flac",
+      "duration_seconds": 601,
+      "sha256": "7988dd231f320d75c5c25b6e56abf3a7a6c53222680f3b424e608c98cf4ac196",
+      "fingerprint_sha256": "bfb87d568a07e6cb3eb700ac78c0a13fdb55bca994dc26b3b5b1207ae2fa52ce"
+    }
+  ]
 }

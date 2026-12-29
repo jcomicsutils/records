@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/brighter-crowns_6a928998b8c2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Scattered Castles - The Path of Sorrow.flac",
+      "duration_seconds": 828,
+      "sha256": "815d1e757cf4ab9d6ea35a76e2a01f5c17ab069ffffe7e99f823e19c6e1cd7c9",
+      "fingerprint_sha256": "2fd650ebb8f45a92b0314d5ef1cd1b64e9474504dcb1b38c4e221bf136add72c"
+    },
+    {
+      "file": "02 Scattered Castles - Snakes of the Panagia.flac",
+      "duration_seconds": 646,
+      "sha256": "62ce309d7698db32a8a9420e9afc3a6ccee5f64de23843d366c6982148f8c5cf",
+      "fingerprint_sha256": "3777f4dfbe58453c19eacb48ab2c7a01b1054e23c2c64f991adb752c743dbe60"
+    },
+    {
+      "file": "03 Scattered Castles - Vivification of Sparrows.flac",
+      "duration_seconds": 917,
+      "sha256": "e2dea51ccded2c7822ffcae9550edda2393cbbf10e55b4ed2332553f0083d5a6",
+      "fingerprint_sha256": "588d2e3153bddd8ec9741157ca5f48260e6255147c0ba0344e8a3599ecff8c93"
+    },
+    {
+      "file": "04 Scattered Castles - Neither Moth Nor Rust.flac",
+      "duration_seconds": 287,
+      "sha256": "e254cb5a1e65e95c49bd9030ee622da5fea7ce6731e56983a1bc25d0d0c8cdeb",
+      "fingerprint_sha256": "0e0ab7d4604d5a2bceee3ee40501f4f9584329451427991c347c379c3ef73a76"
+    },
+    {
+      "file": "05 Scattered Castles - Nature Is the Secret Gospel.flac",
+      "duration_seconds": 940,
+      "sha256": "6004fceeb9d067448c10e6a54972cf2e6ad540008e7177575495a313b8addf62",
+      "fingerprint_sha256": "8aef188786a1716706b5c4e4be8c952a600ae78384c70edf4bad6367eefe350a"
+    },
+    {
+      "file": "06 Scattered Castles - Luminous Stars of the Spiritual Sky.flac",
+      "duration_seconds": 464,
+      "sha256": "371b3ab118ca159b8a34caaaa783e00531fca664fe201b078afd5893a199d573",
+      "fingerprint_sha256": "8c0531515e76725c17b81c0d69c911816ab38a9f203dba187adba229f9708ebd"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/nihil-obstat_676d1802cf75"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - I Give Myself to Mary.flac",
+      "duration_seconds": 142,
+      "sha256": "bc734ee04bd7a27cc2b0b14004eacb39a69db1204ef612d96b77204ea6c18fa7",
+      "fingerprint_sha256": "7db293c982546dc5416f4ce2ac6d48c0ae87d0d87d2cd0a3696100b39fc90633"
+    },
+    {
+      "file": "02 Prurient - I Promise Mary.flac",
+      "duration_seconds": 146,
+      "sha256": "f4b89ad84f7e5eadd81ed601f56e240d26d5249373122548660b6f942fdf02e6",
+      "fingerprint_sha256": "89b8fd1c9e750ec10440ba97c186081654409c6e14ddc6c7c9ab4e98f7b576cd"
+    }
+  ]
 }

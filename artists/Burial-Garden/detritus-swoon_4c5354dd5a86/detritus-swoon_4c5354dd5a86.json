@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/detritus-swoon_4c5354dd5a86"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Detritus Swoon Pt 1.flac",
+      "duration_seconds": 1063,
+      "sha256": "947dcfe8fada0cc08d2565ae17ea3f1223a869e380036ad25ce4119c81615153",
+      "fingerprint_sha256": "6bdecc8f16b47794b828f3b929d186ad33e26e0e26f90a5c28495b4c97957e73"
+    },
+    {
+      "file": "02 Burial Garden - Detritus Swoon Pt 2.flac",
+      "duration_seconds": 1243,
+      "sha256": "5aa56f059c44d7a048341aa9cfe2efb2b3ccf39012a25fae2b7ae173ba57317b",
+      "fingerprint_sha256": "9d5bb8649fe707805e819acda497a599fc41f4075d4b61cb5cc92493ca9a39f5"
+    }
+  ]
 }

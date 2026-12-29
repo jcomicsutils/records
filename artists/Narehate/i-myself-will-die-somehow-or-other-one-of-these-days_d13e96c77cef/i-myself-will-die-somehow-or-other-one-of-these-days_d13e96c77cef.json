@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-myself-will-die-somehow-or-other-one-of-these-days_d13e96c77cef"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - After that happens, Mitty will be all alone for eternity.flac",
+      "duration_seconds": 3376,
+      "sha256": "786834cb4557f55cfb779088fa0cc52e26874870ebe50730cd775405418913dc",
+      "fingerprint_sha256": "d13e96c77cefedbddf368179939129075336ddc7e722eafecf47d398192bbb85"
+    }
+  ]
 }

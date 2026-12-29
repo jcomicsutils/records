@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/tar-pit_2c0de9163569"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Absurd Reality - Tar Pit.flac",
+      "duration_seconds": 853,
+      "sha256": "9cbf0e18246458ae3f0463e5985e88da3da2cc519c4b2f3b96907b976024eddd",
+      "fingerprint_sha256": "2c0de916356986158f622d83dfb5e3feb1133dcf5c17d92f12789e978a6f0c1c"
+    }
+  ]
 }

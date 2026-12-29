@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/captivity-dig-through-the-wall_8c25e95093a8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - I Hate Myself.mp3",
+      "duration_seconds": 2816,
+      "sha256": "cb8fe70c7c29538bb7e8478f3aa64cddb22ad78b732e4ecbc3d6df20770c6a9e",
+      "fingerprint_sha256": "29af9bfbb92a55746c1a6502a3e47859f8d51573c5e4269354656f737cf4e19c"
+    },
+    {
+      "file": "02 Prurient - Empty Nest.mp3",
+      "duration_seconds": 2799,
+      "sha256": "6ea9c0a4f909851d038d23d50b423bb44c646fa79e095d2c069b5d9ee8a7fba3",
+      "fingerprint_sha256": "18b6922e40f2c25c8881b42399ea719a6964d5a51ade7d4709f4196ff33e4c67"
+    },
+    {
+      "file": "03 Prurient - Corners, Nooks, Crannies.mp3",
+      "duration_seconds": 2671,
+      "sha256": "9ee584c468ff37f739a2025c8237ae28f01853de84feddbf0bc45e34dbe00ef2",
+      "fingerprint_sha256": "abf0391a6bae30e152ec7615d8504b6d7ff108dc5b5607add70913e588c41008"
+    },
+    {
+      "file": "04 Prurient - Pinch Through Skin.mp3",
+      "duration_seconds": 2662,
+      "sha256": "422db8ea31499a1fb0247e60a04625912f0e0a6e5740aa25503a34b364dd5e02",
+      "fingerprint_sha256": "836b44d77523d683a70cbe23bc395b7cbe5034ff6795bfa74aab036d83f93ce4"
+    }
+  ]
 }

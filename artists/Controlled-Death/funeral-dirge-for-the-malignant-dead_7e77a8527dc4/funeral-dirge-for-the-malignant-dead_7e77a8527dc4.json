@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/funeral-dirge-for-the-malignant-dead_7e77a8527dc4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].m4a",
+      "duration_seconds": 882,
+      "sha256": "f422035bee3a5b25c5c36cd9383ec88e8ba6327764537ebb6fda34aa31c9651b",
+      "fingerprint_sha256": "411f4604b4891ee92f4846e728e68084ee6ef0034d23b9ba4141de9735c212ad"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].m4a",
+      "duration_seconds": 899,
+      "sha256": "864466ec616df90922c8ad4ca6865bfd1915f5e40b4f87f7be15b3f7e25d5507",
+      "fingerprint_sha256": "97066b5b24f9997b5a3690fbf0ec89f9eb980e2ac0bf66f40806a121b902c72c"
+    }
+  ]
 }

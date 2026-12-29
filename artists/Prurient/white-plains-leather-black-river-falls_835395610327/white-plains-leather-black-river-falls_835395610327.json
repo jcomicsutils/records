@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/white-plains-leather-black-river-falls_835395610327"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - White Plains Leather.flac",
+      "duration_seconds": 603,
+      "sha256": "46d4585d92b9e4a545169eb034cb971dabfb0e7bd53ecff0e22b95030ebbcea9",
+      "fingerprint_sha256": "be331aae348a8c2acb7529be69b5d8125c6916c14e1958028926ea5819a726bd"
+    },
+    {
+      "file": "02 Prurient - Black River Falls.flac",
+      "duration_seconds": 602,
+      "sha256": "14a185c5577dfcbd59ef187e6b41d2074484442a288994d855272b50f2e42aab",
+      "fingerprint_sha256": "0cd072fb3cbe02647eea9d0bf44d764ca795e466ac6899cc3e72681022bedefe"
+    }
+  ]
 }

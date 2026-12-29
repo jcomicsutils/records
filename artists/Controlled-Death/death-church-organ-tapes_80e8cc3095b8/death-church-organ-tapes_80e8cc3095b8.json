@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/death-church-organ-tapes_80e8cc3095b8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 2441,
+      "sha256": "120ae9ee846ea3b8d550a6f12de01b0f3695092688b52ea094ac42422561883a",
+      "fingerprint_sha256": "80e8cc3095b8aa49c9675eaad7811a9b5ff5220d04c2b516065db50fdba6bab2"
+    }
+  ]
 }

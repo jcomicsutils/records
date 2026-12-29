@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/099-ascend-my-child-my-heart-my-soul-salt-green-death_b83fdcf3752a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Ascend, My Child! My Heart, My Soul Salt Green Death.flac",
+      "duration_seconds": 2399,
+      "sha256": "ca94c63eb669c2e046c56f5b751bd7fc423e7bbf1c0b3e842a11f6f02e634b2a",
+      "fingerprint_sha256": "b83fdcf3752af9a93bc4386f33f76011807835f1a767c988cad29aa1174082bd"
+    }
+  ]
 }

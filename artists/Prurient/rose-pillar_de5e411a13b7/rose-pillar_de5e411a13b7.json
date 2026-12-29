@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/rose-pillar_de5e411a13b7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Custer Claims His Arrow.flac",
+      "duration_seconds": 253,
+      "sha256": "97e21510d1e8f09c27f6ca55f00ff682d5bf7b5c8b3a1a5ab22fa1b3c5457b5c",
+      "fingerprint_sha256": "35e9afac891c21cd4240c5a4a856ba4d63cf45f64a883323107f1d2b256c863b"
+    },
+    {
+      "file": "02 Prurient - Yellow Trumpets Grow in Darkness.flac",
+      "duration_seconds": 333,
+      "sha256": "ca73095032151d65a6d2a10691c2015a1d8e965084c12b073996041d5c025ad4",
+      "fingerprint_sha256": "06b812476845db74672f554239d4c3bf1d29d52bdbcf6b4f688dd10f94a7aa31"
+    },
+    {
+      "file": "03 Prurient - Gardener of the Broken Arm.flac",
+      "duration_seconds": 330,
+      "sha256": "0b6be4a013d8bac9e6cf8109863568f15a0a6cf21b95c53ea7bdf359abcbb554",
+      "fingerprint_sha256": "f5f28653ab005886ecdf7c8add9e316f3365e7f20919037eaaa573855e547b17"
+    },
+    {
+      "file": "04 Prurient - Hammer With Forty Names.flac",
+      "duration_seconds": 286,
+      "sha256": "2a6f041ccdef83929ead9c044a715854c953fd55677d743f57bd74cc6369d723",
+      "fingerprint_sha256": "fa03ca6300ba740f37505e7346081bfd717cc236f36553c797f564bff0868f7b"
+    },
+    {
+      "file": "05 Prurient - Spins the Worlds Wheel Again.flac",
+      "duration_seconds": 609,
+      "sha256": "5dca778149d3d4ac7473fd3b26c22ff3dcf5ff853c020eaff912d6020dccca22",
+      "fingerprint_sha256": "aadbce21b51409d4426f141a056796ef872c95195a6ffdeb08a2af7c1c580186"
+    },
+    {
+      "file": "06 Prurient - Tractor Replaces the Horse.flac",
+      "duration_seconds": 257,
+      "sha256": "bb717a68ede71d9976466424cae4349d8f35cda1fedd2bce271ec84a76e330ef",
+      "fingerprint_sha256": "8cd350328cc0d6a0dbbad698e2ebdf717de7ef3e670a890f13c0a6b058046ed6"
+    }
+  ]
 }

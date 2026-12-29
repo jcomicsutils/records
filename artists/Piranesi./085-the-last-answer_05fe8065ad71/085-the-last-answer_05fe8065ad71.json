@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/085-the-last-answer_05fe8065ad71"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Last Answer.flac",
+      "duration_seconds": 2538,
+      "sha256": "22362a958571c4276dd28a3196da0038082ef707d36901e4d3e065a5e340aa0f",
+      "fingerprint_sha256": "05fe8065ad71d7425d384eec9873e05c44d17966a9b1d221f1517e6c07b22a18"
+    }
+  ]
 }

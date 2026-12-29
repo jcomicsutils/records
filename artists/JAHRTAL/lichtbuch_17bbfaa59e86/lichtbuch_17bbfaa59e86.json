@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/lichtbuch_17bbfaa59e86"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Klein wild Vögelein, Reprise.flac",
+      "duration_seconds": 159,
+      "sha256": "4e06397faa99bd90c7281e6be2b48ca9cb5a64d0be1e1e991fe1f1081da7ef4b",
+      "fingerprint_sha256": "e35e1748225c504ee33013fefdff88412ba0eb710219b05a0f3cca19b6448201"
+    },
+    {
+      "file": "02 JAHRTAL - Der wandernde Musikant.flac",
+      "duration_seconds": 512,
+      "sha256": "7d67f82e334196c8544e8c0b60fed35ed8c9ec10c985c6b9720d36091813cb7c",
+      "fingerprint_sha256": "6afe166a4782ee208e1d82fb892efb73903226078181f68335585c433f6d6ce1"
+    },
+    {
+      "file": "03 JAHRTAL - Innsbruck, ich muss Dich lassen.flac",
+      "duration_seconds": 510,
+      "sha256": "f2b156829c57c23bf5abd1f39bef33bc7d1d9e71d28f1d7399a4af5174362435",
+      "fingerprint_sha256": "c44410103ab51ace8cbda2dc624fe14cf95134d05e20842a13f05dd2584aad15"
+    },
+    {
+      "file": "04 JAHRTAL - Abschied.flac",
+      "duration_seconds": 579,
+      "sha256": "ac875e24bb4d78e28f5ac99cd7c24a3db681ee925ba00eedac8251ec87cb7176",
+      "fingerprint_sha256": "5a6dbc09df9d6efb46ee54c38b300b6e9ba862fa8ed2c3aa9d53f0ca9e5790ba"
+    },
+    {
+      "file": "05 JAHRTAL - Klein wild Vögelein.flac",
+      "duration_seconds": 265,
+      "sha256": "cdf4864fc3c9c120d3ef0e44199ef4a9ac11606f009935d2be5206438ddc53e6",
+      "fingerprint_sha256": "65a9571b12c258a64b061851e1473a02adaf5f9762e2f5922764838961a9105e"
+    },
+    {
+      "file": "06 JAHRTAL - Es ist verspielt.flac",
+      "duration_seconds": 339,
+      "sha256": "3f02378afe1ea889f794250a948e134f21b921ddba1825bb70e82b3ff0f44a67",
+      "fingerprint_sha256": "c334101892a3fb16ba480bff916584ff68447ca1e5c2f201bd93746b0f3823d2"
+    },
+    {
+      "file": "07 JAHRTAL - Fein sein.flac",
+      "duration_seconds": 332,
+      "sha256": "6bba76d6e4b2e2ec56a43d3014654f56c5ce95fb3d3138dc749162d743ce4535",
+      "fingerprint_sha256": "7a23e096fe35343224f48e23b8ebd440eefe9a7c69a7c2266a822d0b8f63a0f4"
+    },
+    {
+      "file": "08 JAHRTAL - Totenwachelied.flac",
+      "duration_seconds": 433,
+      "sha256": "4ce9fbc014512823288ce11f46fc9dc754294502d2cd04df560dd78d5de8c996",
+      "fingerprint_sha256": "ecb72fdb2f6f54164114a370f03e3dbac7e9f4c15e77ac263da18b6ae623e915"
+    },
+    {
+      "file": "09 JAHRTAL - Reigen.flac",
+      "duration_seconds": 466,
+      "sha256": "e100811f52b039e548ebe228595664e4b636a2dfa417030eb4c621625e50147c",
+      "fingerprint_sha256": "09d631071c0d502742ce043389143765960b7487fcb600cc49282b2883f0a998"
+    },
+    {
+      "file": "10 JAHRTAL - Wilhelm von Winsburg.flac",
+      "duration_seconds": 636,
+      "sha256": "b010c74832cb71f084f250d1c4ea4b559a8213572a3c972b9b502b43bac3d8e7",
+      "fingerprint_sha256": "d996914cd3a118e3769216d893c34ec4cd798305452b7c8b4155a278d15d9461"
+    },
+    {
+      "file": "11 JAHRTAL - Abschied, Reprise.flac",
+      "duration_seconds": 90,
+      "sha256": "37be766f1cc1aa8e1c716dcd2368f639d698fac3f7b9463dba2d514352712cf7",
+      "fingerprint_sha256": "574e3c1e7e8e49067ca11ee663fe6d71a801afd71fe4037b8001c5a20ea4e531"
+    },
+    {
+      "file": "12 JAHRTAL - Die Welt voller Wohlgerüche.flac",
+      "duration_seconds": 229,
+      "sha256": "b32c50a23a9ff33a733de653d2e5f1c420e9be6d502b2c6d9ea0c0009177df72",
+      "fingerprint_sha256": "3d3cabd43de78c16b53afc60d990169e3b2cc1450beada18cf2fedc079128ae2"
+    }
+  ]
 }

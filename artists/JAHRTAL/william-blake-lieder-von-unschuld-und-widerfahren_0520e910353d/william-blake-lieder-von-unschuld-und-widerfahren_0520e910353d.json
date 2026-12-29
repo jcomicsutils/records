@@ -36,5 +36,74 @@
     "archive_org": {
       "url": "https://archive.org/details/william-blake-lieder-von-unschuld-und-widerfahren_0520e910353d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Eingang – der Pfeifer (Introduction).flac",
+      "duration_seconds": 256,
+      "sha256": "9813a78a600b7dd2b4bd12ccf745c7ea466243f8690462064676f97795e6a862",
+      "fingerprint_sha256": "b730002f2bdde9441fbe79f7c8820f6386b5f2e05fc2d0b2511125e08dee61fa"
+    },
+    {
+      "file": "02 JAHRTAL - Das hallende Grün (The Echoing Green).flac",
+      "duration_seconds": 357,
+      "sha256": "9d35410a7ff99e42c172545529e083891cc683b75cbb9e280464e3909d9c5bd0",
+      "fingerprint_sha256": "7c1a5a433f13a1653a08559bd704231258c7ca245a7a25d050109b75956e5a55"
+    },
+    {
+      "file": "03 JAHRTAL - Nacht (Night).flac",
+      "duration_seconds": 532,
+      "sha256": "7911fce498b1451cf152fc7f2dc1887b31b6df7dc2e85d90f819f983524b097c",
+      "fingerprint_sha256": "90f23d197b7810966b449064012c17ae21e8c791a38a79671f442bc6a37baf31"
+    },
+    {
+      "file": "04 JAHRTAL - Frühling (Spring).flac",
+      "duration_seconds": 297,
+      "sha256": "b636e94253b05af886d51000d095f3df1ca6f57402123c8e04e33a74d746d07d",
+      "fingerprint_sha256": "03c6a5ac586ed9540413fb4b7565dd5bb89c61b44aa574d9812c4f4f4745d997"
+    },
+    {
+      "file": "05 JAHRTAL - Wiegenlied (A Cradle Song).flac",
+      "duration_seconds": 434,
+      "sha256": "eb37b927552113254263e79869a6380bb637ede1f5bb86d991e94b35d9204443",
+      "fingerprint_sha256": "20519a50cda6833429185b1e572a243278e2200a748acb0b2aad153ab88e4fa8"
+    },
+    {
+      "file": "06 JAHRTAL - Eingang – der Erde Antwort (Introduction – Earth’s Answer).flac",
+      "duration_seconds": 342,
+      "sha256": "5fac2f582b1806ca1b9e87dd22af60cfe2a4803a02931cad664988eb64286711",
+      "fingerprint_sha256": "9c01b9eed71d5ddde5462bb5e18ff42626c149d11a2fd5e1f3f47592a3c93c0e"
+    },
+    {
+      "file": "07 JAHRTAL - Mein hübscher Rosenstrauch (My Pretty Rose-Tree).flac",
+      "duration_seconds": 184,
+      "sha256": "c8c889441fe68adbe083934d81a474b2b80103a415cfb7c674acab5d73aeb85e",
+      "fingerprint_sha256": "95954399795cb1ae8d4d3ba0b559350e7b621806d4cbf611014994c27e34c4ba"
+    },
+    {
+      "file": "08 JAHRTAL - Das Schulkind (The Schoolboy).flac",
+      "duration_seconds": 348,
+      "sha256": "a5667cac1c124761bd37a1212f567b35a3eeb19a87bd52fa7e82a2147f81b700",
+      "fingerprint_sha256": "bc3431296dca1444f87d0d8a6a97ff7832a9f92ddbb4212d4397a194c61207cc"
+    },
+    {
+      "file": "09 JAHRTAL - Kleines verlorenes Kind (A Little Boy Lost).flac",
+      "duration_seconds": 422,
+      "sha256": "64e3a31d03a9ec3744aaaa727c7ffeb8352c95091d61d8e6e9d240d86a0d906a",
+      "fingerprint_sha256": "334aa2775ecc78b1e4226fe6cc863f528242a56154c635e91358d73a8af5fc8c"
+    },
+    {
+      "file": "10 JAHRTAL - Ach! Sonnenblume (Ah! Sun-Flower).flac",
+      "duration_seconds": 310,
+      "sha256": "2b7cf2e63c8e66370d5494a4c0dfcddc519d7875ade6a136124a0f810fb30ef3",
+      "fingerprint_sha256": "72f0da78f68438213299fc937ed0503b02568df702ad6edcdbbb01d6652a0cb3"
+    },
+    {
+      "file": "11 JAHRTAL - Night.flac",
+      "duration_seconds": 530,
+      "sha256": "3593500687a16ca01e6749ad8ca6c358b4746138c4bba1394542ad4b772efcb8",
+      "fingerprint_sha256": "f009c3347f13b9ce7a64ead3f8f7a34fe50b5b57c1625be82849e3771eaeb5d9"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/terminal-cases_18ee00fc1ee9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Death Unit - [untitled].mp3",
+      "duration_seconds": 1227,
+      "sha256": "a6b3b1aa023cf8aaac94009624698c12099993dae612ec7d93c5ed5c3d6b4164",
+      "fingerprint_sha256": "f6fd249ef6908482332ebe993106512783d2e44e13064e2e480164c06eef8a3a"
+    },
+    {
+      "file": "2-01 Prurient - [untitled].mp3",
+      "duration_seconds": 1088,
+      "sha256": "b4316bc43a77fa78debcc7febdf6fe150cd6314c43e4f8d4f83428cebf7160b9",
+      "fingerprint_sha256": "de7ad258146ce8e2e97b4f3626a71d4f726b3637dfc9d08248fa575eec40f480"
+    }
+  ]
 }

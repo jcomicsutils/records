@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/class-ring_0e92687e5763"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Prurient - Roof.flac",
+      "duration_seconds": 866,
+      "sha256": "7f57da5d7731315a6a83d6e843457f210da1e86ff433e689ad185fd431ef0006",
+      "fingerprint_sha256": "8daf3813f291b4b133c209baffd2408b135e46beecab7df5844120bdd060689d"
+    },
+    {
+      "file": "1-02 Prurient - Business Hall.flac",
+      "duration_seconds": 643,
+      "sha256": "0887277cc4a5b498e00bcc6f1408b7fc581288f97b42d00c179d6b215cb1c468",
+      "fingerprint_sha256": "92016cf665168058737341c0d826543526c5e52233d9a6c80866e2eed3c2a035"
+    },
+    {
+      "file": "1-03 Prurient - Foreign Language.flac",
+      "duration_seconds": 793,
+      "sha256": "02ae38ead795725b310212ba96456a6d76a251114547e0caaec5218e7eff507f",
+      "fingerprint_sha256": "3b0a9b536e28b6921c1e11d375e26e1a07d27c966eccdc7154c88271ad3fa93b"
+    },
+    {
+      "file": "1-04 Prurient - Gymnasium.flac",
+      "duration_seconds": 742,
+      "sha256": "d18cdaa744540201d014384bf0198b38e266ac6f23ee12e894287f9d7b6bdd35",
+      "fingerprint_sha256": "6800f248592bfbc15af41a0f246bf36a3da0f384eee363ceb685e9d4281dd50c"
+    },
+    {
+      "file": "1-05 Prurient - Shop Arts Band.flac",
+      "duration_seconds": 854,
+      "sha256": "3fa63ce90f02919704dd3459311759d8883f19039460bfd63a9b05d1a96d3650",
+      "fingerprint_sha256": "f725c8e300e5542335a550e90ed73c84b5685e783c020e5d324c8a893e2dac61"
+    },
+    {
+      "file": "1-06 Prurient - Administration.flac",
+      "duration_seconds": 705,
+      "sha256": "2b773cd7c947ee582483a0a92e2fd14aad57d5573966d688fdb6b6dd11b005c7",
+      "fingerprint_sha256": "229574c4741063f80551c4f0e4b47d51d13967b35dad062c03d979faac9f48a6"
+    },
+    {
+      "file": "2-01 Prurient - Language Arts.flac",
+      "duration_seconds": 882,
+      "sha256": "1705d14e343e3f88479ba9bf4c55924a7ad9dd6fa51b9df059b3b61d01a08b2a",
+      "fingerprint_sha256": "f79052495bc6d592b43ba5d05339c4ad89332a636c1f69af4f934f91ac68ba11"
+    },
+    {
+      "file": "2-02 Prurient - Mathematics Rooms.flac",
+      "duration_seconds": 889,
+      "sha256": "ee436f846bbc1f43291fab004b9d7423cb8df847ec1343d0240db774e67380ef",
+      "fingerprint_sha256": "1db54051279a783516d5f186e807d296573b9e7cee4187e29b1d5b44a5ea7574"
+    },
+    {
+      "file": "2-03 Prurient - Science Rooms.flac",
+      "duration_seconds": 750,
+      "sha256": "1eace54248b1af2f1b28ac41bb029058c898f9ed74d2e7c1c3e69dd884e468c5",
+      "fingerprint_sha256": "da48dfd1d1f3b6b2fe1fb17d28ba1f81f40f0a6810e589480369a6fa1b5154b6"
+    },
+    {
+      "file": "2-04 Prurient - Choir Room.flac",
+      "duration_seconds": 873,
+      "sha256": "9b60914f3cc53fa054e03bb9b3575caacd9fc168a076eb1e9a6a2cb5fd6f7b85",
+      "fingerprint_sha256": "f9a24b9ad41eea907f1a584f694177fa055f2a2736397df4c08ad464022dd50f"
+    },
+    {
+      "file": "2-05 Prurient - Hallways.flac",
+      "duration_seconds": 692,
+      "sha256": "2f0950e27e1473ac08c1e5a5573a0cf7423f0bde7df93165976b00ac1b1dd36e",
+      "fingerprint_sha256": "cfae516bbacd0673a220eab6c832ec6fc72da867dd46abe9bd7982cbb011d9da"
+    },
+    {
+      "file": "2-06 Prurient - Library.flac",
+      "duration_seconds": 546,
+      "sha256": "896ed6d6011e4f6dc45e9570a61b76ae9f5dd4125be5db11e7ca4839cfc66de8",
+      "fingerprint_sha256": "294319ba745a2d40c4de281628ea390f22b3b6ed615c04de458fa845d49236ea"
+    }
+  ]
 }

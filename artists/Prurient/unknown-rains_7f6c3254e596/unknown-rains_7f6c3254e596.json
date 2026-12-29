@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/unknown-rains_7f6c3254e596"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Let Your Mind Free (Whip the Corpse).flac",
+      "duration_seconds": 242,
+      "sha256": "a63421524c9d2c8bc99bd7b01b7d119d2403db6faa2eaa302c2f29ca3228746b",
+      "fingerprint_sha256": "07ac2a7e9e82eb89ed8f8aa6076f2f5f9d342ae3d18bff4c6013bf4210f6ce6b"
+    },
+    {
+      "file": "02 Prurient - Before Rain Becomes Snow.flac",
+      "duration_seconds": 563,
+      "sha256": "a76670df2745245a43ac9caa00ebb4e62c959583c49e35244e2bc6dc96fa6612",
+      "fingerprint_sha256": "de055699f4930c8f471a45b712187168c9443069c88cccb52a6ea2773e8112b2"
+    },
+    {
+      "file": "03 Prurient - In the Ruins of My Brother.flac",
+      "duration_seconds": 641,
+      "sha256": "66cbf39c485f42009783a20e5b8b82fccb4630885f88ba9c733d395e40be6663",
+      "fingerprint_sha256": "2f3057dd161a37b8cfceae57c973bd3172ecd73ee2ff5058f2d4c926bc510537"
+    },
+    {
+      "file": "04 Prurient - Red Poppy Laughter.flac",
+      "duration_seconds": 573,
+      "sha256": "485624f2bdf5d9b32ecb86ea51466e2dc6db28344792c70ec00031bd92e0541b",
+      "fingerprint_sha256": "c2b11a1e778c5e86df6adb71143c056424f1efb41200934af519bdfcd32f89d6"
+    }
+  ]
 }

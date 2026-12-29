@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/dial-b-for-beauty_a2bcb32fc3af"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ugandan Methods & Prurient - Call 1.m4a",
+      "duration_seconds": 362,
+      "sha256": "83339531613fa9d44f4815b7857e5a31fc8062055aca160745b4db949e3218ad",
+      "fingerprint_sha256": "3b732c2cfad2c895ce391c43a9d775bbf89fde8459534fd2df557c34e751723e"
+    },
+    {
+      "file": "02 Ugandan Methods & Prurient - Call 2.m4a",
+      "duration_seconds": 362,
+      "sha256": "027c31743b6540cc377c83bd4dc87851434cf1443f368c7940670f91a935729f",
+      "fingerprint_sha256": "0b035de4a71045e8a088fc14ed107819ac773e6336f3644d779174da9dd5793c"
+    },
+    {
+      "file": "03 Ugandan Methods & Prurient - Call 3.m4a",
+      "duration_seconds": 338,
+      "sha256": "e7c4baa213ac968f59e4f9d92cf4e54615def2a0754191e7199f0296b497871b",
+      "fingerprint_sha256": "6846ee548703aa1e43942ce38bb8804dde30daa7141d89d82e5925662ff3cbbb"
+    },
+    {
+      "file": "04 Ugandan Methods & Prurient - Call 4.m4a",
+      "duration_seconds": 341,
+      "sha256": "24bc81dbebb2a5bc64c55898481508a5aadacc8ef0fd07c8fb2cab58cc3c38c4",
+      "fingerprint_sha256": "010234007d97654287c41e441fdbf05a89c71c3ebbac0dd68c044739caf20b10"
+    }
+  ]
 }

@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/kubus-ceto_2c29bb0b28e1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Kubus - Fünfgesägtes Blatt.flac",
+      "duration_seconds": 204,
+      "sha256": "0fee3afa710e52f6da776eb70db26a639d0bddfb609696020bf031e2c12da528",
+      "fingerprint_sha256": "ef2701a8796aeefcbf8170a6651eac31592585c5e5e316f48feb09abd8966b1e"
+    },
+    {
+      "file": "02 Ewald Spiss - Kubus - Triangon.flac",
+      "duration_seconds": 145,
+      "sha256": "21911538da2aac987a66cf15f58ca5eb9c9c5c3a2155a5d18f192c2712991717",
+      "fingerprint_sha256": "43554fd3f5dbffb832bca1edf3da9978c524636f565b44098f2fe1517872fa3d"
+    },
+    {
+      "file": "03 Ewald Spiss - Kubus - Thernas Rohr.flac",
+      "duration_seconds": 632,
+      "sha256": "2ab9cc4fe91946075464ed3614c1e68676b91923d99d87f4790453d476389473",
+      "fingerprint_sha256": "0da5c92fb2c6126e6d45ecf5de039991061657c127019c4189e67a945207314e"
+    },
+    {
+      "file": "04 Ewald Spiss - Kubus - Glaskörperschlag.flac",
+      "duration_seconds": 312,
+      "sha256": "c25e29dba432691b61206b3797e0b0db57b8f0ce3aadb8eff5a6cbf1b4e61ec2",
+      "fingerprint_sha256": "6309318f6dff7fbec23da977443395762ccabc0425badad31c41aae96a25b914"
+    },
+    {
+      "file": "05 Ewald Spiss - Kubus - Siebenglasfuss.flac",
+      "duration_seconds": 115,
+      "sha256": "1c669d2fc8824cf9dc12f535caceec343e2402203791910f7b9464e2abc3a680",
+      "fingerprint_sha256": "a02009797bc57058de53d589c3c42ffec8234f15458e1cd5674da2be5fa23fe1"
+    },
+    {
+      "file": "06 Ewald Spiss - Kubus - Äol.flac",
+      "duration_seconds": 332,
+      "sha256": "504a62e67e37fdc9397361d6d10c6d7fd5c882edc76b3d99513b30435250449d",
+      "fingerprint_sha256": "87f64d312df3596182b26229ae4d16b2f5eaddbb84b5182c0e1405dcaf903078"
+    },
+    {
+      "file": "07 Ewald Spiss - Ceto.flac",
+      "duration_seconds": 1822,
+      "sha256": "3bf7103cb32139e8f09e015395b16d2e34e1f507bb485fdb9bf0fe884bf7e3a4",
+      "fingerprint_sha256": "d051f75a3101c981ae3a569b29c4bfe4b425ca209db414740857e7bb67f8743d"
+    }
+  ]
 }

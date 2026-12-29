@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/calling-winter_d8b436f46706"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Calling Winter, Apologizing to the Earth.flac",
+      "duration_seconds": 441,
+      "sha256": "52acca4f18a5b3f226f081cde1715a61421d9116cf57229f183dde5403fcdcf8",
+      "fingerprint_sha256": "a4fd89157834f0f8c22faac05032123ef30c2ebb62f8f658a081f5601e061a55"
+    },
+    {
+      "file": "02 Metal Rouge - Dying Palms New American Century.flac",
+      "duration_seconds": 369,
+      "sha256": "a8cf16be2595b5d5aec8b5058a2c976153d4f84ad7aad5dda59a8e7ff5971c5b",
+      "fingerprint_sha256": "794659aeef67648c1d6eac2bf310e4cf5ad4afce4b0776c657cd5c6244437155"
+    },
+    {
+      "file": "03 Metal Rouge - Talon.flac",
+      "duration_seconds": 148,
+      "sha256": "0a50a897d137380e18d9f8857321d646f13724508a417c7c29edf1e3adadd1cc",
+      "fingerprint_sha256": "6f65e30e0f9b0baf0107ae273fd49364d58499aec05be84052293b33d52377bc"
+    },
+    {
+      "file": "04 Metal Rouge - [untitled].flac",
+      "duration_seconds": 307,
+      "sha256": "bbe08eafca9f17ae5b714d5f9a7a9df035dc4b5ef543b549097379b04dad109a",
+      "fingerprint_sha256": "c61692df842843f280659afcf963dbcb04482f5c74afa063f0a27c1dda05b73d"
+    },
+    {
+      "file": "05 Metal Rouge - Making a Third World (Leaves Falling).flac",
+      "duration_seconds": 818,
+      "sha256": "b674efd2e919996d74d6adc0da694edc9c8e91d24bb51980522c6816e312e553",
+      "fingerprint_sha256": "f5d3a359b506768b8053f9f113096bb6010443bc31db84bf853419d6f5f325d5"
+    },
+    {
+      "file": "06 Metal Rouge - 4am, Street Cleaning.flac",
+      "duration_seconds": 124,
+      "sha256": "69178396c39ab237abc859a754adb69681e44a07bb3a938a9aa171bff860357d",
+      "fingerprint_sha256": "8976b69d8ff5faee0023b1326c086cfd9cfc1a1f92dc687c8b6a77b88ae741c1"
+    },
+    {
+      "file": "07 Metal Rouge - Sewers of Passing Faith.flac",
+      "duration_seconds": 359,
+      "sha256": "e1181b92858e1f084717363f2017a10bd10e6aa9d9b33db566d920c6173e3b7a",
+      "fingerprint_sha256": "7c43570b0910064db5b51fa40a0b2794b21e1c1f8953b12f45931344a0c4df79"
+    },
+    {
+      "file": "08 Metal Rouge - Into the Ground.flac",
+      "duration_seconds": 305,
+      "sha256": "3e13fdada29c8a1e4d7b4dc88a9c79f2f35ce62e8269728b8bae376412b7ced2",
+      "fingerprint_sha256": "2efaabdf4ecdec8ef40012832f11094e97c7ef3c8edc73253c199bb7558990d2"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/time-infects-the-wound_19e870cf1270"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Time Infects the Wound.flac",
+      "duration_seconds": 2023,
+      "sha256": "61f8dd3185fa2c2ace9772aedf44462401dfa5a24cb2906956f5b94093949def",
+      "fingerprint_sha256": "19e870cf1270cc7446f032b90790da3225679787fbb798ae4146860ccd245614"
+    }
+  ]
 }

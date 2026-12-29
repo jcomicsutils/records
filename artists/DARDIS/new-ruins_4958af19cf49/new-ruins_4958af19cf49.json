@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/new-ruins_4958af19cf49"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 DARDIS - Flattening.flac",
+      "duration_seconds": 1122,
+      "sha256": "aa75992f720a1dadf86bbd0339f0c347d979de2b609f02e5272d28ae59de104f",
+      "fingerprint_sha256": "4e7c9d2dcec3722af444cb69a320faa87d6586ea14f751fed687483b1e99878e"
+    },
+    {
+      "file": "02 DARDIS - Re-raising.flac",
+      "duration_seconds": 1640,
+      "sha256": "f71db2d5f34d184237d7e100511aa7e5433fad13269e207620b573cffa126636",
+      "fingerprint_sha256": "0f8e2f17a773184eda054a1f7241bf78f644e968070b4d185ee01fb1d00e3919"
+    }
+  ]
 }

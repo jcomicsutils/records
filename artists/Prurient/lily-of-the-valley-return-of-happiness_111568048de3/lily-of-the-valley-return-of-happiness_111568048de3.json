@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/lily-of-the-valley-return-of-happiness_111568048de3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Pipes and Water.flac",
+      "duration_seconds": 292,
+      "sha256": "a10ddb2df515f00475826d1835211b0b1559e7950b346b1cf89267c6fc42fb61",
+      "fingerprint_sha256": "d8ec3066135bf0389f35690cd41aee5553f3c894c5800d21e131e09e214691e8"
+    },
+    {
+      "file": "02 Prurient - Whom Youth Makes So Fair.flac",
+      "duration_seconds": 291,
+      "sha256": "50d963d78a2b2fb36838cc0cb474866356cba4d070d415446f56796a27194882",
+      "fingerprint_sha256": "d6db1f523bb3785a4c6d4a0c8ea3d222318f076a000678717d9ce33a48a54f10"
+    },
+    {
+      "file": "03 Prurient - Seductress of the Nightingale.flac",
+      "duration_seconds": 249,
+      "sha256": "d1440e17cf30d0a22664702579408f41eca031558234072af347bf64e51c51a9",
+      "fingerprint_sha256": "3fcdffc940c12c12c05ab2c57f78f1f22dee345607bb32ece44e29b65eb1ea80"
+    },
+    {
+      "file": "04 Prurient - I Have a Message for You.flac",
+      "duration_seconds": 288,
+      "sha256": "75302f3e41bdeb257a9b63a326f7767ae52b214ba3f4b21b8630d743ef472d19",
+      "fingerprint_sha256": "99fe510f0dbb9219aa0a011f318297552db021781cb45676389db97f1361c208"
+    }
+  ]
 }

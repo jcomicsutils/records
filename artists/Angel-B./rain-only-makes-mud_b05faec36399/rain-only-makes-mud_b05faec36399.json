@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/rain-only-makes-mud_b05faec36399"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Az eső csak sarat csinál.flac",
+      "duration_seconds": 3600,
+      "sha256": "50b96eb680628f159968fb6139bec1be5e43e159f3d6a4e4e30445667484c0bc",
+      "fingerprint_sha256": "b05faec36399a59915a1be080e87847acdc75957e798c22e4f3be2099ab0bc98"
+    }
+  ]
 }

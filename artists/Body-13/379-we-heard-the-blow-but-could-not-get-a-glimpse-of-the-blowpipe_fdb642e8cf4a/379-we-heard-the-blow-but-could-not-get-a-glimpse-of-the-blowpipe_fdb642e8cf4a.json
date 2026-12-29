@@ -23,5 +23,14 @@
     "archive_org": {
       "url": "https://archive.org/details/379-we-heard-the-blow-but-could-not-get-a-glimpse-of-the-blowpipe_fdb642e8cf4a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Body 13 - We Heard the Blow but Could Not Get a Glimpse of the Blowpipe.flac",
+      "duration_seconds": 2252,
+      "sha256": "a1270da98747165dfd917811e48ecec3db83141a32d82bb9beb83e66feaa6194",
+      "fingerprint_sha256": "fdb642e8cf4a5034c8ecbad9d51804d3fc5c5d20ddf957076e24fde1a5d13c12"
+    }
+  ]
 }

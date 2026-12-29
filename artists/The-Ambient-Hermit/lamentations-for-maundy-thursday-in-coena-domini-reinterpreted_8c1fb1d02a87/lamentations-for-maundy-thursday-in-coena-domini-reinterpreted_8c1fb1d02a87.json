@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/lamentations-for-maundy-thursday-in-coena-domini-reinterpreted_8c1fb1d02a87"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Incipit Lamentatio Ieremiae Prophetae (Reinterpreted).flac",
+      "duration_seconds": 1890,
+      "sha256": "5e7806ae7a637de0867cc143de4dcf40b1c78c86c0c43825ffbd8c89e96725cc",
+      "fingerprint_sha256": "062f1ddfb17088d73812427cf4d5a9ac0b3667fedfd62a0d33dd873128eb9c87"
+    },
+    {
+      "file": "02 The Ambient Hermit - Vau, Et Egressus Est A Filia Sion (Reinterpreted).flac",
+      "duration_seconds": 2430,
+      "sha256": "f43fc1af0a674243dff79ec48099b0bcfb89be2e791e426b36c016502fb319a7",
+      "fingerprint_sha256": "db4f01568346913143dab987015beb21b591c1d0ab9374e4cb7e2e36aadd1b6c"
+    },
+    {
+      "file": "03 The Ambient Hermit - Iod, Manum Suam Misit Hostis (Reinterpreted).flac",
+      "duration_seconds": 2203,
+      "sha256": "1b885cd535e6cfc71b79ec5ddf1f5efb8103380eb05b8714cdfd3b5539fb8724",
+      "fingerprint_sha256": "62bdb83fb63120ebf80e69b0a28deaebbe6847495a693e60c5789ab6f29cfddc"
+    }
+  ]
 }

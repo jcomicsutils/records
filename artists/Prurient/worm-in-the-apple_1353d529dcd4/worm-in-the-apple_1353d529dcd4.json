@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/worm-in-the-apple_1353d529dcd4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Autumn Taking.mp3",
+      "duration_seconds": 191,
+      "sha256": "ad5052b27376a6b628a02e56fb1c44237545c665da6de0133df2bef98c5bcd6a",
+      "fingerprint_sha256": "816b51b963a895d0c55c84eb63a7ae8b2d021c5a93f36678dedf867f296e69a7"
+    },
+    {
+      "file": "02 Prurient - Portion Behavior.mp3",
+      "duration_seconds": 179,
+      "sha256": "943c3d967805d13dc391013a0457381968dc941a82623589ba9837c5de7f5c71",
+      "fingerprint_sha256": "5517d7b242e033cef5321dc1ce80ad5b46c4cfea8b6f01ed34721b10a1ed185e"
+    }
+  ]
 }

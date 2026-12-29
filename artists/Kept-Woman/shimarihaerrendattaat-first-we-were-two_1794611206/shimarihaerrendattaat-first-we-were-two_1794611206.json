@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/shimarihaerrendattaat-first-we-were-two_ca5b9ea75b58"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kept Woman - 「きらきらぽろぽろ」Glittering in pieces.flac",
+      "duration_seconds": 1800,
+      "sha256": "64a0f85426931ba2650c53ab58da1e2701e3b2919ae5d237de3afa3b5581ab54",
+      "fingerprint_sha256": "24f7e658016565a5e4dcaab851a6396e1f6945233a8c9127dbbb36317919f4b9"
+    },
+    {
+      "file": "02 Kept Woman - 「甘くてわらかい」Soft and sweet.flac",
+      "duration_seconds": 1800,
+      "sha256": "b303b5021c7637fd8c2c1f5c3e9cf00cc21257039656ef4d039c08f051a56e00",
+      "fingerprint_sha256": "8c5632fc58150cfc43d1c5381b60da631623846c5e7b08f71ea023dda316b184"
+    },
+    {
+      "file": "03 Kept Woman - 「愛の色」The color of love.flac",
+      "duration_seconds": 1800,
+      "sha256": "ad723b58b25b33d5f65c7650c958e254e8811ac27edcf642ee6ee2a5ff1a24f5",
+      "fingerprint_sha256": "c1cb3964de50b4a2c8b54486b07b40f59620af302f32e9e30b891475396a48ff"
+    },
+    {
+      "file": "04 Kept Woman - 「私たちの世界の色」The color of our world.flac",
+      "duration_seconds": 1800,
+      "sha256": "d8adfc25a7bff3d06eef2d5503182573cc429f3fc91474d4dfd93aaabc57fef0",
+      "fingerprint_sha256": "27ba80bd43d4920d2ab1554c478a290a01cdfe845c54428690ac68e5484705d7"
+    }
+  ]
 }

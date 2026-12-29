@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/live-anywhere_e2df9e15473e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].flac",
+      "duration_seconds": 566,
+      "sha256": "6265fe46521e8c6aa4b5d5ac046a3e0e6ade68a82cb2e9e4cd38db62e997a4f9",
+      "fingerprint_sha256": "d997047cc3e44d6db9121edeaab02a67416a842dd0194b015edd07c95b03d71a"
+    },
+    {
+      "file": "02 Caboladies - [untitled].flac",
+      "duration_seconds": 362,
+      "sha256": "1f64b6c24a06879315a93f40d2b8c52f219440588ebf817d8327a1c1e9207d57",
+      "fingerprint_sha256": "8abef3d043fb61e9e18c94b0519a2ede24396b990a8f7fc4bd5227c6fdb9f089"
+    },
+    {
+      "file": "03 Caboladies - [untitled].flac",
+      "duration_seconds": 119,
+      "sha256": "9bfa15f8cbdbe18844dd498492974127771242b36dd6cd6eb7815aa33e17f097",
+      "fingerprint_sha256": "1e57d8f6027a5049b2fef03cdc36dbc26e52682e77e80f64a4e5a55d940bff2b"
+    },
+    {
+      "file": "04 Caboladies - [untitled].flac",
+      "duration_seconds": 249,
+      "sha256": "aaa692e2c8dbd14f32bd81611686ccd5406f76b567e9d24dd09719735404a2c4",
+      "fingerprint_sha256": "92da20d7b1f399f32f950d49d659b2f314393cc287a004a6cda8454081ce4391"
+    },
+    {
+      "file": "05 Caboladies - [untitled].flac",
+      "duration_seconds": 249,
+      "sha256": "b9511125e4ede580069a2b10ec644f97a6c126bd018389fb30eb6a691974de1b",
+      "fingerprint_sha256": "a1780828b8d4641ad9c539d17a1f2eb75c018e88d5121bddc6414c491787ada2"
+    },
+    {
+      "file": "06 Caboladies - [untitled].flac",
+      "duration_seconds": 199,
+      "sha256": "cca4fdcd1c776e521b53a29ad5f0100ecae05678b44e56f611f408f8a3681f04",
+      "fingerprint_sha256": "6023d52984cea38650ce9540d0b435eef3dd73a6eb3377248162580a7b59900a"
+    },
+    {
+      "file": "07 Caboladies - [untitled].flac",
+      "duration_seconds": 226,
+      "sha256": "29fe0cf807c23a2c0b88dc299970a23f9af77dd7dde3b807fe97fff7beeb62fc",
+      "fingerprint_sha256": "93dcd19e330e41f85bdfe4be0203daa4c9ae371bac6656586790c19de53c2101"
+    }
+  ]
 }

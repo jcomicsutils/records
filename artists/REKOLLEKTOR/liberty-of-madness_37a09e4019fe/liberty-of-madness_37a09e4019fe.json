@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/liberty-of-madness_37a09e4019fe"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 REKOLLEKTOR - Democracy Kills.flac",
+      "duration_seconds": 231,
+      "sha256": "aec03bdc3d9850b6dfbf7c617d5546344f403021cd41893ddebbeb3a47a7cca1",
+      "fingerprint_sha256": "b23f53036955ccaa5054ba94b12faba135fe4f54a9f63884aa6f64eeb05822b8"
+    },
+    {
+      "file": "02 REKOLLEKTOR - Lineage.flac",
+      "duration_seconds": 240,
+      "sha256": "d79a1f0a4562b04181bea44d286f575dd1eeb6a4df5a8e4c2398fbe131b730ff",
+      "fingerprint_sha256": "1971fd9fb1705df285d5669283b9f27eddcdd1d9bd0d597e3dec89fabbf7ccc9"
+    },
+    {
+      "file": "03 REKOLLEKTOR - Liberty of Madness.flac",
+      "duration_seconds": 371,
+      "sha256": "02c328f68814db3d29b9d27a29d9ac24f5ee8123d8dfb32ba176a816d1624835",
+      "fingerprint_sha256": "fbf808d56708b730f272cf5251039b6a5dd8cb05c4e8aa68c1e90833baf5f88b"
+    },
+    {
+      "file": "04 REKOLLEKTOR - I On w tym Jest.flac",
+      "duration_seconds": 238,
+      "sha256": "66ccee969a59115ee196da933816b12e79184a3e2535ccae9b7d465abaf1dfcb",
+      "fingerprint_sha256": "dbba70c3440ea7b9762b46f4e2ca1d69eece6b1ca0101bd76766efa590c43581"
+    },
+    {
+      "file": "05 REKOLLEKTOR - Because the Men Are Not Men.flac",
+      "duration_seconds": 274,
+      "sha256": "91fc9710dadda459efadc827104d50dcde15b24810df9c4af5eee8142a64ce3e",
+      "fingerprint_sha256": "1667dcfa0ab695ad94cf930e0b0717f8cb8917efd1677837381258b5fb206728"
+    },
+    {
+      "file": "06 REKOLLEKTOR - Two Choices.flac",
+      "duration_seconds": 308,
+      "sha256": "4485d9c1efd062a41e22f97647cdfab10a9ce5674ae4ef98015c4236269ed905",
+      "fingerprint_sha256": "261b76180709315a918ebc82db7b4121c2f02a247823f2d931f67d3c44205a36"
+    }
+  ]
 }

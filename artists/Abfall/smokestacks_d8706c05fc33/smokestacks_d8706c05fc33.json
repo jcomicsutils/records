@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/smokestacks_d8706c05fc33"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Abfall, Prurient - The Descent Into Eternal Collapse.flac",
+      "duration_seconds": 374,
+      "sha256": "cc8fd3e4036eea8511ed90024d53bc6afb6038cd1184ae60703c811516f1e898",
+      "fingerprint_sha256": "fb7d1149e08c8f53185fb0ab06c79369a1f922a08a7eb7e70a1f2d8e4b98eb32"
+    },
+    {
+      "file": "02 Abfall, Prurient - Smoke Blown Over Ice.flac",
+      "duration_seconds": 361,
+      "sha256": "beddb548d2719221705e04be0a0857320f442d3d14f975d50d705afcf01b3099",
+      "fingerprint_sha256": "89bdde2cf71c46bc8b5df4c346e20752af5bb457dd1da09b355fb1ae0c614cf0"
+    }
+  ]
 }

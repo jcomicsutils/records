@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/resurrectionis_dbcc254d50db"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Resurrection Canon (Reworked).flac",
+      "duration_seconds": 1860,
+      "sha256": "bb461552cdae2f53ec00f49200a66d4bfb13422e02984c1e4b30b930f7bd4d47",
+      "fingerprint_sha256": "24247940632a2cce8f3281d2c8cde9f1248277ed7fd525267352676d8d684e13"
+    },
+    {
+      "file": "02 The Ambient Hermit - Rachmaninov - Having Seen the Resurrection of the Lord (Reworked).flac",
+      "duration_seconds": 810,
+      "sha256": "162178be90483ff05addae1561fe21ec974e683f39bb81f387a5a27c7cc53041",
+      "fingerprint_sha256": "0001c81cc0535aaa52e0d76dcc08034e199227a3a0995c0f01fe64412803ee24"
+    },
+    {
+      "file": "03 The Ambient Hermit - Invitatorium 'Surrexit Dominus' (Dominica Resurrectionis) (Reworked).flac",
+      "duration_seconds": 2100,
+      "sha256": "cd61a46425f0b15a74d3e2ce2e8b84c5cfa4f2507c3628fd66d110f0b987a94c",
+      "fingerprint_sha256": "517e1844a67dc0cb17c7340e6383b7b08c56d74cde500f4e1ed6571d6cc1aa3d"
+    }
+  ]
 }

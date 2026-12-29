@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/lifelifters_6ff9968af05e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Aubade - I Agree With Sickness.flac",
+      "duration_seconds": 41,
+      "sha256": "9257ee3fbc4d8d230dd66f319c5ed5840776a8d72031cdb3e9ecc9eb7722cc74",
+      "fingerprint_sha256": "ca8349ef5cdad8aeffc7f3caf4625fc6fdff174e90fd68f7aa20cff7d2c3787f"
+    },
+    {
+      "file": "02 Aubade - She Says There's a Fairy in Her Skull.flac",
+      "duration_seconds": 1031,
+      "sha256": "0f4859a244d6ca9526f0eac41156a6d14606a6a3196a44add6bf45bf750180a0",
+      "fingerprint_sha256": "09bc16a048f2cf316ff379d9d976b584c2b756d0ed95c05fe554b490f63b0bac"
+    },
+    {
+      "file": "03 Aubade - Skill Issue.flac",
+      "duration_seconds": 703,
+      "sha256": "780aaa6a1f8971b0edfcbdae97c3f986e5ada6eee7518c77bf9b8723e90e9aad",
+      "fingerprint_sha256": "0f462c5f2dfe1c12f677253c72774a5633b7e056ee37624d39ceec577b7a9a30"
+    },
+    {
+      "file": "04 Aubade - Controller.flac",
+      "duration_seconds": 857,
+      "sha256": "33f35aeb00ccf5a2b6b28c21a9ca4490f14e3481d137f900fbc106cc22b7de11",
+      "fingerprint_sha256": "59fc28985a44b35515fdbfa6bbd664b9032bb6a3f14e2f1ca0802847d7fce370"
+    },
+    {
+      "file": "05 Aubade - Shipwreck Radio.flac",
+      "duration_seconds": 372,
+      "sha256": "91d04ae4536ea4e4730ddf3652fbaa4f27c2061377aee45b362b833359d54285",
+      "fingerprint_sha256": "c0e5302865cdf93aef3971ce8d9268f93f803a0240182789b5d3f31447825e05"
+    },
+    {
+      "file": "06 Aubade - Murgha.flac",
+      "duration_seconds": 990,
+      "sha256": "ad22e81064c3808d06f83155b67460f6653841e9bfdb2a1a5bac91d0a9be07d0",
+      "fingerprint_sha256": "bcf3f0cff97bde27c854ccfcc75ccd88e4c88e7b9c5cd9cd9c061919563332ab"
+    }
+  ]
 }

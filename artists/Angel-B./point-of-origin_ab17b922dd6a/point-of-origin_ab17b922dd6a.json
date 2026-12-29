@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/point-of-origin_ab17b922dd6a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Point of Origin.flac",
+      "duration_seconds": 3215,
+      "sha256": "144b4e5b84b9bb044472579d0e10f26389f3fbace28eddd3af87e74076325881",
+      "fingerprint_sha256": "ab17b922dd6a7944c3fdbb97ad3da2e4dadd651e5f48a3bf7310ee1746abc35f"
+    }
+  ]
 }

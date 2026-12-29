@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/goneland_55d479034baf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Tedium.flac",
+      "duration_seconds": 102,
+      "sha256": "97afb13db27fa24d51f8c5b93c84179eb681e4e7d0b60378d838c565ab9d1a6c",
+      "fingerprint_sha256": "1767982ac384062bd42184e26a3a769987ff0aef420753910327409208652dc2"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - High Strung.flac",
+      "duration_seconds": 84,
+      "sha256": "61cc55f32db541a2c2304f3936a85bec5501c0ceae7a42d7f3d36bf18a280e12",
+      "fingerprint_sha256": "d18a249055d1843b77165c67e9a392ac49eb5543ed5b463edfe2b3094b56f10e"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Mechanical Infusion #1.flac",
+      "duration_seconds": 263,
+      "sha256": "2b913089f35822ec344d81bed46539ea7efae83d2b6cea08117aa7548f756a35",
+      "fingerprint_sha256": "bfd0f6a8feb622aa899232725457b9ad565203ab177d0ea26b576e33012097b4"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Loss of Function.flac",
+      "duration_seconds": 201,
+      "sha256": "9db9e3e718fa0afe8efe328894be963ea895157b02b8f1a19733232bc9c30e3c",
+      "fingerprint_sha256": "b8e8ed5aaa495073af3e0e8f3addfd519de8e1e63d3efca3f86708761d65f0e5"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - GONELAND.flac",
+      "duration_seconds": 124,
+      "sha256": "53ad4d3e964549bf97e4ef1c42e3288b01dcc472b31f6e926e76a72546b31b75",
+      "fingerprint_sha256": "32cd5f64e17d9d12490c5f9789c746af68eddd78a36fa35e503aae8514148b99"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - Unsustainable Consumption.flac",
+      "duration_seconds": 124,
+      "sha256": "2100f9ca4a734e4fac7fa931ddf24b5cabbc74d16e6ec8037dccf91331fd60d3",
+      "fingerprint_sha256": "c8f12be1e4985ce84f1a2e19bac17ed4e2fbbf0d30541bd86589de41c3c53008"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - Mechanical Infusion #2.flac",
+      "duration_seconds": 176,
+      "sha256": "916141a033edf48b36b0465e59a918050370c22d1fb92a45a0e4b19938a095d7",
+      "fingerprint_sha256": "b4d6bb81bdb623d8decc625befa1ce04c6d137b1b511ca45d04006b9b96ae823"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta - Wholesale Control.flac",
+      "duration_seconds": 146,
+      "sha256": "61cd901912cdc1a60d971f83f9f34f6e131af19927691d0e3246c8f4463684ea",
+      "fingerprint_sha256": "4f1472a96e95a51a1bbeea3f924235a8dd4c5957affa594b498280e8e99e19db"
+    },
+    {
+      "file": "09 Séraphitüs-Séraphîta - Mechanical Infusion #3.flac",
+      "duration_seconds": 184,
+      "sha256": "f1f79ac06df4c5f5cb4a1034dc542b38167ebefce823e6bc7a5d115e351cf274",
+      "fingerprint_sha256": "b045549c9b7916ce8833721a589666cefbc924508ce7d81f904b749e00517b39"
+    },
+    {
+      "file": "10 Séraphitüs-Séraphîta - Quality Assurance.flac",
+      "duration_seconds": 182,
+      "sha256": "53f22453027f525e50eb18ea4b741844ea8bc18009de5d03feff9d7d1fd9d7e5",
+      "fingerprint_sha256": "96b839dad22ab20224fc729895299ee7133139861bd88ea28c74a10d8c773dc1"
+    },
+    {
+      "file": "11 Séraphitüs-Séraphîta - Mechanical Infusion #4.flac",
+      "duration_seconds": 203,
+      "sha256": "39501a36256538d86a13b4b8dffc0815dcd2fe29b7f4f915605670c4caf37846",
+      "fingerprint_sha256": "296f7c12d687dfabe677beb924ecce386de8177d04dd003d38421ed779105a42"
+    },
+    {
+      "file": "12 Séraphitüs-Séraphîta - In the Shadow of a Disaster of Our Own Making.flac",
+      "duration_seconds": 120,
+      "sha256": "185fd3a79c7512270e91a17bec12770fb28ba9e4ffc785235d465db49b95f663",
+      "fingerprint_sha256": "c8437e0aed85f2251281125de52b5cb5f77dad23fa6e9d977d87fa831f0fe96f"
+    }
+  ]
 }

@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/another-ozone-hex_86196e319c4f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - Sundosed.mp3",
+      "duration_seconds": 372,
+      "sha256": "4f7999268f2a09a4630b267bf246faf1b79376098ec114a02c31c78ef2346822",
+      "fingerprint_sha256": "c4e436e24320bf77bf14694a88d6731a54ca33873ac592eecb6c4f94aaee6ddc"
+    },
+    {
+      "file": "02 Flower Man - Keenland.mp3",
+      "duration_seconds": 296,
+      "sha256": "bed8af660a6fffd9c2fd8f94b2c7e211533407faebd41ce1a0e17b9f619785b2",
+      "fingerprint_sha256": "c5b3ae1856d3e01161b93b834fd58b0470127dbebaf7335218c61a593462b7e4"
+    },
+    {
+      "file": "03 Flower Man - Upperstairs Starecase.mp3",
+      "duration_seconds": 190,
+      "sha256": "594ef49146eab8ea8384a1650e21cab97e2d3381c8df6b8e4104b11647e41fb5",
+      "fingerprint_sha256": "35b1ef2e06c94ba635863ee658f0c5b8f2f29cd4eedfb4caefda0cbe37bbfabf"
+    },
+    {
+      "file": "04 Flower Man - Tie Dye Doom Ribbon.mp3",
+      "duration_seconds": 121,
+      "sha256": "7c2ca16c3b6bf5fdf836b09371d237878b5eb0330eebc9088afdb5c9243c2a8c",
+      "fingerprint_sha256": "d8b92891e5bda787d5165b2f453fff5c7bbf2665307512875e4d86b40bd580bc"
+    },
+    {
+      "file": "05 Flower Man - Wonder What You Are.mp3",
+      "duration_seconds": 772,
+      "sha256": "dcfc21a8a6d73fc5c7a8d736de30ed29ed5c65f149a1d7042c9927c064629d4e",
+      "fingerprint_sha256": "5d6127477893af91c9a5737486de194846daa8d56cc262d9eca743a3db0a6e5a"
+    }
+  ]
 }

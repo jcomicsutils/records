@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-music-of-josquin-desprez-reinterpreted-volume-5_d1739477eace"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - En l'ombre d'un buissonet (Reinterpreted).flac",
+      "duration_seconds": 1200,
+      "sha256": "d5447006a94c2e271e644e4a12b96625fd27dcbaa724fadca1ac2ad0c2b50378",
+      "fingerprint_sha256": "0e39b8743a2d22edd24d1e1c70c35a4e66de32ef23ca078a6873bef82d431100"
+    },
+    {
+      "file": "02 The Ambient Hermit - A l'ombre d'ung buissonet (Reinterpreted).flac",
+      "duration_seconds": 1430,
+      "sha256": "ccb58d57481e9ea50ba89fbdf539c1ec92b25249250c7bfbe4d678925cefb49e",
+      "fingerprint_sha256": "9e5d55acf3938dbeb2b31b9379c584b8d8574ddba5030db5f6bd9d22fe83c20a"
+    },
+    {
+      "file": "03 The Ambient Hermit - Benedicta es, coelorum Regina (Reinterpreted).flac",
+      "duration_seconds": 2010,
+      "sha256": "dd1643d14d3c47614df0712fede91f8efd8783f2fb8a310393570f13793bb49a",
+      "fingerprint_sha256": "7b6eb2437e9b857aa57ae1e68dad18d1fbcb75b25f2cb28d49de3eba6cbadb0f"
+    }
+  ]
 }

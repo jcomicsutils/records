@@ -33,5 +33,26 @@
     "archive_org": {
       "url": "https://archive.org/details/2-hours-in-3-pieces_e7ea1cafd79f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sergey Pakhomov - Piece I.flac",
+      "duration_seconds": 2400,
+      "sha256": "e5ef3591b453c1bc0f156d3393250cf24a64aabcb473019dcf627678e9f1333a",
+      "fingerprint_sha256": "3ff74df90b09fc305f945fc3cd0254d767543680d732a7cee4386830e58390f4"
+    },
+    {
+      "file": "02 Sergey Pakhomov - Piece II.flac",
+      "duration_seconds": 2400,
+      "sha256": "a4b8431df2ca7b9ce4467b51a3270bc51210d2ce4bdbf8cdf4bebd8411e337ba",
+      "fingerprint_sha256": "97210708f5cb5ae01872d1e6be461dde0501f82fb051a991f1b2475ed5b700d7"
+    },
+    {
+      "file": "03 Sergey Pakhomov - Piece III.flac",
+      "duration_seconds": 2400,
+      "sha256": "97e8d8bc71a15df1ab9d9496fb15ee4ca2b2f3cd929fd1bb3cd7747a9fea9b07",
+      "fingerprint_sha256": "7755779ac71a1c0caa87b06ab41e549e409d2fd30198198e98f80bff848f5917"
+    }
+  ]
 }

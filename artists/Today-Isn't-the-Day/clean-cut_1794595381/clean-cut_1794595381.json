@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/clean-cut_5fdd002b9ab2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Today Isn't the Day - Clean Cut.flac",
+      "duration_seconds": 2422,
+      "sha256": "e44e22a80e7c6955c9789079a0be4e6e4fdc6b1c3979300e7c7103ec29b808ea",
+      "fingerprint_sha256": "5fdd002b9ab2f106be54ad23f750beb7609df6df996e706c53577efe97df07c0"
+    }
+  ]
 }

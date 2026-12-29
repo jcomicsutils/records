@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/scolopendra_ab4926dcd8c8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Distorzce - Aztec Blue.flac",
+      "duration_seconds": 1275,
+      "sha256": "56d2a0b638c6b5f58b98070cc210e83dacc9de9349c761597a3b65becd862bc1",
+      "fingerprint_sha256": "bc201969f4a00bd7100457a85e67ebf346954b4fb775fe6bdc6ee7f1e069f875"
+    },
+    {
+      "file": "02 Distorzce - Centipede Chapel.flac",
+      "duration_seconds": 1395,
+      "sha256": "baa734b37fd98d52683d7148c43796130f38a2ee489eb381f40139407ae0e8d5",
+      "fingerprint_sha256": "96cd43a69469d07bbc52f32bec1220b134a65442b1ccc09cadca242eabe6fd5b"
+    }
+  ]
 }

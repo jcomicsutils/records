@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/demonic-trip-through-hell_d7dbb2c3e1ee"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - I.flac",
+      "duration_seconds": 925,
+      "sha256": "c02063a442e29f1e811d0d8b9f928b86ffbcc6363667892ba185411333666ae2",
+      "fingerprint_sha256": "6800454c2389c119a414ef0f4fd1d791fe607c945e16b65efbe85d0e343675a3"
+    },
+    {
+      "file": "02 Controlled Death - II.flac",
+      "duration_seconds": 926,
+      "sha256": "06cc1a42738f94ec92d0f037295d4bd29f3c0a440c70d2e1fa677d548733ea5e",
+      "fingerprint_sha256": "88f092bace05e12527af3e699b874adcf77547a22c34dd556750408d83214ec9"
+    }
+  ]
 }

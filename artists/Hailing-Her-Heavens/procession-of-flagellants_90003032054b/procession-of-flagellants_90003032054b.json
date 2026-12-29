@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/procession-of-flagellants_90003032054b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - Procession of Flagellants I.flac",
+      "duration_seconds": 895,
+      "sha256": "15a208721d47f8bf28ac5a5302d1bba347515424cad6e59c3f9d940c7497509e",
+      "fingerprint_sha256": "b3826bbd34fa566aa182096e963c5f269dac1638dfa7c1e8186776c58550bca0"
+    },
+    {
+      "file": "02 Hailing Her Heavens - Procession of Flagellants II.flac",
+      "duration_seconds": 889,
+      "sha256": "1ad1255cc2bed7872e94cf53d1f6c8c6366fa204963490c5f0d5d803ac986599",
+      "fingerprint_sha256": "75957244b5fdb8d0781dd49f7ba3550b09371c420486cb7ab6ffc3c5409153e4"
+    }
+  ]
 }

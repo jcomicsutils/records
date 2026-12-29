@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/caboladies-oneohtrix-point-never_8c0c126a2a31"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Reweaving the Charity Basket.flac",
+      "duration_seconds": 877,
+      "sha256": "ff39d87d6d6f908c36453de3fbf007c309d7d2c5169b994689eb4d21750a52e1",
+      "fingerprint_sha256": "fc0dc6a56b5c4af52818c49e53f7486bd4cadd29d24df5883310680ce87d6cba"
+    },
+    {
+      "file": "02 Oneohtrix Point Never - Samovars in Tula.flac",
+      "duration_seconds": 137,
+      "sha256": "d022cb89b6de9860e1010bd6a2934dbf0c0a75c45a6f1c7b002d37794fb3128b",
+      "fingerprint_sha256": "b9cef0a4a854eead97d63b956be21cf6da09aac0697733971784059c4f71b480"
+    },
+    {
+      "file": "03 Oneohtrix Point Never - Identity.flac",
+      "duration_seconds": 88,
+      "sha256": "bdb2f49909579b3594404330fa1a947344acd84085243718e114f0d92781d99e",
+      "fingerprint_sha256": "1d38f4a30edbf5e68ce051205a75e368b78a6d2d90b658fd5f7dd1941fcea07c"
+    },
+    {
+      "file": "04 Oneohtrix Point Never - Memory Vague.flac",
+      "duration_seconds": 285,
+      "sha256": "47c43eed51fad4705a57b5405419013bdaf476e494e83b57fd66847ddae2dfa2",
+      "fingerprint_sha256": "4961f7f565971c1c02e9bdb5c27f3bb1321b8ced3bf78a2fd5e818dd8820514d"
+    },
+    {
+      "file": "05 Oneohtrix Point Never - Sand Partina.flac",
+      "duration_seconds": 426,
+      "sha256": "df20dd2cbae9b13cadbd616b9b46f4d58e9bd30adb601b3b314b370094255010",
+      "fingerprint_sha256": "56be6ac3eda5aa080289c363fccae3eef379ce47633cdcc67c3a13f2d28b67fe"
+    },
+    {
+      "file": "06 Oneohtrix Point Never - Identity (Reprise).flac",
+      "duration_seconds": 43,
+      "sha256": "467843b08b149a4839091479dd362ebecd9320ac9d24615270911a41c3610a60",
+      "fingerprint_sha256": "e54c92d549498c25e201cc9e22de755cbb659f535d1be5e179c532dd8c36acd6"
+    }
+  ]
 }

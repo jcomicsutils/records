@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/a-willem-dafoe-criterion-closet-pick_89585a5ddf5c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Drei Klavierstücke, D. 946 - No. 1 in E-Flat (Allegro Assai — Tempo 1).flac",
+      "duration_seconds": 141,
+      "sha256": "99834994595085e48f5a6335d7a668e4de5c7750ce2d7d482cabff3cc9e88658",
+      "fingerprint_sha256": "ba84b5f405515e93a7fa0d6ba13b52ba5522ab7a425aed6951fbcf522d239011"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - A Willem Dafoe Criterion Closet Pick.flac",
+      "duration_seconds": 645,
+      "sha256": "742d442a21c071acbc1ae7f07ad2d258f2da920ed1fe597688ae8fe9dc52612c",
+      "fingerprint_sha256": "316500e753951ae3227b0dc747bebad3dfa33af18f09550f9be0fb9103e10c29"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - The Piano Teacher.flac",
+      "duration_seconds": 589,
+      "sha256": "b410b3516cd24e620e079ca3fc1469b78b72f51c6a835dca8145fdab9f84015c",
+      "fingerprint_sha256": "3bfe5a07a10e5f46a437d469da58ae11c4e6fff2cbfdb65ee57db6823350493b"
+    }
+  ]
 }

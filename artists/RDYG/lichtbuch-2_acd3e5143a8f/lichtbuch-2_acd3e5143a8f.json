@@ -37,5 +37,74 @@
     "archive_org": {
       "url": "https://archive.org/details/lichtbuch-2_acd3e5143a8f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Den Meistern.flac",
+      "duration_seconds": 88,
+      "sha256": "616144c509f893eb41e3d86f6ba39754e3a29decf0effbc7edc3be86f723bd35",
+      "fingerprint_sha256": "acda329734ae2393d62a6b9df6ae690a6df2b366bae4783d3a00ba3ef1e22a4f"
+    },
+    {
+      "file": "02 JAHRTAL - Kleines Stueck, Version 1.flac",
+      "duration_seconds": 100,
+      "sha256": "8354f3912a56d3721fa6ddc22fb799b040b195fdd1a428a0152d136c91a17ad1",
+      "fingerprint_sha256": "7eaafc5598e351ab712e5bb5f086e28acda53b00e0bc19398c7a00b178134c4d"
+    },
+    {
+      "file": "03 JAHRTAL - Unterwegs nach RC.flac",
+      "duration_seconds": 327,
+      "sha256": "9dfc837ab38ed8a7e3e86ac6607837981e1c18aaa7e12b0259d1d0d5af02019e",
+      "fingerprint_sha256": "db18d7856b6c392b60c176b92261efa79ef6f894f0329725b3de8f4e00449cc8"
+    },
+    {
+      "file": "04 JAHRTAL - Migtsema.flac",
+      "duration_seconds": 287,
+      "sha256": "a5c645cf0efc4fd09f48d27e54dc738f58720ff8c0282210e80054638843f288",
+      "fingerprint_sha256": "50b6d65160c674dc04f6c80b418d68285e5178158df87336e6333256928826e9"
+    },
+    {
+      "file": "05 JAHRTAL - Kleines Stueck, Version 2.flac",
+      "duration_seconds": 101,
+      "sha256": "b4af48ab2e77e3dd766ea49329a10ea46d98ad1df0fac88e99086d2fa6668442",
+      "fingerprint_sha256": "6d0a5f9d644d2e29aae82d35e7a89c02e46743facaed576c4b0c5bbc7213da7b"
+    },
+    {
+      "file": "06 JAHRTAL - Der Unbekannte.flac",
+      "duration_seconds": 456,
+      "sha256": "0ff24af3dad97e3e24baaed5f2b4f2be8c3456e120374b25cd5b8f58fa0ac0c8",
+      "fingerprint_sha256": "4cb696dfb8f3b69ca96d34dfb5713c16f0d6d9d73a7b8b83349993e93c6dba92"
+    },
+    {
+      "file": "07 JAHRTAL - Schaeferlied.flac",
+      "duration_seconds": 226,
+      "sha256": "634116ce90487c7977325d2b348df12cdb7f23fd8b718c5ecf984235164fa2bc",
+      "fingerprint_sha256": "0cd397de93d13c40217326e4032df330a9d4887d30f132d38dff3db952ee3b70"
+    },
+    {
+      "file": "08 JAHRTAL - In der Fruah.flac",
+      "duration_seconds": 397,
+      "sha256": "c1a115555df62b8140bae9ee62731d1a9c2bcf1f5c9d1035fd90440156fd651b",
+      "fingerprint_sha256": "d6723914ccb53ea6d9004f98fde08c490c714a61a654c48a54f6a34a6944d61a"
+    },
+    {
+      "file": "09 JAHRTAL - Kleines Stueck, Version 3.flac",
+      "duration_seconds": 99,
+      "sha256": "e04563174d56ba8c958e384f9f0f51b3896a3ddcdc62eb48c1ce7b874d93dbe6",
+      "fingerprint_sha256": "48b270720ff65286fc73db8fcc63759611cdb5597e61e5ff49620138f99b69a4"
+    },
+    {
+      "file": "10 JAHRTAL - Du hast mein Fleh'n vernommen.flac",
+      "duration_seconds": 299,
+      "sha256": "a6c3565ea22e47092f7ae261e5e1c1d28b3b2bc120bb3077e0be77c4a075a83c",
+      "fingerprint_sha256": "72f303f6b540ed9003271c54279d2fc92938c9a25abffe11def95d5abd2d8e29"
+    },
+    {
+      "file": "11 RDYG - Migtsema RDYG.flac",
+      "duration_seconds": 194,
+      "sha256": "7e26a0ad02cf5bdbf210594da4dd1974c712efc3103c8035f2042f2b33494ab6",
+      "fingerprint_sha256": "b7e86255ca9a331b2276ca1d68d4281290f35ce682487b36705f1f0e4e54a955"
+    }
+  ]
 }

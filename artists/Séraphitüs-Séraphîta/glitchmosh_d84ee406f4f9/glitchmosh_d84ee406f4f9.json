@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/glitchmosh_d84ee406f4f9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - G̶̰̦̣̅̐̈́͒ľ̶͈̤í̶͙͋̂̈́.flac",
+      "duration_seconds": 1712,
+      "sha256": "cb25b5f13fcdf7179631da09538ec267ef7338ba6954879e6fcfa40c988d4db4",
+      "fingerprint_sha256": "d84ee406f4f99a15f71cd97cf6a373b23f5f73fcee79a24dfa0fe3ac7e966916"
+    }
+  ]
 }

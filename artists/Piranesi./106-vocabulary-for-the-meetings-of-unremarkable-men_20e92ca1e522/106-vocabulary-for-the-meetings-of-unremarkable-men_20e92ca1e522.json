@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/106-vocabulary-for-the-meetings-of-unremarkable-men_20e92ca1e522"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Vocabulary for the Meetings of Unremarkable Men.flac",
+      "duration_seconds": 2539,
+      "sha256": "05ce649bc6cb97d8e90316038b7871834d2868a253e17e36eebb3b1ed6cd440e",
+      "fingerprint_sha256": "20e92ca1e522ed101f5ea7ae0a6711db01cb50f54718d2dbc365b9f9be759509"
+    }
+  ]
 }

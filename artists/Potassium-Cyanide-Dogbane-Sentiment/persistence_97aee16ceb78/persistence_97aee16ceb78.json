@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/persistence_97aee16ceb78"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Wishes but What Noises.mp3",
+      "duration_seconds": 636,
+      "sha256": "18044b5e23dc6ecd55e3f01e536cae985dd8c5b0d1c890a0f124e51b63742514",
+      "fingerprint_sha256": "327d552de043e13af8e684886a460e4368c3053c31659227b5d2c48d7076ebb9"
+    },
+    {
+      "file": "02 Prurient - Painting #1.mp3",
+      "duration_seconds": 101,
+      "sha256": "348ff938b328bc28bbccdefa77d5b5bef43185bf2217e93c0ff736cbec93cebb",
+      "fingerprint_sha256": "de4a8971aefe4e18d91c39753e9d0d88226c79a281863419070a6ca64013b2a0"
+    },
+    {
+      "file": "03 Prurient - Anguish in a Silence of Sorts (Warfield).mp3",
+      "duration_seconds": 555,
+      "sha256": "f7c509ca7a4c710acccf1a3609cc9aab9ac0d670ae6e74acf3202aa07ba27b7e",
+      "fingerprint_sha256": "e2bad263b8ac676475fc32cbe2e70358ee1f0bddfa154ddf49f54647405988d3"
+    },
+    {
+      "file": "04 Prurient - Inside All These Things Inside.mp3",
+      "duration_seconds": 370,
+      "sha256": "680c95bc4f6bcd9ea111cb598d0612c50b41b0922eaeb9174ed19c851e360773",
+      "fingerprint_sha256": "759100f8581f906ec733feea5a6eab69036ac8709f53d048779fb7258c5bc832"
+    },
+    {
+      "file": "05 Prurient - Where Ends Meet (Warfield).mp3",
+      "duration_seconds": 153,
+      "sha256": "152c150f1028209303a33403e78491d2714942480d3160973e651a1a34dddb26",
+      "fingerprint_sha256": "5824f8f51dcc07987790e314a3831d3443ef93f78199ed384fad928467371de8"
+    },
+    {
+      "file": "06 Potassium Cyanide Dogbane Sentiment - Photocopecho 500.mp3",
+      "duration_seconds": 1233,
+      "sha256": "606fc0d7d68feab7bedaffe2e8193ed8f252968ce3697d68c6879310460dec01",
+      "fingerprint_sha256": "595f9dbc8c2d34936bf8eb6a383fe0cd6b8fe24dfdd7dfc55ec08a81f2846c17"
+    }
+  ]
 }

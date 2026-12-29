@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/four-improvisations_d9080aa5a41d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Four improvisations from a café table [Monday, August 31, 2026].flac",
+      "duration_seconds": 831,
+      "sha256": "39bcd1ca22d5013cbfe580679ecde7e51ed96487ae37420dc482e01a2c419de1",
+      "fingerprint_sha256": "d9080aa5a41d2187f4f4c2d9800074c031183c4a470304c24344a8e8743a8cbd"
+    }
+  ]
 }

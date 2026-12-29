@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-mirror-of-purification_5f372fbf2daf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Stillbirth - The View Untangled.mp3",
+      "duration_seconds": 224,
+      "sha256": "e5de7cf20f2665ede7ac403a28e1a8bf6a8383a39c2e4669e89bcbd451fc87ef",
+      "fingerprint_sha256": "993577323e41bacc235bc218c586b336fa80e3bb5e37beef56cf1de2b7c3d833"
+    },
+    {
+      "file": "02 Prurient - Where Secrets Are Guarded.mp3",
+      "duration_seconds": 116,
+      "sha256": "8d01a2ce9326af36bcf38227bb5d815e771e49905806b144c13517c67daeef80",
+      "fingerprint_sha256": "77419bc3fd40e437dda94a86601ed35a91f2cef970ea350e90da47b11e9de639"
+    }
+  ]
 }

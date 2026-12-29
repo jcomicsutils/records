@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/mirror-self_2881d5a2688b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Mirror Self Pt. 1.flac",
+      "duration_seconds": 1159,
+      "sha256": "c848bec90f6adc655e568068625828d56f84001edba6c86bdb888d3f6e6b9ed6",
+      "fingerprint_sha256": "1bf2cff398026f7dfb69aa25aef25bb95263e72b8d79356340316894c7a25429"
+    },
+    {
+      "file": "02 Burial Garden - Mirror Self Pt. 2.flac",
+      "duration_seconds": 1760,
+      "sha256": "cdcd5fea6b4c1ce732c32affcc667337257068537515262fe13eff940d2e4ee0",
+      "fingerprint_sha256": "7f879498e7c4080acd433658441aaf770966192b64f7c519acc8a42ca5b0ea45"
+    }
+  ]
 }

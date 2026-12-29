@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/love-song-for-the-dead-c_e8d099917298"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - Soltane Ghalbam (King of My Heart).flac",
+      "duration_seconds": 145,
+      "sha256": "83666fe60abde83983ac2639038f9221e19d2dca39ce3e0cc9c9021c5b082ca4",
+      "fingerprint_sha256": "3e8663df6223ac512d8611c7462cd5e317ad350e624b7fbe9ec7b98aff1b942e"
+    },
+    {
+      "file": "02 Yek Koo - Bye Bye Blackbird.flac",
+      "duration_seconds": 563,
+      "sha256": "b583eaa62ad0e8d6ca92ebd95ae201cdd8aa2fa32d965eb94ad11c73ed9c1a3e",
+      "fingerprint_sha256": "de5886dcf30f658b1985445a39e38bf379cd87080e7366ea6d5a1fc3bb31bb97"
+    },
+    {
+      "file": "03 Yek Koo - Rose the Provider.flac",
+      "duration_seconds": 484,
+      "sha256": "4de7f70bb415fcd50d5f0fd6d95e722da861a55ac883823dbe3317fc289fbb71",
+      "fingerprint_sha256": "74dea5719a3e48db21545fc763482c2b7bdc7d800297d091cc44111f050dfb12"
+    },
+    {
+      "file": "04 Yek Koo - The Top Is the Bottom.flac",
+      "duration_seconds": 953,
+      "sha256": "017cf3a4aa449e9ad486378ada78aec49ed08c377ce2d151c63a02cd87faea19",
+      "fingerprint_sha256": "e403a8d2047e8bf3fb7ceafa22328522c6d7d447b035a00805520c0b517e7604"
+    },
+    {
+      "file": "05 Yek Koo - King of My Heart (Soltane Ghalbam).flac",
+      "duration_seconds": 159,
+      "sha256": "052bf9d3a74214ffd30c1033784f5ab1fe459bdb0ca6d3f4f8f9fd2d55be0fa7",
+      "fingerprint_sha256": "ebdff0107d0e6b4a6e7dcb1a90ff6debb579046ba560e1d21a4ac6643ab2c646"
+    }
+  ]
 }

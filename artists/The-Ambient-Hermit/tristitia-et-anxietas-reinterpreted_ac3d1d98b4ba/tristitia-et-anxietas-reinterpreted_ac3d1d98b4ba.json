@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/tristitia-et-anxietas-reinterpreted_ac3d1d98b4ba"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Tristitia et anxietas (Reinterpreted).flac",
+      "duration_seconds": 3294,
+      "sha256": "87b595c0c8e73376695121cfcb3e5303142148044f4c04f188867943a776c0da",
+      "fingerprint_sha256": "ac3d1d98b4ba5450e5dfaea78b5c12eff3a88a280dd59ce00db8a9971cc51df0"
+    }
+  ]
 }

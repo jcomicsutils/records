@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/boo-2_c5cb33e3e749"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - So Fucking Scary.flac",
+      "duration_seconds": 2001,
+      "sha256": "db027338d90828d57f12d9f85c3f040699cac29729fdce135fe913907890111b",
+      "fingerprint_sha256": "c5cb33e3e749d2fca85a51e41958adad1fe0cdce4b69238720bbdd1dc75f7ce7"
+    }
+  ]
 }

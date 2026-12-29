@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/histrionic_82fd5b07ced5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Saint Elisabeth - Side A Untitled.flac",
+      "duration_seconds": 900,
+      "sha256": "bff0afa11d83a0b7fbbd7e0cdb7da3f984bbbe0aae7efa0537fb910cb6b24b24",
+      "fingerprint_sha256": "56e4a8bdf0957db27128d33a38b6198b1aa899f4c5093104ee35d2cdccc0d646"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + Saint Elisabeth - Side B Self-dramatization & Exaggerated Emotionality.flac",
+      "duration_seconds": 451,
+      "sha256": "43b9f9e21661ff2a3262eebca0b730e685ae4d614f57df4fd8c2de5f0b963ed9",
+      "fingerprint_sha256": "55f19ee9925908792ae51a23cd52019ceed2625aac89cd790dc857082eb8a188"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta + Saint Elisabeth - Side B Rapidly Shifting Shallow Expressions of Emotion.flac",
+      "duration_seconds": 450,
+      "sha256": "8d84add85694f3ba26191749231bfecf9f7fbfb7dc5d778f707a58f66cee456b",
+      "fingerprint_sha256": "bf3eeb89744eb750a1ff34ad3b76ecdaead340a469c1469ca3f974f5d674f937"
+    }
+  ]
 }

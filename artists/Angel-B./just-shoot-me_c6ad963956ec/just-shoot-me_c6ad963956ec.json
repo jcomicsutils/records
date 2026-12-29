@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/just-shoot-me_c6ad963956ec"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - I Can't Buy a Gun Myself.flac",
+      "duration_seconds": 2160,
+      "sha256": "65224c3e88c55b1faa961257d300427fe50fbfaa1ef6dc6e3110da17bbcc9dd1",
+      "fingerprint_sha256": "c6ad963956ec2d7cbc9ecbf7006c6c9a08e5cf510e3d7a52836c987b2e5181ee"
+    }
+  ]
 }

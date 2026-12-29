@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/065-the-last-five-seconds-before-man-shot-an-arrow-into-the-air_fa2a42e02b29"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Last Five Seconds Before Man Shot an Arrow Into the Air.flac",
+      "duration_seconds": 9900,
+      "sha256": "ca89dfa9e6b66d8b28494f87fab525eb428638bd3fc0cd1bbfd82ccd1d3f4c7a",
+      "fingerprint_sha256": "fa2a42e02b29fab17fc4bf7413d5885353b50901a45eff56b15279c16e144dbb"
+    }
+  ]
 }

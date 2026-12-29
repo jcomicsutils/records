@@ -39,5 +39,86 @@
     "archive_org": {
       "url": "https://archive.org/details/the-microphone-is-3-electric-guitars-unit-0001-tape-edition_3c07f39b8836"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 the microphone is 3 electric guitars - ColdHearth (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 288,
+      "sha256": "9c94c489459349454b6213ae06a556412d51d7d336a4084ecf91dda1db6ed46b",
+      "fingerprint_sha256": "ce811f523dd4bb93e124340d2652d2cb6914fd0a115e3952e3efd63d972d8052"
+    },
+    {
+      "file": "02 the microphone is 3 electric guitars - Un (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 274,
+      "sha256": "d7a461421034b672cd1f180c1d8ac48dd37414c019c478a1caf58251d246949e",
+      "fingerprint_sha256": "338fe71e327a952b29da1f448afaddc01b78f005c7249fae86f81761b45c10cf"
+    },
+    {
+      "file": "03 the microphone is 3 electric guitars - neon snow (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 362,
+      "sha256": "9c902c544eec1d6354f4cbae743b3e80cfe36c7128164966184d72e95bee8907",
+      "fingerprint_sha256": "dcf0712be55112e77ea9c0c4abeed744192383a4387e8d41e65ac3eb9958b602"
+    },
+    {
+      "file": "04 the microphone is 3 electric guitars - BLIGHT (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 285,
+      "sha256": "d5be7378025e20a230dda97039c5dda7e968d63f5c945978d287d24f1653b2bb",
+      "fingerprint_sha256": "8e8916887e52f0214977a22d8617c2a136060350edc903a3f7344371cc633230"
+    },
+    {
+      "file": "05 the microphone is 3 electric guitars - potato^2 (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 147,
+      "sha256": "20412492da481e61878a1b1e74fa5c7b9e161dab6ed5c6d836e3e61763588855",
+      "fingerprint_sha256": "b472adb43e61b3cdddd7db40749d0500f07d8f15a1f68f47becd1c4b8c4ab62c"
+    },
+    {
+      "file": "06 the microphone is 3 electric guitars - THE EGGMASTER (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 165,
+      "sha256": "5af40033c4fe1e2a0bdf93f05015ff299a01574d9f6003736a76cd7714b484f4",
+      "fingerprint_sha256": "949e14e679293796957bf1201bebb573967819680e1d8f33bbc647ea3a9c4176"
+    },
+    {
+      "file": "07 the microphone is 3 electric guitars - DQEPALP (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 788,
+      "sha256": "e63b2a53f992606e1793ef458038ed5fe341f2b11a39d59e7c6a7dde26c0c92c",
+      "fingerprint_sha256": "11f7b09803f60c236a1f38c7aa3c77433b8700169701d93f77ebfbd39cf7223a"
+    },
+    {
+      "file": "08 the microphone is 3 electric guitars - Moonlight (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 118,
+      "sha256": "38337616130589588538825c260aefe800bf8cc9687029650567c924fbc46a06",
+      "fingerprint_sha256": "d39cd834d4835b7a8b1f86cc891e7b44bc5ee06ef3efe0ddc5159fa9793e091a"
+    },
+    {
+      "file": "09 the microphone is 3 electric guitars - S p e c t r e (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 297,
+      "sha256": "74bf11ec931cd780bfcd2b4d28b4633b27315176b851196beabd8cac55bb5c63",
+      "fingerprint_sha256": "5362d9e65d2ba7fd41cd8daefac19016da9d22ef3c2eb981906999400c1292cb"
+    },
+    {
+      "file": "10 the microphone is 3 electric guitars - Abyss Day (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 926,
+      "sha256": "666a59a1e5cdc32aea0116d9f5742d1331a8d17948153cf982493bb617a01629",
+      "fingerprint_sha256": "60f58d9833dea7c628c941eb0de718f180a24749a2ae137e62ad9f8645e70cda"
+    },
+    {
+      "file": "11 the microphone is 3 electric guitars - BlackFire (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 495,
+      "sha256": "a5464e550ba5e636986a8daf25082549c7d4fa5aa3b6fb29c9c3da1f251a6e8f",
+      "fingerprint_sha256": "ceed48e9678bb38ecd560becc29e5b0b469f3709d202901e4397de70d3b3c197"
+    },
+    {
+      "file": "12 the microphone is 3 electric guitars - TMI3EGAT3EGAAR (the microphone is a radio).flac",
+      "duration_seconds": 333,
+      "sha256": "4a686f23e79cefb3cbd6bf5538adef46f3f1202216fc09855daa9beb803af9cf",
+      "fingerprint_sha256": "d4d2fe5aef1d9ca8610f800815bf7daffcf8c238b989ec39a03881709038c662"
+    },
+    {
+      "file": "13 the microphone is 3 electric guitars - THIS IS THE JUDGEMENT (the microphone is 3 electric guitars).flac",
+      "duration_seconds": 65,
+      "sha256": "fa78f84ba5bfa0642173e63dfd5248937c961f2a9d7fe01595fc874d34c9b555",
+      "fingerprint_sha256": "6508fa273039e5ef235ba02f4599679cdee7e20935a31814b1b4ad94a0ee4a58"
+    }
+  ]
 }

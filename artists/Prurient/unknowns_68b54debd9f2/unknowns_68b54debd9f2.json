@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/unknowns_68b54debd9f2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient & Hanged Mans Orgasm - In the Ashes of Science We Fall.flac",
+      "duration_seconds": 903,
+      "sha256": "9f209ff4a9435dab67a593f96b70a7e0e5e5f16dcc93ad0738c9d23175900f61",
+      "fingerprint_sha256": "2fc7d0e60b93fc006fc3e3e2c79c87142b283acf37f17cb118e1081dc92e3d2c"
+    },
+    {
+      "file": "02 Prurient & Hanged Mans Orgasm - In the Peeling Birch We Remain.flac",
+      "duration_seconds": 972,
+      "sha256": "b47ef4f846bf41943063afe1aad9edf7cb42040e5b8b6056cabd498b750874c0",
+      "fingerprint_sha256": "e39b7873977b1c8dec6bcbec49f906ff267b73366b4ee6b4ccd30483b0d18c7e"
+    }
+  ]
 }

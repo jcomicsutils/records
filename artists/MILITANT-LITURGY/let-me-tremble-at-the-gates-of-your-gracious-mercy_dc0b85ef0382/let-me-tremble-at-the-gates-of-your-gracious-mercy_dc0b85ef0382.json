@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/let-me-tremble-at-the-gates-of-your-gracious-mercy_dc0b85ef0382"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Let Me Tremble at the Gates of Your Gracious Mercy.flac",
+      "duration_seconds": 1803,
+      "sha256": "576eea049e3c024112980a802e240ea0a0abd252bde6f837bb1e03e82908b4ff",
+      "fingerprint_sha256": "dc0b85ef0382c75e1999eb2849d17d7fcdd0d52bc13fdba61e588b1ed8ca7ebc"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/given-the-alternative-i-guess-its-far-better-to-simply-tell-people-they-died_82ced2436df5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3297,
+      "sha256": "6579ec234ef568d5c0ead3bbc41a8c83feaa91e157347baa65cb4c1dd1507a32",
+      "fingerprint_sha256": "82ced2436df56f82900cf17a8b1357f0e39d1d31c6fbc236f326973c1e0ca63f"
+    }
+  ]
 }

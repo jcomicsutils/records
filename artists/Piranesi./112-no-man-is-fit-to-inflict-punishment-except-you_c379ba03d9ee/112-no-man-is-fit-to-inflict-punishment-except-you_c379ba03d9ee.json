@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/112-no-man-is-fit-to-inflict-punishment-except-you_c379ba03d9ee"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - No Man Is Fit to Inflict Punishment... Except You.flac",
+      "duration_seconds": 2729,
+      "sha256": "18fcc5a68f6e9464cd541b864fd654b6a45e091a11b7c1a6e0b8bad87250d623",
+      "fingerprint_sha256": "c379ba03d9ee2924aa9ccd1fa15c93711f387497ec4e44d58a94edbe3b51f6dc"
+    }
+  ]
 }

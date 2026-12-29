@@ -46,5 +46,62 @@
     "archive_org": {
       "url": "https://archive.org/details/la-nativite-du-seigneur-reinterpreted_1dafb6610052"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - La Vierge et l'Enfant (Reinterpreted).flac",
+      "duration_seconds": 1860,
+      "sha256": "344b1d5c4335dff2420143744cbefe5198cda87d71b681179f53f445f16dcdb8",
+      "fingerprint_sha256": "2846199d4e941795deef97f7fb9de85fddf3566fcb8a8e286ff28039ea600349"
+    },
+    {
+      "file": "02 The Ambient Hermit - Les Bergers (Reinterpreted).flac",
+      "duration_seconds": 2679,
+      "sha256": "9d9312ecf9c6e3ee1293f2449bf79692ad182864455493327cba52b64b4e6e8f",
+      "fingerprint_sha256": "f586314b019ce666b175ea28af9544b7879399b17cbb0847cf82b2df279b0b31"
+    },
+    {
+      "file": "03 The Ambient Hermit - Desseins eternels (Reinterpreted).flac",
+      "duration_seconds": 1891,
+      "sha256": "96f749519f02d01268ce8868c704afd5fda7db01b7cbeb15a54484716ff6d183",
+      "fingerprint_sha256": "63535743dcb031b5b5ec0015f115b43e0801bf1bb879638ca46dd641ea47c390"
+    },
+    {
+      "file": "04 The Ambient Hermit - Le Verbe (Reinterpreted).flac",
+      "duration_seconds": 4380,
+      "sha256": "9a4362bf5e5e83ec96b1ae8fb2a90c97f0ef17975c4a0e5ca2f3f5d0720df112",
+      "fingerprint_sha256": "907a70cf5899eb20ed5b09848912168072eec948816cd5178adc4eaadcc9399d"
+    },
+    {
+      "file": "05 The Ambient Hermit - Les Enfants de Dieu (Reinterpreted).flac",
+      "duration_seconds": 1509,
+      "sha256": "f51bcec469253ab277b9147484f07e6c7a4992c50d0e8823be5d7e3a05bd2e92",
+      "fingerprint_sha256": "24ce700a80d1bf2f434273e758b9dcacec868ba3b4c198a0ae21f56ca2a84aaa"
+    },
+    {
+      "file": "06 The Ambient Hermit - Les Anges (Reinterpreted).flac",
+      "duration_seconds": 1110,
+      "sha256": "6b56bc2147c898633311074c2670ed0998bf118eeae4f0f6cbbb3fdac34af919",
+      "fingerprint_sha256": "4488ccd1359198dcd787140eac3b7b422b7ea56e324b7f5e591b1c31893c6d18"
+    },
+    {
+      "file": "07 The Ambient Hermit - Jesus accepte la Souffragce (Reinterpreted).flac",
+      "duration_seconds": 1830,
+      "sha256": "269474e6bbeeb0ef9924b07df340383d1c970cc7d1791dad03631920c8fe5fd5",
+      "fingerprint_sha256": "922ef650ad934d4ca616d6ab1701fdfcfd1600c791b09f498e823fca32ef148a"
+    },
+    {
+      "file": "08 The Ambient Hermit - Les Mages(Reinterpreted).flac",
+      "duration_seconds": 2430,
+      "sha256": "7ec7ebbf7ceaaa63eea236d41851cb8c16c33dbee017bee531e246ea0fbe6bec",
+      "fingerprint_sha256": "af2d9a7daa851704abb3dff8c9f4fb5e45e143f5099aa6d32c86a196937c2b8c"
+    },
+    {
+      "file": "09 The Ambient Hermit - Dieu parmi nous (Reinterpreted).flac",
+      "duration_seconds": 3060,
+      "sha256": "5c62514480f41154207257658d199110e5925fc6615af6dec5f8191042991e5b",
+      "fingerprint_sha256": "c758e38590f562f1b8c7862e08d2627ea2bd1711bb964a7151563cdc786faa91"
+    }
+  ]
 }

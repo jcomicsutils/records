@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/regretz-sans-fin-reinterpreted_0a17c56a82d5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Regretz sans fin (Reinterpreted).flac",
+      "duration_seconds": 4055,
+      "sha256": "3488db35eb93a3a2471475560eed48e4c27ce3195b6482164a4850645851d0cd",
+      "fingerprint_sha256": "0a17c56a82d5f11f4281388a3a3c2079902ad0639fd900e547611c4310f06b5b"
+    }
+  ]
 }

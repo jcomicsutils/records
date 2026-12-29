@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/joppa-tarshish_5c4f1b018925"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Part 1.flac",
+      "duration_seconds": 654,
+      "sha256": "0ac9fa5dc8ca469451e978014f8862dcb70d3ea20de09205bd591fbce4d93eb6",
+      "fingerprint_sha256": "6a96d85c878fafa08911767e2e18b632a7bdbe265b4c388b3837f9bc3ee57b73"
+    },
+    {
+      "file": "02 Contrite Heart - Part 2.flac",
+      "duration_seconds": 1546,
+      "sha256": "46ee645adade18d80ba0414f11f1491296b4ab2018766386b36ad4ca55aae5fb",
+      "fingerprint_sha256": "479f749ef1ac3c09ed1824fa834bfab5b2f1d955a3ed594e6a84633e1b521baa"
+    },
+    {
+      "file": "03 Contrite Heart - Part 3.flac",
+      "duration_seconds": 894,
+      "sha256": "1969e72dbb8eecddf605997ca1fd8aa89cbd8e883ecf45ad360e351b4a7979cd",
+      "fingerprint_sha256": "2894844d62ca9d50faf13543bf56a2d4fe9afafb58f7cac861b7b5fc024fc68e"
+    }
+  ]
 }

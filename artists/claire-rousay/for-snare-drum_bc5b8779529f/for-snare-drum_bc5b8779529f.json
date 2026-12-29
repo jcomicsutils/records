@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/for-snare-drum_bc5b8779529f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 claire rousay - For Snare Drum.m4a",
+      "duration_seconds": 1470,
+      "sha256": "c8234afc7e578413be8424eb802db629ddfedbfc2de7606a7a5c2814729d02f6",
+      "fingerprint_sha256": "bc5b8779529f9c40bda26ec5667187cf638b3b60dd3770f3cd23567be1384b02"
+    }
+  ]
 }

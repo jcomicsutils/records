@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/auf-horchposten_070de68c5ca0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Geschabe.flac",
+      "duration_seconds": 164,
+      "sha256": "ac04514f5eff2763ac7873a1b932b3a8c8c047ea41b9ef3b934597eaf82186cb",
+      "fingerprint_sha256": "38680c5eb46c60bace99373bbaa0897da0b2100982e8660078dca1dbbaf0feb1"
+    },
+    {
+      "file": "02 Ewald Spiss - Abruf.flac",
+      "duration_seconds": 265,
+      "sha256": "33c548164dc484ef2e1d2487d95a9a0e938006a39573cfa456fb3ed2f2cbe2cd",
+      "fingerprint_sha256": "55f49049a599019b9c744ee58c978e5f14066de16616da19d0af416284674cb0"
+    },
+    {
+      "file": "03 Ewald Spiss - Schnalzen.flac",
+      "duration_seconds": 446,
+      "sha256": "310e97dcd8b0f4181138f9c5b9fc1b64b910203fd99abcda54f2137d1cf5b1ea",
+      "fingerprint_sha256": "d5ec7aa44d5d64607a04fa1506a2a0491ff6ec5accf6e525dcfd4081820116b8"
+    },
+    {
+      "file": "04 Ewald Spiss - Störung.flac",
+      "duration_seconds": 191,
+      "sha256": "7df736d673bc2e583da1eebc55671c471dec7a650bf746a1364f9054e19424c4",
+      "fingerprint_sha256": "fa4226c9e1639a00188570c974e232cb5b71764aaca9e883cbd7bc7043d507fe"
+    },
+    {
+      "file": "05 Ewald Spiss - Teichposten.flac",
+      "duration_seconds": 392,
+      "sha256": "9fbbc6b204d8006c34a74fa8d96f9bcfa1b1c06b8385cdc657280528882fe26d",
+      "fingerprint_sha256": "4287e7b72d53be3768ae1a41f880ae5ce35c76da82a136b484512b4131756d63"
+    },
+    {
+      "file": "06 Ewald Spiss - Walz zu.flac",
+      "duration_seconds": 389,
+      "sha256": "7e3ed94983d4aa30e9d8d694cb3297f07d4897ce8a9211d685c512befc848e35",
+      "fingerprint_sha256": "20ea9a5b968b5643c7d2e4c7b4f66d78b1cefe86bf6b4288f5819261f7c17a23"
+    },
+    {
+      "file": "07 Ewald Spiss - Beckenschleifen.flac",
+      "duration_seconds": 1024,
+      "sha256": "6b342d95d7035b5fd8268f93b687092fc50bc83acb857555bc01d92ce56492a2",
+      "fingerprint_sha256": "58dbc7db1e89f8ed765e00028337b5b92544954a99eb44b0be48734785536a76"
+    },
+    {
+      "file": "08 Ewald Spiss - Schwingpuls.flac",
+      "duration_seconds": 103,
+      "sha256": "632be7c863572064a4ce1b2cc479ded15c95d40cd89ed3167bd999f15c0ef85e",
+      "fingerprint_sha256": "b0d7d83bfe63f03eb51e589525e0f638706d3f14057ff8f24d336892523e7834"
+    },
+    {
+      "file": "09 Ewald Spiss - Rezitativ.flac",
+      "duration_seconds": 347,
+      "sha256": "a0c4a285ef22727c3c03618b209b8a2e361f4420f2eedb9427ea28f051e171c9",
+      "fingerprint_sha256": "bd2965fd00190192d9826c5d2df845d42cdedd0bbc60a3d1de345caa17c59610"
+    },
+    {
+      "file": "10 Ewald Spiss - Wiederkunft.flac",
+      "duration_seconds": 383,
+      "sha256": "2d8d6ddad91304ee332f8e31b6bf7760c25c4aaa541b8a615c8c0d07275cb59b",
+      "fingerprint_sha256": "5ac7e8513c8c963dd26544e033191f884581e6755010edbdfce99b8323dbcc52"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/penis-gag_9e63b308723e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Pulverized Asshole.mp3",
+      "duration_seconds": 363,
+      "sha256": "268d1b678be8a41394d3a68cc0b1d994fe0e2f2bafbb40faf6ead5e2a0ce27bf",
+      "fingerprint_sha256": "96c010567cde6cc88c4071a85fee6478d699b3db20bf8b66c77186b91a37898c"
+    },
+    {
+      "file": "02 Prurient - Raped House.mp3",
+      "duration_seconds": 360,
+      "sha256": "ed8d5440696076d43964795cc28440902765965e8e5379a625e20312899deb59",
+      "fingerprint_sha256": "c2805ad2416fba3f381dfc5694ab16caff5b9bfb9f3a1b51fb8054864da114ab"
+    }
+  ]
 }

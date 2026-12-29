@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/036-even-against-the-odds-murder-is-in-our-nature_46c898ace99a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Even Against the Odds, Murder Is in Our Nature.flac",
+      "duration_seconds": 2910,
+      "sha256": "2a728f6d1a2910d40328e0bdabc07576e1a7d370f0389d424515e7f7f7d93075",
+      "fingerprint_sha256": "46c898ace99a617406d1a031ff780e0dbc3ffb57c121ec6ef8b2454c69899f2c"
+    }
+  ]
 }

@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/vessel-enamored-with-moonlight_9089a2f6d25b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 angel vessel - vessel enamored with moonlight.flac",
+      "duration_seconds": 1194,
+      "sha256": "c3815ff61e7389dd3fcc7909a7b199343aab9e797d3248e55fd31a2cbc07e16a",
+      "fingerprint_sha256": "9089a2f6d25b9b860553d9057df5e2b8ccb610db9cd4f943b6cdd7d8d750c544"
+    }
+  ]
 }

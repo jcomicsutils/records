@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/psychic-birthmark_60f49d392b20"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].mp3",
+      "duration_seconds": 204,
+      "sha256": "c6ef8322e51b71981c4bfbd19d41a4d60b85eb17c6663500e447fea98e8cb7b4",
+      "fingerprint_sha256": "4d657e37e5ebc2779df76a836d515de38070afd916c0fd3347bd2f274ad5da42"
+    },
+    {
+      "file": "02 Caboladies - [untitled].mp3",
+      "duration_seconds": 369,
+      "sha256": "21b95ce8739b14196b3ae573a85cf868177597e5f9cdcef797d8e117cce45c40",
+      "fingerprint_sha256": "0caf31e5807ebdb32d8c9d13f71ebd751a5a43600e29c669430100c65ed21ce2"
+    },
+    {
+      "file": "03 Caboladies - [untitled].mp3",
+      "duration_seconds": 770,
+      "sha256": "c5ac5faed1f11ac3410cef84943c6e58dc5f259f8e2de75b45d9964c1a54ba18",
+      "fingerprint_sha256": "9ecc1c238501c6fd4a53c91726b216915d6be5b61699b592dcd3dfb92422b858"
+    },
+    {
+      "file": "04 Caboladies - [untitled].mp3",
+      "duration_seconds": 143,
+      "sha256": "296366ad9b2882347682df95ef83ccf7adc959c61dcc9ae3405455c6987ebc36",
+      "fingerprint_sha256": "3ec70d60b58c2d91d16f43725e67d4d4d5f5c35d91c1367dce1ee67b362205d2"
+    },
+    {
+      "file": "05 Caboladies - [untitled].mp3",
+      "duration_seconds": 506,
+      "sha256": "2a040b59d37952689b71dc7b01b95fde89a78e9b32ff2ba11c22ca4a6fac6f0e",
+      "fingerprint_sha256": "b446c54402aa1281ce4916e393fe768651e1dd1543558e765c964c6ff6cda4d8"
+    }
+  ]
 }

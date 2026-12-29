@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/uberwiegend-klavierstucke_97ca9b5b1933"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Stück für Klavier und Streicher.flac",
+      "duration_seconds": 521,
+      "sha256": "196e75a5ea3d9c2ef6aa6a5300a1bc733698218370accf22363ff466d0a6b37b",
+      "fingerprint_sha256": "cd3c8a7634e57f3d7aefa611f31e1725146afef3ce78392d7963c933cce4a538"
+    },
+    {
+      "file": "02 Ewald Spiss - Klavierstück 1.flac",
+      "duration_seconds": 31,
+      "sha256": "e274df1cbd9415f091da208796728174a7a8de97d31f335178797bb7967b9baf",
+      "fingerprint_sha256": "7d54d6ff2b5367b2ba0c7ddfbb633f4a53baa3432eb256ab7b03922d09e52cbb"
+    },
+    {
+      "file": "03 Ewald Spiss - Klavierstück 2.flac",
+      "duration_seconds": 61,
+      "sha256": "4efe7bc0d141f214285bc6a922522b0388a5bee1bacd226904807eb553aecd56",
+      "fingerprint_sha256": "e4f08b463398f5e953b9148bc4ca7427db54735f84fd08dc0775e384b9c7d0b3"
+    },
+    {
+      "file": "04 Ewald Spiss - Klavierstück 3.flac",
+      "duration_seconds": 515,
+      "sha256": "95f829cccb7976ea8d03e27aed91d197fd1c1bc21943a3488e253e919d70919a",
+      "fingerprint_sha256": "39db93d1e94d1871ceaa686bb257238ef60399fa4b8dce1ae354a94029ab24d5"
+    },
+    {
+      "file": "05 Ewald Spiss - Klavierstück 4.flac",
+      "duration_seconds": 266,
+      "sha256": "5de667024ac9bc788d05107bbf8d32e7a9c8bb65503c4cdc73069a84ee059d4a",
+      "fingerprint_sha256": "f8aff14367fe60338a1e38af2ce01ee90a9e7f4f59a1c96f68921640a2698579"
+    },
+    {
+      "file": "06 Ewald Spiss - Stück für Klavier und Streicher (Version 2, Synth).flac",
+      "duration_seconds": 522,
+      "sha256": "5e49ef3bd5cd41d90ca9f3aaa23816b16b30510b31a76b37ad6ea1be6addf19a",
+      "fingerprint_sha256": "3708276dd7a0714be459c4f7b5709368e3444ee847a978255f9bbaab3b727e5e"
+    },
+    {
+      "file": "07 Ewald Spiss - Saschipöki (Harmonium).flac",
+      "duration_seconds": 55,
+      "sha256": "bbd2d561e01d0bc09ff33b22f8ab85daa976d270f43e364ca5c54bc1a992cfb2",
+      "fingerprint_sha256": "6d4815fe376561ca465eac263463911a731b37d53778f0123b50dd994a62ab5b"
+    },
+    {
+      "file": "08 Ewald Spiss - Saschipöki (Orgel).flac",
+      "duration_seconds": 54,
+      "sha256": "967f331f0ffd43cb75c797873d061402ee493a612f95f3640308c95d3e5f4fcd",
+      "fingerprint_sha256": "3802e8c54d3f0b06a58321cc5424e447195e2084cd1fe96f7d4948ed117cea5a"
+    },
+    {
+      "file": "09 Ewald Spiss - Saschipöki (Koto).flac",
+      "duration_seconds": 54,
+      "sha256": "2169d764a2cf121e290b26b29a1ff2082065e1b7e0a98888e3c3893d319960c1",
+      "fingerprint_sha256": "99e888796c9f1f8f3db89cd93c24b07627f31a169b316888e2cf52464afd3844"
+    }
+  ]
 }

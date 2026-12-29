@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/variable-control-violence_a6105930d027"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 CTRL+R - untitled.flac",
+      "duration_seconds": 51,
+      "sha256": "754c3686368d6a8a2451e47fe15e45a3dc6e16390f5317443bf13b9f54b43290",
+      "fingerprint_sha256": "ba49409da3b9c4d0953a46e19c6d87386c27da83cfa5dca71f9718aa5dd7a44b"
+    },
+    {
+      "file": "02 CTRL+R - untitled.flac",
+      "duration_seconds": 346,
+      "sha256": "541447dcd1ba8502be728e95ce7766b36c6bf1d035dd3e97f52e9981a6cc801f",
+      "fingerprint_sha256": "ada9f34fa71ea50377c35ceacb2fcb4d1039473fe8bc52c2a71a3c91c17144ab"
+    },
+    {
+      "file": "03 CTRL+R - untitled.flac",
+      "duration_seconds": 130,
+      "sha256": "5397432a42fdf00d4d707d110f1f33217669aaf8ef2e4d6806ded341d80bcf25",
+      "fingerprint_sha256": "06640460fcba6d6c1fe7e8c687d2031974f5b6d94ce39d78d0f1cf0df1e5d132"
+    },
+    {
+      "file": "04 CTRL+R - untitled.flac",
+      "duration_seconds": 480,
+      "sha256": "bbf82c18e1ce1f60819d76c7caefa95a5aba4220d5987d596975a67e885fc4a1",
+      "fingerprint_sha256": "bd2a3b8501fcda80761647917215bfb244b027c0a7bf5cef2ecb4b660050cd37"
+    },
+    {
+      "file": "05 CTRL+R - untitled.flac",
+      "duration_seconds": 647,
+      "sha256": "46ee2df5766d741a4c625263469d6d0100e73de6b0555e85f95a806bc7e3f013",
+      "fingerprint_sha256": "a0db510c0191b659507695004f6e52110ffb93091a47bdb6a63f07ca4df6bea7"
+    },
+    {
+      "file": "06 CTRL+R - untitled.flac",
+      "duration_seconds": 199,
+      "sha256": "df6b93a9ab9a96919833e4ff0c3f442c2066a98532cf51b010a9a3830aca3060",
+      "fingerprint_sha256": "2366b47c35e875426c81d7354832f3595fa8c72d35b448447f8d669440039afb"
+    },
+    {
+      "file": "07 CTRL+R - untitled.flac",
+      "duration_seconds": 896,
+      "sha256": "3d187b75e4da1d72fdbea04d588f03ae4cd6202a1cdd879c8dbff42400d585e9",
+      "fingerprint_sha256": "dca6e27672645670c46f0713cc9812482c6a1a2f5c035ad2e14c6d71de82255d"
+    },
+    {
+      "file": "08 CTRL+R - untitled.flac",
+      "duration_seconds": 505,
+      "sha256": "4d9ff52b2908515dfa7d04ccedbf3b64e1028d0c61eb25bf551cb281bf05153b",
+      "fingerprint_sha256": "38971264f94a6033c676a6e86644cf9088a7ca887a9b0c2d3fd49b8e1ed5f15e"
+    },
+    {
+      "file": "09 CTRL+R - untitled.flac",
+      "duration_seconds": 634,
+      "sha256": "218360ef73673de46c7955b6320b2dda9ac694ec42ce0b299fa52e57f3b663cc",
+      "fingerprint_sha256": "9fb189ba2616baea3d49f1e3128494b5f5eff67a932e41fa91c77581f7a70306"
+    }
+  ]
 }

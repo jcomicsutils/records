@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/psychic-atonement-for-land-deaths_11547ae2b4a5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Yek Koo - Holy Migration.flac",
+      "duration_seconds": 412,
+      "sha256": "a26f8af6e10e26ce4b0f283677c9a953816547a4f9e9f04731483a76166fc058",
+      "fingerprint_sha256": "51df71cff9152f03e2c0dcd3fc3774e3fe012d0027a185172a9663aea157c8a8"
+    },
+    {
+      "file": "02 Yek Koo - Psychic Atonement for Land Deaths.flac",
+      "duration_seconds": 1295,
+      "sha256": "20e0eeba0fce08bf3ef0ad659f78c21cc4a63c1bc85a90836f590134895413e6",
+      "fingerprint_sha256": "5fea3a7b7d2d401910f3371304a77652a87f0516a1ed9a0264daff2f860a55cd"
+    },
+    {
+      "file": "03 Yek Koo - Freedom Inside Her Clothes.flac",
+      "duration_seconds": 1146,
+      "sha256": "7fe4150cb46307cd63049575491610e440b1a9a0ab4ad558699d6118ddde8ff8",
+      "fingerprint_sha256": "04c0b1ba282be7c41cf408ed7d93c86a9b16697ed03ff776d40d2d980829ec46"
+    }
+  ]
 }

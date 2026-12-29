@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-missed-you-so-much-without-even-knowing_5bdc1f909475"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 pinniped - catharsis.flac",
+      "duration_seconds": 1500,
+      "sha256": "05844124bade1879828c27858bd13f87964c0a7c35cc4439f820e6611f4f6e9e",
+      "fingerprint_sha256": "5bdc1f909475774fcfb4c765afb676ceebacd84e005285ebb812725c81fc3ed4"
+    }
+  ]
 }

@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/dracula-syndrome_245ab640f782"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Untitled 1.flac",
+      "duration_seconds": 893,
+      "sha256": "ec8c2709e5556992dd7ca6139ad15681b131035d6d6b63a2ab71c2ff5fdfff24",
+      "fingerprint_sha256": "7f2a8aa4c474858e05ab11c5359569e92acd1a6ea61b3ef5227298dc9a5b3809"
+    },
+    {
+      "file": "02 Prurient - Untitled 2.flac",
+      "duration_seconds": 909,
+      "sha256": "76a34d2ff63d12cc85073c546068446bd08cac869b33baf66944c1a8d52f0423",
+      "fingerprint_sha256": "3b9c9ac595dedbba264eabb8a8c95d02286eeb110369373207132f5dfd51d65a"
+    },
+    {
+      "file": "03 Prurient - Untitled 3.flac",
+      "duration_seconds": 1440,
+      "sha256": "fdd85c5a9ef147ee925b33dbbc9725214f4231701a0bfcc722b3b60b7c286c0a",
+      "fingerprint_sha256": "e70b391fb419972fb7faeea8c86e83d012fdfc9c11754fdfc1f89a7dc591e839"
+    },
+    {
+      "file": "04 Prurient - Untitled 4.flac",
+      "duration_seconds": 1436,
+      "sha256": "ac70980e3754759d638f6897c890e9d6b7dcd825b0511205241a5e57b20999f8",
+      "fingerprint_sha256": "6a2539b902bd3fcc06c0809e4b6a48cfd6f54acb0003c9f4f10c7ea9a2ae86c8"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/allison-kowtow_419481688c95"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 rikardfvs - i slept with Kate and found a corpse in my arms on awakening.flac",
+      "duration_seconds": 281,
+      "sha256": "cc9080fd1f11341f11149f1f0102b1225499584d888859aa5bb2e7871df03628",
+      "fingerprint_sha256": "710fecde34d1bcbba2a347e7a48e4cf90bbf715d8c32432e9a71887ac5999017"
+    },
+    {
+      "file": "02 rikardfvs - slaves shall serve masters smash.flac",
+      "duration_seconds": 250,
+      "sha256": "4b1aada991ef54542eaa63fd729738082bff95af315d2083b5895adbfe8eab44",
+      "fingerprint_sha256": "f83e8585ccf4df4f16f56f81a2e3b810a02865dbba6adc4502850863f8e2a692"
+    },
+    {
+      "file": "03 rikardfvs - every man and every woman is a bar.flac",
+      "duration_seconds": 278,
+      "sha256": "f8169f2068bac126363810887237a9381cdfb1a865403d6095e0db595afc7430",
+      "fingerprint_sha256": "059e0a64ec6bd018784dce0cb30b0a0d5203fbeeb97c68dbe6077cdffbc4ac56"
+    },
+    {
+      "file": "04 rikardfvs - do what ever filth shall be the whole of the Law.flac",
+      "duration_seconds": 285,
+      "sha256": "5777475dfde63362237c699439f3853da70e2cdcb0727eb0e3393f965d903236",
+      "fingerprint_sha256": "a3f0b7a9352052e528e5fea5f0b782d5025ca59beb2fdb2eb943787e06f9dd0c"
+    }
+  ]
 }

@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/stucke-fur-e-gitarre_f31cc211fa1c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Stück 1.flac",
+      "duration_seconds": 225,
+      "sha256": "004ccd51b73dd495a022ac6918cd84b360d90d3e43238c9bd933000401f11c7a",
+      "fingerprint_sha256": "f05dd59644173ea9620f270854084fe3b0ada39eda028aac7879680a578d69b4"
+    },
+    {
+      "file": "02 Ewald Spiss - Stück 2.flac",
+      "duration_seconds": 33,
+      "sha256": "227fb419ee5747544f12cda5a827e209cfd794bb8c286c374b65853781718fe6",
+      "fingerprint_sha256": "32c00d9ab35a99306b071bf1141ffa4a7fc2b996054cedac60d9ce4ac2d7c99b"
+    },
+    {
+      "file": "03 Ewald Spiss - Stück 3.flac",
+      "duration_seconds": 324,
+      "sha256": "e863289bbd3f8765328be72b5ea0e8a9fafdf086bafeda49b947bb4b6e024377",
+      "fingerprint_sha256": "a230823ea622e38ffc49cfeceb0060ec2681ac4df847d1605f6b26767215eb83"
+    },
+    {
+      "file": "04 Ewald Spiss - Stück 4.flac",
+      "duration_seconds": 279,
+      "sha256": "f2cb1d7a0438c42b7f368423c64823b2c3d399265b36fa42bd606b1eacd6c3dc",
+      "fingerprint_sha256": "a730a4f48178745405ba616611c1119d16e94cbfbdfa8b04213219c3f60bd2dc"
+    },
+    {
+      "file": "05 Ewald Spiss - Stück 5.flac",
+      "duration_seconds": 378,
+      "sha256": "1f3dc1cbbf0b2dd9af13a43e1c9579b871f645224c66c01400da47397477e3b3",
+      "fingerprint_sha256": "0787010b129a660487fd2fcb2dca11b099a634cabdccbd2c868275932ca1ed95"
+    },
+    {
+      "file": "06 Ewald Spiss - Stück 6.flac",
+      "duration_seconds": 549,
+      "sha256": "aa2c52d2fd72d6ff7b47517c94a6a6d49b003fac944564921c614d905fc643ff",
+      "fingerprint_sha256": "a7cdafe8d4f437c59669095b321bdb5f685f251ecfa57cafb45d726f7e8cc1e4"
+    },
+    {
+      "file": "07 Ewald Spiss - Stück 7.flac",
+      "duration_seconds": 396,
+      "sha256": "b1b2feea2ac923a9cef4f69d5882d7d25f3bf6070b8fb5137d1dfa3c125596dd",
+      "fingerprint_sha256": "6f14316e228370421db057ecb8e1b9206f1730db76fcbda28a045aa1e184fea7"
+    },
+    {
+      "file": "08 Ewald Spiss - Stück 8.flac",
+      "duration_seconds": 382,
+      "sha256": "d394aeb39c4507da5f9b7ae52e9b4755a8efa7b5b7369aaad5b78a23d1e9f228",
+      "fingerprint_sha256": "7c5be8d4e4e41da2e5756bcdbe1411bc4aaf74ecce9b7bde23ba9b9dec0fe4e2"
+    }
+  ]
 }

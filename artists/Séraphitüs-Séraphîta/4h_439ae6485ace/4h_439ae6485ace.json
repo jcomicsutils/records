@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/4h_439ae6485ace"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 170,
+      "sha256": "84e1b6003d31b85593c4e69ee1ba89dbf1ded724776be59a4d46dfd82d88ab9a",
+      "fingerprint_sha256": "679ee7ca24c53c97b2636fabf3a5f14f9dbd24bca2354181554159b23b2da990"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 150,
+      "sha256": "34da9a3b083f3dc55c9e2d20b08600ddaff94795277f277140df817029eeb47b",
+      "fingerprint_sha256": "994d5baf9980e8edb0ce2731091f347d88bf62bcc00fee8fb40544332d7054a4"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 215,
+      "sha256": "197901abc3b20283fa0c7a621cb6ff2bacf1b149a11d56532e0d6670ad285789",
+      "fingerprint_sha256": "2e8d6439d4001a31759d9401ef09c5404427ef7e02414817614ffe39deba5884"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 222,
+      "sha256": "a5f93242087a6d34d0b6bb4a50f44b155f08f5ae68aaf55f4f5f26ed6244efb3",
+      "fingerprint_sha256": "a9ba4a8e08a0c8f1a042c20fe6c0bb5b0bf27e5ce18d29d9e689dcdd06e9462c"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 187,
+      "sha256": "05840bc53160c0cf2ac03a63ef8924911055d204afe05585ff6fe340cbe96329",
+      "fingerprint_sha256": "8d0aad059d8897bfacf11ef221e64fa32c23c1bb0ec0d996ae287e54ce757c94"
+    },
+    {
+      "file": "06 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 130,
+      "sha256": "4b92bc1191f995b680d798edc3abff057b72a049c91145e3c4ef36c7708e1dc0",
+      "fingerprint_sha256": "3c1e2442e64fcfe3a3ccfc459ac973b47b79364c70ab58dd2b72fc6ba2d25b98"
+    },
+    {
+      "file": "07 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 188,
+      "sha256": "271b73c5c6cb844fb1c4b9d1c34e228c6ddbf482b6a0507e17a60a036201a11d",
+      "fingerprint_sha256": "1608fc6c43013e067cee9a05af7bf4dac419b5061fabb1ec3781909fdfda3cb3"
+    },
+    {
+      "file": "08 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 206,
+      "sha256": "9588621caf448a8dafab508faf971edda4de07c139d4d1675c60902b459d044d",
+      "fingerprint_sha256": "2f76f93b98bdd5cbcf378d0596f054e6c85ca64457ce8408d935607b36225248"
+    },
+    {
+      "file": "09 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 140,
+      "sha256": "ffb81eab37a34a05bde153fdf4036985df1d41bb835a76e19403df6936307084",
+      "fingerprint_sha256": "ede4663e55174e4396f20cabdb44bb99193645ba699e67252180a49d4bb2046b"
+    },
+    {
+      "file": "10 Séraphitüs-Séraphîta - ᥊ׁׅ.flac",
+      "duration_seconds": 239,
+      "sha256": "f515f98354d60852a21c28fd14b3205d4b6dd848e0c90c2b63bdef82b4bb9bdf",
+      "fingerprint_sha256": "ac8522f9e5d272409875e02f9dd2e8db4672c5df8d949fa34611eedcbb48fcdc"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/vessels-more-wicked-than-the-earth-spreads-the-slime-that-comes-from-dust_8408091348cd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 rikardfvs - izizop (vessel).flac",
+      "duration_seconds": 518,
+      "sha256": "b3e0a446046c322a9120cf8b4c0fc06ae1cb3c8e0febc4062c598dda7ee4c32c",
+      "fingerprint_sha256": "0e9e552d14954c0a8290429516e1df68b62b157a9f729c283d3af9681f8f6baf"
+    },
+    {
+      "file": "02 rikardfvs - babalond (wicked).flac",
+      "duration_seconds": 420,
+      "sha256": "c20a79547c006c01c41c58ff291c1ebc6af2c9b102d16f7751093fdddd227c20",
+      "fingerprint_sha256": "92443655894651171647785316886f01fb81f30a87400d40ef1c8a0dd1c62a2a"
+    },
+    {
+      "file": "03 rikardfvs - caosgin (than the earth).flac",
+      "duration_seconds": 351,
+      "sha256": "2b02b254195193bf7f60887929d263d78ac0ea0829f48e094b4d13f07bd4da02",
+      "fingerprint_sha256": "c848589c052e8969b8403d718dc56f4b8809f0f206f0e47ac9ccb894c8f6ce7a"
+    },
+    {
+      "file": "04 rikardfvs - apachana (the slime that comes from dust).flac",
+      "duration_seconds": 320,
+      "sha256": "626df34f5a53e2ede9ea64f54d8c11babfa2207b18459a3ab5b2faeb9afa6fc2",
+      "fingerprint_sha256": "c5e9d7a2b719d25a9d5d29cddc278f5fda4aa5618c8a111a2a0255b1997e11eb"
+    }
+  ]
 }

@@ -34,5 +34,56 @@
     "archive_org": {
       "url": "https://archive.org/details/body_ea9f66499b90"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 THE GOLDEN SPIRAL - TENDON.flac",
+      "duration_seconds": 532,
+      "sha256": "5d445a0813550fe5fd08bbbc3333c5b2d06c61af6be061beec1d77cae8d5b389",
+      "fingerprint_sha256": "48c3dea66264e65301cec5d8503211841875dee1c3331bef1d342570a68b1254"
+    },
+    {
+      "file": "02 THE GOLDEN SPIRAL - NERVES.flac",
+      "duration_seconds": 407,
+      "sha256": "d8e6f2e404a45f9b75b22bd816212f65739ebd19b6cd473550e7a4b36a413e29",
+      "fingerprint_sha256": "8a9b375e7da4fa9d4a0dbda47590a18bf2901c8bfa2f592114a53d6f30511db3"
+    },
+    {
+      "file": "03 THE GOLDEN SPIRAL - MUSCLE.flac",
+      "duration_seconds": 502,
+      "sha256": "998c5a74fdc814e5ed5a44ed13934a10474f35a27399a537256a76140541f9d6",
+      "fingerprint_sha256": "c29733350dd979adce4d7474dae61419c502dc5477ffea3ed45fa0485f858732"
+    },
+    {
+      "file": "04 THE GOLDEN SPIRAL - HAIR.flac",
+      "duration_seconds": 660,
+      "sha256": "60e85c2f9038261f38b3fd4437336394f89633473aa9c6d76408c3ec3cfb0d51",
+      "fingerprint_sha256": "ffb8e393c6c10e8dc21923e99ec475dfad7a537de2aad268ae7e8bb5b9e37435"
+    },
+    {
+      "file": "05 THE GOLDEN SPIRAL - NAILS.flac",
+      "duration_seconds": 586,
+      "sha256": "9854c93509889cfb0877729563f26bfe0dc4f16b1026143b1763763fed82636b",
+      "fingerprint_sha256": "872ef780763fc5572d64b27a1c83e4adf3157795f10e201855eb147cc5a61c17"
+    },
+    {
+      "file": "06 THE GOLDEN SPIRAL - ADIPOSE.flac",
+      "duration_seconds": 694,
+      "sha256": "2bf489214dfe9fdfa1b5fbb76b0347d65dda62bc061c191ba5814f8c637cfd28",
+      "fingerprint_sha256": "bffb85a352421f9cf9e4e8a845c074da102d4f1e4e6f98f1693f979aa3adc082"
+    },
+    {
+      "file": "07 THE GOLDEN SPIRAL - BONES.flac",
+      "duration_seconds": 909,
+      "sha256": "5dfbfad566c474a92201cb88d53b3b9f055f9e0a486ceb38b170552f834f545d",
+      "fingerprint_sha256": "775affb4096a88a4a7fce1fcbdb81ffec182b174a6757ee451a11c69566e9cde"
+    },
+    {
+      "file": "08 THE GOLDEN SPIRAL - BLOOD.flac",
+      "duration_seconds": 1186,
+      "sha256": "7534b5e22d7a8a7344a3619507b91adbd95496f596e871d7682f8cf065462d32",
+      "fingerprint_sha256": "cd555bc0f98bf9183e2b7a4c02d8f6c521658b3cd811f9da6b0503dadd967236"
+    }
+  ]
 }

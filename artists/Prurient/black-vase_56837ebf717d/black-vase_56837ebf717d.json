@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/black-vase_56837ebf717d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Roman Shower.flac",
+      "duration_seconds": 952,
+      "sha256": "1e6473c7e2ab9d44357130095612520ed93e53813b41b597028ed0afc8cad3e1",
+      "fingerprint_sha256": "9d4fc45d91b1e747c2d885fdb2a2c7bb9aa62afaa322aca4110f4fa0cc098d0c"
+    },
+    {
+      "file": "02 Prurient - Silent Mary.flac",
+      "duration_seconds": 271,
+      "sha256": "b6de9345d49f35071d7cb0b299c11933f62b679eee44d3c108bc579d2c52c027",
+      "fingerprint_sha256": "d4ebef84c63119ecf11eeaf64ca99162ca26fd72c685a1c1901f6e6a86c5abed"
+    },
+    {
+      "file": "03 Prurient - Sorry Robin.flac",
+      "duration_seconds": 141,
+      "sha256": "ae527dbbd81037f0e89934eb81252407f39c14ac11af2bceb85c6761bf4ca1c6",
+      "fingerprint_sha256": "807942ad4544c0050b02008be12f9aa1f92cb6e10d3aec1688dc547dbaedb433"
+    },
+    {
+      "file": "04 Prurient - Silver Flashlight.flac",
+      "duration_seconds": 470,
+      "sha256": "856f51fe261e8591597acfd16ee57439734bc9052d2e7becf94d4941708aff2d",
+      "fingerprint_sha256": "a38b5f6f3d28f0ac5b0c2a34e3970b22479ad88b8a7ebc9e554f5ac9c1892d6f"
+    },
+    {
+      "file": "05 Prurient - The Black Vase.flac",
+      "duration_seconds": 1071,
+      "sha256": "cd69d890f47b12fe9917414b137f9b49571b8bb517341c3a0b2a0c0ca17db145",
+      "fingerprint_sha256": "ab6c5eaf901eb71caa818c8ce585832430e6b5abc412b9f7925257b9c0a6f5f1"
+    },
+    {
+      "file": "06 Prurient - Back Cuts.flac",
+      "duration_seconds": 275,
+      "sha256": "2f2ce4436f40e836a4f2847e915b1f19386a1522944f419788a66b19ed264952",
+      "fingerprint_sha256": "8a06f9b31871accbf560563ceb9eede2d73f37f46d1ad72b283be19aa45a2f03"
+    },
+    {
+      "file": "07 Prurient - Whipped Hole.flac",
+      "duration_seconds": 133,
+      "sha256": "a2e422c00ca275ffa751d5a64e2bbbe8365112428cef3648e74f26965b03e6d1",
+      "fingerprint_sha256": "73d281a8176c3f45d79edbed188bb129199cd36eae99255ff92fa66970448eb8"
+    },
+    {
+      "file": "08 Prurient - Soft Crack.flac",
+      "duration_seconds": 203,
+      "sha256": "b60bcd43c5f8d19f2761537145791a81057b510dfe874232d84e327b456b39f5",
+      "fingerprint_sha256": "8cf5ca832a0e60468a5e606223d31c903940a025dc33322bfe09f8bbf3522577"
+    },
+    {
+      "file": "09 Prurient - Lord of Love.flac",
+      "duration_seconds": 321,
+      "sha256": "8eaebd2797b3f9012674ba0ca5c19283264c344fc355b270a2556eac0bab3c62",
+      "fingerprint_sha256": "3053c65bf4eda350037b2a262b3de437245c02a83cb593d46efe1222172cd441"
+    },
+    {
+      "file": "10 Prurient - Myth of Love.flac",
+      "duration_seconds": 515,
+      "sha256": "e174d8efbfca9d730968ca69a8d5feefa4f277b334cea267f1826eef8a239a8e",
+      "fingerprint_sha256": "ed213ea43ccdbdffb29e4898331559208a2cabd30f88ae77c075d174229c8240"
+    }
+  ]
 }

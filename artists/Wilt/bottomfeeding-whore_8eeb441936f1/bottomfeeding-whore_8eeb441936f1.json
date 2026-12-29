@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/bottomfeeding-whore_8eeb441936f1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Wilt & Prurient - [untitled].mp3",
+      "duration_seconds": 220,
+      "sha256": "7c1a8cf8dd5516ea817ed1500299313afb16a4bfe5e9cfbbaabaa245be2345a0",
+      "fingerprint_sha256": "2d956b64e3d37c81eb3c40768204169902b1eccb08288666640a9e882c7ef05e"
+    },
+    {
+      "file": "02 Wilt & Prurient - [untitled].mp3",
+      "duration_seconds": 93,
+      "sha256": "c7b03e584e31ce8fd02a2bdb7f45cb3b6b9acbf8e0fe5b7b1a67492c12b52939",
+      "fingerprint_sha256": "733348738586a3dbc834db96ccefc0f231ade3ddb3b75bcc3e32ce8234f0f70b"
+    },
+    {
+      "file": "03 Wilt & Prurient - [untitled].mp3",
+      "duration_seconds": 34,
+      "sha256": "5bd123649073f1047b613d40914d15c7ed9634fef54dee7506944e8a694121c2",
+      "fingerprint_sha256": "2d40542d1d48cdba470e41f1716b546ea62e0f1e3ad9353b4503c8865185456a"
+    },
+    {
+      "file": "04 Wilt & Prurient - [untitled].mp3",
+      "duration_seconds": 299,
+      "sha256": "bc6408bd82f69e44a12fab9773377f332ddf24df50ebe92e14b2ef75716938f1",
+      "fingerprint_sha256": "ac556c3e2c6a23c3ee44c37f476c63a66f83f08dc0eae81caddfa4e4a1d70954"
+    }
+  ]
 }

@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/lash-my-hands_82ae7bde79a1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Satanic Affliction - Forlorn Isolation.flac",
+      "duration_seconds": 302,
+      "sha256": "66ab1a97b0fd422ec4f805f0489fe9d490c1599a4e88406673a2393f354cd947",
+      "fingerprint_sha256": "ee231fbfbad65627bec5e1e4dd59374c966880554051abebf85367cc607758bb"
+    },
+    {
+      "file": "02 Satanic Affliction - Dripping Down in Triumphant Misery.flac",
+      "duration_seconds": 392,
+      "sha256": "d65affa9066cd1a0c2439e1959eaca04bb553d2cd7d7e8a9f167e69ae3543f51",
+      "fingerprint_sha256": "9baeb776be5d4e368ad2b24987e6cbbe5edc99cb05036a349bf94d991dc3559a"
+    },
+    {
+      "file": "03 Satanic Affliction - Lash My Hands.flac",
+      "duration_seconds": 114,
+      "sha256": "f874cd903f26e6d3f815a0261f983b3a87b1d4a3edc984b83ee423900f099306",
+      "fingerprint_sha256": "1475e67d0e1b46b7b933ea2bd1f0e91a61d9c4ca16d48790dcf34150cd38897c"
+    },
+    {
+      "file": "04 Satanic Affliction - Gloom of Sin.flac",
+      "duration_seconds": 438,
+      "sha256": "dfc3f2a23722d729877ddc1fd59853758535f3e4a6954c64ef32081f6d17c967",
+      "fingerprint_sha256": "51f065cc8ed68076b381887c453098e63eb2a0c08b90e08cf3a1a6bafba5774f"
+    },
+    {
+      "file": "05 Satanic Affliction - Theotokion of the Unworthy.flac",
+      "duration_seconds": 274,
+      "sha256": "12d969d0563a113e17b1ea33f9698c1c50a0a9c8bd8e2167e54718bb86a82eaf",
+      "fingerprint_sha256": "4097f2f157580f35b0c08e27428c93736cd4dd5af369c0efa09d2c8c794650ff"
+    },
+    {
+      "file": "06 Satanic Affliction - Saith the Skull.flac",
+      "duration_seconds": 498,
+      "sha256": "824115bb8d0dbb1b8b8a33db2386c10a692a31bfe2d117cdd98d090c6645a447",
+      "fingerprint_sha256": "3e67d6836936fd61a8995b90d832a4a23d3959694fa140c0e0f3b1fac9beaea3"
+    },
+    {
+      "file": "07 Satanic Affliction - Fear.flac",
+      "duration_seconds": 456,
+      "sha256": "91e201bc146959e1b0c5ec14e70cf5f81609c8c06e8d87360d9d901c5b0d8350",
+      "fingerprint_sha256": "b69fb3673a7b5fc719cd05b792c2d3c1e9277028c450143bc9fed545b4a9c6e0"
+    }
+  ]
 }

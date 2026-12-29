@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/trails_7dc100eaaa02"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - The Sunshine Path.flac",
+      "duration_seconds": 527,
+      "sha256": "5a3b3bb94c91b502965f59d56e08b09fb8f67aaea72582bed2ec115e2bfe8d69",
+      "fingerprint_sha256": "01313de95826ac9fb7107fe5f0e3675a069b7b83e1ab8308869310b9c83010cd"
+    },
+    {
+      "file": "02 Metal Rouge - May 1971.flac",
+      "duration_seconds": 778,
+      "sha256": "687b5d1ed121b03aa022007171a19398cf9f7b9b4f3021ae538218b01d8110e7",
+      "fingerprint_sha256": "a07aa7872821791dc61279d021749b841ef8ef17cc44c1be9556ca1029232b50"
+    },
+    {
+      "file": "03 Metal Rouge - Ripe Century.flac",
+      "duration_seconds": 420,
+      "sha256": "261c62365e62aed4309cc6436e822613afc3f4bc5b6631fc315fc487c60a8637",
+      "fingerprint_sha256": "02e0d2655f21831542da67e4c5b0d13cca04808ad0846b984da6007ed637bbe2"
+    },
+    {
+      "file": "04 Metal Rouge - The Sad Song (666).flac",
+      "duration_seconds": 873,
+      "sha256": "5ca0fc4ecab42e2918a6211fe9b3f5b28f00d4870c548eacbcc1d30dd44aeec6",
+      "fingerprint_sha256": "20f6aa57e54b54683743e037a93286104d97504bc85877a8a6caa4a34deb5943"
+    }
+  ]
 }

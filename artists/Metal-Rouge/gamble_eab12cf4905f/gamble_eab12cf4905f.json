@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/gamble_eab12cf4905f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Venus of Pleasure.flac",
+      "duration_seconds": 661,
+      "sha256": "c02b7ee0ed3b18db82c8df3a6303b2f7320d83d57273e179a954a63ea74dd71f",
+      "fingerprint_sha256": "01a802295d0263adf829868718cce59270faba1eab075bf192b1cec2086237d6"
+    },
+    {
+      "file": "02 Metal Rouge - Nude.flac",
+      "duration_seconds": 443,
+      "sha256": "219d373ad075aab9eafc8e5fb130f769dad8d16d011932251564cf1d3c186abc",
+      "fingerprint_sha256": "212e06bb7fdf462f7bd91aedafbdf960e5341e491f57312cb7b7ba0d4371a1d7"
+    },
+    {
+      "file": "03 Metal Rouge - More Love II.flac",
+      "duration_seconds": 529,
+      "sha256": "8e0b9ed2994c3b5607199aa415014b150605a227012d34608c68d8032796eeee",
+      "fingerprint_sha256": "3a5887b94e658d4db2e01d835ad2aa90999d8d40b57da620023fb8a8ce9b4abc"
+    },
+    {
+      "file": "04 Metal Rouge - Make It Gold.flac",
+      "duration_seconds": 461,
+      "sha256": "d2aa87d057d48aa5bd591e1bf70d22405435a902a78d1993fd26c46c664bb854",
+      "fingerprint_sha256": "6ad07b62f26ffcf4a47ea46adc656d8dcaa043d64540f6b63e8f75ef8b651bda"
+    }
+  ]
 }

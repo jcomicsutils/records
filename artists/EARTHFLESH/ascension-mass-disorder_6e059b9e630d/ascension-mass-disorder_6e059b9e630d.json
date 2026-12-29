@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/ascension-mass-disorder_6e059b9e630d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 EARTHFLESH - Ascension Mass Disorder.flac",
+      "duration_seconds": 1598,
+      "sha256": "c252d7e4048c99e5be57772a43233277873f246a943d8863b4e0bffdf0aa2b08",
+      "fingerprint_sha256": "4bf5acd795777c41f7f97011e0c9912b1d4a851c5dca1ac15f158cd093d766ab"
+    },
+    {
+      "file": "02 EARTHFLESH - ASCENSION MASS DISORDER (Alternate Version).flac",
+      "duration_seconds": 1565,
+      "sha256": "2ac0a3a5c8f130b4f063a90852340e2a13f2797c4f206cd6fcd27f70329f7f2a",
+      "fingerprint_sha256": "01ba609a40630c881f92e926c44757ffcf5371511749b8d76c2a037653ce5ff9"
+    }
+  ]
 }

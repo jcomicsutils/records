@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/lamentations-for-good-friday-in-parasceve-reinterpreted_bb5e9a0590f9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - De Lamentatione Ieremiae Prophetae (Reinterpreted).flac",
+      "duration_seconds": 1770,
+      "sha256": "9bcbfba12c8a680f8feb35ebafb27cddecdaa06531d25edc157ef0593a4de8d3",
+      "fingerprint_sha256": "7c57ced1464ea553c236fdc27e8ff6cb5e9560ab73412b1a162f6aadc9be369b"
+    },
+    {
+      "file": "02 The Ambient Hermit - Lamed, Matribus Suis Dixerunt(Reinterpreted).flac",
+      "duration_seconds": 2340,
+      "sha256": "ea0e0f830bedd1fadfba4d8da3f32259ed5c20bd40d7cff3715d7dff6de1a4a8",
+      "fingerprint_sha256": "913a0b9f7e25dd6a9da9ba343cf7b85c01acce3a34c03c283f0114c69fb65201"
+    },
+    {
+      "file": "03 The Ambient Hermit - Aleph. Ego Vir Videns Paupertatem Meam (Reinterpreted).flac",
+      "duration_seconds": 1890,
+      "sha256": "0f7f7cdb940fbd823812b2b0de8a2c90d4c77d691f0bc6f74f3473c34f679815",
+      "fingerprint_sha256": "33d392386e12c9b3ae968a8085950abd49b4a6466c864ef77b3b8571beb2a187"
+    }
+  ]
 }

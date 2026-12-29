@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/deep-profound-eternity_ec517570c7b9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Concealed By Leaves - The Minor Death.flac",
+      "duration_seconds": 373,
+      "sha256": "d38c8c1fec152f7c6414f9de788cd94d44460d4d40b8d4975378b639f575da25",
+      "fingerprint_sha256": "2156b67b1a2c6459dd0f5526b40a7a2cb632f5c4925d4bb3a17b66c1596494ab"
+    },
+    {
+      "file": "02 Concealed By Leaves - Unconcealing.flac",
+      "duration_seconds": 381,
+      "sha256": "65334319365bbdb51bda1ab0e089a12e84436bc69e189e4825e40ad85d80cbf6",
+      "fingerprint_sha256": "f477c4726f8d5e2917cfb27c675de4ad87516dbb8f25d9249aa2f7af41903efd"
+    },
+    {
+      "file": "03 Concealed By Leaves - Deep, Profound Eternity.flac",
+      "duration_seconds": 500,
+      "sha256": "843c90696bceb0c2d3bd4558e7f80fdc36bb1bd915ee66fea6a5795ea7124365",
+      "fingerprint_sha256": "7a0296eb6381673d7cfb1255f7c69b1bbc49cad8f2b4ae6eaf15de8397507b91"
+    },
+    {
+      "file": "04 Concealed By Leaves - O Sinners Against the Blood.flac",
+      "duration_seconds": 254,
+      "sha256": "9f21396cf1a01fe756de5231dc75fdabc7c1ac525a819aaf777834dfe32faecb",
+      "fingerprint_sha256": "bb556e49d28c475a89413348ea7d865a668775b23aabe44d0b6d7a4629fc378f"
+    },
+    {
+      "file": "05 Concealed By Leaves - Back to Joy Again.flac",
+      "duration_seconds": 246,
+      "sha256": "b08af3e0ade0f5812427152097ba2e875f248182e55fec0b36afc9987480d282",
+      "fingerprint_sha256": "5c3347dfee7078dc8fb2dec3c98ec3c24f60c6f4ad56205e1e16f43ad270e13c"
+    },
+    {
+      "file": "06 Concealed By Leaves - Through Our Beauty, Through Our Love.flac",
+      "duration_seconds": 293,
+      "sha256": "4e86c5b908485a0fb6e39063eded38babe404efa735274f4abea4081b34d9bea",
+      "fingerprint_sha256": "b1ef1ec36920b6bd10f79655e535efa484ac45b4fa9e958b42107f0b149c04db"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/evil-discharge_550176552ffe"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Evil Discharge.flac",
+      "duration_seconds": 315,
+      "sha256": "ff1bb3ee15aab15ad9f2b21e399dec76ec9193644e35d82b2e268e0f522e0f24",
+      "fingerprint_sha256": "550176552ffe4da8c298fa2c4895ab1b2ef3ef4b683a43d3aaaf694c88d85544"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/hurler-sur-les-sourds_3de7a565d14c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Du sang dans la bouche.flac",
+      "duration_seconds": 1800,
+      "sha256": "10578cc55eb5fabc3d30129d8e3894457bd339a55a790832da39cb93ac9bf0cc",
+      "fingerprint_sha256": "2843ee3fd923163d1e18ebeb4a2d518e1dd9c498150954fdcb9ee2ade4e1514f"
+    },
+    {
+      "file": "02 Deaf Ballerina - Un crachat pour le geste.flac",
+      "duration_seconds": 1800,
+      "sha256": "56ef09466cece467afd633b19401e6621fa59553b6be5b8d85d0506fa7986df8",
+      "fingerprint_sha256": "8d566dddd3311598ff1522460d74821f60a0fbd778f1e5c375592a19af5da1d3"
+    }
+  ]
 }

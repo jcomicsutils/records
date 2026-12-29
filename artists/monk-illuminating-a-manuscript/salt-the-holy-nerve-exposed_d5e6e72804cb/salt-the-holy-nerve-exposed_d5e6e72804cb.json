@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/salt-the-holy-nerve-exposed_d5e6e72804cb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 monk illuminating a manuscript - Salt (The Holy Nerve, Exposed).flac",
+      "duration_seconds": 649,
+      "sha256": "2bd4910fed5729b1c1d159431401560ab13e6458a71cae8a658e4ddefca4e20b",
+      "fingerprint_sha256": "d5e6e72804cb9d8acb34cb8a2c4626faf53247a07316f8872800bfde73f5f5ae"
+    }
+  ]
 }

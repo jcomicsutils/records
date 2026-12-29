@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/if-you-end-up-like-this-too-then-its-all-over_d414d71b086d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3692,
+      "sha256": "5a83d93690747a2bc14fbf76b9560f091c58e22624215b576473f543e1242aaf",
+      "fingerprint_sha256": "d414d71b086dd72c84f1f74a2915101811d95c9cb0a510b3d5a3efa5d5b7b364"
+    }
+  ]
 }

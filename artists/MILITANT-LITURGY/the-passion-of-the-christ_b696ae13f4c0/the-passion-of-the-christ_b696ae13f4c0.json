@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/the-passion-of-the-christ_b696ae13f4c0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Theophany - The Passion of the Christ.flac",
+      "duration_seconds": 129,
+      "sha256": "527e45da99c446135db4003a758fef6507493f8fd76d6063483cf333a53c3a1e",
+      "fingerprint_sha256": "5e50dd1b6a295ce75d5ad29add2c86345ed58fdf3e3e1abd604db5929bcbfd3d"
+    },
+    {
+      "file": "02 Theophany - Betrayal, Death and Resurrection.flac",
+      "duration_seconds": 128,
+      "sha256": "2acbc8eb090a5281151f233eceb65296519dc14a6d5a02b3ed07555265ebd1e8",
+      "fingerprint_sha256": "bb25a1ad3e1a073f289ef719d5306266ad44a60b0b6e790270bacdf1076e272c"
+    },
+    {
+      "file": "03 Theophany - Three Day Stay in the Coffin.flac",
+      "duration_seconds": 126,
+      "sha256": "e30e7f3a4cad7e47a184c647bce71f63c7c3e580d4268a858fab2cc0f8cb5a61",
+      "fingerprint_sha256": "f1942816944c8354cbf230f0686e8d87bb7a959b503b419ce5cda71e1631c26d"
+    },
+    {
+      "file": "04 Theophany - The Sheep Will Disperse.flac",
+      "duration_seconds": 127,
+      "sha256": "dee11fabce6d54b831173afce41f600e2c8758681caa668f4e735671c8576f74",
+      "fingerprint_sha256": "e162130c36a881e12517576cdb482c5d64557f0b170500196cf0d63f4ee4c7d9"
+    },
+    {
+      "file": "05 Theophany - Peter's Denial of Christ.flac",
+      "duration_seconds": 127,
+      "sha256": "cec65a4f91b23fd6214d0cb8940761d9962f53658a4c63335f5f93993981414f",
+      "fingerprint_sha256": "310ccdc83df93aa01d5d0f661d91cb9117a4d98111c01ebddf1e6c24d015a5a8"
+    }
+  ]
 }

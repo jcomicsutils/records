@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/okha-macronympha-prurient_83792e3f34a4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Okha - Mute, Naked, Pure.mp3",
+      "duration_seconds": 573,
+      "sha256": "3744f5606350d9daa74018489a97f585c5bd25c5765aaf5dbaa66e970af5666f",
+      "fingerprint_sha256": "5e819e3fbcf532e88a1010607ba8226d0623b34366a6352b62e94a376a36100a"
+    },
+    {
+      "file": "02 Macronympha & Prurient - Perpetual Motion (Fucking and Sucking).mp3",
+      "duration_seconds": 428,
+      "sha256": "ff8adbcee3ae0a849f4af9a9ca7eb6cc6c94b9381af6d51046be026bd4239b90",
+      "fingerprint_sha256": "efbe63843e12ea9a921d64cb50ac4917781818257c5bfc2671e1382f901da805"
+    }
+  ]
 }

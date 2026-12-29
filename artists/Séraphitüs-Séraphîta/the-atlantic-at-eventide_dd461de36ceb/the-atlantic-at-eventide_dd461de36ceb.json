@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-atlantic-at-eventide_dd461de36ceb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Atlantic at Eventide.flac",
+      "duration_seconds": 894,
+      "sha256": "8ded21c63c36930836c21853004f39289324728e0cf3ee475d150cf7f4146958",
+      "fingerprint_sha256": "dd461de36cebaae45b3819244c0fd4b4761bf2a5707c0fe60bf0355252ecc9e9"
+    }
+  ]
 }

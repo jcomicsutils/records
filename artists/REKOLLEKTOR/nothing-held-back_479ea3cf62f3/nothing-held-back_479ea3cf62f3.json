@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/nothing-held-back_479ea3cf62f3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 REKOLLEKTOR - Nothing Held Back.flac",
+      "duration_seconds": 249,
+      "sha256": "76b2e9af3714a3a859a29177f89803a5f9561ebb170b372665c38e43dac34d00",
+      "fingerprint_sha256": "af22ea3e4b13f1c9118b72a6f337e7f27891122a829b839e65019cc0d5da8d94"
+    },
+    {
+      "file": "02 REKOLLEKTOR - Manifestations.flac",
+      "duration_seconds": 346,
+      "sha256": "dbd2d5ea69dd18003d676c5bfda9aabcbadc42e89bfc3c5124ee8ed330686f47",
+      "fingerprint_sha256": "1b4eaf233ce393d101d260cbf3a4f0b229f34d803624c6bae71d07c3db033982"
+    },
+    {
+      "file": "03 REKOLLEKTOR - Life Becomes Mechanical.flac",
+      "duration_seconds": 365,
+      "sha256": "f2fb8e73a26e12a01f29dbc62a7ff9dd98e10202f4fff25bbd9667be59b962f9",
+      "fingerprint_sha256": "f6931a0f807f21bbd96be772c964234987fce3b02bd8ea91c2d589ccd3c6b99d"
+    },
+    {
+      "file": "04 REKOLLEKTOR - Your Opinion.flac",
+      "duration_seconds": 232,
+      "sha256": "4b067b9173bf3e2a3502005f3c9bceef403c5cae9f391c1bc12b845864d44c33",
+      "fingerprint_sha256": "23ed79253d53afc41f2a182a971cf80596617ba3083c7ddd9a64266c5659a1bd"
+    }
+  ]
 }

@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/communion-reinterpreted_3db4217702f4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Communion (Reinterpreted).flac",
+      "duration_seconds": 4950,
+      "sha256": "404c93f9e50ec13f277fde570ce2306d411b0b5cc6eb8281f0f22dbdf84692f4",
+      "fingerprint_sha256": "3db4217702f422e90dbbe3dd13b882d7b24dbf54e8506c4581a902019babf095"
+    }
+  ]
 }

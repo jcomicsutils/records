@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/burning-portal-bathtubs_12f8bf17deca"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].mp3",
+      "duration_seconds": 181,
+      "sha256": "5cb5624822eca4081b069effbf185347484536ac6a01588532dffb2faa52e7c3",
+      "fingerprint_sha256": "a968ab418e01d36d27fe3fb77fe4135d4e9035d404eca54fb584b47c7a2275d5"
+    },
+    {
+      "file": "02 Caboladies - [untitled].mp3",
+      "duration_seconds": 163,
+      "sha256": "af29bcdb3c4ed34ff66b7c0b1bb05fcf5a2df2985430604565def2649bdaed30",
+      "fingerprint_sha256": "b39558391edf4d13380bec21514ca5b72a5642fa9d590175b3352e7076b626a2"
+    },
+    {
+      "file": "03 Caboladies - [untitled].mp3",
+      "duration_seconds": 227,
+      "sha256": "c1c33cc821fc00285109d1dbad9625beeaa8d88dd223817cc0cf1a20d2e2b248",
+      "fingerprint_sha256": "f8ddf19fdebb55d6b5b59d4a9581def9e065a90a5e2360f03b413cdf95edce6a"
+    },
+    {
+      "file": "04 Caboladies - [untitled].mp3",
+      "duration_seconds": 350,
+      "sha256": "259cfd89efe253193fee72f0805d15717042b0bc1e0cd766b5ef867e5a99c855",
+      "fingerprint_sha256": "d28228cecbf012012965b9dccf5e28d8c3f4415d3245ca00a8df7b450301240d"
+    },
+    {
+      "file": "05 Caboladies - [untitled].mp3",
+      "duration_seconds": 380,
+      "sha256": "dba3249a115966edb7f5340db2c819a2a86a3d3c4377692336020cbf5e364d0c",
+      "fingerprint_sha256": "a2a87e59ceff3c5ed725498d96facb6335ca363f4c7afcb2364b93553fae1f1b"
+    },
+    {
+      "file": "06 Caboladies - [untitled].mp3",
+      "duration_seconds": 531,
+      "sha256": "be384241bbae4473ed8e9b5c2f1cf6677b4ceb4db083e174ed7d8fc7afc092aa",
+      "fingerprint_sha256": "efef9f8291b0f358c0dc3236bc2ebce6f9d2bc55145ed8ddbd028fa72baa9e44"
+    }
+  ]
 }

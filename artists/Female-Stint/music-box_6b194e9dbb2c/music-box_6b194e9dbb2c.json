@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/music-box_6b194e9dbb2c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Flesh, Full of Black Sand - Music Box.flac",
+      "duration_seconds": 1022,
+      "sha256": "09f304feb476ec48c7e707548748643aedf68726fd253da4b9d6bcc16608301c",
+      "fingerprint_sha256": "6b194e9dbb2ce8ac51682cc4f3c7b5e323907ead7917ad544414eec7cec7328b"
+    }
+  ]
 }

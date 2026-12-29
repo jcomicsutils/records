@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/flotsam_e27f737dcddd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Flotsam.flac",
+      "duration_seconds": 2402,
+      "sha256": "3136e9f1fb59966c6c319224048f67924295d75d7c4a3773ff168719bcda72a8",
+      "fingerprint_sha256": "e27f737dcddd15f24012768a49aa68ea907c515127bdf823684107ce54b0c55f"
+    }
+  ]
 }

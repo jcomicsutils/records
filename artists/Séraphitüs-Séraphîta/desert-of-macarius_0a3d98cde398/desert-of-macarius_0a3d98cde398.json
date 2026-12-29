@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/desert-of-macarius_0a3d98cde398"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Call to Solitude.flac",
+      "duration_seconds": 1312,
+      "sha256": "a99dcab27ecc7df0f4564507bed3f23d0808b56741544c4c6a080a3052d58489",
+      "fingerprint_sha256": "1ca563e2da0d1630a0f782912a563f86c710d3ed7cdc87be5063200c0243c6b1"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - “The young man with the elders’ wisdom”.flac",
+      "duration_seconds": 650,
+      "sha256": "8fd88832548609a4d2233e546d75fc5a22116db89ce63f6d6a26ec5335ce0858",
+      "fingerprint_sha256": "4d6828b65ee10be8ea5a74c007f541db5bf49851f80d11cbfeeb3356959182d2"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Innocence.flac",
+      "duration_seconds": 508,
+      "sha256": "ba8dcc72004c4877a98af7d11e4ef2807d1d6f1d0372c6fbf160ed1b9438f725",
+      "fingerprint_sha256": "acd2daddaf8a472d5b4604e674ea4b1afa546f8eb13593c12543560458fc66d7"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Escape to the Nitrian Desert.flac",
+      "duration_seconds": 467,
+      "sha256": "0b5bdd9857d4d8172bacea39572e0d4377948bb6e1ccba852162daff84731164",
+      "fingerprint_sha256": "0a40808ec4bfd9bfdcbb3dd794ac1481b75c2997296f7f4f1606f495bc1c7ac2"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - The Daughter of a Pagan Priest.flac",
+      "duration_seconds": 612,
+      "sha256": "8852e70b503c87e9409bcff7e3f5898994b5e243fc5f3c69a8a60a466104d9a5",
+      "fingerprint_sha256": "732b5dafdbefa34ce7911d2c78f0ec704e7b8a854b35b19e174e63fdef18878e"
+    }
+  ]
 }

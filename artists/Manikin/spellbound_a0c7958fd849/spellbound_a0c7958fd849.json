@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/spellbound_a0c7958fd849"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Manikin - Spellbound.flac",
+      "duration_seconds": 1836,
+      "sha256": "967982662e7795f0313eb883b85a32caf8daa77c6615d069806e9ac8999a109b",
+      "fingerprint_sha256": "a0c7958fd849f671a3548c4c22254b2d930d290b241faf39b272d4e1139030c1"
+    }
+  ]
 }

@@ -33,5 +33,32 @@
     "archive_org": {
       "url": "https://archive.org/details/millstone_ef2a06ab39e2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Salzig Noise - Millstone.flac",
+      "duration_seconds": 1200,
+      "sha256": "aeeb003e1441aad0341bf7692d947c8b81d7702495753da67c941716d8359861",
+      "fingerprint_sha256": "e2309a2ac278d920d95a188c8159ce285d1cfbb4b187259600fcfd4cc15f668a"
+    },
+    {
+      "file": "02 Samira Arianne - Millstone.flac",
+      "duration_seconds": 1195,
+      "sha256": "523368069a1f7951ab739675be35f23869ca9b62dbc4695bae73e5dfb57f701a",
+      "fingerprint_sha256": "f242c38dd63cbd12c5909a00db4bd7ae738a855e7f99440433eb9d061b0f7b57"
+    },
+    {
+      "file": "03 Hailing Her Heavens - Millstone.flac",
+      "duration_seconds": 1200,
+      "sha256": "ff679b58fd3114449fcc110ad9cf5111ed9180d1f56dacaad110b76c3303e196",
+      "fingerprint_sha256": "653eeaf99b1f671f4e88b4c68de95ca4dc038b8b218fad97f61c1494e237418c"
+    },
+    {
+      "file": "04 Sedevacantist - Millstone.flac",
+      "duration_seconds": 1321,
+      "sha256": "4b12e253119d606bf30bb2716bc74d4f2d4eb7bd91f86b343a29e6e5e5453a55",
+      "fingerprint_sha256": "84a0b2343dbc2b54ef9f6f63e44f0d05f447a2f976adca252e478d241b6ebe4d"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-barons-chamber_bfe3e88e65fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - The Baron's Chamber.mp3",
+      "duration_seconds": 1800,
+      "sha256": "43ce9aea9e0023ff362d7fd3c7e6c5107ffd7402c219b42a340a8b17d6425551",
+      "fingerprint_sha256": "bfe3e88e65fc87a67a1f46e69a9909e6da8e7052deaed744758be6b4193a9e82"
+    }
+  ]
 }

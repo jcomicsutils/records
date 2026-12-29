@@ -42,5 +42,38 @@
     "archive_org": {
       "url": "https://archive.org/details/missa-canonica-woo-18-reinterpreted_3126c8ddd06a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Blessed Nuns - Kyrie (Reinterpreted).flac",
+      "duration_seconds": 3898,
+      "sha256": "29cfac198d46e3b3dd44a3e73fb2fc6ab759adb72aa56b693a587a970740e2bb",
+      "fingerprint_sha256": "ebb1d59a6c9c382403c6aed8a3a0aa0529f28ab39cc4eeca8717229d1e14cb55"
+    },
+    {
+      "file": "02 Blessed Nuns - Sanctus (Reinterpreted).flac",
+      "duration_seconds": 2941,
+      "sha256": "da1fde41c970bd49e5e9f63d4df9413b43e1e0421f06209dc93b9be2a76df17a",
+      "fingerprint_sha256": "5789d5f0cb3c5f1379d9f235bf30d48ea74723bf13cd5fdb5fdea6bac3a04fd0"
+    },
+    {
+      "file": "03 Blessed Nuns - Benedictus (Reinterpreted).flac",
+      "duration_seconds": 2295,
+      "sha256": "4483c610cca1e68ebd7957869f7baa022ed61f371f289cc532425571e6a5a6b8",
+      "fingerprint_sha256": "376d7a4fa222757668d64ac92df7a42bcdd8cf69d46dec402c9a105c8577efeb"
+    },
+    {
+      "file": "04 Blessed Nuns - Agnus Dei (Reinterpreted), Part 1.flac",
+      "duration_seconds": 1740,
+      "sha256": "33f20b7618b490101db01bac9baf0dd34290c0614c9bc1971430f5e5f37a7635",
+      "fingerprint_sha256": "c4ac7a408654a2b1527812d3712614b588bbe0af0b15e75ec633742e3200bf20"
+    },
+    {
+      "file": "05 Blessed Nuns - Agnus Dei (Reinterpreted), Part 2.flac",
+      "duration_seconds": 2250,
+      "sha256": "a4f8ecca6f89892541b02a40ca2d103ec3b9df315a569b8bb14d2343cdea3b9c",
+      "fingerprint_sha256": "8bb5a8b3a276f148340774bc406febcd234ca1fab732c563eebac797b03a7f50"
+    }
+  ]
 }

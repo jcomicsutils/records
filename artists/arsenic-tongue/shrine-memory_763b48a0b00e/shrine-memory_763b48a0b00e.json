@@ -23,5 +23,14 @@
     "archive_org": {
       "url": "https://archive.org/details/shrine-memory_763b48a0b00e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 arsenic tongue - Shrine Memory.flac",
+      "duration_seconds": 1827,
+      "sha256": "8d26a393122623baeaf3d5484e94454eac20cdd6a6e153e7a3436401a7a48b40",
+      "fingerprint_sha256": "763b48a0b00e8637b1a248ff8fe3c198a63b598a43985de3243517f277130d86"
+    }
+  ]
 }

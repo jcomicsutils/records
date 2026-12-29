@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/103-an-exercise-in-order-disappear-into-the-night_10fefdae9bab"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - An Exercise in Order Disappear Into the Night.flac",
+      "duration_seconds": 1934,
+      "sha256": "11d062b838a1a78880e5485435c2ed73a7acd5c15a032b4440793855d58a63b9",
+      "fingerprint_sha256": "10fefdae9bab22742a254023a1fd93574939797b9d1037aa14d3a93c02089de2"
+    }
+  ]
 }

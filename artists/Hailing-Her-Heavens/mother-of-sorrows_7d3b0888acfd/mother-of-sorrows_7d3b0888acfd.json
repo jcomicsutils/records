@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/mother-of-sorrows_7d3b0888acfd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - Mother of Sorrows.flac",
+      "duration_seconds": 2403,
+      "sha256": "897710c4ed0f42a860212b1e932920f5b76c4d95522e06644713e4e9204d0fda",
+      "fingerprint_sha256": "7d3b0888acfd16335b22b33ee52434fd8e63f2a959ff6f39ea08704354c479bd"
+    }
+  ]
 }

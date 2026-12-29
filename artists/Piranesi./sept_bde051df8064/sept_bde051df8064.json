@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/sept_bde051df8064"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sept.flac",
+      "duration_seconds": 1800,
+      "sha256": "314456762aacc4a2d13dd32f7d5d0434421e99f087515c733cfe1fe426287385",
+      "fingerprint_sha256": "bde051df8064e722a6f2a4ae8b9270b7d844415168cde2883692db87c4aa651a"
+    }
+  ]
 }

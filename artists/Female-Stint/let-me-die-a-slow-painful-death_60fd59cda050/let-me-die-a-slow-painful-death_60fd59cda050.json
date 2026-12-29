@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/let-me-die-a-slow-painful-death_60fd59cda050"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Carved Wounds That Tell a Story Reminiscent of Emo Poetry - untitled.flac",
+      "duration_seconds": 2600,
+      "sha256": "bdf02fe7be98254f4eb073dea5286aa0f8438d3caa55ba5c8e46e332e1b37c9f",
+      "fingerprint_sha256": "60fd59cda050bb751686dc7ba71f19816d49d7bb85c4688ec21ee3eedd83696d"
+    }
+  ]
 }

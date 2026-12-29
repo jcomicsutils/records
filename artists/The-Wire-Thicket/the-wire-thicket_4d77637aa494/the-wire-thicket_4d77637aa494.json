@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-wire-thicket_4d77637aa494"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Wire Thicket - Open Door, Fireflies Drift.mp3",
+      "duration_seconds": 949,
+      "sha256": "2b9f01382fd38bdc181aad6f634593d1e36da4ed9bb80231227369ddbd34e00e",
+      "fingerprint_sha256": "45064f622664af6cc1d35e9a2f4fa88488ff95f7187a03b234ac1ee58ec71432"
+    },
+    {
+      "file": "02 The Wire Thicket - Granulation.mp3",
+      "duration_seconds": 864,
+      "sha256": "3d75046b2c6df5d33d81328f2ff399b2a96fe20f0fe87e8e5a0389ddf13c7731",
+      "fingerprint_sha256": "86e9b2d14bdc5b4708441dcb65bf48dc409ede66ed38cfd000f450dbe93e8db4"
+    },
+    {
+      "file": "03 The Wire Thicket - Almost Wasn't.mp3",
+      "duration_seconds": 1090,
+      "sha256": "37114abccbdd9a785003d8220854c299f69f04ae1852c204ff4c47a631c60f49",
+      "fingerprint_sha256": "2152382b488436b05a4de03d096b20bcf335de6dc6a41e98107612c6bfb6ab9a"
+    }
+  ]
 }

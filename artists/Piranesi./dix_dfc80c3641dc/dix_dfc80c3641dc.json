@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/dix_dfc80c3641dc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Dix.flac",
+      "duration_seconds": 1800,
+      "sha256": "9a9de812f21c5d319bd54ecce5959e3f352b1636dca010e70f41e7c7037673ee",
+      "fingerprint_sha256": "dfc80c3641dcca57d984ea27e706038e1faf6140a178da281592508761bc041b"
+    }
+  ]
 }

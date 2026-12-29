@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/chain-reaction-at-dusk_295f2e9aa1e7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kelly Moran, Prurient - Red Storm.flac",
+      "duration_seconds": 110,
+      "sha256": "7bc3bcf96e376213c37b8e4b002c0410ffb37f6ddcae45447144bc8cdd064e55",
+      "fingerprint_sha256": "526cc0f9c60f4520d3a1cc498733283dca67595382269022ab8dda80bab446d0"
+    },
+    {
+      "file": "02 Kelly Moran, Prurient - Helix III.flac",
+      "duration_seconds": 322,
+      "sha256": "e28340997c83ce392a641656b00cd40ad7457c386bd04697ef658ae35988ce9f",
+      "fingerprint_sha256": "1242c2820967b4d9b6a3bec03f5c31929b6f3b085086f735b1e1905ca85f6f20"
+    },
+    {
+      "file": "03 Kelly Moran, Prurient - Hymn.flac",
+      "duration_seconds": 448,
+      "sha256": "fe7682360b558d14340d25902eb6ab7a075a2497675b3ee5f68333aa8398b16b",
+      "fingerprint_sha256": "9c9a29d08146d584c871189cf35ec2020c80d74d75e2e48a97342a165c6f6eef"
+    },
+    {
+      "file": "04 Kelly Moran, Prurient - Tokyo Exorcist.flac",
+      "duration_seconds": 478,
+      "sha256": "e50fbc66b9813b8d0d5b25cc549330ea84e6f297248ef2b0a4c5a104c6f03d0e",
+      "fingerprint_sha256": "dfa852dd097d32c0ffd9dade444ebda93b0767fe221013bd674d3290bb45edcf"
+    },
+    {
+      "file": "05 Kelly Moran, Prurient - Help if I May Ask.flac",
+      "duration_seconds": 323,
+      "sha256": "7ff11fa4f04d9bdc04e7e50421bbbe380aee4cacb47efee8939b04237cf42f7d",
+      "fingerprint_sha256": "46280f3b681a24f7ce999b00be2a0268cd27bfa71790e4a1ff4ae648118a96c9"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/glacier_5091b9b97d98"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Glacier.flac",
+      "duration_seconds": 1245,
+      "sha256": "2fd2f1067635384c1ee60bce7011a53bd4711cc4f78c2c4168d6693e0a7fb264",
+      "fingerprint_sha256": "5091b9b97d9814e0fbb421e51d3490fbca8b309b96d35d588e53a5c49de51a15"
+    }
+  ]
 }

@@ -38,5 +38,26 @@
     "archive_org": {
       "url": "https://archive.org/details/your-prayers-your-ardent-desire-to-choose-your-own-paths-and-push-forward-they-surpasse_36e5d942bb27"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "Angel B. & Sado Rituals - Your prayers, your ardent desire to choose your own paths and push - 02 When the dwelling in the purgatory of 'it is, how it is' seems to be endless.flac",
+      "duration_seconds": 3600,
+      "sha256": "08897207f01497a5626984999a14c89b41193dc8a458b93104b8cbbf923c9672",
+      "fingerprint_sha256": "b4aba7f3a149b07ee1e9ca0fa90c80e41abfa5516db4f496534614daea73610f"
+    },
+    {
+      "file": "Narehate - Your prayers, your ardent desire to choose your own paths and push - 01 May your journey overflow with curses and blessings.flac",
+      "duration_seconds": 3600,
+      "sha256": "e6064277051311248d49fd2d1378497bf7810b6f101b8439bab609390ad7952d",
+      "fingerprint_sha256": "88b1d4625f15d0ed13fa44d0e09111f7d8596f9280547a24fad2ee8a3c50cf19"
+    },
+    {
+      "file": "Sado Rituals - Your prayers, your ardent desire to choose your own paths and push - 03 Your final, painful effort to catch the last spark of anything meaningful.flac",
+      "duration_seconds": 3600,
+      "sha256": "ae500bd13dc8eaca883f40a421bdd79a0135e932801822096f6e200215260b20",
+      "fingerprint_sha256": "de7b6a593ee737baa634c8ce50b8cc362d0a8c7404baa5c55652fa6617440af9"
+    }
+  ]
 }

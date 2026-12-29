@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/yrstn_8e2d9b6e3886"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 spo-kane - A1.flac",
+      "duration_seconds": 284,
+      "sha256": "97b779f0d8e2c1fc4ff101d5eb21c13368eeb4b4cd3904e0f849d5daf524e141",
+      "fingerprint_sha256": "cdc6bb7497569297608653a22ba4baa7607a1b46db6aa08a3cee8e3bbd59e621"
+    },
+    {
+      "file": "02 spo-kane - A2.flac",
+      "duration_seconds": 129,
+      "sha256": "fa0c4949ca51ab4e750d69dadf97adde5e23cd0d9435236e4e420ebcaac1214b",
+      "fingerprint_sha256": "00f5007ba7103c3115df5728c5ff4985821b2f6539ff87715c8763c829f8ff36"
+    },
+    {
+      "file": "03 spo-kane - A3.flac",
+      "duration_seconds": 35,
+      "sha256": "a5b2171e1e7b4b519813bf29d500b6926c5cf981f833e06efaa63990c32251d1",
+      "fingerprint_sha256": "62f7b3ff7f99da883531d3c864ab2b1dfc5e8779c4cb9e7925d7f2c72a8926ef"
+    },
+    {
+      "file": "04 spo-kane - A4.flac",
+      "duration_seconds": 270,
+      "sha256": "ee3a80d32324d9ad2b2427cf69b66f264e3aa5f94a734c340d4dfb3ff788b4ee",
+      "fingerprint_sha256": "bdd4891319f9d3e11dfc3f258bfd8163a85f6f76721dade8f77de82f9906ac76"
+    },
+    {
+      "file": "05 spo-kane - A5.flac",
+      "duration_seconds": 208,
+      "sha256": "d8d08a6ec68a90fa2c28d4b82792350f689157576c2bd121cbf4b9924f6feeb7",
+      "fingerprint_sha256": "5425a600e49395e19cbc8907def6d1313ed5da99f3e8ff3d56367684fe02c3bc"
+    }
+  ]
 }

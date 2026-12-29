@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/slaves-of-god_888eb21f060e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Christian Brown - Let Your Flesh Die Pt.1.flac",
+      "duration_seconds": 144,
+      "sha256": "e9307b8d7998f16293d447e70c48a57c06916d660bc02ece49e30858f92ca65f",
+      "fingerprint_sha256": "040e58a502ebd493d9b887250679d187c7a9ae60349ff55be8162dc7fbd6d7bb"
+    },
+    {
+      "file": "02 Christian Brown - Let Your Flesh Die Pt.2.flac",
+      "duration_seconds": 123,
+      "sha256": "6069874a9a99765b38d6e2d4a88733c096381d3a66179b4062e0d0641a3da62d",
+      "fingerprint_sha256": "fde1e22485a02bbf99cc32cf842db6026f59ef0572ae21e4f56c534d3328c691"
+    },
+    {
+      "file": "03 Christian Brown - By Any Means Necessary.flac",
+      "duration_seconds": 150,
+      "sha256": "5082c0a8eb1a690485a4dbdcc1d0b60fbddeae32a3d60e28c168c5c3ab356a4d",
+      "fingerprint_sha256": "ff04e10c3b974b0df4b51efd354ccb9033b3c2b3d6ee1fb5ab43b34a4ae18a93"
+    },
+    {
+      "file": "04 Christian Brown - Concrete Faith Despite Failure.flac",
+      "duration_seconds": 321,
+      "sha256": "c51c084f970b34fbf384344a4d168c8229ebbc175a1bfee7b3783aab121be0e5",
+      "fingerprint_sha256": "19158adb588ea9087a3cb276608abbffb5c40cd0ea88acb687e684e7efe6a244"
+    }
+  ]
 }

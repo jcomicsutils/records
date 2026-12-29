@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-will-build-a-room-for-you-that-will-house-our-love_9d928c36b927"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - Soon the first piece of this puzzle will manifest, and with time a beautiful and eternal image of happiness shall form,.flac",
+      "duration_seconds": 3152,
+      "sha256": "64b747bca7380dac2ac29793bf7f021e269e3b854fd969f3b15148922e6d3ad9",
+      "fingerprint_sha256": "9d928c36b927033d0217b6e430da5be75bcba6cecfe804f49847f45caccc48a9"
+    }
+  ]
 }

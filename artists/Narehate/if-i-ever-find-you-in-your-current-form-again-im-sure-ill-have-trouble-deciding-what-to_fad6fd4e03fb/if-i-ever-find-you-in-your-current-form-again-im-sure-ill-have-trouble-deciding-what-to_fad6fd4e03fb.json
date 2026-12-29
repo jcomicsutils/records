@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/if-i-ever-find-you-in-your-current-form-again-im-sure-ill-have-trouble-deciding-what-to_fad6fd4e03fb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - So, next time, really scold me, okay.flac",
+      "duration_seconds": 3889,
+      "sha256": "22e26fd63ff3623d032b1c000fd19e5f7a953938e39f370d71ba11333bac2aea",
+      "fingerprint_sha256": "fad6fd4e03fb1035f19079f24d9358c8f8ff93f836fbacb4286234321f3491de"
+    }
+  ]
 }

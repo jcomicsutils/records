@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/lheure-du-choix_9e96b65cdebb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - L'heure du choix.flac",
+      "duration_seconds": 1200,
+      "sha256": "89581b7ba87c562ba9b4ab1392302a0ae49d68f75bf4c46741ef503ff397ad65",
+      "fingerprint_sha256": "9e96b65cdebbbee57f50745b98797f8a4e86691f2412e48a8c35dabd16672d77"
+    }
+  ]
 }

@@ -34,5 +34,62 @@
     "archive_org": {
       "url": "https://archive.org/details/triptychon_d6e04adf448e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Skizze eines Gefäßes, Teil 1.flac",
+      "duration_seconds": 198,
+      "sha256": "1cf794323cc5955e3db0b360b9b1ef42684175c8020f55df027957afc401e178",
+      "fingerprint_sha256": "7cda5e08f92bb3571caaf11de080863331d42b7414f5de2a83785819c417fc58"
+    },
+    {
+      "file": "02 Ewald Spiss - Zwischenteil 1.flac",
+      "duration_seconds": 9,
+      "sha256": "99a84b99fd9652aeecc94673f9c3dba3710d1827e2f71a3d54f39d862170a74d",
+      "fingerprint_sha256": "7382f8e41c95d83734ff1fb52b80908574a38cf9049f282d284cc0f22c0a2b05"
+    },
+    {
+      "file": "03 Ewald Spiss - Erstes Bild von Wasser - Brechen der Eisschicht.flac",
+      "duration_seconds": 117,
+      "sha256": "9d7d5c5f302cba7de00846dd422b08a56092ce5668b5be226af5bd93d90520e4",
+      "fingerprint_sha256": "83175156bbea1e556df4e8c8627d11eb583fbf19e6f1a3e50c88299e03a4dec0"
+    },
+    {
+      "file": "04 Ewald Spiss - Zwischenteil 2.flac",
+      "duration_seconds": 11,
+      "sha256": "fb9b7756d5597aab5b528a1d2775d3bf165f1bf7d0ea96fefce1a9d4828f8695",
+      "fingerprint_sha256": "40233413eab9af5b9cfb18f78ef7ad21a071881df2ffc8abc341ac07f420ef4a"
+    },
+    {
+      "file": "05 Ewald Spiss - Zweites Bild von Wasser - Zur Lawine gehen.flac",
+      "duration_seconds": 630,
+      "sha256": "b8ae1cc75726eefae1beb41da99bcac1477ae64664576370241e536a2bed4d1f",
+      "fingerprint_sha256": "518a8511aa2cf07bb8190b6e29780c8f1cbfb27a5a2686d1dc509db17c552000"
+    },
+    {
+      "file": "06 Ewald Spiss - Zwischenteil 3.flac",
+      "duration_seconds": 10,
+      "sha256": "8b4091e8a2f0f38674c26ebc599e9b163a35315d0b17e40de65b0cc094b174e3",
+      "fingerprint_sha256": "0c0344f5ceccf4a716cb9f23cfb30123d14a7f760d082e12b424bb5c21c36165"
+    },
+    {
+      "file": "07 Ewald Spiss - Drittes Bild von Wasser - Wasserschalen füllen.flac",
+      "duration_seconds": 268,
+      "sha256": "fdc1798d103c3868b3b5a061f271e4728ba98c5fae4dd0fa1f3073e1e1ae3cbc",
+      "fingerprint_sha256": "5b265f063ba9af97b435faba37841eb2a8c1a1e4e47512c6c6d6ec7e596de5e6"
+    },
+    {
+      "file": "08 Ewald Spiss - Zwischenteil 4.flac",
+      "duration_seconds": 10,
+      "sha256": "15e35630c336f677d025b50c9c34c29c78c46a15df1d4285797fcc6e0566a932",
+      "fingerprint_sha256": "acdeda9ac41be162b1c7fbf8bb9838f605defb1e434e11201509c65fa3cb2d57"
+    },
+    {
+      "file": "09 Ewald Spiss - Skizze eines Gefäßes, Teil 2.flac",
+      "duration_seconds": 218,
+      "sha256": "63226ba534d72d0596d295541900779b71096906710e9e9ffee8298b8bb0be3b",
+      "fingerprint_sha256": "5dd7dc34ce9b7b04943c17e177b71cb7ede492d8274475de904b9a4d6354e615"
+    }
+  ]
 }

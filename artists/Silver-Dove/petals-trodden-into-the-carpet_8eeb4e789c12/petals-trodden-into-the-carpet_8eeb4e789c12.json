@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/petals-trodden-into-the-carpet_8eeb4e789c12"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Silver Dove - helpless.flac",
+      "duration_seconds": 1408,
+      "sha256": "1722862fd46f0dc82ec5a97278cca7835c5a05a9f03dbba2a59473ef2d6b8c7c",
+      "fingerprint_sha256": "8eeb4e789c12c60c769902409e53ae8ed8089717ea8b18ff9b8bc2537f550439"
+    }
+  ]
 }

@@ -42,5 +42,110 @@
     "archive_org": {
       "url": "https://archive.org/details/cain-and-abel-sm_e38c07afd393"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Hurt to Cum.flac",
+      "duration_seconds": 256,
+      "sha256": "5fe6fb01e372df7b02e50f55ebe4cdb0138b6b5f2b04601068bb5a8dec3bcc1b",
+      "fingerprint_sha256": "53735ce694713939d9381fc43c2db13fd9d1322acb2f886ea2897b6eebd3c0c0"
+    },
+    {
+      "file": "02 Prurient - Control of the Dead Body.flac",
+      "duration_seconds": 224,
+      "sha256": "197b66413e656056c48036d9f6425cced0efd0bc12346369d36a5d85f6e34191",
+      "fingerprint_sha256": "d14929b4abb9f6e1ae49319409e96ae0740e1d6ad7483ad6e937f818ac0a3e27"
+    },
+    {
+      "file": "03 Prurient - Confronting Non Residential Desires.flac",
+      "duration_seconds": 152,
+      "sha256": "b4c7bd29d36ea201b602af80c84dae558ca2989f70976a29ef9faa66755e17a7",
+      "fingerprint_sha256": "c0a4d2d1118bd164c60b6c2677d3aaa89a9cc705e01322b098eac3943ab76043"
+    },
+    {
+      "file": "04 Prurient - Beating the Faces of Relief Sculptures Which Adorn the Walls of the Shrine (With Cattle Horns).flac",
+      "duration_seconds": 346,
+      "sha256": "757918f723aa1da9fc32adc8dbb9102ca945d431df776a679882ba0832752307",
+      "fingerprint_sha256": "5ecf48e70ff694160bb7fad8a842ed90e72a4c357d31ba7ecb08a4dc842e01d8"
+    },
+    {
+      "file": "05 Prurient - The Mixing of Mother's Blood.flac",
+      "duration_seconds": 127,
+      "sha256": "2993fba763f6eb5bd29348d26444fa6f1d5cb350bfb609ad44330d447fba3c94",
+      "fingerprint_sha256": "f4265cbed0709e4436176aaa5dfd042c0dbf56af6603dfd3ac05bb6499c8eaf3"
+    },
+    {
+      "file": "06 Prurient - Quintessential Cat Burglar.flac",
+      "duration_seconds": 366,
+      "sha256": "7c80f9566a9c1afe298052eeca73bea7a31554c2934172b4d1e6f652fc10e44b",
+      "fingerprint_sha256": "77a52dd269486e2ce8f0f26edf4a81ef5fed89860876ae5fd3cccfd621255bf0"
+    },
+    {
+      "file": "07 Prurient - People Don't Appreciate DEAD.flac",
+      "duration_seconds": 72,
+      "sha256": "f94c464ad1d0a9684941d5e1595a29d7a29cdeff6e320df86153d14fb7d8feed",
+      "fingerprint_sha256": "56ea15cabe047b9cf1f78af330888e873bac04b633d912bc4a9b42ff2ba1cd85"
+    },
+    {
+      "file": "08 Prurient - Ivory Lion (Eater of Cherry Pits).flac",
+      "duration_seconds": 110,
+      "sha256": "2d75f3203da3b89e3bb8f6021ae3c4425ece42678eb66796d65867ea97b25a9f",
+      "fingerprint_sha256": "27a1f505730c08c84a3f3ba6a5e2fa05d857e5b4fc70507d4e17b89225d55341"
+    },
+    {
+      "file": "09 Prurient - Cowboys Die Exclusively in the Desert.flac",
+      "duration_seconds": 380,
+      "sha256": "8517c6df2d462502aad086dde3976e613ef8b7fbac71eb935f74f712187c1b37",
+      "fingerprint_sha256": "c5c746afd5775a35a68aaee84b83592b467114d414e2d1551b6b22fe732ffe01"
+    },
+    {
+      "file": "10 Prurient - Toppling Masculine Stones.flac",
+      "duration_seconds": 306,
+      "sha256": "22d2e728dff28fc118b93ea8d5069517753758304235a728929f8b2e502046a7",
+      "fingerprint_sha256": "a81f7cf6bd538c96ae09b0757e0f3503ef3be621773811eea5c39f0a61425406"
+    },
+    {
+      "file": "11 Prurient - Fond of Painting and Poetry.flac",
+      "duration_seconds": 111,
+      "sha256": "6f612ea16062a9c3247cf9fb7f4b35d6f184dcc35d068ee3fb44999dfbd0879f",
+      "fingerprint_sha256": "b1ef6a1c8364f75745b5e172a7564be823ce93ed8cbc00676b4a2a0dd2c07e5b"
+    },
+    {
+      "file": "12 Prurient - Fuck at the Tomb.flac",
+      "duration_seconds": 189,
+      "sha256": "26ecf77718f74e76baec857ce57f0afd87b3665ef1268998e58b8773c9bae4df",
+      "fingerprint_sha256": "bc9c469cca142c91a5fbdac6e06b63a8f7a65237530586c9a090a5ce282ca6a9"
+    },
+    {
+      "file": "13 Prurient - John Muir Father.flac",
+      "duration_seconds": 243,
+      "sha256": "ecb9acf7e2ac2f47f1b9efbe2cb6201fa56984e4d2e0ccfccf9c38750e12401a",
+      "fingerprint_sha256": "0454925beeddbb59f24b04a0da049a9fc89c56b3288da2bb9a2674fc75e047b2"
+    },
+    {
+      "file": "14 Prurient - Douglas Fir Slayer.flac",
+      "duration_seconds": 235,
+      "sha256": "c47c30579f417ffba7aa70065d7ddf8906a1b7fb94cb7a2fb0d3cd8955f51680",
+      "fingerprint_sha256": "fc5ae9b1f2e00f0e8eb26fda90f47edd1159068e80cce6a6227d588f245bc4fd"
+    },
+    {
+      "file": "15 Prurient - How Far Is Far Away.flac",
+      "duration_seconds": 194,
+      "sha256": "36081c6e993193cd6c4b4209e7fe91456179fb76cf2361a5be7ff6507c9122b2",
+      "fingerprint_sha256": "33caf6ef7ba4c5777e5344905f606814014175fff9cc7c041a403983fea49e2f"
+    },
+    {
+      "file": "16 Prurient - (John the Baptist) Prehistoric Biblical Murder Weapon Replica.flac",
+      "duration_seconds": 350,
+      "sha256": "6b2e2e449109f8408df3fe227609b6a17ed4b20089043d32b841f0c46f400836",
+      "fingerprint_sha256": "3eec59eec51c1ef2df0d9ab8444ca9e99e9872da0991696c58edb04cca66f2d0"
+    },
+    {
+      "file": "17 Prurient - Harm OCD (Riding the Death Train).flac",
+      "duration_seconds": 666,
+      "sha256": "69699615557e77449a30c8f6364d8a7dfaab10dabbed43601f5a0c7f30753eb3",
+      "fingerprint_sha256": "2b003b2b713ef2e350d82284f2ce01c8107fbc6ad9ca18ced2ecf78919cc15ae"
+    }
+  ]
 }

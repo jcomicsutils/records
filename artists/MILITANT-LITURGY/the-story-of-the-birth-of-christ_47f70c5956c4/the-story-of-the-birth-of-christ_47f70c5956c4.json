@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/the-story-of-the-birth-of-christ_47f70c5956c4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sonic Archaeology - Luke Chapter 2.flac",
+      "duration_seconds": 446,
+      "sha256": "429f4a969a4251d39c6c5fa6a1573743d24a786b93bfd4fd27a1f3be7eef2f67",
+      "fingerprint_sha256": "8da07a41683b65c32207ae7d729bbcce7dfc31e34d057bfd17be12f794ae2fac"
+    },
+    {
+      "file": "02 Sonic Archaeology - The Winds Through the Outskirts of Bethlehem.flac",
+      "duration_seconds": 446,
+      "sha256": "434a87d28415788c581fdb4ba30a0a13a9a046da03c5b44a7e0ef56c75075234",
+      "fingerprint_sha256": "7d2dbaf6568f73f0ce83437bc2bcb0a712818b4d18a8cfa5e0a412f4f2bdd1af"
+    }
+  ]
 }

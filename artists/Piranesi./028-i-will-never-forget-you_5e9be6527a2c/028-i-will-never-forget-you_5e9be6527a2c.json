@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/028-i-will-never-forget-you_5e9be6527a2c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Will Never Forget You.flac",
+      "duration_seconds": 11463,
+      "sha256": "7d9c1725d928440871c59bbb9635a8ff395244db600cb4b3adaea68d4a1569dd",
+      "fingerprint_sha256": "5e9be6527a2cf7e7df420a4daafc4765ece68a54e94b656394eba01ed7f552ba"
+    }
+  ]
 }

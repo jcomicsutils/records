@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/004-tender-rose-the-great-devourer_0f2afdbe7bcb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Tender Rose, the Great Devourer.flac",
+      "duration_seconds": 1620,
+      "sha256": "9a84c0f13b15b1a0a5f69708ac9a0d646515b10bb7f05ab19992c97046535452",
+      "fingerprint_sha256": "0f2afdbe7bcb5a925387dc1d24efc3bca1073c27477ce08e9bd8c5208b378dfd"
+    }
+  ]
 }

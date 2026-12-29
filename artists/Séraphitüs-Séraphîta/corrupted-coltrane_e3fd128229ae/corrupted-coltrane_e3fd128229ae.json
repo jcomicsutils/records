@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/corrupted-coltrane_e3fd128229ae"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Corrupted Coltrane Part I.flac",
+      "duration_seconds": 377,
+      "sha256": "4e03b71a9ab48c09bbfa2f702fbcbea73814ee5000ea6aa35310221e8724435d",
+      "fingerprint_sha256": "556c5d9bac061c36896a31c974bf405c9cead38c29363458ecacad5804f788ec"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Corrupted Coltrane Part II.flac",
+      "duration_seconds": 445,
+      "sha256": "fdd726bbfb01d438071985f777ee22d1e6b434a4d297c4cd9055f149ed315a90",
+      "fingerprint_sha256": "59c0bd4cca2c43bc6ee999fd6d0e5054bef6ab0f8a944d485a1013a0308b6007"
+    }
+  ]
 }

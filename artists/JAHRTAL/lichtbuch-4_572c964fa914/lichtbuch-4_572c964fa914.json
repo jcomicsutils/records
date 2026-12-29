@@ -46,5 +46,134 @@
     "archive_org": {
       "url": "https://archive.org/details/lichtbuch-4_572c964fa914"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Vom kalten Berg - Der Berg.flac",
+      "duration_seconds": 280,
+      "sha256": "df76b0bad6171bc8a6e179dfe5007540d23490a3384e5ab01450252da401a7f8",
+      "fingerprint_sha256": "45e29b62929ade61ecd08914194ae825f728f0562d3254994be6b6a3a1dad4d1"
+    },
+    {
+      "file": "02 JAHRTAL - Vom kalten Berg - Schwarze Erde.flac",
+      "duration_seconds": 280,
+      "sha256": "42783e18760a431e499841ecb046429fb71a0545841ebbe77ff20f8f2656ab7d",
+      "fingerprint_sha256": "6c8dd7fad554bd5331468c15a029ac4ea9e30b8d2289eac904d4ea4946932c02"
+    },
+    {
+      "file": "03 JAHRTAL - Vom kalten Berg - Raumlicht.flac",
+      "duration_seconds": 280,
+      "sha256": "6090d319bb0d7b5c89763e3f7ba4e2811bcf0545a1d2151eb6c170ffb7cc2bd8",
+      "fingerprint_sha256": "b370e787a19de3165a73b035f39743fb454b5d883750438ca532d4108dd94d0b"
+    },
+    {
+      "file": "04 JAHRTAL - Vom kalten Berg - Felsensteig.flac",
+      "duration_seconds": 83,
+      "sha256": "a75c3481f71779a3ff69dbaf3382b63cc4588eb0c76315271f76d6c2a3b3fd13",
+      "fingerprint_sha256": "72144769ef24043feead44298bc48114a7304c05f4692b563e237e3d669fa8b3"
+    },
+    {
+      "file": "05 JAHRTAL - Vom kalten Berg - Wald.flac",
+      "duration_seconds": 284,
+      "sha256": "53946a790e47ca392ea9bb2cdbb37df15d87809a60ec6acdc1e20619702c5c08",
+      "fingerprint_sha256": "e55358defa296d51a09df96975924a8d9c4d334f756fdfe6a720998c8150230e"
+    },
+    {
+      "file": "06 JAHRTAL - Vom kalten Berg - Blick zurueck.flac",
+      "duration_seconds": 280,
+      "sha256": "389f079b006f022b30339f7e182d551307279ee9dc2355f94f67814593431955",
+      "fingerprint_sha256": "9b28f155be7e7a94af6c1bfa0c4f000a62187065ff39c3d58a8aa96ad3c5e3ad"
+    },
+    {
+      "file": "07 JAHRTAL - Hymne fuer Avalokiteshvara.flac",
+      "duration_seconds": 175,
+      "sha256": "d7aa31599b1430572970b8227e13c31d0abe469c85834f62f8922b8c92304e19",
+      "fingerprint_sha256": "71f9d7b6e985b76f9d232e2608acd220f677bfe570bb2dadd9f57aae624b6f0a"
+    },
+    {
+      "file": "08 JAHRTAL - Von Zikaden - Stueck eins.flac",
+      "duration_seconds": 111,
+      "sha256": "f17828655065806e1fb41025556399433dda371b414c99ca141d2386fdf02201",
+      "fingerprint_sha256": "43d41857222f717c12995384f10e72dd4d40c810f6f63c2231645775f50c373d"
+    },
+    {
+      "file": "09 JAHRTAL - Von Zikaden - Stueck zwei.flac",
+      "duration_seconds": 74,
+      "sha256": "c3e8692c6399660d5dfaf932fabebff769db59f4d78e1343c31d0bca45a4ef6a",
+      "fingerprint_sha256": "ee9921c33ed621f5970d79dddac83ed081d94933cb1fd1bd5c12d61ec64d3404"
+    },
+    {
+      "file": "10 JAHRTAL - Von Zikaden - Stueck drei.flac",
+      "duration_seconds": 135,
+      "sha256": "dd5b1bce1a702f0e28d309dcb44aec0b9d8da06a02117e1f5920a16ee7a3ff07",
+      "fingerprint_sha256": "0bc37ff1976d8c79ab970063cd517f15b0a29453ec777e3167a848eb63a869e7"
+    },
+    {
+      "file": "11 JAHRTAL - Von Zikaden - Stueck vier.flac",
+      "duration_seconds": 230,
+      "sha256": "fa2b8b139922660fc79e5b38dcdff80881b72dc9cdd6dcc1ef4eecc260c1866b",
+      "fingerprint_sha256": "a502cb9b33c1f570987c0e1078352792db4ef737a8b33cce7262ecf1d4bd4e62"
+    },
+    {
+      "file": "12 JAHRTAL - Der Maler - Thema.flac",
+      "duration_seconds": 84,
+      "sha256": "a777d459a1fffb4e54b7b6be6f33362b66a18d50adbaa832e08d608cb7c40b73",
+      "fingerprint_sha256": "0577234aa3a47bb48f60fbdde3f9fe312f9ca5e7643fe92abe5b75a7def60a7e"
+    },
+    {
+      "file": "13 JAHRTAL - Der Maler (Worte J.v.Eichendorff) - Version 1.flac",
+      "duration_seconds": 169,
+      "sha256": "5b0009b9f53c2712e79c32ab78f844129dc38ebe98b68a2aca1f850bbd49bc2e",
+      "fingerprint_sha256": "fa8927fed3135ab5fd7515a9729180ee12c02232709f4b76efd7c041cb862403"
+    },
+    {
+      "file": "14 JAHRTAL - Der Maler - Bild eins.flac",
+      "duration_seconds": 224,
+      "sha256": "cc407df04baf6bee5da755aa930519e6f7d8069403659d9f9f36259b5c7d5fa6",
+      "fingerprint_sha256": "fa086682d83885c1d69e98bacb242e7b17966838b5a9139d742e088e9fa1ae77"
+    },
+    {
+      "file": "15 JAHRTAL - Der Maler (Worte J.v.Eichendorff) - Version 2.flac",
+      "duration_seconds": 116,
+      "sha256": "e303215011f22fe7bf20fe97f91dc2a27f48347d8205eb6b3fd56e99f358ed82",
+      "fingerprint_sha256": "9dde748745600471bf0554a50a19e082cd0e15ee07b9023cbb20c717e68fd5c1"
+    },
+    {
+      "file": "16 JAHRTAL - Der Maler - Bild zwei.flac",
+      "duration_seconds": 108,
+      "sha256": "1c068d49efe5c0605c0408897d6b1282ade153128be748d5039696ad181d88db",
+      "fingerprint_sha256": "4e9c60105837b69343bd629eec26912f776c3b845facadbd3c50e4770b802ff1"
+    },
+    {
+      "file": "17 JAHRTAL - Der Maler - Bild drei.flac",
+      "duration_seconds": 57,
+      "sha256": "8499963b958b373bb57de80a0fc816992c9758869e9401da2de2dc4eefe82adb",
+      "fingerprint_sha256": "3b777ccc3e892ef5df6b750133f7fc38e322ff1c9366c54262fd2a90873e1930"
+    },
+    {
+      "file": "18 JAHRTAL - Der Maler - Bild vier.flac",
+      "duration_seconds": 55,
+      "sha256": "dbe582ea1b60b2a6fd40c62a21a2cd6b468701fb3a627589bc0feec55bbdc1f9",
+      "fingerprint_sha256": "159cf4dbc559465ee7abf460f1020ddd66c77a87540c78a475eb136131a81d26"
+    },
+    {
+      "file": "19 JAHRTAL - Der Maler - Bild fuenf.flac",
+      "duration_seconds": 84,
+      "sha256": "87403f4664eae4f96d1e79e1036edf59dce624ee39b11a31754797c63e063408",
+      "fingerprint_sha256": "5e168b16f91dc0434f7a2361b6c0d54e3c5aa15f2f676562a58a55eb6f806045"
+    },
+    {
+      "file": "20 JAHRTAL - Der Maler - Bild sechs.flac",
+      "duration_seconds": 138,
+      "sha256": "a24b10820d9e623d06b903f8ca608b0d8e18e5b9a4a8e1439b511946eba43940",
+      "fingerprint_sha256": "5182c0ba8be31719082566eaf027a599ed4006a3d30462ab898c9a35ad972e72"
+    },
+    {
+      "file": "21 JAHRTAL - Von Zikaden - Stueck vier (neue Version).flac",
+      "duration_seconds": 236,
+      "sha256": "488522ce101af401fa2edba9291c4fbb9e7cd9e64c666f8f59c14fafe0926d26",
+      "fingerprint_sha256": "0d7bacf8a96d0ad1cd6eadf2cc6eee9d3d8c1c51ea333d648a16f91f044e305e"
+    }
+  ]
 }

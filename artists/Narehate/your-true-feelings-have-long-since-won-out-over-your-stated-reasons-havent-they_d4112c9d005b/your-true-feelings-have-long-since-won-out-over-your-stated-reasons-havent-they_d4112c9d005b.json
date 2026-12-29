@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/your-true-feelings-have-long-since-won-out-over-your-stated-reasons-havent-they_d4112c9d005b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3968,
+      "sha256": "46bcc3f652940de343b8e56c492827a12836e2e28c9ee781612f21135a391f78",
+      "fingerprint_sha256": "d4112c9d005b30bce2bc7aad918e7c855c0610355d6df1e3fb4cbc1fcec4d857"
+    }
+  ]
 }

@@ -47,5 +47,140 @@
     "archive_org": {
       "url": "https://archive.org/details/lichtbuch-3_ca5ec469a155"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Weiher und Baum (Birke).flac",
+      "duration_seconds": 81,
+      "sha256": "3613ffc0c856f0fc227b5e3d7b1f59ca79fa93544c3831a76485620ea56e2a8e",
+      "fingerprint_sha256": "492cae06de4deed85151aedfda973eaf043f7e92f72e6ea0aca9ec4ea45eee05"
+    },
+    {
+      "file": "02 JAHRTAL - Kleines Stueck 2 (zum Reigen kommt der Tabla-Spieler).flac",
+      "duration_seconds": 207,
+      "sha256": "ca941411cdb39b2596e48a70e8a72b3cdde36d96f03f8570ef2f133571f46f2b",
+      "fingerprint_sha256": "be8774feea0a4feaacaba878f5162be5966c4622d771d4e706bfc3a44a70c43a"
+    },
+    {
+      "file": "03 JAHRTAL - Ein Stein im Wasser 1.flac",
+      "duration_seconds": 38,
+      "sha256": "3041324cecb8f21b84d475b3004763514766c2dd2818ed123c7a6d5020197c0a",
+      "fingerprint_sha256": "324b8a93cc52bc36c6067dd313d50c7e69992b740a2804a1519a9ee9bce14e83"
+    },
+    {
+      "file": "04 JAHRTAL - Weiher und Baum (Akazie).flac",
+      "duration_seconds": 86,
+      "sha256": "fb75cba84f55bc8ae898dc71b497eee8ff25f76d20e7a8c470541b66c18b27bd",
+      "fingerprint_sha256": "2d2798aaa437a785220d760904ecd3bda665deac84cab1d166d83af3ddbb4998"
+    },
+    {
+      "file": "05 JAHRTAL - Hymne fuer Maitreya.flac",
+      "duration_seconds": 214,
+      "sha256": "76ed723583fba97c7d2d2c27d73f31ce9fe6a8cb23cfa70a091429a22fb216d7",
+      "fingerprint_sha256": "50923c2daceb7a9f7746576883a9c877524de9fad7a8376130ee46497966fb16"
+    },
+    {
+      "file": "06 JAHRTAL - Ein Stein im Wasser 2.flac",
+      "duration_seconds": 38,
+      "sha256": "8ead4e37fac830f0e6c3774b3560f90ee9d922a00599249ef0cea0ce5edb8855",
+      "fingerprint_sha256": "7ec4ed1c6c9b637d7bbe04be51ce78908cbf3d73f6dc302f51b68b66b64b83cb"
+    },
+    {
+      "file": "07 JAHRTAL - Maria durch ein Dornwald ging.flac",
+      "duration_seconds": 144,
+      "sha256": "d9b459e8ed6cdee97ca9ad2b6ddef089c7f02dd424cd87ab1cce0778c1678ed8",
+      "fingerprint_sha256": "5030268d8f99bac5d49a9e71993e5cf357f460013a61fe4667e8500a571cbabd"
+    },
+    {
+      "file": "08 JAHRTAL - Weiher und Baum (Laerche).flac",
+      "duration_seconds": 82,
+      "sha256": "c3c6e2b261f0d9c0782ba27b85b955ab8a110c9648fc128384a171538fa4c53a",
+      "fingerprint_sha256": "8e3aefb5615be6f73dfcd8f3f9978c71ef046cbf2f47f7fd12a6ca8279857c27"
+    },
+    {
+      "file": "09 JAHRTAL - Kleines Stueck 3.flac",
+      "duration_seconds": 136,
+      "sha256": "2e2d85cd10b419f3bc0cede31bef44bfea97155481289c2dee64acd0054a02ec",
+      "fingerprint_sha256": "d296f26e8aad3c6ac0fc07a184b99eaf7dff3d09a2e10a1830ae63b10a17703e"
+    },
+    {
+      "file": "10 JAHRTAL - Seevolk und Taenzer (Sailor and the Dancer).flac",
+      "duration_seconds": 194,
+      "sha256": "989814a68e1f14c091809aeadee167decf7af4fbce1ed86ac7ddfab99d449403",
+      "fingerprint_sha256": "b99f04508ba660a528238958206bdbe1320303b30f5eb398a59a4e442b827720"
+    },
+    {
+      "file": "11 JAHRTAL - Funkeln auf dem See.flac",
+      "duration_seconds": 149,
+      "sha256": "603bab60b42491cfa160bc58d3cfad0ec0058a075ecf4748069e8d2cd2e6e5f2",
+      "fingerprint_sha256": "cd5e08fc6f9090bf5f98a7fdff951219f71d49fd2031c10d1f928559448beca7"
+    },
+    {
+      "file": "12 JAHRTAL - Es war einmal ein Walzer 1.flac",
+      "duration_seconds": 134,
+      "sha256": "eb84471b7ba6433472cc1ffaa3d5b6fd71a0e3fbc915afe6801d4e1c5f52a6e9",
+      "fingerprint_sha256": "cc19d2749e15f1c46c7136b90204db2cb90fb93461fde02f17fbd72c2f1972f8"
+    },
+    {
+      "file": "13 JAHRTAL - Es war einmal ein Walzer 2 (elektrisch).flac",
+      "duration_seconds": 132,
+      "sha256": "194bcfbe7c2a1c5ef89cb88cb43ae60eb5b4b0553b217039f2805c710bc01c4a",
+      "fingerprint_sha256": "e9d19cdda8722602ddfc2b1a6f0c3bdb5d0ff4438b49b6320b39548df6b4d555"
+    },
+    {
+      "file": "14 JAHRTAL - Tanz der Perchten (sie kommen).flac",
+      "duration_seconds": 24,
+      "sha256": "c65c2a663940eea36bb332c41bedbf666e8a4d4c95c8c06aa91181b71a3e19d7",
+      "fingerprint_sha256": "f8831237cfa249efe59299d217da6a971b379b620bdd70a4c89fcc6323ed5adc"
+    },
+    {
+      "file": "15 JAHRTAL - Tanz der Perchten (gegen den Krieg).flac",
+      "duration_seconds": 213,
+      "sha256": "038d9dee1f6f93efb567056328eb32f189a743380e2fe74b1ed298ae1f070d06",
+      "fingerprint_sha256": "65822a2816f33d7ce0742fc965c3cab46cc56a9743ad30a6d15c02e3ec26a1cc"
+    },
+    {
+      "file": "16 JAHRTAL - Tanz der Perchten (sie gehen).flac",
+      "duration_seconds": 211,
+      "sha256": "ef20432e4380ef3bcbed78ad054e10769d0b786aae6577b4dc0b4b7644e2997d",
+      "fingerprint_sha256": "1908b80372bfb69a0b7c295869ee00a7889a3d13db672f668e07adcfac7ba393"
+    },
+    {
+      "file": "17 JAHRTAL - Oy tam na hori (Thema).flac",
+      "duration_seconds": 38,
+      "sha256": "1e237625d15f5847a4d478d5526c0c37b62e491aa8676526df9b106106cb139b",
+      "fingerprint_sha256": "3d7eeeb20e1bf2de83f44acc18f653b3945360341940f1a78d68b37b2876512a"
+    },
+    {
+      "file": "18 JAHRTAL - Oy tam na hori (Lied und Reprise).flac",
+      "duration_seconds": 220,
+      "sha256": "b2f0daa8b27bc2b1c74070d5d7375092e34b05ce9be933f9aa12b1e98105eb23",
+      "fingerprint_sha256": "3f5fa32f23a7d7d7b77884ddd8ef4f8c2bd320ee6ca2c571bc31f6520ac3960f"
+    },
+    {
+      "file": "19 JAHRTAL - Mandolines Freude.flac",
+      "duration_seconds": 251,
+      "sha256": "f97adf82f1ef7299e1ec21d66eb35962aac7e49d53c54f185046cfff46b9ffc8",
+      "fingerprint_sha256": "01c476ab011a4f2f592a2a3cac356c78899cf7a904f70438dcb075975518b437"
+    },
+    {
+      "file": "20 JAHRTAL - Mutters im Mai.flac",
+      "duration_seconds": 104,
+      "sha256": "b59889b37dcfdf73ac530ebd3ba4141e830a9ec0b2e6a5d4403a591bb4da61a2",
+      "fingerprint_sha256": "d3b7c3673fa98e803982b141dd04d7baf3378576acfd14476f6ed41d477ba27a"
+    },
+    {
+      "file": "21 JAHRTAL - Maria durch ein Dornwald ging (Version 2).flac",
+      "duration_seconds": 144,
+      "sha256": "013dcda46267d3da655ffd3d0adda93ddcf39b2c4783b9862bb358f172ab671d",
+      "fingerprint_sha256": "37b10563a553a992eb14b3650b7a52cbe43f26eecb104e72fc686b634926f762"
+    },
+    {
+      "file": "22 JAHRTAL - Kleines Stück 2 (zum Reigen kommt der Tablaspieler) (Version 2).flac",
+      "duration_seconds": 207,
+      "sha256": "8f1bccc5cf34aeef3851099037abc1826d0d2cceb1f12f12e6610e681c8c3ee7",
+      "fingerprint_sha256": "3a0b39be1e8b0e8179f2edd5de0ed0a6074a0e58de4418315d672194c2fb610d"
+    }
+  ]
 }

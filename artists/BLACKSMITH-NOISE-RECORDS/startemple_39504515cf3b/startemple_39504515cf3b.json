@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/startemple_39504515cf3b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Russell’s Teapot - Devilishly we go.flac",
+      "duration_seconds": 563,
+      "sha256": "5fb26140b697c5c5eceeb5e59a82ce053fe4530a45e17dac6b0150fbfd8c8399",
+      "fingerprint_sha256": "327ff63e3cbdb465748ee2f4afa0deff85f245a3b9fca9dbe3151a912ba943b1"
+    },
+    {
+      "file": "02 Russell’s Teapot - In the same place as last time.flac",
+      "duration_seconds": 1484,
+      "sha256": "f4fd2f78fbe724e9b3965dc2c3a47c3e38ce0982b881148e1fb253f3a69c2d8b",
+      "fingerprint_sha256": "2cfb170683f4c2bc81c36a9a6d2615b11db7e0aac4243c8397005695996a8ef3"
+    },
+    {
+      "file": "03 Russell’s Teapot - My house is haunted.flac",
+      "duration_seconds": 3415,
+      "sha256": "30ee7fb20185233708fcdafdab09df27b9f70a98645061e1af33afc5c6cf094d",
+      "fingerprint_sha256": "64713aef053cbbadff16d6b12294dd061d3eeb09394152bfd79936999274eca4"
+    }
+  ]
 }

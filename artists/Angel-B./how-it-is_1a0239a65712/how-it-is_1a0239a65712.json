@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/how-it-is_1a0239a65712"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - How It Is.flac",
+      "duration_seconds": 2528,
+      "sha256": "3a523fc71711f718bc8deaaaa1a36388e290faf7abb7dbf30371cab666eb8e61",
+      "fingerprint_sha256": "1a0239a65712fc5fc5757c749220c4737c9b0b5bc95d309f8b8da85b18678c01"
+    }
+  ]
 }

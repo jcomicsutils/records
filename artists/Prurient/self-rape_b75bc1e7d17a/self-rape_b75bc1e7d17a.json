@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/self-rape_b75bc1e7d17a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Live Eastbourne UK 8 29 05.flac",
+      "duration_seconds": 257,
+      "sha256": "80f99c44247c5700d00b524d546bbdcf1cc3da5fe16d1071cf4fe65bb8ddc5ae",
+      "fingerprint_sha256": "9dbd7d5f942847781464d3699add81b593180dc26a6157d87bdd80655e776fd6"
+    },
+    {
+      "file": "02 Prurient - Live Nottingham UK 8 24 05.flac",
+      "duration_seconds": 342,
+      "sha256": "948ff4757f5e6353352ebbf4c6cc3f7afd968f14d86e039c843bc5677162485b",
+      "fingerprint_sha256": "961fb576c6d09c7501d0d20a03a942363c043f2c80cd359c365cc88b1bf46f5a"
+    }
+  ]
 }

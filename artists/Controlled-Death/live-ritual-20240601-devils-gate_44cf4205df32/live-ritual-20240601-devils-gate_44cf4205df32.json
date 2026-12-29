@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/live-ritual-20240601-devils-gate_44cf4205df32"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Live Ritual 20240601.flac",
+      "duration_seconds": 1110,
+      "sha256": "c0a64d6aa14e0d325fcb802666660a80d33c3e8214dd5e3b724d4c3745a171ef",
+      "fingerprint_sha256": "27e5e52f7cee013bc66ed8352b53402435d880bd566b168bfd24a203ecefe3b9"
+    },
+    {
+      "file": "02 Controlled Death - Devil's Gate.flac",
+      "duration_seconds": 1201,
+      "sha256": "0a2ffe6e3db11440632b97c2f016f289be7e06e315b67e44634ea9831e5e7260",
+      "fingerprint_sha256": "ea5c7629eebf77dbef6716e5730cdb70f13ed45e9d70c2d962fb55b4ec778679"
+    }
+  ]
 }

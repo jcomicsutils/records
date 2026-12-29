@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/untitled_cd4736c33e1d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 monk illuminating a manuscript - Last Untitled. Ritual.flac",
+      "duration_seconds": 1242,
+      "sha256": "4ddb8f9a58609920fa2a48009755e4349f74f83741acf40450c9d64fcf01800d",
+      "fingerprint_sha256": "cd4736c33e1dc25e993f1cf5bb17810398efa09a63769a967244ebd10b36896a"
+    }
+  ]
 }

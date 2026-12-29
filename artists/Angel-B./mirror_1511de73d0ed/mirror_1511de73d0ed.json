@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/mirror_1511de73d0ed"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Mirror.flac",
+      "duration_seconds": 3011,
+      "sha256": "0161fa05c1f14405f178515f15aa6bc4c66c4c495d942b22fa126f60f8e3e202",
+      "fingerprint_sha256": "1511de73d0ed1785f19b660b878c6924e7239280d8554fd7486c6d8c2191f695"
+    }
+  ]
 }

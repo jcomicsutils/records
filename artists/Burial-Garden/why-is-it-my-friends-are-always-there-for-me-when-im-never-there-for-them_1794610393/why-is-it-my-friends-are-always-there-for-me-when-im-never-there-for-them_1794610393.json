@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/why-is-it-my-friends-are-always-there-for-me-when-im-never-there-for-them_8b6ceda617e7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Why is it my friends are always there for me when I'm never there for them.flac",
+      "duration_seconds": 2556,
+      "sha256": "a24f58fdb6b6290b64980ff54be54c3794b765b655d7e1b389e37d32c9c841d4",
+      "fingerprint_sha256": "8b6ceda617e7de92cd1d6f2cf3cde2a45685b4a131a3f4034f9c8898a2f45152"
+    }
+  ]
 }

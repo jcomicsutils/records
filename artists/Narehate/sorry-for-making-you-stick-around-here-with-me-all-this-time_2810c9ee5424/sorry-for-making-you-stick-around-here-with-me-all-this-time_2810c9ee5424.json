@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/sorry-for-making-you-stick-around-here-with-me-all-this-time_2810c9ee5424"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3657,
+      "sha256": "d654888ea1f7e06056b1361d3c9a4edc9811f6f980f048c6c87628f63416d499",
+      "fingerprint_sha256": "2810c9ee5424e473421093e84cd4c86197f728a65c5f8aa4cf79621c9c3cc6ee"
+    }
+  ]
 }

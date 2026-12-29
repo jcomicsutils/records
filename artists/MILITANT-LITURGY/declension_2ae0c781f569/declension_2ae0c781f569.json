@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/declension_2ae0c781f569"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sacer - Tragedy Apparition.flac",
+      "duration_seconds": 1128,
+      "sha256": "92ad3662361bcc9e9706c8800aa8d3ca8ec099a08cadc664dd0a71054736e5dc",
+      "fingerprint_sha256": "8c29145ba1ff790ec2cd6e70221a773aea4984a7feebbeb51406ada380a87f2d"
+    },
+    {
+      "file": "02 Sacer - Roman Law Punitive.flac",
+      "duration_seconds": 677,
+      "sha256": "dc3c8e38552a85c4b45de3b13242b413c55ac16acbe9f536999b455fcee1c2ff",
+      "fingerprint_sha256": "ba8f6aa8f072db5d0466a7af07bf592ac383733161e056e84e8f2db7e6735bef"
+    },
+    {
+      "file": "03 Sacer - St,Petersburg Has Fallen.flac",
+      "duration_seconds": 1046,
+      "sha256": "aa62a52b52feef7595bbcfbad0741c2de13270a9c431675667bac6539343037c",
+      "fingerprint_sha256": "0fd9fc6fd9a028f1babca09c136c29ac81f56e86de40a6ce344fed21e164059e"
+    }
+  ]
 }

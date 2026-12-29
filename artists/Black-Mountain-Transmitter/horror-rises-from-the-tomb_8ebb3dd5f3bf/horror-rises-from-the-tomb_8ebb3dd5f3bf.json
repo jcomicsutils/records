@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/horror-rises-from-the-tomb_8ebb3dd5f3bf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].flac",
+      "duration_seconds": 898,
+      "sha256": "ec8854310f2f015c207a43a487f38eef2a5b4b8864c12e994557f8b809bd8a13",
+      "fingerprint_sha256": "76322a47d1488a92bba779f20bf82a5e296961f0dd400dc1e9301a47e5afd68b"
+    },
+    {
+      "file": "02 Black Mountain Transmitter - [untitled].flac",
+      "duration_seconds": 897,
+      "sha256": "166ab333c594d39c894ccfc9da19cadedd5d184caa3f6a2854d666445989d63e",
+      "fingerprint_sha256": "afd9d7c48c3eb7f424cc5e2958a43b43ab59c2b44c58b274064ccef5275f996b"
+    }
+  ]
 }

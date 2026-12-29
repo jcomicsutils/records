@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/chants-vi_8ce3caf8e69d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 12 (Greek).flac",
+      "duration_seconds": 1683,
+      "sha256": "c9be75994f680cbcd21359e230e83a4c165e65ffe7cfea981f8f5062828df4fd",
+      "fingerprint_sha256": "3d20c58fe0ac8ddc7618045e3259b24feb31e8e006cdca65cfd0b4829e8181b6"
+    },
+    {
+      "file": "02 Holy Hermit Humming - Chant 13 (English).flac",
+      "duration_seconds": 1778,
+      "sha256": "77b8e30ec0cf8bc9d8dfe52da7d42eb2316d8d50a51bd5da662c5e664ece6ed4",
+      "fingerprint_sha256": "5c6e991abeed262dc3534bc2e5f0872ce24e9b1871845171ab1451038caf99e1"
+    }
+  ]
 }

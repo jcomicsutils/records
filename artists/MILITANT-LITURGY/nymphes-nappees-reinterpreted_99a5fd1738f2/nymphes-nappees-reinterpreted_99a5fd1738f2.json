@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/nymphes-nappees-reinterpreted_99a5fd1738f2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Nymphes nappees (Reinterpreted).flac",
+      "duration_seconds": 4717,
+      "sha256": "69a8d79fca09c7cf6c24651db9804725b326c1963fa6c2f374b756802aee731d",
+      "fingerprint_sha256": "99a5fd1738f2e45e5dc8e9f91fac338590d469b54f265fad8dac0d62e520355f"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/shouldnt-you-be-sleeping_f0f9d63920cf"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Shouldn't You Be Sleeping.flac",
+      "duration_seconds": 2773,
+      "sha256": "f81851ac74f07f91ffdfab21f76ab7bd344fe1462b13418b78aeb2fc0cbe3254",
+      "fingerprint_sha256": "f0f9d63920cfd39532a4bc40808dce039e1c750908debc0dd430978556e7325d"
+    }
+  ]
 }

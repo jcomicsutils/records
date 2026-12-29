@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/holy-violence_00c426b8252a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens & Contrite Heart - Holy Violence Part 1.flac",
+      "duration_seconds": 1065,
+      "sha256": "a9047afcbc839c2522d92e1746ce526f3dd347f4845d9c3e6ba94d31d1641b10",
+      "fingerprint_sha256": "252b5dd5e36b431152a5e71353e100110e04de1243ff7808f4ee67b814b2bf7b"
+    },
+    {
+      "file": "02 Hailing Her Heavens & Contrite Heart - Holy Violence Part 2.flac",
+      "duration_seconds": 2042,
+      "sha256": "42d3e3be8e9c8c9614be8ab37f057667f133c769f3a03e283d1b8aaabbf52836",
+      "fingerprint_sha256": "3ab5ea63aaaf881b614fdafcc6e09aa7907f99bc8a966ce0e3991d84f896b928"
+    }
+  ]
 }

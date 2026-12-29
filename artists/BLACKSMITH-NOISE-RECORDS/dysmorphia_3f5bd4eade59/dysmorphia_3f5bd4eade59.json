@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/dysmorphia_3f5bd4eade59"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Maximum Shame - Skinny Like a Model.flac",
+      "duration_seconds": 904,
+      "sha256": "a3ddd4690cc640f1a0b91bd22551a7dc2902dcfd51f27348d1a0727e56a45e14",
+      "fingerprint_sha256": "a0dc102eca7c6765fb4b6234a0feb22d1e04d601cbf66f4f9e347b568180780b"
+    },
+    {
+      "file": "02 Maximum Shame - Not (Pretty) Enough.flac",
+      "duration_seconds": 1101,
+      "sha256": "50f3443b67b191fb837960703f449d0dc94eb3b7138248b1c68a3921789fa394",
+      "fingerprint_sha256": "e77b2eb1dcbeb029fa768e75fed96433824b4c4c8b7bbe22778bb419f87c9963"
+    }
+  ]
 }

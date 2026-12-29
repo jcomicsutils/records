@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-bible-says-sex-should-be-between-me-and-other-peoples-girlfriends_da7f03907c23"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Thurston for Moore.flac",
+      "duration_seconds": 2134,
+      "sha256": "b09eddaed209f075f230e7b05493edb1e00943540088eef1211dd2b063909ecf",
+      "fingerprint_sha256": "da7f03907c23be19556790ddcf4509df075ccf9624b5f7191a5b2f2816ae883b"
+    }
+  ]
 }

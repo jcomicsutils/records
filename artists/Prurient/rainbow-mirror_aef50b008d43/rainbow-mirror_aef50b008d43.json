@@ -48,5 +48,98 @@
     "archive_org": {
       "url": "https://archive.org/details/rainbow-mirror_aef50b008d43"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Barefoot God.flac",
+      "duration_seconds": 339,
+      "sha256": "9c79f64337b7c7f5f825dc03c71f6e3be0136c2d35289f5e5a6fff49dfebe32d",
+      "fingerprint_sha256": "4c049947099a2d67494e23b847c130d27ee3dd9d405dbe1ec4c5509115f35383"
+    },
+    {
+      "file": "02 Prurient - Walking on Dehydrated Coral.flac",
+      "duration_seconds": 672,
+      "sha256": "d3a0489b7b93aa3c08137ede46822317facc31d1098c2bf3717582c7b5aa410a",
+      "fingerprint_sha256": "960edf85ac6fdcbbb1c0f596d3de37409ccb09eadeb2f87f6faee8a5aaad4740"
+    },
+    {
+      "file": "03 Prurient - Midnight Kabar.flac",
+      "duration_seconds": 530,
+      "sha256": "fb25d8a1524bc513a14b1388c6cbb09b96550b81ce21b063f977dc827df363a0",
+      "fingerprint_sha256": "7f7e9f6c9eaf974a9d38a5dfd9a20d9d375cc9c0d7d9844f36e964f1e7aa28bd"
+    },
+    {
+      "file": "04 Prurient - Chaos-Sex.flac",
+      "duration_seconds": 880,
+      "sha256": "5becb0fc748d7305113d7f6412cc0be20367bec982147fc98dba5b05c0919810",
+      "fingerprint_sha256": "55a704f36be7a6b4630d39d64bd30b9f7f2816fb1adeac009043cc3da7b07553"
+    },
+    {
+      "file": "05 Prurient - Falling in the Water.flac",
+      "duration_seconds": 922,
+      "sha256": "603917b9acb68e5507b7be57af287dd6db640f67283a17da68e9d9e8cfc0601c",
+      "fingerprint_sha256": "ea5b0d94e285eee8e5000a3285f442ecce8afcaf68408e3b0a3d39c6c6dfc59b"
+    },
+    {
+      "file": "06 Prurient - Okinawan Burial Vaults.flac",
+      "duration_seconds": 1066,
+      "sha256": "9e4674b3459386dbe92d1b3666240c38b908c5318c525e1a08bb6cc0c1681aed",
+      "fingerprint_sha256": "0855cbedd6b478ab871a3f88026afb278f3dc312848628a3527bf121d72bd1a0"
+    },
+    {
+      "file": "07 Prurient - April Fool's Day Aspect Sinister.flac",
+      "duration_seconds": 1053,
+      "sha256": "aa5611051748b3252dc6a803ae90c0ddf3ca159a6bf884ba5cb70267dd3c6015",
+      "fingerprint_sha256": "602647346981e53771001f6cc75571859a64e84e32e31cec51c5e287a6c47f54"
+    },
+    {
+      "file": "08 Prurient - Cruel Worlds.flac",
+      "duration_seconds": 921,
+      "sha256": "c0d88ccf54ecbd1d6dea1e78c39324b4975087eda987b34847999f3a27847393",
+      "fingerprint_sha256": "92ec448115c2ed784127b1bad0fb341a72c06c26f6d5a1c03a1bee6aebde5484"
+    },
+    {
+      "file": "09 Prurient - Naturecum.flac",
+      "duration_seconds": 867,
+      "sha256": "3c9d5638e652b6be2696fe8f0484506a335ac0a2eab10866ef49053d6e75e69d",
+      "fingerprint_sha256": "f22b158cd9e2ff25e86cf4d63270da8b83fc369761fe7aa59da08a88a1b3078d"
+    },
+    {
+      "file": "10 Prurient - Blue Kimono Over Corpse.flac",
+      "duration_seconds": 909,
+      "sha256": "0b1014d9490ef3fa87d417143d34a73b5d92012404614d654d56654d03d6c363",
+      "fingerprint_sha256": "240d4ab54ab93a07617bc8116af07238db8b6a560f8ce397a731a394cf76292a"
+    },
+    {
+      "file": "11 Prurient - Path Is Short.flac",
+      "duration_seconds": 960,
+      "sha256": "bdc070bdf06de0526288a8f20bf8d403cdfc26c3a685d95d013c343af8399dde",
+      "fingerprint_sha256": "4d6e0c8e8f796467090895ccb6ddd652d28bf8d341c514c3bd26844ccbb77478"
+    },
+    {
+      "file": "12 Prurient - Buddha Strangled in Vines (Part One).flac",
+      "duration_seconds": 596,
+      "sha256": "dffd88285d66fa35ce78fe0b6f0de526aa0538eb2de625b32c73ed7a26cce7d8",
+      "fingerprint_sha256": "113133cdc3d3234042146aa6d0b54529f76b6dff61c4ee74638bea4df19e288b"
+    },
+    {
+      "file": "13 Prurient - Buddha Strangled in Vines (Part Two).flac",
+      "duration_seconds": 1132,
+      "sha256": "510062a31aa641a52bdf323f4ca868771c1009cf23658a6dfe72137ce867533b",
+      "fingerprint_sha256": "8204549864078656e97d52d3fb1986d4ea00811b98ba4f42fd91f50a07890981"
+    },
+    {
+      "file": "14 Prurient - Lazarus Flamethrower Sleepwalk.flac",
+      "duration_seconds": 612,
+      "sha256": "20fe5e015add032225c123ffc3f2625d9a030f87b4b0dc3066d50487391e32c9",
+      "fingerprint_sha256": "ab750a7aa2ce7ddb7a9441e5ffe4d95a710382a0973e7afe4b181a75bf655651"
+    },
+    {
+      "file": "15 Prurient - Buddhist State.flac",
+      "duration_seconds": 564,
+      "sha256": "e51a4002d31d5172e06c89fb19fc211e08f5878caa54adeb25f605e7bb59dbf1",
+      "fingerprint_sha256": "47e0fec613aca5e002232f07cdee028fd046fa4eab07b18962fc4b14c7f13019"
+    }
+  ]
 }

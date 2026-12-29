@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/liberator_137c1d74ba83"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 First Lightning - Unraveling DNA.flac",
+      "duration_seconds": 163,
+      "sha256": "245f2ad95d93146fda3c04c1133d0599ba099b289d8b2f249355522acd7ff4de",
+      "fingerprint_sha256": "f1b981742e427d21210b93911a463b56bf6f1a0870c17dfd61c8cd0bed1a6ff0"
+    },
+    {
+      "file": "02 First Lightning - Robert Döpel.flac",
+      "duration_seconds": 208,
+      "sha256": "bdd91ccf93ba942d20cfc5b39caa0b3601991e4535250cd5a35863c86ecf5603",
+      "fingerprint_sha256": "d0902ca8c7950103eb6ce4d6a0accc4827b2a8e7a103fd9cfddd327634948fa5"
+    },
+    {
+      "file": "03 First Lightning - Victim of Circumstance.flac",
+      "duration_seconds": 174,
+      "sha256": "85debccb423048453dbde7a8eb6617503cda074be8dc7bd0c2fcac5e19776e18",
+      "fingerprint_sha256": "e99a595a5d1786bd065a6e3075503354cc7ad1e1191daf541e027502946a18ae"
+    }
+  ]
 }

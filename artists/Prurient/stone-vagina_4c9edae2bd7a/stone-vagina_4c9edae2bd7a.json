@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/stone-vagina_4c9edae2bd7a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Shining Hole.flac",
+      "duration_seconds": 366,
+      "sha256": "6f11808ddde99c2244fe27e1f17039f49c3cb04361126834085e23a5a8f1146c",
+      "fingerprint_sha256": "e7f012528233cc93625538ea2c8e8c399343ac949d8fa4f1f585f5da4caf72fe"
+    },
+    {
+      "file": "02 Prurient - Flaccid Lashings.flac",
+      "duration_seconds": 365,
+      "sha256": "78c7c7cfdf3e68f65bc39c82dfbe6652c9a5eae3a27b315f0ff67e313e5536be",
+      "fingerprint_sha256": "f354e58fa9f1322cad6e7fa5f5d8a39a481087640be6a2ff327ffdfa97b7a8bf"
+    }
+  ]
 }

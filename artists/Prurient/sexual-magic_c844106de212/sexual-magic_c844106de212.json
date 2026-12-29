@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/sexual-magic_c844106de212"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Come and Find Out.flac",
+      "duration_seconds": 303,
+      "sha256": "e6ed59e3bd3e014741be76c21937c8da12fe5cabc407a9c2acc842ed8cb47b9a",
+      "fingerprint_sha256": "fd6c3cfe47f5782fb87d12289021481b9c479414edf25507f587ce6c5d523ee7"
+    },
+    {
+      "file": "02 Prurient - The One Word.flac",
+      "duration_seconds": 291,
+      "sha256": "1b50e08049f7211556ff4714a0e011614316341faf78f798d3a86b4a03ac7327",
+      "fingerprint_sha256": "52df08c8e73a92a9f85d233385a645eb2cf409050e6a55b1fe3d4641eb7ef6c9"
+    },
+    {
+      "file": "03 Prurient - Forests, Black and Low.flac",
+      "duration_seconds": 307,
+      "sha256": "93372e30bc005afe2f42b3649110d69271001fa7f83c1d8fc05fc7534ec897b8",
+      "fingerprint_sha256": "98db20404e3b52a689158fb2ea27dec9c11e5f220bfee71a69f93754854db929"
+    },
+    {
+      "file": "04 Prurient - Kiss Scar AKA Bell.flac",
+      "duration_seconds": 307,
+      "sha256": "a013d37f8f8e17ae474589a054b5f3d7337b330c3353b533011d1ce2560297c8",
+      "fingerprint_sha256": "54c9557e32cc9afa76d5ce6064ddb672db3fb214c5f63c51a5627cbd64f3700d"
+    }
+  ]
 }

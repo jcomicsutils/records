@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/pelikans-blut_0f327f72e8f8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Edelwasser.flac",
+      "duration_seconds": 354,
+      "sha256": "195b9d73d34abb906e62ca7216a89adda41250f8239716cb809af8e41d068321",
+      "fingerprint_sha256": "0b41e33d91d779a07de732906f168d58e489213578ac42d1d9a3881c85afd302"
+    },
+    {
+      "file": "02 Ewald Spiss - Abendstück II.flac",
+      "duration_seconds": 283,
+      "sha256": "c04311df0ded45938d6e0f9aa6c2e3d64c2d2010fd00a6925ddc3be421294b08",
+      "fingerprint_sha256": "713162ed3fd824377a778c10eb9ad992472d00e40a04d5e5db27c0c1db48511a"
+    },
+    {
+      "file": "03 Ewald Spiss - Wohin zu.flac",
+      "duration_seconds": 989,
+      "sha256": "09b85477ebfedfa5a1491fcca2630cdb1b920c8b6ab582e284266abf4b8bd84a",
+      "fingerprint_sha256": "ff50e366cb679f7a0fcc0150b091bc321cbd6a4654c1e577de86ee6b83887afa"
+    },
+    {
+      "file": "04 Ewald Spiss - Schleifsang.flac",
+      "duration_seconds": 198,
+      "sha256": "2371692e7216df5855f0903aeb17ef30398e0d134a01ab7b004a11673e18f991",
+      "fingerprint_sha256": "541f7a45f932e920ce2d37002e3f3e4f341f25a093da68d23cb3eff9f1ec992f"
+    },
+    {
+      "file": "05 Ewald Spiss - Spärentatanz.flac",
+      "duration_seconds": 583,
+      "sha256": "a6a49a968117b58e2e54968b4c8fff432fc3618c238c8494c056e85b5bf4b037",
+      "fingerprint_sha256": "c504aa65127d3462af441fae886c76e50ba847b95c954fbb36a26d2a05d484a5"
+    },
+    {
+      "file": "06 Ewald Spiss - Melanch.flac",
+      "duration_seconds": 351,
+      "sha256": "89074b3b0936cba6e2063283924e30a28b585796cf3d4a99a4a9714c0588dfc4",
+      "fingerprint_sha256": "e13611ce1d7fce3cba6571bd2be03d598dfbf3598b3067b073edb7f70935b054"
+    },
+    {
+      "file": "07 Ewald Spiss - Wandwärts.flac",
+      "duration_seconds": 373,
+      "sha256": "005318c8b832357ea77d347420e576cb211638d9e024d0acca25611e0ec9cb28",
+      "fingerprint_sha256": "9ccfacdc3147e7acae07c583865be1da604e48d23367cd0541d6ed5ff97c01d6"
+    },
+    {
+      "file": "08 Ewald Spiss - Nervenmusik.flac",
+      "duration_seconds": 550,
+      "sha256": "26f0191d77c2c81a93a46f17963bd62f2da85646e6ea7abcfd25cea204f6d8e6",
+      "fingerprint_sha256": "4c16d2c840e0763c6887bacfb24e32aef5adbae97625357a13a5b64d72ccd9b5"
+    }
+  ]
 }

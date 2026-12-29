@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-first-time-i-felt-anything_768d137888e8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Datamon - クローンの空と捕獲者のデータモン.flac",
+      "duration_seconds": 1808,
+      "sha256": "86cc90e658590989657bde598a105fdf6c7236369f6f1dde6b70b86724353ded",
+      "fingerprint_sha256": "768d137888e80b9c28928627909600cc402c80ffc32ec29fd7d2a24c4573cfb4"
+    }
+  ]
 }

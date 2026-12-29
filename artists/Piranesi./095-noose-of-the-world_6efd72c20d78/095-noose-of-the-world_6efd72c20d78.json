@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/095-noose-of-the-world_6efd72c20d78"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Noose of the World.flac",
+      "duration_seconds": 2247,
+      "sha256": "19c62bb3bf9625b61e31637cb2453791a90444092758f23d84dbb24fd5ea3c35",
+      "fingerprint_sha256": "6efd72c20d782a0ce740a8e7801a5c9c8cb1c17aaa555ec69fc0782ef964ee7a"
+    }
+  ]
 }

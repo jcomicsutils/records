@@ -31,5 +31,26 @@
     "archive_org": {
       "url": "https://archive.org/details/trinity_ca41920057ef"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Dissociate - Notre étoile mourante.flac",
+      "duration_seconds": 450,
+      "sha256": "85f757c5c9025880789c99ecfa51935872e89bbad95b53c1303997a6bde05d61",
+      "fingerprint_sha256": "ac7014f6ac7f53dab83247001e6fa3e80b91983b4fc7b08124db6c9376ee098f"
+    },
+    {
+      "file": "02 Undead Soldier - Wie ein morgenstern.flac",
+      "duration_seconds": 428,
+      "sha256": "1b1d3f9f678341ab603e9f5354ac47b52711e4fa662acda8c6b79c9d8a427d45",
+      "fingerprint_sha256": "81f32f62102a156dae815cf86b3d79f73d3335895f7601d9ac9f58fae71d69cf"
+    },
+    {
+      "file": "03 Undead Spectre - We Are the Stars.flac",
+      "duration_seconds": 903,
+      "sha256": "1185f04d3d45c7c819f462ee96ad220e2a97def622243c3bb942048f46a6530b",
+      "fingerprint_sha256": "f2018c3da903bb730a5e1391d1a193163c991fbef69a24de5620c22b2052e767"
+    }
+  ]
 }

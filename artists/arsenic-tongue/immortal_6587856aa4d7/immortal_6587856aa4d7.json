@@ -25,5 +25,26 @@
     "archive_org": {
       "url": "https://archive.org/details/immortal_6587856aa4d7"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 arsenic tongue - Drifter.flac",
+      "duration_seconds": 523,
+      "sha256": "5d4776fae25811e4f3558c00c04d1f2be4aca58d77a380531f5960b2bbcbb756",
+      "fingerprint_sha256": "41fa2cfa8e97ed035a6ca32b8bdc3a506aca7500dc0c07f9e4185c2992538d7c"
+    },
+    {
+      "file": "02 arsenic tongue - Bloodstorm.flac",
+      "duration_seconds": 478,
+      "sha256": "33cc6be9ccbcbf383414647f03f222c8248e0e1b203e19e082ccc497044540c5",
+      "fingerprint_sha256": "3cb42ac490a5770355fcfa70ace8222fe1fdef70f59d5b4fcbcf3c9133586e96"
+    },
+    {
+      "file": "03 arsenic tongue - Abyss.flac",
+      "duration_seconds": 1155,
+      "sha256": "079af1d36e9e9de95f19f0a3a19188df2275d2bc97831d834a47ba3b008beed8",
+      "fingerprint_sha256": "4d86b204cb3494bfd01d746ae5a994a6341dba99eca777f69b540b4de8f3428c"
+    }
+  ]
 }

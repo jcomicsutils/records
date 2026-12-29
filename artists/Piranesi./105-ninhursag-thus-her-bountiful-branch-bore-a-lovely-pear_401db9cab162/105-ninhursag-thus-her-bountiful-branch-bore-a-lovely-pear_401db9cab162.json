@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/105-ninhursag-thus-her-bountiful-branch-bore-a-lovely-pear_401db9cab162"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Ninhursag. (Thus Her Bountiful Branch Bore a Lovely Pear).flac",
+      "duration_seconds": 2013,
+      "sha256": "4d8507580cb980645d7e72d4a1a470fe7d8a8ad8b867913083688f32b2511520",
+      "fingerprint_sha256": "401db9cab162547e7735d2f22a7d3a5fcc7c5db5927574eebe51ff1b5f1463b8"
+    }
+  ]
 }

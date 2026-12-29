@@ -34,5 +34,14 @@
     "archive_org": {
       "url": "https://archive.org/details/079-i-know-this-isnt-going-to-end-well_27884a42c38c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Know This Isn't Going to End Well.flac",
+      "duration_seconds": 14870,
+      "sha256": "ac8aeb4af21c7706af3248e5cac7244ef6cf86a46898f409579aa52ecbd5f9fa",
+      "fingerprint_sha256": "27884a42c38cb3983658eceb443aa0a5f9b92437e482f7262ecb5bf007f8bd9e"
+    }
+  ]
 }

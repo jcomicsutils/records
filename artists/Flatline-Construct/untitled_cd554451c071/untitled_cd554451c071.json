@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/untitled_cd554451c071"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Richard Ramirez Flatline Construct Prurient - [untitled].mp3",
+      "duration_seconds": 1790,
+      "sha256": "bcc973b0ff639388ba338bf14338ee64b84dbcd3d390bf0244cf125310844533",
+      "fingerprint_sha256": "9dea833e421c25abb7d477c5b1dc19c745f11e577997dbc16f1daf79ff5649a9"
+    },
+    {
+      "file": "02 Richard Ramirez Flatline Construct Prurient - [untitled].mp3",
+      "duration_seconds": 1905,
+      "sha256": "b7c863a803247f0f50d0c1129a4ef59324a4e95083a3998bd1765db5b0f7c889",
+      "fingerprint_sha256": "6b0a4580a2f51feb5f8e86fb72c56d6ba00e61e9ce3ddef3add53e8d1c4ced26"
+    }
+  ]
 }

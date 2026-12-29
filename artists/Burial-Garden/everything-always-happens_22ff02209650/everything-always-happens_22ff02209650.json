@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/everything-always-happens_22ff02209650"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Everything Always Happens.flac",
+      "duration_seconds": 1701,
+      "sha256": "5713742de6ede8929d03ea974259c5663e1f05dac6b97ee0a7b452d75542ca1a",
+      "fingerprint_sha256": "22ff022096502a5837498c681476f9fd6576b90c50a468e9f7923e82434a4f13"
+    }
+  ]
 }

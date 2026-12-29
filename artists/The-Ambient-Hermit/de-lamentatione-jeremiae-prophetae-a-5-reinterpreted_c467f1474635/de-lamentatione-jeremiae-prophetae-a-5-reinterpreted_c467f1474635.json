@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/de-lamentatione-jeremiae-prophetae-a-5-reinterpreted_c467f1474635"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - De lamentatione Jeremiae prophetae a 5 (Reinterpreted).flac",
+      "duration_seconds": 4080,
+      "sha256": "6df6cb4b837844ae337317c045ad6d2415678e74c07f1d0369d3055a008fcbd0",
+      "fingerprint_sha256": "c467f1474635a557607dc9ccf5f13d9d2e109011efc1b13c43bc45fc9c0b3262"
+    }
+  ]
 }

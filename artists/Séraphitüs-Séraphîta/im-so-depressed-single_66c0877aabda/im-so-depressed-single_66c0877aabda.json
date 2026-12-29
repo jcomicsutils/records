@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/im-so-depressed-single_66c0877aabda"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - I'm so depressed.flac",
+      "duration_seconds": 813,
+      "sha256": "d846b38226fd3a28610903d7b7bdbaeb21e857f76317dcc638760050a79d6d19",
+      "fingerprint_sha256": "66c0877aabdafec16f3b1159a8f0a7d5a7f85f72b7c5031d1435dd216239e20f"
+    }
+  ]
 }

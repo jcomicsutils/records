@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/blizzard_22a2d0c6da2b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Autoerotichrist - Benediction.flac",
+      "duration_seconds": 181,
+      "sha256": "6723d0f1ba76957417f3c133af2b6b430e848d73a998e1ff798a25cb2b1ac5bd",
+      "fingerprint_sha256": "8c1a1f12e49f80fe5d2c82f00f48b907f93a160cacc3eb7f0874d0be2d73c853"
+    },
+    {
+      "file": "02 Prurient - Beheading of St. John the Baptist.flac",
+      "duration_seconds": 225,
+      "sha256": "f647a0b5e0e27ae48b47de711637fd6a97f28283c5fb7a6bdfba0ee15ac3c022",
+      "fingerprint_sha256": "f2497f154c22caadc722e06788d03fb975dd7452154ecff113c771f7a1b158bc"
+    }
+  ]
 }

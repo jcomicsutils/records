@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/black-harsh-noise_94fa367b4438"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - B.H.N. I.flac",
+      "duration_seconds": 389,
+      "sha256": "d3ec4f075a52ec2ac5daa022b342a42510f0df341506cb6676bc5b663f8a0e2b",
+      "fingerprint_sha256": "822fa1aff89f7edd61e0aa2a704e9be8e2f2fca05d740811792f16574ba983e0"
+    },
+    {
+      "file": "02 Controlled Death - B.H.N. II.flac",
+      "duration_seconds": 387,
+      "sha256": "f0c4f5b8f3a23d3c9394db81ac9d1bbe2240c917c4d0f1ce8e6d78125ca0f7ea",
+      "fingerprint_sha256": "1f5ab9a45040d3aa842beeab674ee289949700cff7d30d194d504e8afcef8d75"
+    }
+  ]
 }

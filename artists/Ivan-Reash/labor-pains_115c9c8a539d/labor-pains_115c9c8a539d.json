@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/labor-pains_115c9c8a539d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Pangs.flac",
+      "duration_seconds": 340,
+      "sha256": "446ed6e20a0b1eaec6d04c5da7b8128be37f2eb4842cd3098bfeb2b4bb3c535f",
+      "fingerprint_sha256": "e011ba579b543266fd7728113259c92257526f3b5c19860943b6a83336052394"
+    },
+    {
+      "file": "02 Ivan Reash - Set as Head.flac",
+      "duration_seconds": 688,
+      "sha256": "01656170d8b0228e0dd8ede6c8110879b68ebc66cbb316460b44eca9bfbbf497",
+      "fingerprint_sha256": "25400e2b25b15df5181790f5d47c3f288b3bfde4ec6df2f25172ded6ddbd62a0"
+    },
+    {
+      "file": "03 Ivan Reash - Writhes and Cries.flac",
+      "duration_seconds": 343,
+      "sha256": "590f9649421e4d34ad814fb33d9b2948d0234d706e21ca1dc7d0c69b1a979053",
+      "fingerprint_sha256": "e24295883cbd33ca38443515f25e6240bbd562c423784ba898d83e61e6bcb5eb"
+    },
+    {
+      "file": "04 Ivan Reash - Is There No King in You.flac",
+      "duration_seconds": 197,
+      "sha256": "a8a9c4fc0c173b349f67456d2fe3e9699240ac2e7a8027931c606611d2b4e7f0",
+      "fingerprint_sha256": "ef59089c03494d36dde4090ed85099441d5e930b4d3fb6562f56daa79e97d8c2"
+    },
+    {
+      "file": "05 Ivan Reash - She Has Sorrow Because Her Hour Has Come.flac",
+      "duration_seconds": 1926,
+      "sha256": "bfd805b6a73befd674ac46e68b8f4fce7d7c692261b2db7bccfac86fb9ca61f1",
+      "fingerprint_sha256": "e73869eccd8678e7440eb4b4dc4df18a3d594f0a3427cb056a16016a42d27b67"
+    }
+  ]
 }

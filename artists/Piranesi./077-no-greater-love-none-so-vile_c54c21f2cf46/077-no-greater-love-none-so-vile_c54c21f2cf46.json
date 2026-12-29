@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/077-no-greater-love-none-so-vile_c54c21f2cf46"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - No Greater Love, None So Vile.flac",
+      "duration_seconds": 2470,
+      "sha256": "4e21a6bfc0813274264fd04f449703f92bdbab1ee288de64cb46f21d6479dd35",
+      "fingerprint_sha256": "c54c21f2cf46b013eeac715c8853bff60a7cbf02dc96c5078c11a9194dbc28cd"
+    }
+  ]
 }

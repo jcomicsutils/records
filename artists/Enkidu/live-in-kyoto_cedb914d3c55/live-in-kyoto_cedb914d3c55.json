@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/live-in-kyoto_cedb914d3c55"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Enkidu - [untitled].mp3",
+      "duration_seconds": 928,
+      "sha256": "0f96b3f52abac00c9168c01a5a916cd637f099784549a140762bb00ccd4d49a1",
+      "fingerprint_sha256": "9d96880ede6b08785c072cb31e633960206da40ee39af983920b06108a517ae2"
+    },
+    {
+      "file": "02 Enkidu - [untitled].mp3",
+      "duration_seconds": 1120,
+      "sha256": "2b5d14ee620f2ba686e6438cf8b2545168add0859a221d59ce7fe2d6348294f1",
+      "fingerprint_sha256": "09064f5aa9a323dd4b73714d36e2421198714ca0f1fb53ca1e60f4bd73d8df40"
+    },
+    {
+      "file": "03 Enkidu - [untitled].mp3",
+      "duration_seconds": 847,
+      "sha256": "eebda1d83841c8f403973b9873a3d418c1506a6af17e3802fdabd0228dbdfcd8",
+      "fingerprint_sha256": "c90b1aa0597c0e0cbeb90ac1b3b96fb9ceec77c9458ae23512998c228fee8d1f"
+    },
+    {
+      "file": "04 Enkidu - [untitled].mp3",
+      "duration_seconds": 1245,
+      "sha256": "37aedfd0737f8798e971b7e0c44153ca0cee8f1cafb1a4fa926e64ce226e2acb",
+      "fingerprint_sha256": "1ada080d293396f788bb46705bcaea66bdadc3bab5492c40d25a3ed080b3c1be"
+    }
+  ]
 }

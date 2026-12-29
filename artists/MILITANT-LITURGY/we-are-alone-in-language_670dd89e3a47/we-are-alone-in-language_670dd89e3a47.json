@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/we-are-alone-in-language_670dd89e3a47"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 monk illuminating a manuscript - Interpretation Is a Closed Chamber.flac",
+      "duration_seconds": 1802,
+      "sha256": "fb4b509b9a1df5c253ab05f2675b3935ef192593b573257ed898fa5f439a79d8",
+      "fingerprint_sha256": "3da42024c6b3208bc175575385b7fded253cdbf0904bd5609a6b9b9e8fe02e21"
+    },
+    {
+      "file": "02 monk illuminating a manuscript - Translation Is Its Own Exegesis.flac",
+      "duration_seconds": 1804,
+      "sha256": "f6660e1493b4290ddf3aa84f88f860bc48deda2ab18a932ed1bb7ff690fb3511",
+      "fingerprint_sha256": "ed707615549afc9fc34c6a95855adf65e09234d03d0a7f32c59e0d291b270d3c"
+    }
+  ]
 }

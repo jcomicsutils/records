@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/waterslide-mines_dcd4fc122249"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Caught in Cradle Flypaper.mp3",
+      "duration_seconds": 257,
+      "sha256": "60fc38793293ba3df9f328ed3fd104e5da46897319d877bc43216dbca5ee8535",
+      "fingerprint_sha256": "114cb40d6b4df81f95970de6a5f9b0f036d927c2487e4e6eb2b73ddf2839954d"
+    },
+    {
+      "file": "02 Caboladies - Ouija Riverboat.mp3",
+      "duration_seconds": 431,
+      "sha256": "dfff2149eea158c72c1a793e8c78451bbe8cf2715ed34e3d9dc1bbeb96886c8a",
+      "fingerprint_sha256": "36f257970cffa702883d0425e51549f7a56db094def3917177fbd6cb5360db10"
+    },
+    {
+      "file": "03 Caboladies - Hitch Hiker's Handwriting.mp3",
+      "duration_seconds": 160,
+      "sha256": "54d240afd545e0f4a6a3f4229d279ae28be9bd6a6f9c27d7087108445fc51c84",
+      "fingerprint_sha256": "2910ab116c091115d8fd1db3998955aa322ebbef20b57da6cbd658ef5b0ea66b"
+    },
+    {
+      "file": "04 Caboladies - Prototype.mp3",
+      "duration_seconds": 194,
+      "sha256": "773ab918c8c72c5d506dba9a77f83dc8645022d940991b1d55cece2d570f8853",
+      "fingerprint_sha256": "d43c7e28d6a9d29caccbe91b0683e41374e1009a2fb0c4e7e0ee3a3fea0b4ce1"
+    },
+    {
+      "file": "05 Caboladies - Truncated Platitude Rhythm.mp3",
+      "duration_seconds": 656,
+      "sha256": "73af06d1cb7e4b8c05fe2b0baddf2225a5487b11fca1e3c80bada3f3eb6d2cd7",
+      "fingerprint_sha256": "1006afa5b0dd864ea696cd748470cf68ee5a53991e888d6d27d1dc6950ef062c"
+    }
+  ]
 }

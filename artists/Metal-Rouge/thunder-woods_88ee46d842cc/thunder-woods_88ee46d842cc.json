@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/thunder-woods_88ee46d842cc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Dead Elk (Early Version).flac",
+      "duration_seconds": 1268,
+      "sha256": "1171932af78041d8b4f6d600171a09d8ed287a72557be3349634c3dceaf6b221",
+      "fingerprint_sha256": "b3ed8bde352d67f549f74f7888fadb2960939e0e2f4a67ec91166f70e4244057"
+    },
+    {
+      "file": "02 Metal Rouge - Cosmic Forest.flac",
+      "duration_seconds": 166,
+      "sha256": "cfcda58549d9b38cc4d8b169cc35f4d41f9cf1a4f1b99bf8b4abe1ff879b9c34",
+      "fingerprint_sha256": "5bb729fd3ea4ba3925fa68f525f51a14a166f2cc500851121de372832f93521a"
+    },
+    {
+      "file": "03 Metal Rouge - Dawn Chorus & Rapid Smoke.flac",
+      "duration_seconds": 454,
+      "sha256": "ac42214b362d5be864d34f1bb3a61fb327fafcc1813f02eefba38db9c336c2cb",
+      "fingerprint_sha256": "8d8a22820e33c1fc6caf87c36e9bdf90842cdbb6fe084604571aba69d21b87fa"
+    },
+    {
+      "file": "04 Metal Rouge - Grey Area.flac",
+      "duration_seconds": 368,
+      "sha256": "928dba62ab5eddca219ea9f156e71ecd86f6da93c4f90c29285cce4e0f49d28e",
+      "fingerprint_sha256": "650355d84f6444f4390f255acefd7461ca96e00f5e8359fa41528103ebfc4794"
+    },
+    {
+      "file": "05 Metal Rouge - Dust Fight.flac",
+      "duration_seconds": 195,
+      "sha256": "cb4059644eea844912ce77b15b6ec1a2b8ffe472ee9e8f407775edc2db6e53c8",
+      "fingerprint_sha256": "b2f3d3e34038c92c48aaabd4014b9a21751891c2d2538001d44031d6b5480d59"
+    }
+  ]
 }

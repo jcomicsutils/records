@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/accusations-from-demonic-spirits-in-the-air_b00712986dc9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hailing Her Heavens - Accusations From Demonic Spirits in the Air.flac",
+      "duration_seconds": 3233,
+      "sha256": "fe0f05da5783948860a115396d7b484e05e08e54bc6ceabf94010bc5266e1640",
+      "fingerprint_sha256": "b00712986dc990c015b918ccfa51dc34544c2d31ba301646830a1cb74b371c27"
+    }
+  ]
 }

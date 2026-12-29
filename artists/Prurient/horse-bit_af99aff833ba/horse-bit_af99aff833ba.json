@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/horse-bit_af99aff833ba"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient & Failing Lights - [untitled].mp3",
+      "duration_seconds": 815,
+      "sha256": "1d33925b787cc8db2aaaa8417e964d771542c20ae7fb41dfef48c8a279199378",
+      "fingerprint_sha256": "a5e33d0c02b262aa92690bca8dbc25d2c9a71fe447120f04e77e5f545cf6140f"
+    },
+    {
+      "file": "02 Prurient & Failing Lights - [untitled].mp3",
+      "duration_seconds": 736,
+      "sha256": "074b02b0cce082f00b2e3cef7fa076d9fdd27a93e946d1d28af67da4ce539e27",
+      "fingerprint_sha256": "2f8fee9add7fe7991bfa90c0b723223d9bec82958756f2e438a0da52a3466bfd"
+    }
+  ]
 }

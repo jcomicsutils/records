@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/self-communion_01180fead853"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Olion - Self-Communion.flac",
+      "duration_seconds": 2218,
+      "sha256": "14e945acc0c1b089842e2db1d4bf3e9ba79c8801200ffb0ed36b5faaac36052f",
+      "fingerprint_sha256": "01180fead853ad621b2b75b07f34da5bf2f992452d7a52077f14403fb6837cc4"
+    }
+  ]
 }

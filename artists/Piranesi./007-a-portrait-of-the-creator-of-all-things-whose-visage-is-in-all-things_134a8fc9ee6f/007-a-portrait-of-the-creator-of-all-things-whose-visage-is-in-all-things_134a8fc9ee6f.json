@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/007-a-portrait-of-the-creator-of-all-things-whose-visage-is-in-all-things_134a8fc9ee6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Portrait of the Creator of All Things, Whose Visage Is in All Things.flac",
+      "duration_seconds": 4684,
+      "sha256": "cbf6a16a1f7559f2027b0670b7cea0f14b4b8579113a8e435f77c146c57849b7",
+      "fingerprint_sha256": "134a8fc9ee6fa7e19c5a7a90d11050af7353679267c2a72fe630f5f29d52d845"
+    }
+  ]
 }

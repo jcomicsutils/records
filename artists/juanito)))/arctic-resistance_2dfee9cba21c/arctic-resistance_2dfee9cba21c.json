@@ -38,5 +38,80 @@
     "archive_org": {
       "url": "https://archive.org/details/arctic-resistance_2dfee9cba21c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 juanito))) - tundra doom.flac",
+      "duration_seconds": 600,
+      "sha256": "4b65f1e9268f33e23134e8e297602c7315c2a8bbf0d636ded584218e9c57643c",
+      "fingerprint_sha256": "f732d0dfa452e05d5b3f8abadfa9dfdfee323083e6dc0f0c7649ceb64d0ed1d9"
+    },
+    {
+      "file": "02 juanito))) - this world is a HARSH NOISE WALL.flac",
+      "duration_seconds": 601,
+      "sha256": "bc453e991012cff3816aaf4505ee1ce245e086073fbe6ef04b526663cb26f7be",
+      "fingerprint_sha256": "76a3d563fa338912e84a58e14fa2176f1db4be1453f9cf3128e6783d929e8a95"
+    },
+    {
+      "file": "03 juanito))) - arctic resistance.flac",
+      "duration_seconds": 601,
+      "sha256": "1a3b24a042d963bb70e949f7d71ec3ccb74a75aeeb10bfb38a4f97efa68d0670",
+      "fingerprint_sha256": "29e626e785b53748eaf36096a67ea6ee2225e01c8fd7cd92135dbdb0efa1b452"
+    },
+    {
+      "file": "04 juanito))) - battle over the viking permafrost.flac",
+      "duration_seconds": 601,
+      "sha256": "8c0d7239f5a90119870f29eb19d578e059a75385139fc5a45754cfd887c2a1fe",
+      "fingerprint_sha256": "e36e5e8f1f21e1a52230f2dc0e84c4f41a067121e1b882679e52ad3e647580fa"
+    },
+    {
+      "file": "05 juanito))) - accelerated production of european thermonuclear bombs.flac",
+      "duration_seconds": 601,
+      "sha256": "eb3e6e22349185454ba7dd0ba7f4b91a8b8b88a24bbb9ab812b546f57dfaeb44",
+      "fingerprint_sha256": "4d4100ce2c9c1f311e773fe110ac1f6a6772b87a0fd58eb7768ca8abc21347ba"
+    },
+    {
+      "file": "06 juanito))) - wall of hypocrisy.flac",
+      "duration_seconds": 600,
+      "sha256": "e43109f9caf5dcb84c71c57caba12227f131abb82fdc319d07867853ee077bc6",
+      "fingerprint_sha256": "fe6652c226ed52cdaab0cb976752a4e605d955f667a7ccae320a551e2ecf9676"
+    },
+    {
+      "file": "07 juanito))) - the paradox of plenty.flac",
+      "duration_seconds": 601,
+      "sha256": "2e4d190aae300c71d9cb425539bcf66b699786698269895f2699dae1bfff4e10",
+      "fingerprint_sha256": "36c40f79b4f3e3b8040be395baddc725f897736c27ce9e60e8a89012f12fe547"
+    },
+    {
+      "file": "08 juanito))) - extreme cold as a weapon of war.flac",
+      "duration_seconds": 601,
+      "sha256": "12479b002304487c6bc5965c6e60e601ae71f493a7ca8a155f01ce51906b4dd5",
+      "fingerprint_sha256": "fcea88914b9c1f4aa3c355a2b6cc9c1cd4a677604e467e34c29e5ee69d4b2ca0"
+    },
+    {
+      "file": "09 juanito))) - Erik Thorvaldsson.flac",
+      "duration_seconds": 601,
+      "sha256": "7e04be5fd4fff528b48bdef7b5ca6de92af55d9363589c776f053ec200e0eca8",
+      "fingerprint_sha256": "907b212dbe1e53797b35c7ab953db140753484017948773964fe05109e0f692b"
+    },
+    {
+      "file": "10 juanito))) - polar drone blues.flac",
+      "duration_seconds": 600,
+      "sha256": "0c7fefb3f537b98622c63ea2072b20a0ce0baad59cfdee97de5f66a6324fe786",
+      "fingerprint_sha256": "f804ea4a671738fe71cfa29f683fe59aef7309f153ca7f9dd58430e5e82b1669"
+    },
+    {
+      "file": "11 juanito))) - american apartheid wall.flac",
+      "duration_seconds": 601,
+      "sha256": "17dacac24eb5a7808a4b8be8b7573ae7871a3ff02081be07d0ede06bd674cd1e",
+      "fingerprint_sha256": "2b883d1c7e89738fca30c4ba9db63609ad8043ed9df85e87fbc7feb6894bfa16"
+    },
+    {
+      "file": "12 juanito))) - by hook or by crook.flac",
+      "duration_seconds": 601,
+      "sha256": "4391c9524bd5ae3a27103468d8a54a2874e4848335201bd1534815bc11c0b22c",
+      "fingerprint_sha256": "e44511cf106132fb1d0929f0ad1fb060e4d7909c8d12e8f3419e36f61b77fbca"
+    }
+  ]
 }

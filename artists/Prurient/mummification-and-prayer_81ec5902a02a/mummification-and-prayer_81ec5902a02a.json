@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/mummification-and-prayer_81ec5902a02a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Untitled 1.flac",
+      "duration_seconds": 887,
+      "sha256": "0617e43d5d19a423f5295e2ea4fddbc09405a583af643e8ba02e6598072d6b67",
+      "fingerprint_sha256": "477da19982073a7f45a11a0455865eddf7add7cac5e7431b4b66302c9f6b7146"
+    },
+    {
+      "file": "02 Prurient - Untitled 2.flac",
+      "duration_seconds": 887,
+      "sha256": "e58f0b420d5301105d4acd2f1c0907bf5e6ca4b633861e13e9e8115c6196c342",
+      "fingerprint_sha256": "d0360eacada41358358578bb6f9ba32d2608467273ae5d8c62c080cde0568b41"
+    },
+    {
+      "file": "03 Prurient - Untitled 3.flac",
+      "duration_seconds": 887,
+      "sha256": "6ba8e3cfc6e1a3856aed3796db7e408cbfbad2ee3ff9c92b01f941f4b8903102",
+      "fingerprint_sha256": "d3c5a2e15d30a9d2d9d6b7570ca0f65b1a017e7acf6aa9f361515a1edf1997fe"
+    },
+    {
+      "file": "04 Prurient - Untitled 4.flac",
+      "duration_seconds": 886,
+      "sha256": "ec13ca6856943e7c78695fb8f4b37e6c865fc6e21f06c9ea59f15ec0a6407e81",
+      "fingerprint_sha256": "cbd93dd4f3e1fe6975b690062a07be18cc3d659c9e7cae758c65f25f61fb182b"
+    }
+  ]
 }

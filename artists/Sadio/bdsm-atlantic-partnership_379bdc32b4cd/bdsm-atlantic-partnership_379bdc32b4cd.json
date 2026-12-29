@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/bdsm-atlantic-partnership_379bdc32b4cd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Sadio - One Day We Meet.mp3",
+      "duration_seconds": 292,
+      "sha256": "60d8267b1d27239a390913ae0667f28c3581b1f8980a6ca799858e5b3acf0b21",
+      "fingerprint_sha256": "8740b71ee54156751942b5d663464f799610da25d8a5be7af95cc1d65bfa2c11"
+    },
+    {
+      "file": "02 Sadio - No More Useful.mp3",
+      "duration_seconds": 333,
+      "sha256": "3830959a8888997c312f8905fe1962e9da395f3627aa28a61ea1dd11194a31e1",
+      "fingerprint_sha256": "b4f045fe9a619e88ab5fddf8e72c74a6742684ba334c4cfa5b16a7e50c2c5e9b"
+    },
+    {
+      "file": "03 Sadio - Electric Cord Basement Bondage.mp3",
+      "duration_seconds": 532,
+      "sha256": "67aa74ec528d8a3296e450e9588cd5913050a362f27940546e1302047034526c",
+      "fingerprint_sha256": "78dd74624f22c7764a8434ab65b957487581dc4dc7a6b7dde361ecc53b51a006"
+    },
+    {
+      "file": "04 Prurient - Rape File.mp3",
+      "duration_seconds": 791,
+      "sha256": "af57b4bb70bb7089f9cc595808859900c436c195d09c9a9b1f865b31ed2368c4",
+      "fingerprint_sha256": "25ac76cf1feb87dc7f8c6d01748f584bc94236e1a0aa86cec542964e857c7c6a"
+    }
+  ]
 }

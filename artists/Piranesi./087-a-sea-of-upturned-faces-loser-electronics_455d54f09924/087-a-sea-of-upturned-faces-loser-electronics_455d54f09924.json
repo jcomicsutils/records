@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/087-a-sea-of-upturned-faces-loser-electronics_455d54f09924"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Sea of Upturned Faces. (Loser Electronics).flac",
+      "duration_seconds": 1147,
+      "sha256": "847105cb71e57a3aaec62858e256fb335ee53f0f3f4408f336091273124a3ce2",
+      "fingerprint_sha256": "455d54f099243a1ca661a160807251bbca812c841718f19cfa1c74fb8cc691e2"
+    }
+  ]
 }

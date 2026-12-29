@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/live_030a70e9c936"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Surveillance (Houston).flac",
+      "duration_seconds": 64,
+      "sha256": "b6ed11d996c0255c138a9b19b3c69d47b553d3cc381175e07b52fd4fb593df19",
+      "fingerprint_sha256": "e45883ef7c2c9453672064d4d43bf793e21d5964c4c16337ea8517918e5735be"
+    },
+    {
+      "file": "02 Metal Rouge - Surveillance (Austin).flac",
+      "duration_seconds": 469,
+      "sha256": "5b123480e92c13c9199b13f99e6c01f7f39eea13c62f9d4d0a33d2eedda83146",
+      "fingerprint_sha256": "44a3fbc127f5db8c4987be2f2e70aef61738215a6e032af7f56e15e9bf51a318"
+    },
+    {
+      "file": "03 Metal Rouge - Libation for the Gun God (Austin).flac",
+      "duration_seconds": 609,
+      "sha256": "f3184b5d8d640238ebe2cafaf5e7c5d58cbf87d3da753d1f86c3660e202f4a19",
+      "fingerprint_sha256": "e89e8b6a3857ed62b2ac63bcf00361c9dd10b8f24a3c60c74b14edf77f83f600"
+    },
+    {
+      "file": "04 Metal Rouge - Surveillance (San Antonio).flac",
+      "duration_seconds": 968,
+      "sha256": "61bd0052aa0671133a63be6068395c1d99f134488c9afa6dd4a5676c9c57d02c",
+      "fingerprint_sha256": "0399d976d2499e5dfe1e30b121e5dcdba35fd52af48b659a995a999fd357601a"
+    },
+    {
+      "file": "05 Metal Rouge - Surveillance (Tempe).flac",
+      "duration_seconds": 430,
+      "sha256": "e811e95051f2621e09102d7a421963ccf77fefd94a65b716ff05aeeb89f89dbf",
+      "fingerprint_sha256": "bdcf3d689773742cb1fcc370a22c458d69c0b023bf62cec02f55c802485a6810"
+    },
+    {
+      "file": "06 Metal Rouge - Libation for the Gun God (Tempe).flac",
+      "duration_seconds": 669,
+      "sha256": "434670e5b6c37f7c001ec03c0fe0bf60a84c844438ec96df36dc3f787a6dfa32",
+      "fingerprint_sha256": "3ef55391ab5bb471f45f1e751e672f1cfa3f833b6c4c35c289805bab263422dc"
+    }
+  ]
 }

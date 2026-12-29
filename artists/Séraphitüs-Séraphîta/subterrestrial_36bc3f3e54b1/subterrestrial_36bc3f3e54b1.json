@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/subterrestrial_36bc3f3e54b1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Subterrestrial I.flac",
+      "duration_seconds": 272,
+      "sha256": "d6ce2cbd71405e61226a3866cd54c705418047b1fdccb2f4edbb9595963d5733",
+      "fingerprint_sha256": "44493a74a0b509b2ac6ea3a4caf2a49d83cde92d73b7b3e69a81b2d38393af92"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Subterrestrial II.flac",
+      "duration_seconds": 329,
+      "sha256": "68bf5b36aacdd91919e69c7faf6f20efba4c7deb9c3c52aae2d4c934d13cf3d5",
+      "fingerprint_sha256": "dd5a77efcd463a4c8bb992f3a23a203f494b5495ea20c2fa321b84f5a398d0ba"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Subterrestrial III.flac",
+      "duration_seconds": 313,
+      "sha256": "eea9d4a3ac19e57aee5779f39c7869179dbe9f11714441922085ab50e5accfdf",
+      "fingerprint_sha256": "58db896a405474da4a39019d478ce3d8f96e321efeb402c940c316d02c1b2746"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Subterrestrial IV.flac",
+      "duration_seconds": 407,
+      "sha256": "75c0067e936fc027cc19405e971786f17118d7f504fc478708e8201501bc8160",
+      "fingerprint_sha256": "c45c166304d9a43c7958ad60cf65906e9471816c560f182107fb0bcef8fa2af8"
+    }
+  ]
 }

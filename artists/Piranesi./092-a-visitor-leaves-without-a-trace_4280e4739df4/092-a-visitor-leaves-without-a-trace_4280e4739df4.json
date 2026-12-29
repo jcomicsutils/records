@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/092-a-visitor-leaves-without-a-trace_4280e4739df4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Visitor Leaves Without a Trace.flac",
+      "duration_seconds": 1891,
+      "sha256": "fc5f429202a3f61042dfe2027eb220018b22e91ce903b14cc1541492c8a2b9c5",
+      "fingerprint_sha256": "4280e4739df4f13f02ca1439a95755ac5a0060751341816cd2adec9554f13543"
+    }
+  ]
 }

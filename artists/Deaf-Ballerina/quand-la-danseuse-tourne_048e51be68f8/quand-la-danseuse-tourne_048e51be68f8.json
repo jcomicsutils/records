@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/quand-la-danseuse-tourne_048e51be68f8"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Quand la danseuse tourne.flac",
+      "duration_seconds": 900,
+      "sha256": "0690a2cc52d28f370ce3fb6c6aee3ee5743d45d5ec661e0e8b334f067cf038fa",
+      "fingerprint_sha256": "048e51be68f892b8d017b4bf811577152d765de951e42e499d08b81db2499022"
+    }
+  ]
 }

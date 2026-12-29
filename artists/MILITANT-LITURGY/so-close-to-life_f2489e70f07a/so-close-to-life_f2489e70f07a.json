@@ -30,5 +30,26 @@
     "archive_org": {
       "url": "https://archive.org/details/so-close-to-life_f2489e70f07a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 veiled eternity - Veiled Eternity.flac",
+      "duration_seconds": 556,
+      "sha256": "ba13d6bf11ef014d8b6198592e1aaa8cbeb09f0f4687154ceb52ddfed7139338",
+      "fingerprint_sha256": "0ce096819d54fd2168aea5d368d5d1b828307fd0236b57973d12753828ca4280"
+    },
+    {
+      "file": "02 Scattered Castles - Veiled Eternity.flac",
+      "duration_seconds": 1491,
+      "sha256": "4415ba58408279e093bac46379efda3187ea8225a458769ed1b8eb413bcc6792",
+      "fingerprint_sha256": "eb1c2923b7561c49c79a5cec9f533f7516f1c611bc7694765d0a5263dc3ebe16"
+    },
+    {
+      "file": "03 Scattered Castles - Veiled Eternity.flac",
+      "duration_seconds": 426,
+      "sha256": "49036f5a31f54ac97fcc78b8562661ff7f7068dd54f16a460154d63007eba718",
+      "fingerprint_sha256": "577163431dd21ec4c39c47ffbb3da83b6bb790a5777e1202625eb431b783d739"
+    }
+  ]
 }

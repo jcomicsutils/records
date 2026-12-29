@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/quatre_1254e258f4db"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Quatre.flac",
+      "duration_seconds": 1800,
+      "sha256": "ae8e8822d3b98f95e94b5475ff663d4c175f62666c0bdf480580b0bb14feedac",
+      "fingerprint_sha256": "1254e258f4dba9295053dd29eb0cc0571efb60a075bdde674f19802e3403b311"
+    }
+  ]
 }

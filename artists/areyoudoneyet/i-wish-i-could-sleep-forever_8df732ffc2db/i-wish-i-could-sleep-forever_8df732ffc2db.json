@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/i-wish-i-could-sleep-forever_8df732ffc2db"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 sleep serene - 1.flac",
+      "duration_seconds": 245,
+      "sha256": "0be27a425efafe35fd3ca0157fd6e4ed0edb7ab37d616723784650e9f7becce4",
+      "fingerprint_sha256": "0b73112e4ce82e729f3b315bd23252398995d0f7df3bb5f7e797a9d2dd19575d"
+    },
+    {
+      "file": "02 sleep serene - 2.flac",
+      "duration_seconds": 174,
+      "sha256": "cb73b3d5a437fc98d97a6103d5823eba17c9a25e43569b618ff75bf4a84fdeed",
+      "fingerprint_sha256": "6f428b1fa07c4d8603643f828d11d10e70c46a35ab376d92a7ec4ce6b8f18f5f"
+    },
+    {
+      "file": "03 sleep serene - 3.flac",
+      "duration_seconds": 955,
+      "sha256": "f11a7191d7005d1159584281e37587419745065620e607ae11c4815232c1a6da",
+      "fingerprint_sha256": "cc031cf6f5aae076433cb9b56fe0e42cc3d18e31dfa6224bac790baa26ecde77"
+    },
+    {
+      "file": "04 sleep serene - 4.flac",
+      "duration_seconds": 668,
+      "sha256": "b120ad6eef2bdc7bdd12c8b087ec5a344e19e540112aa8ca57d847f84dccd97c",
+      "fingerprint_sha256": "09a3f6e01c8758689d8b29b0784e48098d9fcf8555b5a4bdb04ea42353811a25"
+    },
+    {
+      "file": "05 sleep serene - 5.flac",
+      "duration_seconds": 632,
+      "sha256": "b2d6e00c2795ebdc88956de12897367247c301d0616685c3189eab392b067889",
+      "fingerprint_sha256": "46113095195e82d168810ce3e532b1eb4187e7306e2796c6ec870b035e818f9c"
+    },
+    {
+      "file": "06 sleep serene - 6.flac",
+      "duration_seconds": 759,
+      "sha256": "9ab54ffc9e964139dba0b1cf0f94698fd4482a4fd18912fbcd7ded502b03c35e",
+      "fingerprint_sha256": "15231640b7e6148eccfdb4f617698d1189e9f9761b1e63665651b5f822ad722c"
+    },
+    {
+      "file": "07 sleep serene - 7.flac",
+      "duration_seconds": 1163,
+      "sha256": "4e56c69e3a77cb736dcad779daa5374573311fd4d721f08bc3193f471e2092e3",
+      "fingerprint_sha256": "ceffc7f7d08b5d45607de979bece96e9fcac474d123f735e7b20f20856ab6cbb"
+    }
+  ]
 }

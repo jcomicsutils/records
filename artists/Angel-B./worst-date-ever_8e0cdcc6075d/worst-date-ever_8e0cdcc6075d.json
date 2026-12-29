@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/worst-date-ever_8e0cdcc6075d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - Worst date ever.flac",
+      "duration_seconds": 2727,
+      "sha256": "503bcc572e34e0cb541b8d3d8b65fcf33ab00d667b5632d7a9bdbf8c6ff11ac6",
+      "fingerprint_sha256": "8e0cdcc6075dd54c109278a030b916bd89aff092441b58e6f171edf2969307ee"
+    }
+  ]
 }

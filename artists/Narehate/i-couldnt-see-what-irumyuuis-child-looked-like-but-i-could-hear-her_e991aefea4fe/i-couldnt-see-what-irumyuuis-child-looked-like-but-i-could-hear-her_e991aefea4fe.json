@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-couldnt-see-what-irumyuuis-child-looked-like-but-i-could-hear-her_e991aefea4fe"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - She was screaming out with her whole being about the regrets of her countless siblings, about how her.flac",
+      "duration_seconds": 3000,
+      "sha256": "e2adc5426fac3c0d9b320aff333778abf65f3470778d4b22fd04cf396c742a6f",
+      "fingerprint_sha256": "e991aefea4fe0e12c23345047fc5342909d5403faa9f2161587dce0e6e8a0d5e"
+    }
+  ]
 }

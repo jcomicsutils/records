@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/blood-brothers_76d90262aa8a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient Alberich - Beating Brass Plated Steel Red Plastic Death Masks.flac",
+      "duration_seconds": 679,
+      "sha256": "04768be380fe9d09ad6f10f995892f64b448656ed95f327d2d5b581ec375acf4",
+      "fingerprint_sha256": "6d642ce3d92768beead9d3fd8e5c31af30ab4b29e5d327ca2d00f8ba7878191c"
+    },
+    {
+      "file": "02 Prurient Alberich - Young Athlete (Round-Mouthed Jug).flac",
+      "duration_seconds": 474,
+      "sha256": "64dc1422f4af1f67c37e4cb743804b121efca3e5e7dfb60483c769d4dec843b8",
+      "fingerprint_sha256": "9de767846d69076b20a11582a36ac6d554e9b8f59d909276da94bf0e3cc20f53"
+    },
+    {
+      "file": "03 Prurient Alberich - Porn Companies.flac",
+      "duration_seconds": 523,
+      "sha256": "313e5eb3c516cf52bd7ae29aa79847ad5c604a96fab61db8f64c852088bdd6ff",
+      "fingerprint_sha256": "2e069bfda7c58d4b9a81f44bd5b31140c312c231e3dd372e7960fbb91f699558"
+    },
+    {
+      "file": "04 Prurient Alberich - Decaying Linoleum Headquarters.flac",
+      "duration_seconds": 384,
+      "sha256": "07e26d04d5aa4525199cd34e6431621cb23180eff53469adb69e4f641fd2403e",
+      "fingerprint_sha256": "eba059a2b52e1e11f2a7d6ccf38cb36562d4758b95d3a759904d6a19c44af175"
+    },
+    {
+      "file": "05 Prurient Alberich - Human Shield.flac",
+      "duration_seconds": 356,
+      "sha256": "8b95bee9f27c50b925bfbbaa9c7ebc9385e0b55970792a4e93b9926cba7ca7ea",
+      "fingerprint_sha256": "7564eaf33f9415d155072016d390a9aff4e4fada13b99ed8c1b1310ae2ffff61"
+    },
+    {
+      "file": "06 Prurient Alberich - Prison Blue Uniforms.flac",
+      "duration_seconds": 470,
+      "sha256": "3fde598985879b8544ad42b005aa77b376a91ae9189c5d419ea9598d6ead8fad",
+      "fingerprint_sha256": "71682b4e5fb081479f0f56400f4de1b899cdacc8096ced6edff0cb3cfb56893a"
+    },
+    {
+      "file": "07 Prurient Alberich - Bomb Repeat Bomb.flac",
+      "duration_seconds": 516,
+      "sha256": "9f4171d0496949c76833ce435db39c6fadb863d27a2f30b8ff4b508722f646c5",
+      "fingerprint_sha256": "d71268bf4f93c8b2cc1ca45423ad811ae6c74259b0d74970650650b77af7a66e"
+    }
+  ]
 }

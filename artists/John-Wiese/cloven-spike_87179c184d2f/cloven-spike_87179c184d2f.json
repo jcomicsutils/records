@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/cloven-spike_87179c184d2f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient John Wiese - Cloven Spike.flac",
+      "duration_seconds": 296,
+      "sha256": "6167a05f0bbb34dbc7c2d09300f8c5f272736b98d366ac3bd0d83f5327839a1b",
+      "fingerprint_sha256": "87179c184d2fc51781eb68ad5b881484ae022cfed349fcd46623e2e8dbd0667f"
+    }
+  ]
 }

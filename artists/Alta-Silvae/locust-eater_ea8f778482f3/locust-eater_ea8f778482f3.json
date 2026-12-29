@@ -36,5 +36,68 @@
     "archive_org": {
       "url": "https://archive.org/details/locust-eater_ea8f778482f3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Alta Silvae - Dreams of My Own.flac",
+      "duration_seconds": 232,
+      "sha256": "16428a8cd8eb74d000befa859afb2620169c8fff35e04bf189aa528674085720",
+      "fingerprint_sha256": "45d7c409812dae232f56d6b10a18ae7ea3beea1b423a505c35045d8c369ad5b5"
+    },
+    {
+      "file": "02 Alta Silvae - No Warning.flac",
+      "duration_seconds": 164,
+      "sha256": "9780e3ac4d6e986bc1ba3e9716d4be98a205bcb335648a677495dfffc9f840df",
+      "fingerprint_sha256": "5e9e16b6902e08e5761f60864ffd6ab0e90a16400fce8d787e99e327d97e9312"
+    },
+    {
+      "file": "03 Alta Silvae - Locust Eater.flac",
+      "duration_seconds": 158,
+      "sha256": "61f6b8194d16c737b160cdeaa7e5ee60fa73a0ee8ba6e9fdbbbb6e1f21fe2f3f",
+      "fingerprint_sha256": "1d9124336599505cd07b4ba90557919c4e105792e93433b5d366043abcdefcc9"
+    },
+    {
+      "file": "04 Alta Silvae - Lost Signals.flac",
+      "duration_seconds": 199,
+      "sha256": "ce7dc59696497b20c19d3212fcf2cb09ffe31ec6d4edaf9e4f0e8422464de2de",
+      "fingerprint_sha256": "30b9425a182aed3984086530f84d2563efe57439006c163a3ff9d888dae4c918"
+    },
+    {
+      "file": "05 Alta Silvae - Today I Feel.flac",
+      "duration_seconds": 180,
+      "sha256": "16fed028edb2a547a8795326a132161693c0485e2c3d90449ceaf891da76647e",
+      "fingerprint_sha256": "65c0a55eaa2cf7bb4d214abc0e5e9195cdecd336aaed5918dcf3fd19419c291b"
+    },
+    {
+      "file": "06 Alta Silvae - Simply Feral.flac",
+      "duration_seconds": 215,
+      "sha256": "0572a6f8fc00453094fb355bc218a99458f613ee0631592ce97f11e9d2fbeba3",
+      "fingerprint_sha256": "73a2b5359479cca4c9b37f409f4251943a17a0dc9033a8669c04e48eb95ed514"
+    },
+    {
+      "file": "07 Alta Silvae - Bitter.flac",
+      "duration_seconds": 181,
+      "sha256": "0ea0849b33c7a24d54e376a7bd62049b55f5c5bf95b41d95421b3948474b8686",
+      "fingerprint_sha256": "43f968f5505465d23735f1c6aaff94038fe9d199a2eee02da1f1f7bfcf463a86"
+    },
+    {
+      "file": "08 Alta Silvae - Boomerang.flac",
+      "duration_seconds": 64,
+      "sha256": "9ec05e03306123cca185deb9cfae82d23331688a82b568954ba3e516a15b0099",
+      "fingerprint_sha256": "21d2658ca0992479dce410a66aac84ec4ba71601838e0b2ec0cc0462fe0485ac"
+    },
+    {
+      "file": "09 Alta Silvae - Katastrophe.flac",
+      "duration_seconds": 250,
+      "sha256": "985d6854636cae474a2b1792758174f9eed9c84d269e4c5013bb9b7e217afb3e",
+      "fingerprint_sha256": "51e2e37709743aa691e65faf3543ec1be4bb82520a0cbab1acd45db0f956062e"
+    },
+    {
+      "file": "10 Alta Silvae - The Shape.flac",
+      "duration_seconds": 222,
+      "sha256": "8b003d604a9a64f703a946e7a4be93ed2c0792c4bded62f8b1f2c5f1cc5ddc4c",
+      "fingerprint_sha256": "6d4520c383186bccbe752f6e6aa11512fa58830fe60676a0310cd83406b06a4f"
+    }
+  ]
 }

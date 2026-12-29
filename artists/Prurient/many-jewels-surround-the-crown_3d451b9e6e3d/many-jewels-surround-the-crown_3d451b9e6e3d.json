@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/many-jewels-surround-the-crown_3d451b9e6e3d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Many Jewels Surround the Crown (The District).mp3",
+      "duration_seconds": 227,
+      "sha256": "6121089d519a1d92ed5ba9ae4059bee53d414d15f750e4c4807645547b75d86f",
+      "fingerprint_sha256": "19ef7f973a03e98f73c4ca2027995b98b2408d97e646e5944f6529c8bf22771a"
+    },
+    {
+      "file": "02 Prurient - Many Jewels Surround the Crown (Instrumental).mp3",
+      "duration_seconds": 208,
+      "sha256": "5ba7a4e87317c55b72f57fccbf8f8319eba5fd6adfed0e7528d0dea553af985f",
+      "fingerprint_sha256": "dbe48fdbc25dd97f9ed72a0fb6c8acae9677e9a2a73f7c6a92da5e806e4db5e6"
+    }
+  ]
 }

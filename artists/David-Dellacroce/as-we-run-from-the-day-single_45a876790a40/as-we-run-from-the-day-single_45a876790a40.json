@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/as-we-run-from-the-day-single_45a876790a40"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + David Dellacroce - As We Run From the Day.flac",
+      "duration_seconds": 152,
+      "sha256": "5a7fcb0fa715320f966f0b219375bb00b188ba7f8db6af369d44f86aa1e33a1e",
+      "fingerprint_sha256": "45a876790a4095e9b431bf71f8220c790785564bbb2e58138b3eaaf2b4d9ceef"
+    }
+  ]
 }

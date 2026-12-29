@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/076-studies-on-slow-decay-the-sacred-rites-of-rot-and-revelation_eea818566e81"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Studies on Slow Decay, the Sacred Rites of Rot and Revelation.flac",
+      "duration_seconds": 1627,
+      "sha256": "0ea9d452212019bb712effcc28e69700a0b6aaeba5a85c412c202c3c552ccab7",
+      "fingerprint_sha256": "eea818566e81e694854df7a0244948d3043957596842d5c17cb05d5826c524a3"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/pigs-with-no-specific-duties_5c26d6894df1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - There Is No God and Mary Is His Mother.flac",
+      "duration_seconds": 2570,
+      "sha256": "9d6accd302e20c9c81a8c93f2e26dedf4f7cff2ed147acab67ac57b1a5503ca7",
+      "fingerprint_sha256": "5c26d6894df1db24c75de92647761d94b9527cdf2a1d868bcf995c86f1abd79d"
+    }
+  ]
 }

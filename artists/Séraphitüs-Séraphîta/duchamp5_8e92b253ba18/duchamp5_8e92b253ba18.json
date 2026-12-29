@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/duchamp5_8e92b253ba18"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Perspective 1.flac",
+      "duration_seconds": 300,
+      "sha256": "a09ca09455a0b3232199e50a9ac8ceaf6c9312b8a48d95d1f9ab1b7b53b27405",
+      "fingerprint_sha256": "577218e30b1c2e97b75fb8bc8ee95a24b31979913988db9667afac873de3c899"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Perspective 2.flac",
+      "duration_seconds": 301,
+      "sha256": "3a23a7e4349388d4d4669d1c983a523059a87cadf2f794bc2a61fdc5dd522e49",
+      "fingerprint_sha256": "a65d424db19144dbb6bdf4e3fea3a2aabd5d44d42136d20491bb074f18428118"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Perspective 3.flac",
+      "duration_seconds": 300,
+      "sha256": "b12ece9ee8bed3273bf8980e7a85c883e1e3d4f83cda888035f8ed536c0dfacb",
+      "fingerprint_sha256": "a0d32d1eb3cb14ba08b132b575afe409f416974e0913887e3c4fec33321f72ae"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Perspective 4.flac",
+      "duration_seconds": 300,
+      "sha256": "4a3987c73fc89899dc46861117d44bd572ddce148367c478361cb9ee05f84670",
+      "fingerprint_sha256": "154c0a1b4b410d2bb12f0fddb252dbbcdf6477b295cb2dc8bb6a6c36084ce795"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta - Perspective 5.flac",
+      "duration_seconds": 300,
+      "sha256": "128be4f2a75c8ff631b44ef68a87b44de529404a581a8ced0c7b5094c49b5461",
+      "fingerprint_sha256": "f8533953b35e32094928bf1fd25eadd30ab90bf2101ccd9732fa3bc045c8f877"
+    }
+  ]
 }

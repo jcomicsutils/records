@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/conversion-preaching-and-the-martyrdom-of-saint-longinus_ce8ac03438f4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Desert Fathers - Conversion.flac",
+      "duration_seconds": 1260,
+      "sha256": "c8e9f1c9a00645db53ad9abd66cee136c5e213445a6afec4980429797e27d371",
+      "fingerprint_sha256": "b99e3f9902086bef647e2cfaacf82da53c32e0fa8792246e6917a5dbb72715e7"
+    },
+    {
+      "file": "02 The Desert Fathers - Preaching.flac",
+      "duration_seconds": 1261,
+      "sha256": "b17c59bf2940e406644df265ff5ff7947271b84404dc815a0bcee200937640af",
+      "fingerprint_sha256": "85aca5209b53a327fb97045a6671accbd3974eb40350440160acd0befcc4b6e4"
+    },
+    {
+      "file": "03 The Desert Fathers - Martyrdom.flac",
+      "duration_seconds": 1260,
+      "sha256": "6012530ce01b6dbf3af8e521f86681b982a3307f80a71ed8c36605c49832cb9d",
+      "fingerprint_sha256": "c45936600fb92bb032905b8cbc49765c7f7476033be9d8523d6fab54971fea0d"
+    }
+  ]
 }

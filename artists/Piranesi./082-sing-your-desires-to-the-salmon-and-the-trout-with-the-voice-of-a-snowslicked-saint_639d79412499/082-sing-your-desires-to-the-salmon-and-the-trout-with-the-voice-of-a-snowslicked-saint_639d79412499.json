@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/082-sing-your-desires-to-the-salmon-and-the-trout-with-the-voice-of-a-snowslicked-saint_639d79412499"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sing Your Desires to the Salmon and the Trout With the Voice of a Snowslicked Saint.flac",
+      "duration_seconds": 2569,
+      "sha256": "8811454c1ab43c18f4300b239b19b0cd77988446b1b01488dbaba77803f2a6c4",
+      "fingerprint_sha256": "639d794124994aca853de95349d21ae8885fcdd6bd1edbc2fb86c32bb4850aee"
+    }
+  ]
 }

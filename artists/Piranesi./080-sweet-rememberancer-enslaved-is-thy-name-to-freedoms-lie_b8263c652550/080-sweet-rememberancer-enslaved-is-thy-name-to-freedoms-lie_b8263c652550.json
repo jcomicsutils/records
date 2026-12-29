@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/080-sweet-rememberancer-enslaved-is-thy-name-to-freedoms-lie_b8263c652550"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sweet Rememberancer, Enslaved Is Thy Name to Freedom's Lie.flac",
+      "duration_seconds": 804,
+      "sha256": "bf6be07ee57c1fd79e79bc38e9495888edaf3e4d1c9dedb27b4c1e2e32877481",
+      "fingerprint_sha256": "b8263c652550c6e3711ac085a98413923926c1363939f22064abb4ead559c4ce"
+    }
+  ]
 }

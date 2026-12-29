@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/outflow_c8d7fc130932"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Outflow.flac",
+      "duration_seconds": 2455,
+      "sha256": "c4259c623cc9fe81c0d1cc9c71e4fec9763f0ba330846181efad86ea4f0687b5",
+      "fingerprint_sha256": "c8d7fc1309326be06efa7486673ee20d823118c347da8d4fd70e06fdd263da05"
+    }
+  ]
 }

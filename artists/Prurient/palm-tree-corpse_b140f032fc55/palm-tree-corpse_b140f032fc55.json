@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/palm-tree-corpse_b140f032fc55"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - People Dressed in Disguises.flac",
+      "duration_seconds": 310,
+      "sha256": "a38ad9b95a92f984838883a07ae3393900242533c10594284b414d70c1608e63",
+      "fingerprint_sha256": "4e1abfe2727ebc1dd7a99c6d3c3210719015cffab368c6194b0e54dc4ac9ba30"
+    },
+    {
+      "file": "02 Prurient - People Wear Masks.flac",
+      "duration_seconds": 286,
+      "sha256": "3bc06db3d897c0a669d7e56e6a925392b74792f6e080d6ea1e79a007a36ffd7a",
+      "fingerprint_sha256": "c8734d673e115b14fed4decbe0a38d28609ac778a33d099e2a512752e43f36fe"
+    },
+    {
+      "file": "03 Prurient - Decorated With Roses.flac",
+      "duration_seconds": 310,
+      "sha256": "be288d49810ad66a957ac60dd58940eed4e0035dce0e7b1bcabfeb3b2ea0d90b",
+      "fingerprint_sha256": "7921a8389663d07f3b3ac92f5a5d3cf3f9150e8682c40108542604aae9810b0e"
+    },
+    {
+      "file": "04 Prurient - Taken to the Brook and Washed.flac",
+      "duration_seconds": 303,
+      "sha256": "4ca42001778534a315f419a96c912487054c023433015283a275d8916ad5637d",
+      "fingerprint_sha256": "c645440212ce878c940669e007d07a93b0a95d6ab3ba5b4aa5522463258fe39a"
+    },
+    {
+      "file": "05 Prurient - Severed Penises Beaten Against Her Statue.flac",
+      "duration_seconds": 311,
+      "sha256": "bb7c743bcf4ac43e51087bd386297cb8a37763341e55d6ac5b02e1c3f5d63737",
+      "fingerprint_sha256": "128db3cc708d8b1dc40fd474eee3a54cf0486fe1aeafebf0edcec8258a364926"
+    },
+    {
+      "file": "06 Prurient - Music and Dancing Ensued.flac",
+      "duration_seconds": 311,
+      "sha256": "710e9c190d8dfbd567b867e6d4de825dc708c4d36fc98ab8cf77b1e8925cfb80",
+      "fingerprint_sha256": "66590a97607e7b7e4bac467c6a80faf16a10ad75ef4867d3d537bf18b4693635"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/model_58302c617d28"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Romantics.mp3",
+      "duration_seconds": 1888,
+      "sha256": "19fbb852c9f21ea1048385378b76bf655f6dc616e870c6def8930ecf6796e61e",
+      "fingerprint_sha256": "ebd58d5e1a7315ee3aca6724b4ff79b01c08c9f29ca0c47bfc94491dec222bbe"
+    },
+    {
+      "file": "02 Prurient - Confidence.mp3",
+      "duration_seconds": 1771,
+      "sha256": "f8be3fa1dd0066d434dbfb937bc81c290d211046d90c40f10bae1041e33223ee",
+      "fingerprint_sha256": "0bc87e098240660aa77cb07bef7f9d8b157336751a0e8240c306930bcf5707b2"
+    }
+  ]
 }

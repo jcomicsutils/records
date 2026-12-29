@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/one-bad-day_1fa26892baf9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - You’ll Find Me by the Shed.flac",
+      "duration_seconds": 2730,
+      "sha256": "35c679a13eca3f228094cc5de828d8b899a1cbce8008d782681fe5a554a59585",
+      "fingerprint_sha256": "1fa26892baf9a303a1d179068c24ef5251d335535a7b086f1a70c4584d59b1d9"
+    }
+  ]
 }

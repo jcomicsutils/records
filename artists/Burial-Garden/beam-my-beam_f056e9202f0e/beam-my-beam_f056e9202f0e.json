@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/beam-my-beam_f056e9202f0e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Beta Las Vegas.flac",
+      "duration_seconds": 3046,
+      "sha256": "f667ef2b25a24f0c051cfdbf685f8990d8a580b8f0e3bc5e17937dade866f658",
+      "fingerprint_sha256": "f056e9202f0e8ba0e7815eb9a2a6b831360b7371d3247c26b6b1efe5cd824f1e"
+    }
+  ]
 }

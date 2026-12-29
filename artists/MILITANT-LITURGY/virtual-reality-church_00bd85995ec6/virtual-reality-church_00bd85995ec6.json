@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/virtual-reality-church_00bd85995ec6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rave Exorcist - Cybertheologist.flac",
+      "duration_seconds": 425,
+      "sha256": "4c49c08f8d5ec6d007441bdc6946e2af5256b8de06e8695d86132bd812e01355",
+      "fingerprint_sha256": "160c74b24e4743be5982b6476befd213da67695a4b2a45cee0640ee253179b07"
+    },
+    {
+      "file": "02 Rave Exorcist - Virtual Reality Church.flac",
+      "duration_seconds": 450,
+      "sha256": "3610360943aa8f7cff30fcdc508796f8244424b66c63fb5b1247c3ddb94ffacc",
+      "fingerprint_sha256": "b33b5929e422bdf43d1ba5f1b41a9c10d0986f88c3ae609cf50b4d2b5957d931"
+    },
+    {
+      "file": "03 Rave Exorcist - Confusion {Physical Shell Splitting Mix}.flac",
+      "duration_seconds": 134,
+      "sha256": "ff1a4321bd042728f064794b908b3903980a2db0b02e3ed364d475129a0faaa1",
+      "fingerprint_sha256": "ecdf286c41a3ee71aab0708f6dabedeec5058829531c9dd9667fbbb5719ced03"
+    }
+  ]
 }

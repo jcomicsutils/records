@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/targeted_abdf9e8312dd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Manikin - Targeted.flac",
+      "duration_seconds": 1440,
+      "sha256": "b1f301c86e8ceb80db44f94977ad8f86cf4dfa8d2002d9a20cbf233d4ab1b07e",
+      "fingerprint_sha256": "abdf9e8312dd0aeaac98793f8b3eacc7e80e4d28d6674ed08b829a3297344527"
+    }
+  ]
 }

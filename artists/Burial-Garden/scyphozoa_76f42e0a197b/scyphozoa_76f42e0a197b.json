@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/scyphozoa_76f42e0a197b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Scyphozoa Pt. 1.flac",
+      "duration_seconds": 2076,
+      "sha256": "0507bb23a0476e0ebf3e560db10fc14708a5453360d02039cb8e37f7a2b4a091",
+      "fingerprint_sha256": "1ee55c2dc01befb5a70c7d17390c66fa8f97b4aaf939112dfcd8f014e60c12be"
+    },
+    {
+      "file": "02 Burial Garden - Scyphozoa Pt. 2.flac",
+      "duration_seconds": 900,
+      "sha256": "7ca466a42f9832650e942f920cf3776ff621639a7d8255d59c6982cf25b4e934",
+      "fingerprint_sha256": "ae8960e0ffa991430bc1ad1e1e6b161a9cf35b513ff2fa047b8f371aab3d6093"
+    }
+  ]
 }

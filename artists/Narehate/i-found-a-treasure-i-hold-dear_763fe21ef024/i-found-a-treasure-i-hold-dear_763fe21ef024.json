@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/i-found-a-treasure-i-hold-dear_763fe21ef024"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 4686,
+      "sha256": "9b1863dc6337413dba341edd93d2ad84c1f15a51bcc81cb5fc7cf42be3e80cf7",
+      "fingerprint_sha256": "763fe21ef024a1bb6ac5771fe98ee9d706343c3e0a193b2221380a733fbc5115"
+    }
+  ]
 }

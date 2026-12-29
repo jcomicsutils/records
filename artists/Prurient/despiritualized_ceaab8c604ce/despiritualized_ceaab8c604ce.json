@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/despiritualized_ceaab8c604ce"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - The Other World.flac",
+      "duration_seconds": 310,
+      "sha256": "4719d48bb322f1d2dd036c8f401f345fb41a954408aa90d063f2af5278383d51",
+      "fingerprint_sha256": "7d6e12eb67f8532bf9eeb1dd1854f698c56e1257899bb4c0f24b9f8bdb09560a"
+    },
+    {
+      "file": "02 Prurient - A.K.A.flac",
+      "duration_seconds": 310,
+      "sha256": "4305a52e39d618934fa90fdc803352ceae1914bb80f10d27e62f7f9e9d3fd947",
+      "fingerprint_sha256": "193ce215b0a4057c428c062a156987b3826c8dc0bdbd7f653ffed73a479aa186"
+    },
+    {
+      "file": "03 Prurient - When Different Worlds Collide.flac",
+      "duration_seconds": 308,
+      "sha256": "2df633258dae62d65583aefa2ba3506c002966893034f9999e53f6d10af17e03",
+      "fingerprint_sha256": "cac61d5f345e0e8730e496480e28f25e7e30cce11646c99aa61bc0cef881f1eb"
+    },
+    {
+      "file": "04 Prurient - Closing Arguments.flac",
+      "duration_seconds": 308,
+      "sha256": "992ebc68003b71b59b9b3e876c312856fc1db67b2a8ca4841d2ec5030dbf8983",
+      "fingerprint_sha256": "d65b8a391504155ce05d278137fa0a100d4ba8700528cf991522b7a38f3acafd"
+    }
+  ]
 }

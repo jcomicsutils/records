@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/via-dolorosa_f6c593ec6639"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 KOLLABORATEUR - In Nomine Nihil.flac",
+      "duration_seconds": 254,
+      "sha256": "655ca5f8d8220df5b073c4a518e2dbb05ccb0c396f611e189d6f6b248067a91d",
+      "fingerprint_sha256": "dcc909e11ecf0f4671580374d910b46d4aa8d501b4eb96186358246f4085ca2d"
+    },
+    {
+      "file": "02 KOLLABORATEUR - Sin Remission.flac",
+      "duration_seconds": 252,
+      "sha256": "8288f256d41f562e317da99fbe379c79d8de348fed75750048ad8cc73c35ad39",
+      "fingerprint_sha256": "f9df305d47c8a9148e8c330c063f3b9318aa3c196b33e90d694f32e07c6d3eca"
+    },
+    {
+      "file": "03 KOLLABORATEUR - 14 Cruces.flac",
+      "duration_seconds": 370,
+      "sha256": "a3e6e98101000af0b8b6bec7ac4a251cf02a48374f3b73b25dda93bba786a2b2",
+      "fingerprint_sha256": "662ed11942cbca8ab1248d996ab099a95b7053318a7cc7a7991ecfddb87d896b"
+    },
+    {
+      "file": "04 KOLLABORATEUR - Tanatocracia.flac",
+      "duration_seconds": 267,
+      "sha256": "d062362e1ed2ae56535c4bcf951f5cff36116010c85ca338aafe8244fa796fc4",
+      "fingerprint_sha256": "64ec0ee95ee70583698c027349928c8b8d7de34cb73f2f429508006b5110a074"
+    },
+    {
+      "file": "05 KOLLABORATEUR - La Caída de los 9 Coros.flac",
+      "duration_seconds": 252,
+      "sha256": "d5f220ca40b2a209484c183698a2780e7cb54bd2cddcaf10f8986f77dc35694f",
+      "fingerprint_sha256": "bcadd6b454bfd1f09f81537a74c2731facb0bd2d93aed007f182b759b4d9e2d7"
+    }
+  ]
 }

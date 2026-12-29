@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/70th-love-song_a0491a84f697"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - [untitled].flac",
+      "duration_seconds": 3424,
+      "sha256": "1c3e00543f1aee5e8d8ab646a83709829f468492ac24e8d46c2b37b90638706e",
+      "fingerprint_sha256": "a0491a84f697643997ad7b35d306c8e49aca64983be0e0f815b8b8358fca9ffc"
+    }
+  ]
 }

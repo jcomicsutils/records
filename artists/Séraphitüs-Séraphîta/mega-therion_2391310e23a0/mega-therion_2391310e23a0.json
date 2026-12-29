@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/mega-therion_2391310e23a0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Mega Therion Part I.flac",
+      "duration_seconds": 339,
+      "sha256": "07fba90e224cf8a9c0e3ccc9f94737614365af36ff7930c413f68aea6aac58ad",
+      "fingerprint_sha256": "86a54c3952a2702ba97a9cd9cfbb7bb1f93d5352d5e5e6eb71d628ba8f9234f3"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Mega Therion Part II.flac",
+      "duration_seconds": 353,
+      "sha256": "d065648e6aebdd2e2273f8f24170500ce312ec957c8cf96139d65acd968d63fc",
+      "fingerprint_sha256": "ae8deecad821dfe459f11fdf0156de53260fd2b2a00dd9d75ff62c238203b4e6"
+    }
+  ]
 }

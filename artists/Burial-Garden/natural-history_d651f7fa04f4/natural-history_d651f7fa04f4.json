@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/natural-history_d651f7fa04f4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Natural History Pt 1.flac",
+      "duration_seconds": 2389,
+      "sha256": "241f32f44d0641336226a8c08c0f08e74c2c5a7345ed514b69d18caaf7c96957",
+      "fingerprint_sha256": "5a38d6d746a86b3b555dab2f3d920413f32c5446407f565a296917ce0dd66dd0"
+    },
+    {
+      "file": "02 Burial Garden - Natural History Pt 2.flac",
+      "duration_seconds": 2207,
+      "sha256": "b6184ffecedd5b74c4f4a43e6de5e5cdce40909e94ac1390b5223006ce961721",
+      "fingerprint_sha256": "eac17fafa6d32bcf2a51105e4a2210fef07f9a05a5f571ee1d2e9f4ea1982825"
+    }
+  ]
 }

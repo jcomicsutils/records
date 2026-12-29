@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/first-winter_7478056eab6d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 蟻獸 - I.flac",
+      "duration_seconds": 822,
+      "sha256": "1720f448e4263744eb28cbcd5c5fc38b04cc23c41de360ea25e340219ecabc87",
+      "fingerprint_sha256": "64b653e34ad029892585e74197d55d2ea33cf054fa59198c375541c183d3a923"
+    },
+    {
+      "file": "02 蟻獸 - II.flac",
+      "duration_seconds": 1326,
+      "sha256": "d3456f277a78922f46a9fb0d0876766998b861cd053421cf90d05d1509d91dc1",
+      "fingerprint_sha256": "995a2a18318694d42248da9e7ff8bac3f30f4c0dc3f684e957629187d2c4fc3a"
+    },
+    {
+      "file": "03 蟻獸 - III.flac",
+      "duration_seconds": 1326,
+      "sha256": "35d028cb1c0fba4ae685c73605b45592d4874500d7e90d985572d2c057affd55",
+      "fingerprint_sha256": "46ddcf18c4956e2a7d0f5359c818e461841b3f025513b4f25cab267ebc6a477b"
+    }
+  ]
 }

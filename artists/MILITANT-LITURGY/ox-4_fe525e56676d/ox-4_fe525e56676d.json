@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/ox-4_fe525e56676d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - 4.1.flac",
+      "duration_seconds": 171,
+      "sha256": "690de58af21cbf3737ff84b853cc0b341b754048eaa9e011d9ac0ee1d11d28d1",
+      "fingerprint_sha256": "c465089e538e73ed705648d9cc1de3e6445301c69a20b1fe00641761f12bd9d7"
+    },
+    {
+      "file": "02 Contrite Heart - 4.2.flac",
+      "duration_seconds": 205,
+      "sha256": "da671f959cb6255b2ad424f8b6a3b76492b2c6f722fc3512e126faf3d885683d",
+      "fingerprint_sha256": "1a9de1f7d0f5cef5c05f9bf990f591fcca776e108bb9529c7f4986b2adebc5cd"
+    },
+    {
+      "file": "03 Contrite Heart - 4.3.flac",
+      "duration_seconds": 307,
+      "sha256": "f19940802d7fd1ce80be116e7332e82a84d13c72e72278f0c532bc7bd729a314",
+      "fingerprint_sha256": "a7a2fffd54fc06fa03368bf763e91b20ccbed38f9cbd4a3d310591d5e7850f6a"
+    },
+    {
+      "file": "04 Contrite Heart - 4.4.flac",
+      "duration_seconds": 237,
+      "sha256": "072897bc0a1f646b15f78e44ca170f7c5eafbd700f579fb87238bd21f29769c2",
+      "fingerprint_sha256": "627f483236807e16117fb8b2c5de81513d7ea15d39f849264b20dc3c0a9e6194"
+    }
+  ]
 }

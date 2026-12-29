@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/life-after-2_a90d232c9b7b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Aubade - Time Stopped on the Fifty-Sixth Second of the Thirty-Third Minute of the Fourth Hour of the Twenty-Second Day of the Sixth Month of the Year of the Horse.flac",
+      "duration_seconds": 378,
+      "sha256": "555e9ec69fbfb99eaa6e6139175d3e5a64a2a7732a6ae7340f0f30592df17c8a",
+      "fingerprint_sha256": "5d24195268d072d02ebf8fb0e6ea1f7b1b93575d30e603117825bc26a782d17f"
+    },
+    {
+      "file": "02 Aubade - Child Soldiers.flac",
+      "duration_seconds": 366,
+      "sha256": "9dfd802ac0698ea5bacb33cff90f648529bdab990da28245940dd0995b9552a0",
+      "fingerprint_sha256": "4fb2a258fb94dd6a907e58f53d00c5d2de74aa8ec17a4e1644979f9e29f0c3d4"
+    },
+    {
+      "file": "03 Aubade - A Box That's in Constant Pain.flac",
+      "duration_seconds": 388,
+      "sha256": "da0267d121adee2e6bbf91d94f9fb8622c43c093080c4408e46c215b0b51b196",
+      "fingerprint_sha256": "9968459b5541ec9440a259688be2128a4516646fa6b984026992bfebdf61a840"
+    },
+    {
+      "file": "04 Aubade - Pirate Software.flac",
+      "duration_seconds": 434,
+      "sha256": "23459ad66c0aea185fec9f7a579f45f3fe67fc3e07a545664fc93ad5b0b54727",
+      "fingerprint_sha256": "94842b84d6009c8c4064dfd8f6479648f301d2ffd4c349fafe30b94a36cc3b57"
+    },
+    {
+      "file": "05 Aubade - The Home Depot Suicide Supplies Shopping List.flac",
+      "duration_seconds": 576,
+      "sha256": "f728f4fb76e6b9848ee55094c84f6002b7cad8a2974a77d738693866a97468fc",
+      "fingerprint_sha256": "c395fe3a8e6307876cd4676659d392054da6f87990cbe6144c294ef4645914c5"
+    },
+    {
+      "file": "06 Aubade - Try Worrying About Someone Real for a Change.flac",
+      "duration_seconds": 1052,
+      "sha256": "bb5ea478c8653e40575c4dc1a5300f37c03c8a22b3690ee68706590f3bbb3d30",
+      "fingerprint_sha256": "21c7c2eb7bfd0a8c0bf6d116607f1522f1c639021046b5de10c29682bf43e8f3"
+    }
+  ]
 }

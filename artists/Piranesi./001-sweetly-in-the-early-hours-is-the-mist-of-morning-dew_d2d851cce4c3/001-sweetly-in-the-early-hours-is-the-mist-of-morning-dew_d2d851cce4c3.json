@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/001-sweetly-in-the-early-hours-is-the-mist-of-morning-dew_d2d851cce4c3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Sweetly in the Early Hours Is the Mist of Morning Dew.flac",
+      "duration_seconds": 17084,
+      "sha256": "bf9c76a04f1e151003260e4fd25b4fbd44010bb483b5e2655f0a096041f3a61b",
+      "fingerprint_sha256": "d2d851cce4c31d1bc2b083137d2505291ad0867c07e1b44f86a2484a2606427d"
+    }
+  ]
 }

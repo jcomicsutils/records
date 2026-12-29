@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/096-hidden-words-of-flowers-carried-by-the-breeze_30b9f48297c4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Hidden Words of Flowers, Carried by the Breeze.flac",
+      "duration_seconds": 2132,
+      "sha256": "92b7c55f268b13ccb418d167a143b43d4a72766194b326cee6051fe6507f7c45",
+      "fingerprint_sha256": "30b9f48297c490362c41e2f567db1c8f7630c2189c7113d61f6b7ff8b6ad6604"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/loess_f9eef2f69025"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - 𝐈.flac",
+      "duration_seconds": 1257,
+      "sha256": "402b6ad54e5c7ceb23873be417f0d30feb289803c633fa517aef487cedd32490",
+      "fingerprint_sha256": "57789e3d61119af684d05b6f21cd42c14dee752755a76add1c58d4247c232f75"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - 𝐈𝐈.flac",
+      "duration_seconds": 1167,
+      "sha256": "2990bdfffb55d1c8318dffd0038e7232128396a6d7a06ad78835a8afe457a745",
+      "fingerprint_sha256": "55cf14351829f4cd9d3179a4f9e70d2673434757f8cbaaebe315449aff618cb7"
+    }
+  ]
 }

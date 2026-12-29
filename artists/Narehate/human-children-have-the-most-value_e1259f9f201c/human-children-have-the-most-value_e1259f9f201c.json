@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/human-children-have-the-most-value_e1259f9f201c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 2869,
+      "sha256": "0df5445dac5a204640274eadf911f17bbf826a39a2baf3d818b4454c5f2e4ecb",
+      "fingerprint_sha256": "e1259f9f201cf7e5d9cd7dd28a5f258cf0cd56a07a6926571c4f62321c9731fc"
+    }
+  ]
 }

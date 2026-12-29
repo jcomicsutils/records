@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/the-handcuffs_a05af3c54ed6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - The Handcuffs.flac",
+      "duration_seconds": 187,
+      "sha256": "61b2f54dce989765b7324d0f3b24cb579b7a3ae5fb48ee5ccef939cde9fd12c4",
+      "fingerprint_sha256": "a05af3c54ed6dea80bfb4574bfccf27bc320c6dd903114a06234cf90386a297a"
+    }
+  ]
 }

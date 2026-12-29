@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/ephemeroptera-v_11ce9687c7bd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Odanata I Am Ancient.flac",
+      "duration_seconds": 949,
+      "sha256": "0ae61be8e359b6dbfc5974728389bec62902612b8595ffc8eb51e7f2fb9a7e48",
+      "fingerprint_sha256": "e657998c8008f9f5046a4f27da79d1fda80699a95ff44e36b4b842ebd7020b7a"
+    },
+    {
+      "file": "02 Metal Rouge - For Dr. Mark Sadgrove.flac",
+      "duration_seconds": 203,
+      "sha256": "289aeec21e4d42a89b1451f128662ddd38840001d092c3d832e9119434ef603d",
+      "fingerprint_sha256": "be9574f753e527238489602b9055c10fdbd0027413a9d3e33356d3ede0b77dab"
+    },
+    {
+      "file": "03 Metal Rouge - Doppler Injection.flac",
+      "duration_seconds": 1276,
+      "sha256": "173a436599947a2c8b711a6cbb9d8f97a8d03f1b5941ce6d0fbf109be8bcb41f",
+      "fingerprint_sha256": "b564421a830189bfb187ec3afd1d007fb169bcc87d10cdeeea027f4ae366feaa"
+    }
+  ]
 }

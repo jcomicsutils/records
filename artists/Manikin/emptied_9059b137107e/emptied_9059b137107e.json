@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/emptied_9059b137107e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Manikin - Emptied.flac",
+      "duration_seconds": 1839,
+      "sha256": "f77da769574be932a9648601f7c30f73b97ef637f2326cdfd4ce6ef307773356",
+      "fingerprint_sha256": "9059b137107ece0f9ccb7e5d9ac3dc754ad0bbe4ce8d9c601aae5a75bd95af9b"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/consciousness-despair-a-sonic-meditation_54ceab7739c4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Consciousness & Despair A Sonic Meditation.flac",
+      "duration_seconds": 1210,
+      "sha256": "1144c680065bd05720027df1ca0fd5ae6d007869fd1c5a438ebb6d493f358e3f",
+      "fingerprint_sha256": "54ceab7739c4d36007f13f9072f522d74b6aa4f5b4e1e3b2c3074ffbf42a1d50"
+    }
+  ]
 }

@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/lost-tapes-1_e73d443c23e0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].mp3",
+      "duration_seconds": 689,
+      "sha256": "96ef521071fa3da427474c02436c6ffd93bbac232b508db6f0c2449da4418b62",
+      "fingerprint_sha256": "6bc9cb95e2de2a49ace54a711c883f9386eeebf6e82fcc5987c5bd5631f64098"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].mp3",
+      "duration_seconds": 430,
+      "sha256": "ca82988c791f531f074a89414d9bc346684e54810f9f28e39497b45e559cf485",
+      "fingerprint_sha256": "4d168767ff63288f5ee0a305b94fa09fa158532c31f1f1a32fa02b3245249efd"
+    },
+    {
+      "file": "03 Controlled Death - [untitled].mp3",
+      "duration_seconds": 1005,
+      "sha256": "78b8e7f0c4364160facf736aef4a746b49a98b2cc6de1855e7db0194e182191b",
+      "fingerprint_sha256": "ae34c95db0ecd4b189136eae83bc3a42d09e510ddf3f3a44becd033591bb07f2"
+    },
+    {
+      "file": "04 Controlled Death - [untitled].mp3",
+      "duration_seconds": 305,
+      "sha256": "e805d7954a649a0e002bed4afd34b5d5c2f53585f796233e7c0f15748e8fd62c",
+      "fingerprint_sha256": "87080c199e787f0a1dd89981fb22bf9a9f5b40ce92a3a94e9ad9ef2c06132ac5"
+    }
+  ]
 }

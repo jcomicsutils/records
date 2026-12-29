@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/veni-creator-spiritus_684b2531219d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Guillaume de Machaut - Veni Creator Spiritus (Reworked).flac",
+      "duration_seconds": 840,
+      "sha256": "479a66ca76d34769a364e18483303b081fc82e684dfa545a099c624dbad6e222",
+      "fingerprint_sha256": "719e80a021743fbedda527ccd7a9de601547dde6955d611cd801f81c84074aa1"
+    },
+    {
+      "file": "02 The Ambient Hermit - Josquin Desprez - Veni Sancte Spiritus (Reworked).flac",
+      "duration_seconds": 1376,
+      "sha256": "7e47c884f79816eb9898bf4caf7965ace34810835f2c4a8b5e8ad9574b4a893d",
+      "fingerprint_sha256": "700dcdb83f377c819a3e7b9752b6e3cf8962abd2ce46478467a0c0d0d1ba0edb"
+    },
+    {
+      "file": "03 The Ambient Hermit - Perotin - Veni Creator Spiritus (Reworked).flac",
+      "duration_seconds": 1290,
+      "sha256": "ba6b24a1c21051e7b209007e770cd591b77d76fae3583ac75dc20dee0c43817c",
+      "fingerprint_sha256": "d397770d0739f1e838d76f0665c38e3ab2a1b903ecf7c616df6aab581fac114a"
+    },
+    {
+      "file": "04 The Ambient Hermit - Thomas Tallis - Loquebantur Variis Linguis (Reworked).flac",
+      "duration_seconds": 745,
+      "sha256": "15720faeff8c5ab076e5449d12bf50215e99f76c8b2a54cdd7dfe3e9c012c416",
+      "fingerprint_sha256": "aa262a3e79f1c266967aafb079534affdfac04aa9410d5509100ac6f77a7611e"
+    },
+    {
+      "file": "05 The Ambient Hermit - William Byrd - Veni Sancte Spiritus (Reworked).flac",
+      "duration_seconds": 851,
+      "sha256": "1ea288a16b7c08b2a78c2b57f829847cc37101a57ee68dc785b1fd1e01efc483",
+      "fingerprint_sha256": "5a62d78431dbff3c10e4e40290ef22563a2ff5c2790078160d95710a12c38a27"
+    }
+  ]
 }

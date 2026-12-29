@@ -38,5 +38,86 @@
     "archive_org": {
       "url": "https://archive.org/details/themen-aus-der-bebenfurche_f7f545329687"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Thema 1.flac",
+      "duration_seconds": 355,
+      "sha256": "c2e7dec93ef1879a6aecfc3c5f8351f3d362cc28c5d2a4fe944a83cfb205b330",
+      "fingerprint_sha256": "2700763f8c013c7adc97007e3523bf65b9bcb2a5006319fe0ec1c7106c6c0c61"
+    },
+    {
+      "file": "02 Ewald Spiss - Thema 2.flac",
+      "duration_seconds": 166,
+      "sha256": "77f56135e60971c7836df3df830cc01fbfd6ff1a8f698b371da1dff151da4f54",
+      "fingerprint_sha256": "81f3d8d9042c5cdaeec167e242d065e779cbd2c99cbc8d508314dd2df01b5bf1"
+    },
+    {
+      "file": "03 Ewald Spiss - Thema 3.flac",
+      "duration_seconds": 329,
+      "sha256": "c8dd322ca9b0d09a275459cf6d384961033621049feff7b3ca83294406146345",
+      "fingerprint_sha256": "4407ed21d0aa8f6398f7fb48011a1d5d2eb17ff22d94a5647ce65a8c2d978ce4"
+    },
+    {
+      "file": "04 Ewald Spiss - Thema 4.flac",
+      "duration_seconds": 418,
+      "sha256": "a32f6850122204a9efef21647e62e78d8730f4f7abba5f6ebcb751fe17b24618",
+      "fingerprint_sha256": "fceabd8be72eef424db5fd452b6120be3167f481c5a1c8650970212f1ead5880"
+    },
+    {
+      "file": "05 Ewald Spiss - Thema 5.flac",
+      "duration_seconds": 123,
+      "sha256": "1806a7754fede6dc8f6c7350f780625f19c5609e2649c843528390aabe31d78a",
+      "fingerprint_sha256": "09f9fdc9dae7a0bc88e0b573db05c017af4e355e83a8dffbca18b234f46eaf41"
+    },
+    {
+      "file": "06 Ewald Spiss - Thema 6.flac",
+      "duration_seconds": 331,
+      "sha256": "d6d3c6f8a3830508bc9236278dd9e6c5b76fd1106b9d76c8bc493383aa94c0a5",
+      "fingerprint_sha256": "c0a5d49b342b614074001461f615d0f45282b8518d4e83d239e87088ba7ce409"
+    },
+    {
+      "file": "07 Ewald Spiss - Thema 7.flac",
+      "duration_seconds": 129,
+      "sha256": "fd3dc1d4208013348900cac5bf7604019d77cc1c26951679ab4d07930889d4c2",
+      "fingerprint_sha256": "7b45ec470b78678271d065c7fae8fc918bf134e378a6b26e71951b1f574e5082"
+    },
+    {
+      "file": "08 Ewald Spiss - Thema 8.flac",
+      "duration_seconds": 401,
+      "sha256": "9d52813e384b2ea9d4e00fd3d5b61984ccb4791608441ba4aab21d6b2c304097",
+      "fingerprint_sha256": "7f0d8decd6caadb18bb9c8edb4b309e05f3962da738e0755a872bbc2ffbf4422"
+    },
+    {
+      "file": "09 Ewald Spiss - Thema 9.flac",
+      "duration_seconds": 165,
+      "sha256": "03b8b5529adf9cd10c9ba9027b1d23a6eb79eb7edfa87e69ecd883fd47105c15",
+      "fingerprint_sha256": "98af153d0daaa29f75124417cc55b3c20d3399166af799dbf7684a017a9e4131"
+    },
+    {
+      "file": "10 Ewald Spiss - Thema 10.flac",
+      "duration_seconds": 425,
+      "sha256": "ae0b27772946f774fc4bc184afc9ea4e3a31b43f0686661897610fb711f4af13",
+      "fingerprint_sha256": "6ad502e30288fa46437b3d08d75d88e527b5d529468418488ce2f64bd96333d6"
+    },
+    {
+      "file": "11 Ewald Spiss - Thema 11.flac",
+      "duration_seconds": 498,
+      "sha256": "f92a421e7792842459099c365c5762c3918ba0b66392b9522b5d9b56d6df672b",
+      "fingerprint_sha256": "6a3c98ff4368377620cccfbd9119779750829c5ac11509e6b603a7289420ef3e"
+    },
+    {
+      "file": "12 Ewald Spiss - Thema 12.flac",
+      "duration_seconds": 229,
+      "sha256": "ab81c488b839d075f33a14cc957f57fd9f03f52cbf3101869c07ad7b79fedfe2",
+      "fingerprint_sha256": "0513006b22c153c51c6643a8d6bf1929c789b518a88963ec815e01430b2a75b5"
+    },
+    {
+      "file": "13 Ewald Spiss - Thema 13.flac",
+      "duration_seconds": 128,
+      "sha256": "9a4ef7356de37d04a90f1a319446e70efc35e95141f446ffeba3115574191498",
+      "fingerprint_sha256": "b8d45699f8b84dface8e8b61da4736d66155623883d873ae50ea86f701b75e52"
+    }
+  ]
 }

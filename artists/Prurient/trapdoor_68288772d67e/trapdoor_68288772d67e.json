@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/trapdoor_68288772d67e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Witchhazel.flac",
+      "duration_seconds": 599,
+      "sha256": "666c31b3d483b2d54f5a475514573f74e551c8121cb678d2983ba8ed0228449e",
+      "fingerprint_sha256": "9b690ce73e1776672c887feec0d0848e28cd0a1bc2fef4ffacd6a9c576bec153"
+    },
+    {
+      "file": "02 Prurient - Disposable Gloves.flac",
+      "duration_seconds": 597,
+      "sha256": "b0fa5e73d2185eeab36e85b852c82b54bea54d1162c720567541e11ab01e6c1d",
+      "fingerprint_sha256": "72cc79639adaf2baf85e22a1939c45d49b3b247fbcc379d56158ba8687c3fba3"
+    }
+  ]
 }

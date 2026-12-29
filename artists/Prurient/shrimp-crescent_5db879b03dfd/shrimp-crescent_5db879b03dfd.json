@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/shrimp-crescent_5db879b03dfd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - External Anatomy.flac",
+      "duration_seconds": 303,
+      "sha256": "ade00c82d8d3a6befa0d2ba0d6b8cf9965d72c9bbaa61314a34d61920699ad9f",
+      "fingerprint_sha256": "9ee0e3acdaf55a1306bb9096a94f5dcb7664116cdaff1f6fec61b0a0bc646f9e"
+    },
+    {
+      "file": "02 Prurient - Under Mother's Watchful Eye.flac",
+      "duration_seconds": 300,
+      "sha256": "ea230190c5828dd69d812ceafb1f176c831af4742710f564964b030eceb41cfe",
+      "fingerprint_sha256": "5541f27f36163472f5079f8285ed1f92626623f5b10bdaa5e343fff1cc1eb998"
+    }
+  ]
 }

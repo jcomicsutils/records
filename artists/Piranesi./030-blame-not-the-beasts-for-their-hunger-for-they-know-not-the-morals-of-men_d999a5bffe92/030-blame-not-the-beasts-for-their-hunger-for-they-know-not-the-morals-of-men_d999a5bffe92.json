@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/030-blame-not-the-beasts-for-their-hunger-for-they-know-not-the-morals-of-men_d999a5bffe92"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Blame Not the Beasts for Their Hunger, for They Know Not the Morals of Men.flac",
+      "duration_seconds": 3600,
+      "sha256": "0dc9e1ad0539dd1c4ed5723e0652eb7c743e11c6af5abc11891bd530b400c572",
+      "fingerprint_sha256": "d999a5bffe92151012d89b839a967a6335b7655a52cb9dd54c6bcedaffcf2383"
+    }
+  ]
 }

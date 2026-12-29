@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/may-your-journey-overflow-with-curses-and-blessings_507aed8ce536"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - _.flac",
+      "duration_seconds": 3600,
+      "sha256": "572961584d56dfcc1e83f7deb476c7a086d4bdf8b209526b415c6cebcff19ab5",
+      "fingerprint_sha256": "507aed8ce5360c1c26d2aff76666cbaf2746018270c4e7c6be1c8f045e21577b"
+    }
+  ]
 }

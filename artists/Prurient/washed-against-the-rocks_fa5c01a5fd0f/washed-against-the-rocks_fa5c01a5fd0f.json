@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/washed-against-the-rocks_fa5c01a5fd0f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Doors Closed in Secrecy.flac",
+      "duration_seconds": 300,
+      "sha256": "afdf871404561ffb32baf0de628b56aed2e87accc28113aa2846f199a78c2358",
+      "fingerprint_sha256": "8282e8d89cfb3f8f2425fe82d8251782780c67d4a5c6fbb26ba0646644e23cbd"
+    },
+    {
+      "file": "02 Prurient - Washed Against the Rocks.flac",
+      "duration_seconds": 318,
+      "sha256": "ca5c656c0983bbb816662126bbb656fe96b6018ebfab3ebcd5eaf60fd28404d3",
+      "fingerprint_sha256": "1d9db39b6c87e020175a7445deecd8291661a5969057a8bc277f428cd75e7f42"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/the-music-of-josquin-desprez-reinterpreted-volume-2_dd4f50c76681"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - A la mort · Monstra (Reinterpreted).flac",
+      "duration_seconds": 1240,
+      "sha256": "0aa74ae6e70765ed4314b463f8047773b11dc74729150dfe6325b6290fb83198",
+      "fingerprint_sha256": "df224e75e7c311af7e29aa7f161e23c5a58b1123819411909d0f6187deb1ea40"
+    },
+    {
+      "file": "02 The Ambient Hermit - Ce povre · Pauper sum ego (Reinterpreted).flac",
+      "duration_seconds": 1180,
+      "sha256": "aff6d8ceef6e2ff3187bb54abccf0e1dc74eda139e4cf5b23dbed6559aaf9f1f",
+      "fingerprint_sha256": "f595d9bb97d4240148610cc5885a333dd89f2cbc99a988bf53b12b6f8e0bc6d9"
+    },
+    {
+      "file": "03 The Ambient Hermit - Basié moy (Reinterpreted).flac",
+      "duration_seconds": 1200,
+      "sha256": "36aebb88491184e5f7561dcc0fdf326c5612d0f57a49f80467fe4f0d67850b3d",
+      "fingerprint_sha256": "72cdbdbe1cd978ac61bb21ffe6ff5c2ba3819425db98216d9218973f9cbd5a71"
+    },
+    {
+      "file": "04 The Ambient Hermit - Petite camusette (Reinterpreted).flac",
+      "duration_seconds": 840,
+      "sha256": "e81316dec3fd36a5752a1a5b245034ff65328437d08fcc001a4764f3ae989bd9",
+      "fingerprint_sha256": "f4e57138d2a488c2911f984b1814d8016fc63cfccb31fb3dfd248e918bb7f257"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/first-time_659133d60b27"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - First Time.flac",
+      "duration_seconds": 2046,
+      "sha256": "3f9e92d08cadce82974e9b4d55a30c5c25a7b0de38a523f6099199f8b08a123a",
+      "fingerprint_sha256": "659133d60b2720cedca85c1804fbb83bb2b49f3dfbfde1c8c77f06390c90c6d4"
+    }
+  ]
 }

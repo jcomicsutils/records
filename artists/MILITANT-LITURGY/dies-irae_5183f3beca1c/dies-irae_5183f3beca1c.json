@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/dies-irae_5183f3beca1c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fabio Keiner - Dies Irae.flac",
+      "duration_seconds": 2944,
+      "sha256": "36cf1ee8f48e4a653a748d265ca851d105870c7988d0a6b68bceed82e7765780",
+      "fingerprint_sha256": "5183f3beca1c4179e4b12c155008ffa997e27d0b6c618ba28ad3b3e4216e1752"
+    }
+  ]
 }

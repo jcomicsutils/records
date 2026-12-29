@@ -43,5 +43,56 @@
     "archive_org": {
       "url": "https://archive.org/details/the-ambient-hermit-blessed-nuns_fc440a0107ad"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Jean Sibelius, Finlandia - Hymni, Op.26 (Reinterpreted).flac",
+      "duration_seconds": 808,
+      "sha256": "f60b54c724cebd457099a277d1dc526ca6959ee8502471981fb97911a4da217f",
+      "fingerprint_sha256": "d3f3a38b8a326535042b41d77e2530fb4ce000e588e40426df75cced5be78a8f"
+    },
+    {
+      "file": "02 Blessed Nuns - Einojuhani Rautavaara, Come un sogno (Reinterpreted).flac",
+      "duration_seconds": 1829,
+      "sha256": "46e8bade45e6e799839ac66e67745f6dd9acdc23b328cebf72ef5f71a18332a8",
+      "fingerprint_sha256": "c28b4bae82db368bb2ecb325139a2522417652678d3430d49e51f5cc0bc28a8b"
+    },
+    {
+      "file": "03 The Ambient Hermit - Psalmellus Tecum principium in die virtutis tue (Reinterpreted).flac",
+      "duration_seconds": 891,
+      "sha256": "4a1da7a6d9d0a939bdd96bdded3a2058092152cb3ea3db7fee553a1200b777c5",
+      "fingerprint_sha256": "3e99d8ee867977e6b3d79af26e65e63816feb3cd190f7f1a8fbe2c3ce0d8553a"
+    },
+    {
+      "file": "04 Blessed Nuns - Eleanor of Brittany, Kyrie Orbis Factor (Reinterpreted).flac",
+      "duration_seconds": 1018,
+      "sha256": "c6fa74b1410fc7464820d72c6652620ddb85d2e4e14db9e129ed539ca88f28d2",
+      "fingerprint_sha256": "4045419188fa576ab854503835a93a2a4fc28da4f8ccb2846ddaa8e641159e78"
+    },
+    {
+      "file": "05 The Ambient Hermit - Eleanor of Brittany, Kyrie Orbis Factor (Reinterpreted).flac",
+      "duration_seconds": 497,
+      "sha256": "8a6606a3f534458bdc6ce85fa64c74c62eaf4a842621c0cfa654c01ab9c8c868",
+      "fingerprint_sha256": "1ce084948cb77568036f1edb5f3df326ca8b21728399b23a5d5e73707abe1ea7"
+    },
+    {
+      "file": "06 Blessed Nuns - Psalmellus Tecum principium in die virtutis tue (Reinterpreted).flac",
+      "duration_seconds": 1856,
+      "sha256": "fe5ba357752a2dbb5608a4d71d0619e03ef86bf181dc6d9ec03e24cfd82c8676",
+      "fingerprint_sha256": "4968cc00a600a1e048f72ce8ec4b687c37d7b4999119e8791fbd2af491457ea0"
+    },
+    {
+      "file": "07 The Ambient Hermit - Einojuhani Rautavaara, Come un sogno (Reinterpreted).flac",
+      "duration_seconds": 937,
+      "sha256": "15ad6b064f41c29543c769a56592a44ee59383043a748fb05bc2be43f1e83175",
+      "fingerprint_sha256": "d4409b4f02fd13047bf095d19a178a98d82b7be65e9b48d90c7bf00b81857616"
+    },
+    {
+      "file": "08 Blessed Nuns - Jean Sibelius, Finlandia - Hymni, Op.26 (Reinterpreted).flac",
+      "duration_seconds": 1585,
+      "sha256": "d8433a8d906f8b8125ef0a14a6e394862ed72415cf6195310b8a7c487da3a4f8",
+      "fingerprint_sha256": "9bc3535512374c4f2d02f565f1e3e0bef9176b2d1e40998f3efd6d679f8a7110"
+    }
+  ]
 }

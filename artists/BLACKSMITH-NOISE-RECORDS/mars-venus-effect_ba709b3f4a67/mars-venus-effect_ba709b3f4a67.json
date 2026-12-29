@@ -32,5 +32,32 @@
     "archive_org": {
       "url": "https://archive.org/details/mars-venus-effect_ba709b3f4a67"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Substak - Part I In Search of Life On the Martian Surface ⟢ Reimagined.flac",
+      "duration_seconds": 1611,
+      "sha256": "fec9c47eb1780f97e10581cfb25e133f276b726c1e3c064474f4696dd6c2cefe",
+      "fingerprint_sha256": "d12e9485ae02a4cd6a96deabbf3faeec0a1883c281d1d255fe08774df8f28260"
+    },
+    {
+      "file": "02 Substak - Part II Passing Through the Venusian Atmosphere ⟢ Reimagined.flac",
+      "duration_seconds": 1746,
+      "sha256": "fbac043f8c2fffaddd4adc3072b476562c6d52f30d3f90d13e16bb6968b2384d",
+      "fingerprint_sha256": "940e3406d6a6f38fe91fa61d7f7e94958d82fb9e9cbdcd600abf7e039024376f"
+    },
+    {
+      "file": "03 Saint Elisabeth - In Search of Life On the Martian Surface.flac",
+      "duration_seconds": 309,
+      "sha256": "ca16e237f88dc5d38861f1fa6d0c4873798ab72c1936c92085e804c9f1d0f217",
+      "fingerprint_sha256": "7344a1884f5952df8db1df3bab7f82571a48e8606ca278f56ae08e666bb4a64c"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Passing Through the Venusian Atmosphere.flac",
+      "duration_seconds": 439,
+      "sha256": "b269781354bf88adf3204746f4dc1235209192207c0d8b43ec5e0e4cdcd1a86c",
+      "fingerprint_sha256": "8818a80d2c7fecdfc6c45384f62b668f412b74765e3aa6e2f1eebec67f911b69"
+    }
+  ]
 }

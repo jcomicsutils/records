@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/righteous-anger_5dcec060cfb9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Righteous Anger I.flac",
+      "duration_seconds": 1200,
+      "sha256": "e2553e7aa8a6e39c406593b2c9ea2a6b6007bb7111ec00df1ff41eebe0e1c1a3",
+      "fingerprint_sha256": "8ca3acc0a064ea7f271f60bc9e074714093f33a857b4334e3e6a92b46f8b25a4"
+    },
+    {
+      "file": "02 His Haunted Humming - Righteous Anger II.flac",
+      "duration_seconds": 1200,
+      "sha256": "9233cb671d1b8445a3f369f528f2d55740442dad2564423d7ecd7bbfb4d7964b",
+      "fingerprint_sha256": "d66f49d51785217e8b44643fbb559e923f04ad1b7be6f6e437f1d98977d365e9"
+    }
+  ]
 }

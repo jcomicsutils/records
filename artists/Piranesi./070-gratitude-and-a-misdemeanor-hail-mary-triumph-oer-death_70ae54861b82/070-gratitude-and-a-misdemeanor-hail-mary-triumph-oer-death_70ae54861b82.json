@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/070-gratitude-and-a-misdemeanor-hail-mary-triumph-oer-death_70ae54861b82"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Gratitude and a Misdemeanor. (Hail Mary, Triumph O'er Death!).flac",
+      "duration_seconds": 4844,
+      "sha256": "1802dd5edd0255d02360e309e36b90ef4585cce9c5299eed27c881812f7cd348",
+      "fingerprint_sha256": "70ae54861b82cb071277668c450fade4defed35599b4ef0de3b090d54fa47e03"
+    }
+  ]
 }

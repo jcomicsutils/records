@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/crossbow_6a90fb76e352"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Aluminum Armor.mp3",
+      "duration_seconds": 192,
+      "sha256": "c79a8cb3a2f8af218c81735474d6852cfde9cb2e7294d0dd3366d2a2c4f14112",
+      "fingerprint_sha256": "fcd629250d798be93ababa1d5393aaafe80a85b15c1bfce155e125eda6089101"
+    },
+    {
+      "file": "02 Prurient - Yellow Helmet Plume.mp3",
+      "duration_seconds": 191,
+      "sha256": "8c7bdc1ca7a4dbd568db0a3355473830bac6b827c313a90bb359c56fcb92b1ae",
+      "fingerprint_sha256": "caad36dab9b33483144ffb54d808ffe25ae841f650bdf55715622a7de9146224"
+    }
+  ]
 }

@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/toy-factory_7a9d3513a463"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Hentai - Playhouse Crematorium.opus",
+      "duration_seconds": 203,
+      "sha256": "0cfb28da7a057b777e38c404a0046373268cceaacdee89f667ff74ba7b7bec3c",
+      "fingerprint_sha256": "392b66f4d3d903ef1d9cd29da0efd37b65245bc2bd65de77bb68a119bf4bf4dd"
+    },
+    {
+      "file": "02 Hentai - Rusted Whirligig Room.opus",
+      "duration_seconds": 259,
+      "sha256": "1cf69ab147a0b046190bfd5c7027fde4cfad0d0f8447b037d203eb35c1582668",
+      "fingerprint_sha256": "c5975cf14dc277bd71d0376cdfbd5abedf0818eb149db8d93d6b8e42b56baa17"
+    },
+    {
+      "file": "03 Hentai - Chatterbox Cell.opus",
+      "duration_seconds": 170,
+      "sha256": "98f43c8d73a8667958ade09e38ecc948874bc2c583a51b2de81f4bc354fb9bd4",
+      "fingerprint_sha256": "c7ee81d4e9a71e45693998c673ad02376f5ff073c2dde83f6671b3fffc808a82"
+    },
+    {
+      "file": "04 Hentai - Claustrophobia Pandemonium.opus",
+      "duration_seconds": 264,
+      "sha256": "69335866f5b25d0f655a683f3f243d538e7e396a0b3571046e9b935070a55ac9",
+      "fingerprint_sha256": "ea943e7f26ebc08329f3f6934334ff4b81be2aa004af05c294ddac645385c127"
+    },
+    {
+      "file": "05 Hentai - Tin Toy Carcass Elevator.opus",
+      "duration_seconds": 367,
+      "sha256": "922c5fdc1f717fbac41f84c52746efb0822ec69305bf9028956488f6f09aa5aa",
+      "fingerprint_sha256": "2c563c75c4e8c3ba7bd612e929207ecb718966a61f331d3846fb81a4ed8af801"
+    },
+    {
+      "file": "06 Hentai - Rag Doll Reanimation Corridor.opus",
+      "duration_seconds": 223,
+      "sha256": "24fad6336880a78ff762416a8024b244fb02068e8b8df6297e13812e03fd4578",
+      "fingerprint_sha256": "b1349b8dc3e937ec6b074b3ddb121b557d905a8813ee6b893bc39ced5498ed7f"
+    },
+    {
+      "file": "07 Hentai - Decomposing Toy Shop.opus",
+      "duration_seconds": 280,
+      "sha256": "1958912edd814dd218aa10a0161662a8c3d3f03c1f2b4bab35ba5e7b64496b1e",
+      "fingerprint_sha256": "bb17cb791ae0952c60d64faa411fd27549b02fa063ed0927a73c1bbfa919706a"
+    },
+    {
+      "file": "08 Hentai - Dead Teddybear Dormitory.opus",
+      "duration_seconds": 319,
+      "sha256": "f903d611cb63ae44e96ff4678840f4d64edccf9bd0ec45533c88094faab4f7c1",
+      "fingerprint_sha256": "999a64e3c0aa63986b5b8ff1277da9d0ffb3487137ba9bb2a4ff1eb85654bf19"
+    },
+    {
+      "file": "09 Hentai - Insane Puppet Asylum.opus",
+      "duration_seconds": 244,
+      "sha256": "3e49a32978ae8f96fc0593924544535ac93ee6fb38c610c485c04ed37039bcab",
+      "fingerprint_sha256": "3077d39dfcc9dea38b0faef015e95eb5538102913db13d1249c9cf274b3bc516"
+    },
+    {
+      "file": "10 Hentai - Bonus Track.opus",
+      "duration_seconds": 335,
+      "sha256": "2f47e2bdf655fb836f524ed6aff092d5a1c75154701cf4255b7b0fe0df7c1cdf",
+      "fingerprint_sha256": "2de0ed3686c0ea200d11b6c92f7474c4d70868e7125c17a007283858e9d7c30e"
+    }
+  ]
 }

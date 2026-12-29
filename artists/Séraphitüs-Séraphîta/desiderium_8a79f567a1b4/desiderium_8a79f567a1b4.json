@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/desiderium_8a79f567a1b4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Desiderium.flac",
+      "duration_seconds": 584,
+      "sha256": "ac9eab9bb52a1411d0b760cf7b1f89313f23a0f9b8af0d152f923e1fba163b77",
+      "fingerprint_sha256": "8a79f567a1b47da020a62c6a2fcb3ef0959c5f6706312021eb67c1f358afc32b"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/spectral-starlight-upon-the-night-watch_c5640fdee98e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Scattered Castles - Bronze Tetrapylon.flac",
+      "duration_seconds": 456,
+      "sha256": "1f1e6cdffee7298cd7743932978dacfaed39bb9d751430efbe4293e2cb9c9b98",
+      "fingerprint_sha256": "3d6b531dab65837092f2319c8d681dcea178be1722e0c05ab4f13963cb342a5d"
+    },
+    {
+      "file": "02 Scattered Castles - Golden Rectangle.flac",
+      "duration_seconds": 606,
+      "sha256": "4ec14c604fc50e58179f67156ae25f7688a7a78a6b5070853d9bd300aae20903",
+      "fingerprint_sha256": "9e164bbde546ed62d9f55ed3ef7911cca85d9744fc6a1dd6d2ac1ed25567742d"
+    },
+    {
+      "file": "03 Scattered Castles - Pearlescent Dawn.flac",
+      "duration_seconds": 1048,
+      "sha256": "7cec330f433eaeca9b2012da66f91d8aef4fc8a65972c9312513dc5ec488241c",
+      "fingerprint_sha256": "b8cf52ce2f00921ee95b2ee60f36733e77a72303e4a59c287a7938b3e551d583"
+    },
+    {
+      "file": "04 Scattered Castles - Silver Sea.flac",
+      "duration_seconds": 557,
+      "sha256": "e4a5573b57bf1d460668cef6389cecbc6dbc59ed12cb779bb43755d5a5631588",
+      "fingerprint_sha256": "fd07abdea8103abd2580fb7611c2599d91f9732fd20e52940530a65d595fea8a"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/dies-rationis_63e40e4ce02d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Mass Graven Image - Historic Traits - Mass Graven Image.flac",
+      "duration_seconds": 1022,
+      "sha256": "d08d4d7a2990a3d44b94249b3496f4d026672b82c1227885d80aa8ec90a3db3a",
+      "fingerprint_sha256": "02b0c3c7bcfdeadd2eeb33d992a81ea76d22e93c7218acd6280742c44c423804"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + Mass Graven Image - Erratum - Mass Graven Image.flac",
+      "duration_seconds": 1088,
+      "sha256": "d38f4be67d425d3e999bcadcea4722cdf4a53648c3b75628df10a0347da5b889",
+      "fingerprint_sha256": "9a82aa0d7a3e5a2b7135c75247cdf9f4e4d7534188eae289d4be50234f23a249"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta + Mass Graven Image - Beauty! Terrible Beauty! - Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 795,
+      "sha256": "567ee8fdd5a70334dedcb98d4cfb50adc1595bc75284100092bcfcf41c0749d4",
+      "fingerprint_sha256": "4a1dcf8d748db35d3518b26554308e77abfaa5f64933dad2cbc4212758bbe300"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta + Mass Graven Image - Ichor - Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 1471,
+      "sha256": "24e9c10e105e6f8b1875f1144a0563b201aa959eaaefced18ca3fbed81d19ccb",
+      "fingerprint_sha256": "2046768adc7ef32fd1e4d17c19b1d9605621eac8963e4ef33e3ea2890137a223"
+    }
+  ]
 }

@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/son-of-sam-of-mice-and-men_99bdb215e405"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Deer That Come to Drink in the Dark.flac",
+      "duration_seconds": 211,
+      "sha256": "0e76ae231708b6295121e667e527816ee3cfdec4b9b0bd459138e208b4ba51dd",
+      "fingerprint_sha256": "04e461324879b75efab6d3154a7ed5c528819705edb3e8a228444c2698daddf0"
+    },
+    {
+      "file": "02 Prurient - Mannequin in Bulletproof Car.flac",
+      "duration_seconds": 323,
+      "sha256": "01b4b7d8b5b72c3f0f7ceda2d1ea71db6e170db7714859c0aabdb22c53886465",
+      "fingerprint_sha256": "2e35371d4f28fb4da649ccfb16b20a201cbb2921ad04a959057a49368285295e"
+    }
+  ]
 }

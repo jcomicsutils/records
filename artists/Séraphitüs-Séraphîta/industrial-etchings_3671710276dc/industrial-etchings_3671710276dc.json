@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/industrial-etchings_3671710276dc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Industrial Etchings.flac",
+      "duration_seconds": 637,
+      "sha256": "0487e1d8ae91c10757ed3e14afe531609286882e6f24e47c2cba39594e60cf68",
+      "fingerprint_sha256": "3671710276dc4e27a9b44df6134df2f3baa0193c689636eec6ff18bb2bfe9b0b"
+    }
+  ]
 }

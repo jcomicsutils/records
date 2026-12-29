@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/at-your-disposal_ab5e498f20c6"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Wound Policy - Threnody for the Silenced Woman.flac",
+      "duration_seconds": 1217,
+      "sha256": "7ba3c413671dd5efe02751192df9387286bfba079158dc0307341e89193a8154",
+      "fingerprint_sha256": "29a73205e0665c0377c0a46372a82ec90e92d9c940cf762246f76334a0e85aa0"
+    },
+    {
+      "file": "02 Kept Woman - 23 quai du Commerce, 1080 Bruxelles.flac",
+      "duration_seconds": 1720,
+      "sha256": "ac871e7b316c3a5e948aad05da68ddc1ccb762ec62f80df39b4c88cd4ca2097c",
+      "fingerprint_sha256": "9448144a75628af4c0f7dbe489cac32763339edccd01f9092cf56865ba99b298"
+    }
+  ]
 }

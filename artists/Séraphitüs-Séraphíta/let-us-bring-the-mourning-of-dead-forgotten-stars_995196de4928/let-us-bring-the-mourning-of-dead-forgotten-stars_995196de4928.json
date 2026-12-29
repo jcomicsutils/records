@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/let-us-bring-the-mourning-of-dead-forgotten-stars_995196de4928"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphíta - Journey through the cosmic catacombs.flac",
+      "duration_seconds": 1201,
+      "sha256": "d1f93523ff2baea554295759a55027e897d9c1cf3a977b7f82406b9d1987d295",
+      "fingerprint_sha256": "d5a70de328ce8d3e92be01d3a6de479a823c79fdcfaa08f7de86121d74438bd3"
+    },
+    {
+      "file": "02 Apokryphos - Laments of the ancient great Monolith.flac",
+      "duration_seconds": 1200,
+      "sha256": "3a95cb87f8d612a0c7ed09a577b96fd0595e73a12ca13140b7c0185a2a20e3ce",
+      "fingerprint_sha256": "4fe027070fdde34f073e76e718f1f4f039084e8de02113fcb1c8dd16de851343"
+    }
+  ]
 }

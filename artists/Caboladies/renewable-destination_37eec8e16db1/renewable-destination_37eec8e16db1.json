@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/renewable-destination_37eec8e16db1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - Renewable Destination I.mp3",
+      "duration_seconds": 126,
+      "sha256": "77511f3138d7112b68a9a9c930e9780c68bc4ea1c329c6e2317c12c58b7e6110",
+      "fingerprint_sha256": "3a321b69b034b659ce59f539b45cad15324de58ae3708af89ff1fe7895bdc0d4"
+    },
+    {
+      "file": "02 Caboladies - Counterfeit Reflection.mp3",
+      "duration_seconds": 387,
+      "sha256": "ffb58b7ddab36e1ba20b4526158d0e7fb916399f045dbb4fc623f98cdb96f5f4",
+      "fingerprint_sha256": "c471ced21e5420f4d8d597f56b14888da788f7dad7b046e7924ff57ca1ea72a3"
+    },
+    {
+      "file": "03 Caboladies - Collector.mp3",
+      "duration_seconds": 218,
+      "sha256": "0a95b207c0a60793d5638e30d447927da41a067d2de6e5b6b767f429402e9707",
+      "fingerprint_sha256": "c41d25bf0b3164cbc75d9bc342d2d960f3638fd39bc6bc6951fa919451e94f9d"
+    },
+    {
+      "file": "04 Caboladies - Cone Marrow.mp3",
+      "duration_seconds": 87,
+      "sha256": "6306f136e7cfd143f44e96821964032ca67623602595896f1e1e7f05179050e4",
+      "fingerprint_sha256": "e99d9903afd0eac820d2ab32a2024d2b90e4dca9cb9040fb1c90647e2468021e"
+    },
+    {
+      "file": "05 Caboladies - Woodn.mp3",
+      "duration_seconds": 414,
+      "sha256": "582d00676ee83a78338581eea824ced0017dbdd10160cd38e0862d85ec994cf1",
+      "fingerprint_sha256": "222537cb7ee406c57123347ee1ca18ef24894fb136988ccffaecb844d6ad85ae"
+    },
+    {
+      "file": "06 Caboladies - Out of a Question.mp3",
+      "duration_seconds": 189,
+      "sha256": "c6cb294daf3f5c52b57ddb2f6ff18bb6abfd93dbc89e3ac47a1943052a2bc36f",
+      "fingerprint_sha256": "168e74bc1f54361fea9cb5f876442cdd64274afd8845a4995f737fed717a9619"
+    },
+    {
+      "file": "07 Caboladies - Promise Ring Tone.mp3",
+      "duration_seconds": 268,
+      "sha256": "42b68540a630ea05b9efd21f59d4ac97d35379ed88cdc8a7ac221a2c66303253",
+      "fingerprint_sha256": "6133f416faf9eaf1596c5005694cd2e188e87d327a613cb7e20f30d218815310"
+    },
+    {
+      "file": "08 Caboladies - Renewable Destination II.mp3",
+      "duration_seconds": 103,
+      "sha256": "0ff54c07fc3711258aaf3215c7447b43be97c0c4a63881404999c709eefa766c",
+      "fingerprint_sha256": "6da0341359955ec4de07b2debfc3f7602972fdc495324f40eb3f0d64ca28a0fa"
+    }
+  ]
 }

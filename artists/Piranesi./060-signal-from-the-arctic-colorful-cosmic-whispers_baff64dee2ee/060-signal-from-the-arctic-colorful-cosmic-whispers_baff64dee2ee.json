@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/060-signal-from-the-arctic-colorful-cosmic-whispers_baff64dee2ee"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Signal From the Arctic, Colorful Cosmic Whispers.flac",
+      "duration_seconds": 3610,
+      "sha256": "bbd658f82928a0e5e9930243e942654692af3518149a65489512b619eb989b22",
+      "fingerprint_sha256": "baff64dee2eeccd3dd64ed6b2fa603b2b7483e5f4f13bf92cab8f3d5239ac8b6"
+    }
+  ]
 }

@@ -30,5 +30,26 @@
     "archive_org": {
       "url": "https://archive.org/details/thalamus_32a69db6cba5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kryptogen Rundfunk - Травка зеленеет.flac",
+      "duration_seconds": 480,
+      "sha256": "f2b4597327844c17d44fd5525096c60b258a59213f85b6c69abd1f85039b7d64",
+      "fingerprint_sha256": "fb98b67de1defe0b70ee3b6f89c76b7d793fbdf002494c0ad7a527dd07f3059c"
+    },
+    {
+      "file": "02 Ritualnaya Bioingeneria - Лига освобождения Тибета.flac",
+      "duration_seconds": 407,
+      "sha256": "24bd9dd06790a1931c8b959ce74eb2895023e8857a81c23f9bdce52b51be6240",
+      "fingerprint_sha256": "a81d9e71322741491c3e1c06f1cf31322bca3d7675f864feb7f2b419da307bea"
+    },
+    {
+      "file": "03 Hladna - Март.flac",
+      "duration_seconds": 403,
+      "sha256": "ab76c901f4311e7495f77d7f6627bbd0a3ccb15c52b1bfc453d578672dc5e206",
+      "fingerprint_sha256": "a9a28bd0fa8aac810bcd34479fd7c800d1fff3e04f1c4dfa32d4448deb0110ac"
+    }
+  ]
 }

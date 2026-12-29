@@ -32,5 +32,50 @@
     "archive_org": {
       "url": "https://archive.org/details/colonialist-nature-and-misanthropy_b6400fe26d1e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Mask of Roses.flac",
+      "duration_seconds": 292,
+      "sha256": "7b8b59105c8fddb7ae364b2745daeb4f47ec4522179044969577b100c2552600",
+      "fingerprint_sha256": "4ed8fe356f1f9de035b4f9ff814f689c8785f8785fd01c5f9939afebce423b73"
+    },
+    {
+      "file": "02 Prurient - Mask of Nails.flac",
+      "duration_seconds": 306,
+      "sha256": "76918b0199805f0171bc55943c87c89440563b32873ea6b95673a9d0cd854ed5",
+      "fingerprint_sha256": "4df0f62f371faaac568dc41adeaad4f310b6d98ad0bf9b52b5e952fa86c9c92c"
+    },
+    {
+      "file": "03 Prurient - Mask of Claws.flac",
+      "duration_seconds": 304,
+      "sha256": "11994f2be34c870b42ac3cd08bf97f05045612ac2098d4de528f4525ef826d2d",
+      "fingerprint_sha256": "b43410edae397f4b87bb28635a62386ca955b6ea44f79848bd7d3bd93c272895"
+    },
+    {
+      "file": "04 Prurient - Mask of Toads.flac",
+      "duration_seconds": 292,
+      "sha256": "3bad9aab3389cd32f3cdaf85fc72860458564b3da9b4ca9ff2749792dd6db312",
+      "fingerprint_sha256": "966ff1d0bf0d512287d60ee9c832b6078f44105d6d59ec978c2ee7f40d4b551f"
+    },
+    {
+      "file": "05 Prurient - Mask of Ropes.flac",
+      "duration_seconds": 298,
+      "sha256": "179c414a61ea13fc6de217f45971e88f9dbb3b6482f0d32390e0c413dd1f6328",
+      "fingerprint_sha256": "fbb7e3af2fdd25d3698ba0a9771985ffeb766aa2c19a0c3a206de1cf569cce53"
+    },
+    {
+      "file": "06 Prurient - Mask of Coals.flac",
+      "duration_seconds": 293,
+      "sha256": "d0ac0b9fe4ec248da298c52a072ff11fb5a710a040a3761499b3e475acb6862d",
+      "fingerprint_sha256": "c69332a094989a68b6fa70d6568d4929eff1975651c87a8983f399dca0c551d0"
+    },
+    {
+      "file": "07 Prurient - Mask of Ashes.flac",
+      "duration_seconds": 569,
+      "sha256": "d60eac8693651dcef1ca6e56a08fd335c6f1864877e385ba9cb306e00329b906",
+      "fingerprint_sha256": "23545c16b5835a077f998dc43d22d82c23d686822c414dad02f79eab68ec677c"
+    }
+  ]
 }

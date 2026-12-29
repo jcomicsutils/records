@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/beclouded_d92c4912bbe2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Scattered Castles - Fatigued.flac",
+      "duration_seconds": 373,
+      "sha256": "6d208b86f9853291a5177f518252e1f55943a9c4606fcc6225b14c112f41c4a5",
+      "fingerprint_sha256": "36bd9e6fc99fbdf289efabf9266cfd7525d517a750fc00fdca1a63c47037130b"
+    },
+    {
+      "file": "02 Scattered Castles - Beclouded.flac",
+      "duration_seconds": 259,
+      "sha256": "30b53ea5d248e61b3b4ac0594ca628ba0b7573da38b0c5c7b2745b673ec7a911",
+      "fingerprint_sha256": "b1f645e344b26566eefabeff286d11048aa4f081e6444c6ae0fbd992fffac4d2"
+    },
+    {
+      "file": "03 Scattered Castles - Esoteric Hope.flac",
+      "duration_seconds": 573,
+      "sha256": "c93b611e13da5aad90461acdbefc5d7878a9c7728902f83eb1d9cd96fc8a2524",
+      "fingerprint_sha256": "3e417f6fe190a1c712284d35afbb0ee847207285dc3410c8c9377bbb3367d391"
+    },
+    {
+      "file": "04 Scattered Castles - Transcendent.flac",
+      "duration_seconds": 359,
+      "sha256": "655d9f59227cce6146f60701242138501b16448dc3515cc8ff0e0a313592cce9",
+      "fingerprint_sha256": "da58f16c4f0f25e818725dbaf0a65511750feee876f43bf00bed994dc0fbdf92"
+    },
+    {
+      "file": "05 Scattered Castles - Bright Eschaton.flac",
+      "duration_seconds": 350,
+      "sha256": "ba13110370a7a63fac507c6b64a3c6071a348107290b7d3224c25740a981e0ec",
+      "fingerprint_sha256": "4da7f86e1125f6b1f876c193f3ad56588ced5bf696481e05ec051389301e4b09"
+    },
+    {
+      "file": "06 Scattered Castles - Bruised and Bloody, Entrenched Upon the Front Lines of Nihilism.flac",
+      "duration_seconds": 436,
+      "sha256": "e60dd8ca814f92dab5c6bd4aba3c5792058293e0a45617d0764c2039f6f95efe",
+      "fingerprint_sha256": "ec0ab88545aaa3b5e2b7b6f9162aa2e894ad99a54f38e380ee1e80711cdb730f"
+    },
+    {
+      "file": "07 Scattered Castles - Memory Eternal.flac",
+      "duration_seconds": 281,
+      "sha256": "f7ea979702afae540fb8becdb2c3017ed6485bbcc70ba533e4dd0390178ea68a",
+      "fingerprint_sha256": "44cd36754346eb413e67ed8132ed546e2ade564f3a6920433e03256fabd8df4b"
+    }
+  ]
 }

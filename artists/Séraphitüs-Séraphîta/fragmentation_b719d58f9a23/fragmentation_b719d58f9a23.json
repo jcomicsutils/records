@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/fragmentation_b719d58f9a23"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Fragmentation.flac",
+      "duration_seconds": 2421,
+      "sha256": "b65f4f216d68ae9fb548c4e2879141b143a53bdb94ac0d4a19b0e59b70d7e4c4",
+      "fingerprint_sha256": "b719d58f9a236c493c3b4525671fd6d88194f8c6113ed294b9fa709544ac8f31"
+    }
+  ]
 }

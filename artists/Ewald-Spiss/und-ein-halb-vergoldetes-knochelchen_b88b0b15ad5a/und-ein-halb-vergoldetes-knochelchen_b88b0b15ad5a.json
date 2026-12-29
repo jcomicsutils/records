@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/und-ein-halb-vergoldetes-knochelchen_b88b0b15ad5a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Morgenstück.flac",
+      "duration_seconds": 317,
+      "sha256": "7f7fb23ef14897b7b2937daf49e04c96d3b2ea959cd8e8ddb54f8bcc2f53ee0b",
+      "fingerprint_sha256": "ce316fbce96c871c80fd316b10fdf98e6368b4c88961b0924e31397c945b9489"
+    },
+    {
+      "file": "02 Ewald Spiss - Letzter Halt Elektrisch.flac",
+      "duration_seconds": 1548,
+      "sha256": "2fd31de77179926041558932d068498e79d05358d0aaba503eed5234b46590c0",
+      "fingerprint_sha256": "f45f3504ec54940abdb29d3c144e5e818ab69e4e4769a653926dec7185e648fb"
+    },
+    {
+      "file": "03 Ewald Spiss - Abendstück.flac",
+      "duration_seconds": 272,
+      "sha256": "2fb50473c028e14d56b449d63fd3ec51d7b49b6dd95b92969f1468b7ae7871f6",
+      "fingerprint_sha256": "d21305d06e8ded91b7e695eb0ac485f62c3fad1c6741825eafbad592402196b4"
+    },
+    {
+      "file": "04 Ewald Spiss - Vierzehn Birken Fallen.flac",
+      "duration_seconds": 333,
+      "sha256": "50810b705ee0a8d8fdf4bbdd39877d1c8bedbfb6cad6d62e3ce798f5b586396b",
+      "fingerprint_sha256": "67e85d03509d5242b295771ad6975c5670b246dd795a5fa597fbaf6b67c1edb8"
+    },
+    {
+      "file": "05 Ewald Spiss - Holzlinks Glockwärts.flac",
+      "duration_seconds": 1254,
+      "sha256": "6f459ca9045caa03b8055ceb14960cb795207e0da645c518e2242688a59165b8",
+      "fingerprint_sha256": "63b4a765196263e1729fcf2e2896a0de89c309722be3b5a304772458053364f3"
+    }
+  ]
 }

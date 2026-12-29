@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/mars-venus_ab523a811536"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Saint Elisabeth - Saint Elisabeth - Martian Sunrise.flac",
+      "duration_seconds": 576,
+      "sha256": "404e23efa9aeba57b781b1fa453d25cc6f675a6eb707028a3dcdef8597344ca2",
+      "fingerprint_sha256": "f8375af2c7917dd775ecdad131b3ff1e832e569d74b0e1248ceeb7c9fbb1b683"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + Saint Elisabeth - Saint Elisabeth - In Search of Life On the Martian Surface.flac",
+      "duration_seconds": 309,
+      "sha256": "764cfb4db95bfcf931432842200f64087149c734ad805cca38e6304ad56e62e9",
+      "fingerprint_sha256": "7344a1884f5952df8db1df3bab7f82571a48e8606ca278f56ae08e666bb4a64c"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta + Saint Elisabeth - Séraphitüs-Séraphîta - Succumbing to the Harsh Venusian Environment.flac",
+      "duration_seconds": 292,
+      "sha256": "4dcc40df39f535ed9bfe83e395605a6a1b658fb712cb6ca321f718ea83545df7",
+      "fingerprint_sha256": "a88fa43b20b448e66e9a131b2d8a2b493993cc6771269fc90dffaf02c6824681"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta + Saint Elisabeth - Séraphitüs-Séraphîta - Venusian Regolith Collection.flac",
+      "duration_seconds": 158,
+      "sha256": "1716e7c5927b01f210118260a06d5a377f74d7ff1d829db3c82d8e0352ebefb3",
+      "fingerprint_sha256": "622045c7a6adb71f6bce35eb21b33d7c052dcf6e983872a30f589704527e742d"
+    },
+    {
+      "file": "05 Séraphitüs-Séraphîta + Saint Elisabeth - Séraphitüs-Séraphîta - Passing Through the Venusian Atmosphere.flac",
+      "duration_seconds": 439,
+      "sha256": "89f1888a27adeffc7ebedce541d7ccf645c160e8976f327f9764a0e2c495637d",
+      "fingerprint_sha256": "8818a80d2c7fecdfc6c45384f62b668f412b74765e3aa6e2f1eebec67f911b69"
+    }
+  ]
 }

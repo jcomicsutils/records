@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/chant-of-cherubim_92133775e19f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fritz Gessler - Introitus.flac",
+      "duration_seconds": 101,
+      "sha256": "514365c6febbbbdafaec4ec56322db2252c097523d4f11831b0b889e6bc36890",
+      "fingerprint_sha256": "caca26e8bd2ad8d67c8d52d89e2f517f27bbb6f4d8ca77bfb92f88c1798b3999"
+    },
+    {
+      "file": "02 Fritz Gessler - Movement I.flac",
+      "duration_seconds": 337,
+      "sha256": "c673f969940dede7ffe1b9a966875251c084bd18d86d18c609740d380001c94e",
+      "fingerprint_sha256": "6310acc3024abf6bdec805282bf77e0dcf37fd7f96e91e6a5ef0ee5d84f42726"
+    },
+    {
+      "file": "03 Fritz Gessler - Movement II.flac",
+      "duration_seconds": 1175,
+      "sha256": "6c808b7b967814db1596f2d43f26fbe48947c2b911e81632fcfc8c728bc265ae",
+      "fingerprint_sha256": "64fc6fc02469a63d70abbc106c93517751a338a53fa24ebfffa013ec10c77b7f"
+    },
+    {
+      "file": "04 Fritz Gessler - Movement III.flac",
+      "duration_seconds": 750,
+      "sha256": "3a43906a40a9a390f449c8a98ecc373fd0d1fd94563ccfd96fb905b0435a2011",
+      "fingerprint_sha256": "217e15b56a8efcccc870768a2a7e328f448830d49bd3629a427e3ae75b84b8e6"
+    },
+    {
+      "file": "05 Fritz Gessler - Finis.flac",
+      "duration_seconds": 125,
+      "sha256": "fb31c41a3f97feb996d535f18db7aebdc0125fe63fe2a4d96a831427a18c6b7f",
+      "fingerprint_sha256": "17462bb0ea2f66b7a9b128d47426d224721411879d74734b723e4f1e372399b3"
+    }
+  ]
 }

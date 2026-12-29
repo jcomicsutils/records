@@ -28,5 +28,26 @@
     "archive_org": {
       "url": "https://archive.org/details/arrowhead_0fdb73f10fcd"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Sternum.flac",
+      "duration_seconds": 725,
+      "sha256": "df079b363ba7bf022d4d789d782e23de7e23ef5cb2a7f9410e23774271047d65",
+      "fingerprint_sha256": "c904c01be9cf1df7bc19c66dede41a83dd7186026f1ab70c020fb5ccc1bc79d5"
+    },
+    {
+      "file": "02 Prurient - Rib Cage.flac",
+      "duration_seconds": 871,
+      "sha256": "d12c17b97496424479f7a9791dc1db5ccb05e2b9af800c9987ac7fad155fe2dd",
+      "fingerprint_sha256": "ca70a83729f5fd2ef3ca619489454db072226484e8e2e7321deca863da425927"
+    },
+    {
+      "file": "03 Prurient - Lungs.flac",
+      "duration_seconds": 248,
+      "sha256": "bc25a02c6c65a04547132fb343566fe59ee9e990df24317c4e0ab92ba835f71b",
+      "fingerprint_sha256": "11279f3cbab301c7e7d5642fecfcb2331a018174447407dfc9f6edee926fdab4"
+    }
+  ]
 }

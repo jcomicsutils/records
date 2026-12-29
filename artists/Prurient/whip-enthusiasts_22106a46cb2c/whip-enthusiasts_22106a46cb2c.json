@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/whip-enthusiasts_22106a46cb2c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Garden of Eden Located.mp3",
+      "duration_seconds": 302,
+      "sha256": "93d1fb6092821ba6e6813a075f7d1734b511e4212d7f3290cacf888f5413da1e",
+      "fingerprint_sha256": "ba23bc834f85fa3c0f82b0adc0b40d0b5a1619c419c75733605d778ef351479c"
+    },
+    {
+      "file": "02 Prurient - The Judaic Palm Tree.mp3",
+      "duration_seconds": 260,
+      "sha256": "0efeb0c38cb427db50b7672ad2930eb27dea04932fd6b277070e8c52fac65f5f",
+      "fingerprint_sha256": "d4b366e44ba630b948579ff507a85010962a3015aef6a0495953c514b0c60d0c"
+    }
+  ]
 }

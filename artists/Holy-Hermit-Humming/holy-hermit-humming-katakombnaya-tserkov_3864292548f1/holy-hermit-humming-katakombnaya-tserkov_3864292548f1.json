@@ -33,5 +33,44 @@
     "archive_org": {
       "url": "https://archive.org/details/holy-hermit-humming-katakombnaya-tserkov_3864292548f1"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Holy Hermit Humming - Chant 3 (Arabic).flac",
+      "duration_seconds": 1764,
+      "sha256": "107298edf249d6b713674c7bb1f47b663655b5866314872f849d45fc8f3605e0",
+      "fingerprint_sha256": "9c9704bb193399526c50486be5679a02530a33018af1ea17e8f3f23903d5f7e0"
+    },
+    {
+      "file": "02 Holy Hermit Humming Катакомбная Церковь - Тропари 1.flac",
+      "duration_seconds": 157,
+      "sha256": "785fe6202d6771bd9ff8ecdcb8828e5aedb3d17d387315e2b6c0f0dd7d2afc80",
+      "fingerprint_sha256": "66332cfaa39d32ea42e2870ab5ffa6e45ee00943ca940d0d5969fbe770f96c2b"
+    },
+    {
+      "file": "03 Holy Hermit Humming Катакомбная Церковь - Тропари 2.flac",
+      "duration_seconds": 201,
+      "sha256": "dd2f47e8bc976827695deee8aeabb396e93e8bcfc35e3fa9073bfda01a1ad1f8",
+      "fingerprint_sha256": "736e8f6101a0bc0f3a76c117ea6c8c4f70d82d034225a20783f5da75babb1e3d"
+    },
+    {
+      "file": "04 Holy Hermit Humming Катакомбная Церковь - Тропари 3.flac",
+      "duration_seconds": 140,
+      "sha256": "a9bb22b0c84cc2c4cea97758f865300d0a7f9455dd2293220706a9d4d1843c06",
+      "fingerprint_sha256": "e87e480ddfe227f91eac572463b999bb66f2c16e9ee87b1be9dbfd2520199fdd"
+    },
+    {
+      "file": "05 Holy Hermit Humming Катакомбная Церковь - Тропари 4.flac",
+      "duration_seconds": 150,
+      "sha256": "46f4ac00ab9984f08607c3793c18ad11419fdf7df3d81262e554a471d947a32b",
+      "fingerprint_sha256": "1da257f9735e815361b6d6c6eb437b9cd9ac71ee1c9ed3042d05497e8995cf3d"
+    },
+    {
+      "file": "06 Holy Hermit Humming Катакомбная Церковь - Тропари 5.flac",
+      "duration_seconds": 143,
+      "sha256": "674d2408dd997220f87e4b410ed3aea5db10009625dabb06e6205764bec9ce4f",
+      "fingerprint_sha256": "403a29b42c6f4ddae5d7fee47798646c7bb13f85fc44c66929b54eae28cf3d4b"
+    }
+  ]
 }

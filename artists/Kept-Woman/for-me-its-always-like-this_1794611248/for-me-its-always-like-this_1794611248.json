@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/for-me-its-always-like-this_663a75f3fb4b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kept Woman - For me, it's always like this.flac",
+      "duration_seconds": 3168,
+      "sha256": "9d1e9ab1c5028ccc4da056803d759ebdd263a5d67442d3fcac786b59644fb233",
+      "fingerprint_sha256": "663a75f3fb4b24d6377e925ab8757e132abf68ab0955520c0d8dc7135754073f"
+    }
+  ]
 }

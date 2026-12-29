@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/046-upon-her-lips-was-thy-name-and-nothing-more_1410d5f93e04"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Upon Her Lips Was Thy Name, and Nothing More.flac",
+      "duration_seconds": 398,
+      "sha256": "65caf47ae7bd835879d793f3a5cc797268bb497648bc6d7704e8b750f996fac4",
+      "fingerprint_sha256": "1410d5f93e042d7a3f1e4c592297b8a7eb13a65a422691bd0aa1f761ab21a481"
+    }
+  ]
 }

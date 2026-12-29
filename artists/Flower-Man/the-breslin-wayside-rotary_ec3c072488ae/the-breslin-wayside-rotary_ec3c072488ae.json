@@ -35,5 +35,68 @@
     "archive_org": {
       "url": "https://archive.org/details/the-breslin-wayside-rotary_ec3c072488ae"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "A1 The Breslin Wayside Rotary.mp3",
+      "duration_seconds": 192,
+      "sha256": "00c6e0ed7b40e582754b5358af136b6a775ebc058fba4283df153310cecdc7db",
+      "fingerprint_sha256": "4b77d3b804c7b325ee35ec50fed5df5937aeaf4aa72da18ec0451e6d14a8b88c"
+    },
+    {
+      "file": "A2 Away Outdoors.mp3",
+      "duration_seconds": 119,
+      "sha256": "27fa7cc905f672ec686b892ef32e56949c4909128192989f58e3c8895122453a",
+      "fingerprint_sha256": "cf53c4534ba1347e255eff57a206218c419eccfff4c46e1e5c59a0ae82746cc3"
+    },
+    {
+      "file": "A3 Yayenna Airplane.mp3",
+      "duration_seconds": 43,
+      "sha256": "1d1378f325edfa2e24099a33832c52e4e8a2b5d786368c6a38e7ae9a0c532385",
+      "fingerprint_sha256": "2302fa03ffb52b7385f9fa4d31ef6060fbd1ac3dc556d17d0ae68513254efb70"
+    },
+    {
+      "file": "A4 The Quoclo Zoom.mp3",
+      "duration_seconds": 105,
+      "sha256": "067c33dac0b447363367cc9efc7873bac51b69162402d5436f73c429fdf1b478",
+      "fingerprint_sha256": "cc95b968653a33b0b35c5193bea1ecd0eb5778877a764b86ec281b9c4357a147"
+    },
+    {
+      "file": "A5 A Ripple Near The Sun.mp3",
+      "duration_seconds": 123,
+      "sha256": "1a886c521fa0a4ee5823f5f8f46d753a9b1e84fcabd7033b20d96ab6248930f0",
+      "fingerprint_sha256": "4c6dcb0ca3c43f5ff44fae00efd57186127464fa29f62693b04b97c91fa4af3a"
+    },
+    {
+      "file": "B1 Fostered By A Latch.mp3",
+      "duration_seconds": 73,
+      "sha256": "c9ccc4b31c9385f03ec66b079d391fb6231a1d79afe3aa4ad731b5fe25b76c5b",
+      "fingerprint_sha256": "cb33b2a14030f11d6a4ab7174ed51506e8104331b39e0296435642d03a7b5f0b"
+    },
+    {
+      "file": "B2 Resurfacing.mp3",
+      "duration_seconds": 188,
+      "sha256": "8b1b1e6e98ef6754a12dce9b7b99dcc599975f73925d54136ed20e5668ea85b7",
+      "fingerprint_sha256": "aadcc130d0698e94195c2c8d6cf8bd75c11eb255f3f4a4481fe4f9f6451d7aa6"
+    },
+    {
+      "file": "B3 The General Effect of Science.mp3",
+      "duration_seconds": 49,
+      "sha256": "2035139e4b10fed5e4f3060f77a212d36bc724cfcd6e608f507bacc1e51a078f",
+      "fingerprint_sha256": "d4f6cdb037a82c619bc80a42def70fd3cd694df7a23d97b39b7ce660726ef555"
+    },
+    {
+      "file": "B4 To Be_Wildlife.mp3",
+      "duration_seconds": 57,
+      "sha256": "26126009a3c34bcfafbfd4526e112319c18b7f56c1b21fa00d980a03cb582bcc",
+      "fingerprint_sha256": "58c27d30c7e9016a6d51a6d430dc405d5a7ef31359395e9c9f6305ee2ae5e392"
+    },
+    {
+      "file": "B5 Seagull Pill Box.mp3",
+      "duration_seconds": 214,
+      "sha256": "29849cfb7803f58bbe82e0f9ea10617e6a72b82fbfb787f4ebc3283a0ce80b6d",
+      "fingerprint_sha256": "9b8dccfe7e48bd5d379631f970f8f552f8d462694883a06adbe3cd6b3dcd2c22"
+    }
+  ]
 }

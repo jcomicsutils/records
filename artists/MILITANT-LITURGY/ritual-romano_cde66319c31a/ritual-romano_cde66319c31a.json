@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/ritual-romano_cde66319c31a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kollaborateur - Kenosis.flac",
+      "duration_seconds": 226,
+      "sha256": "ab5cc3e8dabbbcfa346ba23cc7756858cb578afb1721a7d0be5832ab385cbff5",
+      "fingerprint_sha256": "6356bd8ba50d15dde8394634680cf4238b63d46f5bbcff8a9b43022f7fe9fe50"
+    },
+    {
+      "file": "02 Kollaborateur - Padre Alegre.flac",
+      "duration_seconds": 301,
+      "sha256": "6134839eb8f8f19f91a86c0a1cf59332fb0de270625e2bf4410564b53c6006e7",
+      "fingerprint_sha256": "f453c3e6bfe0b58d6e7d97476d83724ecf949496223cc16ed49800464535e51b"
+    },
+    {
+      "file": "03 Kollaborateur - Bula.flac",
+      "duration_seconds": 301,
+      "sha256": "bed90871660a94c5abf004a7aef2e06793b07e257e33cfbfb7a8227e03737d0b",
+      "fingerprint_sha256": "366cd07f5ce9067f4bfba15015ba3bf2a5ccd715c4aa75d39ddecd16565af238"
+    },
+    {
+      "file": "04 Kollaborateur - Martirologio.flac",
+      "duration_seconds": 222,
+      "sha256": "62888aea77b9fa726c12fd80c61e123584e7da5618ae8b849bbddcdad9bbd1b0",
+      "fingerprint_sha256": "375df58a91ec3f12c8dc54dc286d3b53e6c4abf2de0d6194d1b7bb3ea7f86298"
+    },
+    {
+      "file": "05 Kollaborateur - Reliquia Negra.flac",
+      "duration_seconds": 301,
+      "sha256": "2e24c50c7dbe0be7ef2ca4e7d0d73b123124327e6e34002c3fade94877234306",
+      "fingerprint_sha256": "89aae22a9242c4ea0987376d975700c636cd731cc8e471cd9f5ee3eb4d3ba5a0"
+    },
+    {
+      "file": "06 Kollaborateur - Deus Absconditus.flac",
+      "duration_seconds": 222,
+      "sha256": "e31bebef0ddd09a7dc676cee86d3c3e86fd04a481470e9aa9ff63e94ac932319",
+      "fingerprint_sha256": "eb3d82a674550df6c950c0663a766d1dba45bf0d5ed317efe5225d584df9a09b"
+    }
+  ]
 }

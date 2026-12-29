@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/taking-place-in-the-foyer_66685759d08c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Spot a Witch by Changes in the Persons Behavior.flac",
+      "duration_seconds": 302,
+      "sha256": "94db3f26506c21beaf18f86f3f4eec20b2b0029495abe6df51ae07e8c8d2d3c6",
+      "fingerprint_sha256": "72b424d223eb02ec0e1659754c5d2cace1c2db5f058fc26cb17cbcd97e0e0bf6"
+    },
+    {
+      "file": "02 Prurient - In New Guinea Police Don't Have the Petrol Money to Search for the Witch Murderers.flac",
+      "duration_seconds": 302,
+      "sha256": "6b1c8b7475b7555ea3a9ddbe3b8aec9c95e1c2097cecd7d74091dc017945afe7",
+      "fingerprint_sha256": "da526f9297614348696c7df68ad76d82600a1a10056960690a2d34b5dd76f11f"
+    },
+    {
+      "file": "03 Prurient - Bodies of Suspected Witchs Are Dumped in the River or Buried in Toilet Pits.flac",
+      "duration_seconds": 302,
+      "sha256": "b0a1cf766a36693ac22892681e0854e5737b86896e6b4c09fe1ac379deb01f8f",
+      "fingerprint_sha256": "752737abe199decfbf51693bbfd00a543a2a97be58fe0c9ffc8d8306014b03ee"
+    },
+    {
+      "file": "04 Prurient - Sorcery Killings.flac",
+      "duration_seconds": 302,
+      "sha256": "6ea4839f08d9b4bbe216a2af6709f7417ac729eacf4918cdf65a47dec21f95f1",
+      "fingerprint_sha256": "80b017da2469d47477b6cc68c61fbdbdac4970639b0050cc6529ade0320c436f"
+    }
+  ]
 }

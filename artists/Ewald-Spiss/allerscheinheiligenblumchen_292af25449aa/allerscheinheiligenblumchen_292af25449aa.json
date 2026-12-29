@@ -37,5 +37,80 @@
     "archive_org": {
       "url": "https://archive.org/details/allerscheinheiligenblumchen_292af25449aa"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Klassische Schlüsse des R Khmer.flac",
+      "duration_seconds": 326,
+      "sha256": "1fa43193e708f3f2640c2b9b651413b9f869ca5605ffa7a68bc2eb3ee16e7525",
+      "fingerprint_sha256": "41bdab5efe1eff93681006100753176f2116399a229775fda73a626da8a0b686"
+    },
+    {
+      "file": "02 Ewald Spiss - Gregorians Speichen.flac",
+      "duration_seconds": 303,
+      "sha256": "7cd2cfa34f8c2a31f13513fcc87cff47efafbd79d6e3d0ef78678f2293d87577",
+      "fingerprint_sha256": "1710ad34ad2e09cda27a6b97dacada32a5282bc699702c1f477eb1bf2a775af4"
+    },
+    {
+      "file": "03 Ewald Spiss - Gregorians Schlag.flac",
+      "duration_seconds": 71,
+      "sha256": "da2f3ae697cf64817966a5f4e02eea23b6bfd47b5c0b1a301abc5ed03e8de063",
+      "fingerprint_sha256": "0382c3104cc3d84145d28e778e2246c92161f4c062ce8798e7e3a61a700b78be"
+    },
+    {
+      "file": "04 Ewald Spiss - Tibetische Raben.flac",
+      "duration_seconds": 230,
+      "sha256": "e77538bc80b20cb5922200c612fc6fc5f6b4d68851f317638cb9c1ca104250de",
+      "fingerprint_sha256": "cf6cf2af4b643914da0dcc56333a6af3d8c751df0fbe34eaf643c350964bffa7"
+    },
+    {
+      "file": "05 Ewald Spiss - Nachtvogelfahrt 1.flac",
+      "duration_seconds": 234,
+      "sha256": "0f6a2451906c5681458cf4da3477fe4923428afa70416ab42d12ace01f82a9f9",
+      "fingerprint_sha256": "7214a246a86edd15b40af65efdf7b114a3912524f815867ab69637d0b0d5cce5"
+    },
+    {
+      "file": "06 Ewald Spiss - Nachtvogelfahrt 2.flac",
+      "duration_seconds": 159,
+      "sha256": "e20f22ed70c7507953c9b560282916c43ab26cf1ac17b08419516eebac1c2e63",
+      "fingerprint_sha256": "70824adf1e72d070c546e4d94072a1a5efa631c503963b68aa50b1f7c53136f2"
+    },
+    {
+      "file": "07 Ewald Spiss - Nachtvogelfahrt 3 - der Vogel ist weg.flac",
+      "duration_seconds": 317,
+      "sha256": "ebe12d4f905375e1687bfed8bb76c98e7f89605e13c95e0a6149517d52b036c7",
+      "fingerprint_sha256": "1745d4e1c273b797c3b4acaa26a200b150d1ec871bc42a8680ea58d8e91e4a52"
+    },
+    {
+      "file": "08 Ewald Spiss - Speichenschlaggewimmer.flac",
+      "duration_seconds": 289,
+      "sha256": "fc41698c3db114b7af86d572b45c0a6811ff3e3fd2913a019f56f3405b7b1ea4",
+      "fingerprint_sha256": "816baf4a4b136341de30f4e3a200be82d32b213d4b72fe8d87b54b9b5cc4a25a"
+    },
+    {
+      "file": "09 Ewald Spiss - Harmons Glocken.flac",
+      "duration_seconds": 391,
+      "sha256": "efc631713f1b689d4e3d96d4f4cd84c1ea5cfa3bb287998aecb3dec9ac84a2a0",
+      "fingerprint_sha256": "67ec2d3c58684c03c1f360db81a4c5f28e79a6b5f59dac2877640f24ebe7520a"
+    },
+    {
+      "file": "10 Ewald Spiss - Vogelbeckenstreich.flac",
+      "duration_seconds": 266,
+      "sha256": "c168bad58561ca94b78a42e35b14ea4c05f2df3066d2fb23b2d472814ed646de",
+      "fingerprint_sha256": "99f64cef7bafe34fbb6ed0ead6e8dbd36e3697bd310e5242ebcbe4508157240d"
+    },
+    {
+      "file": "11 Ewald Spiss - Genägelte Helle.flac",
+      "duration_seconds": 225,
+      "sha256": "b4d1b05bd1d9d3ad267878ce9f098091f7217d98756a0f191d55922f598093a4",
+      "fingerprint_sha256": "3fbe164670431ce2094324bdd173a14441854f55e3a05dd91d1d5878dd95e853"
+    },
+    {
+      "file": "12 Ewald Spiss - Ende einer US-Geschichte.flac",
+      "duration_seconds": 484,
+      "sha256": "701095d62bed0bdacf2eae26b3556384527baa7408aa3f25f48b228229da1706",
+      "fingerprint_sha256": "e970af2199b067d7b82aaac5c0197a193c282cbdbbf479ce6ebc13e51d279ea7"
+    }
+  ]
 }

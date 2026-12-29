@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/tie-a-razor-blade-to-your-tongue-and-write-me-a-love-letter-where-no-one-will-ever-read_d1f3fa51b6a5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel B - [untitled].flac",
+      "duration_seconds": 2432,
+      "sha256": "857cf41ba8d696666767059d03cf7b504d97e82f07d10039de65f5336ed28e8a",
+      "fingerprint_sha256": "d1f3fa51b6a516146cb811f4687897dc8126165386b6ae6ba9ce9d3b580a97c3"
+    }
+  ]
 }

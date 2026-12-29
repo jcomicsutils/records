@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/disorders_5d11a5c293b3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - bruxism.flac",
+      "duration_seconds": 761,
+      "sha256": "e1fedbeb58577c817e20f8a89234b36368e98d4c31aed1a8bc56d5c242067901",
+      "fingerprint_sha256": "de77120a7f47236c739a7c511a9073e5f16d3e0ffb5a5ad50dc32947334c67b6"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - lockjaw.flac",
+      "duration_seconds": 653,
+      "sha256": "164cddbbe4e4fa788e792ac8a6302e84a6f92c7089c582f17805160d94c41f73",
+      "fingerprint_sha256": "0201565b75abd5f1bff252a1a16196a7e5e1520937e966e7a4b8954b440c8df4"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - orofacial pain.flac",
+      "duration_seconds": 663,
+      "sha256": "b482d26987cc5bf2191900c39fefa35f54ecaa9af1720bf6dc771c16dc85377b",
+      "fingerprint_sha256": "2201fdc4c7bc0531735311cb143d97867f7b01169bd5211ead05cdc71c4c82d0"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - temporomandibular joint dysfunction.flac",
+      "duration_seconds": 626,
+      "sha256": "aa0ba449a616ee5953399e98175b0254ad833542c847744ac052edf9a6579aad",
+      "fingerprint_sha256": "7e3bda8be6a78d6d2e7ba0359241bc16ed9faabdbca163438ce67b187cd394cb"
+    }
+  ]
 }

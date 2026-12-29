@@ -33,5 +33,50 @@
     "archive_org": {
       "url": "https://archive.org/details/under-the-weight-of-the-dead-sun_70a493684f7e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Voluptas Carnis - Hymn of The Penitents.flac",
+      "duration_seconds": 150,
+      "sha256": "f6cde8df177820d4f3856158da4c6e8d828df77099db1719c65ca934dde601fb",
+      "fingerprint_sha256": "88bb0658ff1ef72bcd3a213afb76ab22877801db8574f32cb583c0499f481104"
+    },
+    {
+      "file": "02 Voluptas Carnis - Lethargy.flac",
+      "duration_seconds": 81,
+      "sha256": "fa9f18d5784e31df7aeda8c076f85035b2b5c005c484b11fc5f90ee883488869",
+      "fingerprint_sha256": "64811447f6cc3a8ca8736190e2b7154a9bb9ffec1aefc169c460f750c2df9ad7"
+    },
+    {
+      "file": "03 Voluptas Carnis - Humana agonia et desiderium.flac",
+      "duration_seconds": 244,
+      "sha256": "1c0dec30c0d45e68d134108368ef10d1dfe6ad1c2e2cfc8f7bbaced39ec7e000",
+      "fingerprint_sha256": "0ed1dd030135e551b65f3f2cff2fc765f5e96094e6b6faf8a4cd1d080938d998"
+    },
+    {
+      "file": "04 Voluptas Carnis - Descending into the abyss.flac",
+      "duration_seconds": 214,
+      "sha256": "c9a29aa2da7a9a72c7c8d8d967aaacc2727e9fcfa2b6d9aa5368c26ab8ee7a1f",
+      "fingerprint_sha256": "6f98c2d5a5f0a152e8d532087793f245719f8bad3b8e3406b013bccfea87d92f"
+    },
+    {
+      "file": "05 Voluptas Carnis - Sisyphus Pt.1.flac",
+      "duration_seconds": 321,
+      "sha256": "7dd507cc4319d593fadd7e8253c554c0d495788c77278060c6bb0d0bae44dc3f",
+      "fingerprint_sha256": "99847320286199b7c937b0bdf5e87bfac0b4e27fc8490d640beaf1e12f1cf298"
+    },
+    {
+      "file": "06 Voluptas Carnis - Sisyphus Pt.2.flac",
+      "duration_seconds": 234,
+      "sha256": "55ee22ed63525c62084531b1d9a2eaef6c011f77f646808750a75e43a0cf08d5",
+      "fingerprint_sha256": "232de28c2b575b1d739794c4cf26ac2ead4c00220792bf52963d5f6187befd56"
+    },
+    {
+      "file": "07 Voluptas Carnis - Under the weight of the dead sun.flac",
+      "duration_seconds": 235,
+      "sha256": "d473e122475599d730f71871a9be7ca372bf66da28e2d160062065177cc0007e",
+      "fingerprint_sha256": "4e68b8f2e4b94ad087225fd009a1826392aabf5e0ecfe67179c386bc8751d789"
+    }
+  ]
 }

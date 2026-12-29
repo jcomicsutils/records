@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/this-scar-is-proof_4cf545ecda64"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Narehate - It's precious proof that you protected me, Reg.flac",
+      "duration_seconds": 3456,
+      "sha256": "d28c02bf14ca0ff398b9f4c2ec6dea92cf758f2820249c89bbaeb4cb55ef2bbb",
+      "fingerprint_sha256": "4cf545ecda6459299830ed2e874ddd0bef3420d562c61f09956cf0344ce8e1a2"
+    }
+  ]
 }

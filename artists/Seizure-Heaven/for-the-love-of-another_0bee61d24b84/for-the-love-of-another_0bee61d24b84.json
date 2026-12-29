@@ -29,5 +29,20 @@
     "archive_org": {
       "url": "https://archive.org/details/for-the-love-of-another_0bee61d24b84"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Seizure Heaven - Between the Hours of 600 and 700.flac",
+      "duration_seconds": 1658,
+      "sha256": "6fce4b192c762b27e50abf2e216094b68e1661ec9725aa9d0464eb168d4e5776",
+      "fingerprint_sha256": "a12485f551f79a9dfce43a8fbdc08ba2ef60c944efd2be2437e7968cd2666cae"
+    },
+    {
+      "file": "02 Kept Woman - Her garments, heavy with their drink.flac",
+      "duration_seconds": 1670,
+      "sha256": "ce688abbae2aa7e28d850efe74f472efcf311aca53b560786a677d1d1f49b822",
+      "fingerprint_sha256": "7456679fdae6f962f6c42ef479819a242f5dc176634ec7903509bb74668879d3"
+    }
+  ]
 }

@@ -30,5 +30,32 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/x1tgfjdk.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 FREEBASS - WRENCHED #1.flac",
+      "duration_seconds": 208,
+      "sha256": "ba7469b35d9bc810519d20f83a7b75d23d5c7a1c7a88bc532167b582b7a892b3",
+      "fingerprint_sha256": "f873b2d176fb960ae5789326ef10000a0ff393352c1dfe7b96a95051f3c0b6ab"
+    },
+    {
+      "file": "02 FREEBASS - WRENCHED #2.flac",
+      "duration_seconds": 188,
+      "sha256": "4f19c798a6d70930e0a77ca8782dd9ddb9d0652d83763cec6ae0f7812ed30633",
+      "fingerprint_sha256": "f8c2e6e5a98ab11204ffb7a53099322d8f3bb8dffc79743a234e2a0f32b00c51"
+    },
+    {
+      "file": "03 FREEBASS - WRENCHED #3.flac",
+      "duration_seconds": 195,
+      "sha256": "b6a03c2d50176ac261a771cc00b57d045226d036ebb3b035bb8e5859bef194ba",
+      "fingerprint_sha256": "4bcbdc07e6eb10450c99d33c21523134d45d7c86f49a1a5e9c404fe10b22038d"
+    },
+    {
+      "file": "04 FREEBASS - WRENCHED #4.flac",
+      "duration_seconds": 232,
+      "sha256": "9670815529d3f14415245c3cdca93ba43e1b250db832bf91efed4a69fc81bf0d",
+      "fingerprint_sha256": "fff223e7b4012d5405f6ecb861c0efc13ce26be27a415697e89199aa7889374b"
+    }
+  ]
 }

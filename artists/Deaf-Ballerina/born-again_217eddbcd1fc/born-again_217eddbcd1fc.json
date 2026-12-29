@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/born-again_217eddbcd1fc"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Born Again.flac",
+      "duration_seconds": 1200,
+      "sha256": "db1bca3816ea7d8c0d5bc447abcb02a2d29b62f5d0eb5dcd45dd48761a47735c",
+      "fingerprint_sha256": "217eddbcd1fc686b6ac20158ebfdcdcdf09fab47cf783f512766096b69e09366"
+    }
+  ]
 }

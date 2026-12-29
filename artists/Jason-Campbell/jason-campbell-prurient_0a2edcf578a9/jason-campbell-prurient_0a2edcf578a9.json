@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/jason-campbell-prurient_0a2edcf578a9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Jason Campbell - World Domination.mp3",
+      "duration_seconds": 369,
+      "sha256": "0083035814eeab6910b82b200549fea702063202e7e1e5860e0ce37560710ceb",
+      "fingerprint_sha256": "6293f5be3d71dbae9c0ae37ed44c544486dbb4e0c84379db26e6c89e023cedbc"
+    },
+    {
+      "file": "02 Jason Campbell - Cannibal Cats.mp3",
+      "duration_seconds": 250,
+      "sha256": "3647a9e15a011ee3ae52a60c5c2cd1d42878cac2b427ac97dddf7aa7b6f27539",
+      "fingerprint_sha256": "f18f3e28671906dbec4c14b64e7a619492926366b5efaf4b84829fe48e9e654f"
+    },
+    {
+      "file": "03 Jason Campbell - Moist and Meaty.mp3",
+      "duration_seconds": 377,
+      "sha256": "dd9c9be8c41a8f014fd12511490d27c89f3ae38e365cd020f0c645183195c279",
+      "fingerprint_sha256": "07b4f60013240dd3ff619acff5f0b6576478b10a9a8d672d4b477194a2e19902"
+    },
+    {
+      "file": "04 Jason Campbell - The Dread.mp3",
+      "duration_seconds": 794,
+      "sha256": "80d52630a5a27c2584b69894fd15f45614ba424e57136e2be9edd1bd92b7350f",
+      "fingerprint_sha256": "08d00dc0736e095b3f43051dfa09ac3bf82ad47f212142e6874d71acc7ccb65b"
+    },
+    {
+      "file": "05 Prurient - Quary.mp3",
+      "duration_seconds": 1747,
+      "sha256": "dd5934ca3dd7946cdf9b07d85f8bd68b7664398cd34dd3a8a247f3dbeb734b9b",
+      "fingerprint_sha256": "f4445dd5dbd48ae67c762581eb89b946f4ff5cd09db2545748b6b9de589db9fd"
+    }
+  ]
 }

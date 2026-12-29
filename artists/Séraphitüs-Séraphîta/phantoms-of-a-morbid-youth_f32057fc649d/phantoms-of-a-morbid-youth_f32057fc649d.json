@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/phantoms-of-a-morbid-youth_f32057fc649d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Phantoms of a Morbid Youth.flac",
+      "duration_seconds": 515,
+      "sha256": "3e73228a1ef9816948d81cd03cb661e71adbd46250f685abc74d5723fb896b82",
+      "fingerprint_sha256": "f32057fc649d507d57d15a30d0ec5c42b01bbf4e391db1a96e94acb6a88138aa"
+    }
+  ]
 }

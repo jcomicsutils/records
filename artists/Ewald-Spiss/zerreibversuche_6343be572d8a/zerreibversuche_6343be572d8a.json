@@ -31,5 +31,44 @@
     "archive_org": {
       "url": "https://archive.org/details/zerreibversuche_6343be572d8a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Zerreibversuch 1.flac",
+      "duration_seconds": 621,
+      "sha256": "a07bb244bb5b8d215e886d4f036cced9cf4b620afe9d046661fbc6a43782bb78",
+      "fingerprint_sha256": "b9a56d1422376aaf72e321043989f83d1e0db2c579fb2aac4e204a3662bdc672"
+    },
+    {
+      "file": "02 Ewald Spiss - Schutzpumpen.flac",
+      "duration_seconds": 571,
+      "sha256": "0c527e195c4ce2c7f9f155930cb91dc8cd7aca8a10b65d74ef5ade19ee2f8e65",
+      "fingerprint_sha256": "3f932c34e5b9cc485e64b0a4607c5be9e9b3e7de69a8330bba7d90fdcc7edcf6"
+    },
+    {
+      "file": "03 Ewald Spiss - Heilungsschleifen.flac",
+      "duration_seconds": 367,
+      "sha256": "a51a131527e40040d633c729a116706ce3b141d78b83f402f55a9d3262aea987",
+      "fingerprint_sha256": "2c309b6f06d2bc63eb447c8635997b5af0578e67ba4e326274e75c57994b2b43"
+    },
+    {
+      "file": "04 Ewald Spiss - Trübes Glas.flac",
+      "duration_seconds": 296,
+      "sha256": "5c297eb28d2e47ba959769387612b05d8c9aef64e6a8ad69b2658f00fb8fd729",
+      "fingerprint_sha256": "2e0587a947b16747008e73e62f90da1f95b217e1a6389e86f58edadb4e708d12"
+    },
+    {
+      "file": "05 Ewald Spiss - Tierstimmübung.flac",
+      "duration_seconds": 766,
+      "sha256": "a4f80de0f1ea83b06b813ece3ce5de946682419fa6a018872926b01b22c7b265",
+      "fingerprint_sha256": "9298eec313e4ada342672f9ffb94beed4d19897d3f981af4bfca1d1f08cfebf5"
+    },
+    {
+      "file": "06 Ewald Spiss - Zerreibversuch 2.flac",
+      "duration_seconds": 1071,
+      "sha256": "d8be3c33a31f311b6f1432a1e70e3961b7e9189dc58227444c379f30d3ec1c9a",
+      "fingerprint_sha256": "2af4872870eff3c7482092b2b71b7e28813cd8e8a312b6fda4f453ad087e41b5"
+    }
+  ]
 }

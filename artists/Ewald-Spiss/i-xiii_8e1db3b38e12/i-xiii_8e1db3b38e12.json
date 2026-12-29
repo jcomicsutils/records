@@ -33,5 +33,56 @@
     "archive_org": {
       "url": "https://archive.org/details/i-xiii_8e1db3b38e12"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Eröffnung.flac",
+      "duration_seconds": 552,
+      "sha256": "7e3c3af025dd3adb7a8e1c297bbb2bca432d484ed67087c67ef8aebc230960a1",
+      "fingerprint_sha256": "69c7639f35b224468b1796fc721af45ea6c4b65120cfc5124aa9a6cc3fb7ca7a"
+    },
+    {
+      "file": "02 Ewald Spiss - Zwischen Atmung Vogelschlagen.flac",
+      "duration_seconds": 283,
+      "sha256": "b18ddc6f6804c3c5b61565608301e5a8655f1213eaa4e68f81f571b4053f370e",
+      "fingerprint_sha256": "8ca637590e9394b62aff4d41714f4db892b58a997a95fd81881be022a5ec4746"
+    },
+    {
+      "file": "03 Ewald Spiss - Maultrommelstörung.flac",
+      "duration_seconds": 377,
+      "sha256": "fa223c43e7dd6e00b1b304c62b5eae14a17740ad7bd4f3840e5962f0f0645d6c",
+      "fingerprint_sha256": "31717f1897903f96a67a0059666357662e4d793b4a0c6fccb1553983cc2c6acd"
+    },
+    {
+      "file": "04 Ewald Spiss - Weder unten noch drüber.flac",
+      "duration_seconds": 179,
+      "sha256": "0e5ae695ba32f750b08571266998a0b06ca9f62d2de1eb4bd4e980a071d5793c",
+      "fingerprint_sha256": "ba1c22afab38aa1346a3fec981ee3de3c2c8f23968daf2acf8f8a29df7fcb725"
+    },
+    {
+      "file": "05 Ewald Spiss - Oktavian.flac",
+      "duration_seconds": 270,
+      "sha256": "62b8877dd5863dc8ba41f52ac11e58bf218898bc05b5aee6955eb7322f129abc",
+      "fingerprint_sha256": "580b9d7c3921e12bb83eb020cbc517f0f03947c3e92cc207d748077f3557d3ed"
+    },
+    {
+      "file": "06 Ewald Spiss - Handrückenpulsen.flac",
+      "duration_seconds": 241,
+      "sha256": "0eb01e675dc74585c33296f1a172de635578e7996d36fda3e11d229d6dd1ebcc",
+      "fingerprint_sha256": "3b01f4b30bc18d49ef07aaaf87badd7fd0983713dcfce0b2d38e4e69a16de463"
+    },
+    {
+      "file": "07 Ewald Spiss - Wimmerstimmenfund.flac",
+      "duration_seconds": 336,
+      "sha256": "cd614b351d8dfab5b73cabe68397b0b01408964b31a13efde950322c577f0fd9",
+      "fingerprint_sha256": "9f5092d57363b726e649693e5ef0948cdf26887bb797c31c4e0b881859eb9bb8"
+    },
+    {
+      "file": "08 Ewald Spiss - Reprise.flac",
+      "duration_seconds": 196,
+      "sha256": "623888d663a6d6e966e5274b6e6a7225e780f5d73658cfc6a41b28c5d4ac81f3",
+      "fingerprint_sha256": "ee794d1f218876b7e0b458fb376116d75e07379ac6ed0bc4dbf739e86598e626"
+    }
+  ]
 }

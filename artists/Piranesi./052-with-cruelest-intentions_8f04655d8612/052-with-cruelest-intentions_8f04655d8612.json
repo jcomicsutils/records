@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/052-with-cruelest-intentions_8f04655d8612"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - With Cruelest Intentions.flac",
+      "duration_seconds": 3295,
+      "sha256": "bf13a5587ec99a80a240dba265d64f71b3856a41f16c393f233a5e18b17ca84e",
+      "fingerprint_sha256": "8f04655d86121a2512bcc80ab8d50957636663887ed9e1bdfd62ccb9517cb646"
+    }
+  ]
 }

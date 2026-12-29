@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/anhedonia_9554313e3206"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Cámara Ardiente - Cal Viva.flac",
+      "duration_seconds": 450,
+      "sha256": "4ca5e4a7ef1eb456dde89d3bd439bc76ebdc594e3d6df24c01f98bf7b9ebdf68",
+      "fingerprint_sha256": "b9f09bef4cecb2ff6565c4d7d0f6e972673b4ccbadc85eaa5ac23856af3ae50b"
+    },
+    {
+      "file": "02 Cámara Ardiente - Cristiano Viejo.flac",
+      "duration_seconds": 200,
+      "sha256": "7b667ab2c6de0c61d9868e82b79dc0842f14e4e4a2e67fe9a72760ed40963e5a",
+      "fingerprint_sha256": "95e9c954ae8c181bd11959be5581c6bf93882edaaf59713793475210831188ea"
+    },
+    {
+      "file": "03 Cámara Ardiente - Celeste.flac",
+      "duration_seconds": 270,
+      "sha256": "570953208bcff34c837ec492bb235421aeed177d47a156b9d3044a165d6ead03",
+      "fingerprint_sha256": "9de78584dadc3a891fa636c7abca82fcd4fe4f7c616526d06fc2854646d14cb1"
+    },
+    {
+      "file": "04 Cámara Ardiente - Daño.flac",
+      "duration_seconds": 231,
+      "sha256": "693b15c599639c82eef46cd1520db1a92bc23b9b80acee6298daeda2023e06da",
+      "fingerprint_sha256": "f0ac5e05b67f407437de57c2c943fec25371ebe8cfd6240aaaf6c3ec66b70486"
+    },
+    {
+      "file": "05 Cámara Ardiente - Aurora (Nuevo Mundo).flac",
+      "duration_seconds": 426,
+      "sha256": "a66542924d98f0c44c4af921ebbffead92cf1e1e121f93624a9d7f84cc440dd1",
+      "fingerprint_sha256": "c302f2f9cbd81a50dc77c3c8c582dc093b936a312024feaf465f9898464a6ee4"
+    }
+  ]
 }

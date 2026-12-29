@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/le-son-des-corps-agonisants_85ac18f1e26f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Deaf Ballerina - Le son des corps agonisants.flac",
+      "duration_seconds": 3532,
+      "sha256": "154a64ce3cb645b16f351c28a9276c5dc9c1baa54d308d94ecddd87c2dbb5af7",
+      "fingerprint_sha256": "85ac18f1e26f41681387c7075b1f8193a1813955019bc830aee9db514a96a88e"
+    }
+  ]
 }

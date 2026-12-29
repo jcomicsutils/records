@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/moses_6795bee4c66b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Samira Arianne - Mount Sinai.flac",
+      "duration_seconds": 264,
+      "sha256": "1d22b5d1ea8ada791e83f86cb3497bce7cd0c8e1e2064de5d0c04d7974616836",
+      "fingerprint_sha256": "659877e4b29f3b3bb5d449ade561564786b4b8c911e69eed4c8041637172f77f"
+    },
+    {
+      "file": "02 Samira Arianne - Ten Commandments.flac",
+      "duration_seconds": 472,
+      "sha256": "faa69d2a2f196f646c2f8025a102d998e443ffc123a0943d5c87ba72fb2a9122",
+      "fingerprint_sha256": "d0895b28d3255d9b2935f2789e246dda8a32c92f8be0f4d719bec90dfdfe7e3a"
+    },
+    {
+      "file": "03 Samira Arianne - Covenant.flac",
+      "duration_seconds": 257,
+      "sha256": "be5f5612c23974770ce5bfbc8d2bf78c0166e6061b1f2bd6f22d22cd8fcf1df6",
+      "fingerprint_sha256": "df8b7d980146a2e0109d7f4a2a2a3d264e321191aabf345262e34aa5fd4dfa34"
+    },
+    {
+      "file": "04 Samira Arianne - Canaan.flac",
+      "duration_seconds": 451,
+      "sha256": "13b1aa7182925df26a8ce78e527a9d9423a4548966fe30a5deeb6ecc954000b3",
+      "fingerprint_sha256": "1d73af86ff0e2206e93902f633f28806db8242462b6435f36807256545ec32df"
+    }
+  ]
 }

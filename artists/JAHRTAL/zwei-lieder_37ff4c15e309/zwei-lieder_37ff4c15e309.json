@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/zwei-lieder_37ff4c15e309"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Klein wild Vögelein.flac",
+      "duration_seconds": 265,
+      "sha256": "77ecb70d8dae9097dd9d4f8185ee6c78dccc8d497715f4877fd88bb4b0f00c8e",
+      "fingerprint_sha256": "42a4144084668f08c2bb9d8e39513f46c54d115fcc24a65407c7c2a5d926761e"
+    },
+    {
+      "file": "02 JAHRTAL - Abschied.flac",
+      "duration_seconds": 581,
+      "sha256": "3cce90a149035d4e15fe8e7add132bcc0d1e063158c91e83306e39b0543f23b4",
+      "fingerprint_sha256": "2dc6bff3022a41493466724abf1ce7aff9a58303f933a8a13ee503320275be6b"
+    }
+  ]
 }

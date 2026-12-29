@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/feasts-holy-slaughter_4004ce72db67"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Feasts.flac",
+      "duration_seconds": 264,
+      "sha256": "0f9e83ae43d0e5ccc582e35bd0a5415fc978c59eb4d48d34e32f22cf1ac082c2",
+      "fingerprint_sha256": "e1a04b5fc13099b1e1f27f6c4e3bdc5d1e9ecb4e9fa47470d42bdbac1749088b"
+    },
+    {
+      "file": "02 Controlled Death - Holy Slaughter.flac",
+      "duration_seconds": 279,
+      "sha256": "ed46708d7e73d1a985fd8ea5f4754b512985313b8eb0a9d9c01b78f28e07200e",
+      "fingerprint_sha256": "1a239d858763e9a98ee0a9a874243b649e5d92b82d47ff3864892f0d7a3315e9"
+    }
+  ]
 }

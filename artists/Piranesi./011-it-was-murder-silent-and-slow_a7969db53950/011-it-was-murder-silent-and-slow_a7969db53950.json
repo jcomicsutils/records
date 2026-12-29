@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/011-it-was-murder-silent-and-slow_a7969db53950"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - It Was Murder, Silent and Slow.flac",
+      "duration_seconds": 1166,
+      "sha256": "21f3ff3b50415ff064f87b07e6bc744e173ad4b7b1a762b5fec5e968aa459c8e",
+      "fingerprint_sha256": "a7969db53950671b541eb6d1f01e8548b930c0219aa7661d642f71988ba9ad85"
+    }
+  ]
 }

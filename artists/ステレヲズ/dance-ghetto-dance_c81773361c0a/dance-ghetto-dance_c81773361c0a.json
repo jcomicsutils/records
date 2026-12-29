@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/dance-ghetto-dance_c81773361c0a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 ステレヲズ - イントロダクション／ゲットー・ダンスを踊ろうよ.opus",
+      "duration_seconds": 983,
+      "sha256": "19be2be9eafb65492d1ef225c81bfb64a9d784209607276afcf877e904403815",
+      "fingerprint_sha256": "39970179b4e46972209adbda57194c79913c12369ce669de308ffbe134b6a48c"
+    },
+    {
+      "file": "02 ステレヲズ - ステレヲ.opus",
+      "duration_seconds": 278,
+      "sha256": "43066d413652f411215ccffa674a191b7aa169cdc8e2d38099b6e26e958bd5b5",
+      "fingerprint_sha256": "cf285557d3a784d34b54b99d481aad7b14a5edbe404dd28b7f5e6da2ac076708"
+    },
+    {
+      "file": "03 ステレヲズ - 埋葬.opus",
+      "duration_seconds": 370,
+      "sha256": "25615d839f54b7a01ae290dc1f431d5766509b898087c2a346865cb14e46d070",
+      "fingerprint_sha256": "f978cfcc649f457dceba4bf7a1b75122c8071daa9bd5f2c47da1c1a8d1de0612"
+    },
+    {
+      "file": "04 ステレヲズ - Moving of Jap People.opus",
+      "duration_seconds": 970,
+      "sha256": "ba3ad87da86023e89e9945e6cd0f161fb6536fbe82aca00c2544c8565f747f64",
+      "fingerprint_sha256": "cf789fdfc3e099bdceeb456ee78e17ec975a2ae89ff1c8832607875d398c47e9"
+    },
+    {
+      "file": "05 ステレヲズ - 街の上で.opus",
+      "duration_seconds": 853,
+      "sha256": "5ae9db92cc49f9a4be2e168b331eb769d6116ae265a3bb5de1ad87979d93d332",
+      "fingerprint_sha256": "1e06e6e6b881406a0ba6446a094eca6d39acf80c04a667a7c24806ab8f2e4d3d"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/waves-of-miscommunication_f295484939f3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Waves of Miscommunication.flac",
+      "duration_seconds": 852,
+      "sha256": "6f64b177ec67f58bb53e5ec20263d1edaa62e2b1f4db45f08b00c2c94a7054b4",
+      "fingerprint_sha256": "f295484939f39e87a50c8fa6be52350cc43c2edbcbc9c783101a9202e9761d4a"
+    }
+  ]
 }

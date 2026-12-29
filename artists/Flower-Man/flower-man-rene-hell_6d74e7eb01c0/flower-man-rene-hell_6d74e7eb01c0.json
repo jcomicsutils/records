@@ -32,5 +32,44 @@
     "archive_org": {
       "url": "https://archive.org/details/flower-man-rene-hell_6d74e7eb01c0"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Flower Man - Ibem Untitled.mp3",
+      "duration_seconds": 247,
+      "sha256": "a32d397b1006f7549e2f860fc0195f8a600f38729a61cd1e43635c1180c745d8",
+      "fingerprint_sha256": "23446f615bd9c37bd7121661e8d9cb3c00d856069e9ae5e511e64399daffdcfb"
+    },
+    {
+      "file": "02 Flower Man - No Caused Ways.mp3",
+      "duration_seconds": 135,
+      "sha256": "893f0e731d261ee21ec6156fda23ba5fb7db6b3968b5fe487a8b438a174e9df1",
+      "fingerprint_sha256": "5abef50f670821a1e5aa37b0fc4229fdb1f7bfd73daba7ce24bd2f8dc37972cb"
+    },
+    {
+      "file": "03 Flower Man - Cappo Nova Vista.mp3",
+      "duration_seconds": 170,
+      "sha256": "cfb4f02b93e30aa480a0581122451f79e3e7b97e59bb55fb87362634cccf445f",
+      "fingerprint_sha256": "8a1f72406d2ef7b564d1b19ec59454288afa8b65fe201e9cf23634610026dbb7"
+    },
+    {
+      "file": "04 Rene Hell - Bishop & Queen D.mp3",
+      "duration_seconds": 175,
+      "sha256": "27a327aa805a95a493a197efe969090f7527aee8838f820bc2946b8c40aeabf0",
+      "fingerprint_sha256": "c915bd343e908de9ccb5fea9c05343595cb8d6822bae495f26c72bfa264a9237"
+    },
+    {
+      "file": "05 Rene Hell - B&W.mp3",
+      "duration_seconds": 247,
+      "sha256": "ea1d771395d7e8b4e4ad19fbb1e77550753c4e6bfe5bd965ebedcb4c04ef3350",
+      "fingerprint_sha256": "d5275566dad6c559b7edb5d160dfb5f6b4655fd879a35d25e3a66a2e0015dd53"
+    },
+    {
+      "file": "06 Rene Hell - 1205.mp3",
+      "duration_seconds": 120,
+      "sha256": "570793d3e4eb2a8d764fd1de27968b695fb2964632c12b9ff606b8e743e31b87",
+      "fingerprint_sha256": "47206619acf05bdb07388b8cbdea8cf91b46c1ad81ebeb20b42376942d6dd3fc"
+    }
+  ]
 }

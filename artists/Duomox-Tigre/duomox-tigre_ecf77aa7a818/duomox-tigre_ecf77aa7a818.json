@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/duomox-tigre_ecf77aa7a818"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Duomox Tigre - Tigre 1.flac",
+      "duration_seconds": 675,
+      "sha256": "b71efe463c963941c19007da013421f843d5431279d87e7a0d6836ae2a28fce7",
+      "fingerprint_sha256": "8a1fbaed2514fba5ea947c24377efe310e1055c15db0bd63a947e850e0c9f7d3"
+    },
+    {
+      "file": "02 Duomox Tigre - Tigre 2.flac",
+      "duration_seconds": 527,
+      "sha256": "5e5480cab32f9fda944894505c1f13f3eb19d6622fb42363cb161a8f17bdbc23",
+      "fingerprint_sha256": "2488eeddb0e1bc99c5d5aa7e3d269012f4f586b0ff3a013de7c918b2cb59c8a2"
+    },
+    {
+      "file": "03 Duomox Tigre - Fortaleza.flac",
+      "duration_seconds": 158,
+      "sha256": "00d3ceebb53c60cf920547937853a4dac06cb6cd770e5b51ce6106dacb1a014f",
+      "fingerprint_sha256": "9f6306e6b68177d4b344f41d271c48c472e604b08e4dbf35006b9b5569e8f80e"
+    }
+  ]
 }

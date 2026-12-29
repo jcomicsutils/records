@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/ad-te-levavi-oculos-meos-reinterpreted_8a6a5a8c3359"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Blessed Nuns - Ad te levavi oculos meos (Reinterpreted).flac",
+      "duration_seconds": 4086,
+      "sha256": "27d24a2fd20b26a68cd348056a7f9deacd53252c6a0be2620a605bdc913ead24",
+      "fingerprint_sha256": "8a6a5a8c33591817cc94796300b67621b0cceaa2164e1163f10f7b533d02906a"
+    }
+  ]
 }

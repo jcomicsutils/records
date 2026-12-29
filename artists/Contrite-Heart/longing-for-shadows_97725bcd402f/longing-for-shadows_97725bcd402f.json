@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/longing-for-shadows_97725bcd402f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Longing for Shadows.flac",
+      "duration_seconds": 1818,
+      "sha256": "0f7ed77b191dffc87594199605ea0a93ec88d8fe7ce1fa4261bbe0bef94a387f",
+      "fingerprint_sha256": "97725bcd402fa49c452fff96cae2aaadcadb34347698b3aeee63b69ebe0444d0"
+    }
+  ]
 }

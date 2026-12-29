@@ -32,5 +32,50 @@
     "pomf": {
       "url": "https://pomf2.lain.la/f/e8lpnl9d.tar"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Eric Lanham - Objet Dirt.flac",
+      "duration_seconds": 449,
+      "sha256": "f5f3896d34f88bf6cbf83eca7ff5bdb5f771d585e781bf4b2e7d679df51d0f8f",
+      "fingerprint_sha256": "f8dcb5088374896134e731477a5088980d1b7c2cdc7a4e19e4d1507205f8f0f2"
+    },
+    {
+      "file": "02 Eric Lanham - Pritchel.flac",
+      "duration_seconds": 169,
+      "sha256": "dcc61a355be9bee20ee767767fa82b6d71070a44bdd7d0eaf1c6b7df2c9484ca",
+      "fingerprint_sha256": "6d5540387c09ee39df35f93f45a118e8262f100a6136e4f50c29902b3c04933c"
+    },
+    {
+      "file": "03 Eric Lanham - Small Winners.flac",
+      "duration_seconds": 86,
+      "sha256": "eed9d7285fd5d04ee0e6f4c7c52ad716da583af5085a1c9db5a5b9482037fcdd",
+      "fingerprint_sha256": "b2016dba7306059f33628f610a72e47c52b438a1f0fd325634a96c2640ce13d4"
+    },
+    {
+      "file": "04 Eric Lanham - CSFEO Alt.flac",
+      "duration_seconds": 237,
+      "sha256": "d88b2a6c84dc81efad7f32f874c34aceee736ee30305aa04ff1abb0d60e6692a",
+      "fingerprint_sha256": "a3f973dd176000aa042cc1db927d9abd10aa722fd031a2a56b39d98529b9ab8e"
+    },
+    {
+      "file": "05 Eric Lanham - Rasp.flac",
+      "duration_seconds": 125,
+      "sha256": "05df616c72d180ec097e6066068a3578b0aaaa467a37290c9097bf25d35d590c",
+      "fingerprint_sha256": "d6e148ad8a60e24bf1b004135f1fb4493015ca4fb341c9d2ad0f263934c79fa6"
+    },
+    {
+      "file": "06 Eric Lanham - Noon Element.flac",
+      "duration_seconds": 222,
+      "sha256": "64fd1c0e856dcae804e470916f5d1703421958c4cf372ca8df396cb94fd4ae08",
+      "fingerprint_sha256": "5e6769b29e7b5ae2af0114dd0232515152a9bf2c22b424feee348d425b0944d6"
+    },
+    {
+      "file": "07 Eric Lanham - Loblolly Stroll in Trio.flac",
+      "duration_seconds": 1251,
+      "sha256": "2c0c7b5ab4e3b539fd845a9b694c50f29ea1628da949190d71965c35e53ecfe5",
+      "fingerprint_sha256": "f59acc31c6aa80ec62e85d01943d53879ac64801fea07ecf51cad6ea90b922f0"
+    }
+  ]
 }

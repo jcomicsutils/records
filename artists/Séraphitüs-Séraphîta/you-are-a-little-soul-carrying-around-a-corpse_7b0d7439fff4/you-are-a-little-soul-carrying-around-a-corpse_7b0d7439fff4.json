@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/you-are-a-little-soul-carrying-around-a-corpse_7b0d7439fff4"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - “You are a little soul carrying around a corpse.”.flac",
+      "duration_seconds": 691,
+      "sha256": "afb657783767fc9da6a111c2c4af68f624cb86da3fb01ee6b50ac8f70e29b796",
+      "fingerprint_sha256": "7b0d7439fff4dfd8280dd9f1f1455f77ad829daa5d8edebbef2fe28f45736315"
+    }
+  ]
 }

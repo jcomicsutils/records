@@ -35,5 +35,62 @@
     "archive_org": {
       "url": "https://archive.org/details/blue-circles_a14829b0e5f9"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 dead garage - Memories' Forecast.flac",
+      "duration_seconds": 267,
+      "sha256": "5a959aff05cce69fa9731248518909d410c8cd1d34ed322b9098e1cf40344073",
+      "fingerprint_sha256": "aa033e6e115a43fe37670dbec9aae77f2c1f89697e98c09e5cc803c0a733472b"
+    },
+    {
+      "file": "02 dead garage - Trust this door.flac",
+      "duration_seconds": 141,
+      "sha256": "ccd012b4b3015172faf5afec8b45eae4e925f88afc0149ee3e5ba43979fde748",
+      "fingerprint_sha256": "bd8f4cfd5082826312fa37767479ab44ec682eba1ee56b9b7a8aad0601317c5b"
+    },
+    {
+      "file": "03 dead garage - Safety if questioned.flac",
+      "duration_seconds": 242,
+      "sha256": "fc83e22a4961caa4bc41b21d5d22cfc5a9fa8563e1c3173826ef2824689728ec",
+      "fingerprint_sha256": "9b5fca04109c9d1f9ac3523b8f81ee4af195180c666adb4626645f51dc3745b2"
+    },
+    {
+      "file": "04 dead garage - Mademoiselle Hypnotique.flac",
+      "duration_seconds": 500,
+      "sha256": "af1aefe2e1eb5110858258b7f952d1857822a9f9de99b952537a55326aa19937",
+      "fingerprint_sha256": "466bf41194c07b0ffd4166653d497ead60d86e0ac7abd309b5500b63c69c76bc"
+    },
+    {
+      "file": "05 dead garage - Action figures on the floor.flac",
+      "duration_seconds": 231,
+      "sha256": "24cc73ba3fbbf8d9d80d4b638919ddd40647f5603d116434866f220894d2d1d9",
+      "fingerprint_sha256": "f3f6cf8bce9fb8ab4b455a32d6029ac8c4917080122e469762c0564558d8a554"
+    },
+    {
+      "file": "06 dead garage - Find the arcade, and win.flac",
+      "duration_seconds": 86,
+      "sha256": "e74f480d9fa45fe729e0bfaefc3a58a1b3f366b1781bb6df0b935bfffd7fa702",
+      "fingerprint_sha256": "4b6461696126680414b4053eeb742829106e289dfdacd164093fdb65a8dbdf7e"
+    },
+    {
+      "file": "07 dead garage - Neon before departure.flac",
+      "duration_seconds": 186,
+      "sha256": "9c142808f0f29833a082f0e9cca776d112341ba7392e2a7e24c70082f528a9e0",
+      "fingerprint_sha256": "e41a3bb8a7f97271e68c38d58c4138fde824ea4c40d0f5946d4df8f9b81fb16f"
+    },
+    {
+      "file": "08 dead garage - No goodbye.flac",
+      "duration_seconds": 464,
+      "sha256": "c071604d236f1078307c82d156f2cd743ccfb4be867e19a30d24595656b609ec",
+      "fingerprint_sha256": "ff516c843af10b3969abbbc8f6ee4d0736ca9f2730d7eafd02f5f899dfb3bdbf"
+    },
+    {
+      "file": "09 dead garage - No escape.flac",
+      "duration_seconds": 439,
+      "sha256": "56ec1dbc320f5dad557a2f25bdf2717b5a7dfb39abfb4d67a2bcb8db21c1d0c7",
+      "fingerprint_sha256": "b0307c14e41aa917c00197dd8bb91843ff43e27793f4c4b78a5d9f440a041616"
+    }
+  ]
 }

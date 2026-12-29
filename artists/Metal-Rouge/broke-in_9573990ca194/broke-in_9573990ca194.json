@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/broke-in_9573990ca194"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - Leo II.flac",
+      "duration_seconds": 282,
+      "sha256": "92e980510ab145cb709a876d12bb183aad602b69a0377fb088c66bc9e8d7fe01",
+      "fingerprint_sha256": "d7b875724a7495480f07e0feb1179a05a5c489f00f721499051d0ad56239b90c"
+    },
+    {
+      "file": "02 Metal Rouge - Make It Gold II.flac",
+      "duration_seconds": 409,
+      "sha256": "2b4deda08f21a4def442e94457630d12483fd870b0e194921e1030a349010d55",
+      "fingerprint_sha256": "041ce5e44e8a8bc7fcf8b7a8ec360131ccb3e4c2c06730a82163d33534f46e15"
+    },
+    {
+      "file": "03 Metal Rouge - Hope for Nothing.flac",
+      "duration_seconds": 350,
+      "sha256": "7617897f9ee606dafc07f4158f64a73e4e6f650584cb8b43178a7ecebf5088dd",
+      "fingerprint_sha256": "677b5f398ce95301c08e2da3074296a6822fe6b668045cea81326046102897c9"
+    },
+    {
+      "file": "04 Metal Rouge - Crystal.flac",
+      "duration_seconds": 341,
+      "sha256": "2dd70587f01a11b3fe584cedcbed59cc9f1199babacb3bc37910f1c7811abc2c",
+      "fingerprint_sha256": "89415ab894892e442b79b9f45bb037e0a3e7e496beefe3898ab3abee253decbd"
+    },
+    {
+      "file": "05 Metal Rouge - Nude II.flac",
+      "duration_seconds": 607,
+      "sha256": "eac987c70ca0cf6691aaf6ec8eba0468b3053d271ac3a89b852ca38155670ede",
+      "fingerprint_sha256": "c435b876a7e277e43aecee2db13a1bec63a31b78ee91d83c263ca885a6b32ed1"
+    }
+  ]
 }

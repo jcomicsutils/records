@@ -43,5 +43,116 @@
     "archive_org": {
       "url": "https://archive.org/details/reprisen-und-instrumentalstuecke_b0c6d6bc8f73"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 JAHRTAL - Reprise 1.flac",
+      "duration_seconds": 90,
+      "sha256": "87c5dd327a995161b841a0710b83563c53b6d80b46963d826a5e27e5707ea920",
+      "fingerprint_sha256": "d9c4042776e53441e9844aa5ae63e4c9293f50856ce5dc2afe32ed4b10028b59"
+    },
+    {
+      "file": "02 JAHRTAL - Thema 5 mit Rosenstrauch.flac",
+      "duration_seconds": 187,
+      "sha256": "972638c1e0deb768237ff7c9afb38ee0031feb8207a0ca457a4d39760976b143",
+      "fingerprint_sha256": "e9d74357c5f7a992bbd612a42165ffa12bc1dcbd74558f6833ced92e729e84db"
+    },
+    {
+      "file": "03 JAHRTAL - Reprise 2.flac",
+      "duration_seconds": 160,
+      "sha256": "64663d80865c4e3685f58f5ce8882e4eda4c6e61143ceb27651fd409d3cf5800",
+      "fingerprint_sha256": "7b19a3374104966649633744eb1516ed88e113213f5a23bee323c1433504cd49"
+    },
+    {
+      "file": "04 JAHRTAL - Reprise 3.flac",
+      "duration_seconds": 85,
+      "sha256": "2135edef3e45f1533937cb970cbd3d7cf7f0e9ad966dadd508c04717d725810a",
+      "fingerprint_sha256": "ad9b8b928af9de311be9c0de6d4fd65a15d4daad36275c1aca6bff9f5f18f198"
+    },
+    {
+      "file": "05 JAHRTAL - Reprise 4.flac",
+      "duration_seconds": 70,
+      "sha256": "3ec7ba525397df95aa54802a749fad57042571d5bf8824d851b1ff4aa61c3e31",
+      "fingerprint_sha256": "d12fb3965ed79ee7a5535299870274eaa67e803f2bdb952e2035bbdc22d3d112"
+    },
+    {
+      "file": "06 JAHRTAL - Reprise 5.flac",
+      "duration_seconds": 119,
+      "sha256": "e17cae1bfe38480b1860ff4451e38013e96ac6ba5bc56fdb7b8bdf2f9b1fff53",
+      "fingerprint_sha256": "32771307454503b39dfc81f8e770b8948110d69bee3c28b9dd859e9599d5fd5e"
+    },
+    {
+      "file": "07 JAHRTAL - Reprise 6.flac",
+      "duration_seconds": 103,
+      "sha256": "617c940b96fd1617d063e8b28979dc3a00031c3605fc384cb1d40a7f2fa5f432",
+      "fingerprint_sha256": "968d4ef1659f057453aa0e4596260cbb1755bf937d697560c834b2aeadc3770e"
+    },
+    {
+      "file": "08 JAHRTAL - Reprise 7.flac",
+      "duration_seconds": 100,
+      "sha256": "a1958fa1e9ee97a8814fac270a887f99b422cd9ac997967c1fbf1a7e89b47a87",
+      "fingerprint_sha256": "e5a4613c2991ec5c41730c9b5f7d5ba8ac13e999f41fada4364c1d722d749dd0"
+    },
+    {
+      "file": "09 JAHRTAL - Reprise 8.flac",
+      "duration_seconds": 59,
+      "sha256": "7e66ef1eb5a019fbb5a5f2ad705cb0a8aaeb0b2dca0ed85ac7a8ddaf839d1f87",
+      "fingerprint_sha256": "d82cc89ae345c56731997cde203043ac41a024f727d870a154e6381cc425dd43"
+    },
+    {
+      "file": "10 JAHRTAL - Reigen.flac",
+      "duration_seconds": 465,
+      "sha256": "c9670b8520a316fe2e8d1136cf93d5a646fa6e96a5f0c3473cc29295cb237aab",
+      "fingerprint_sha256": "f2cf347e81107a0c22a81fb1327f8613baf15367ef22c2ebb758ee7f2d5770ee"
+    },
+    {
+      "file": "11 JAHRTAL - Der Pfeifer im Jahrtal.flac",
+      "duration_seconds": 234,
+      "sha256": "8697447841afe28b21e08ec1d7e7e9b5d1e34ca5b41d502a9dd1b5e46c385f75",
+      "fingerprint_sha256": "0ef7b41598cbf577aec167168d577b1ddbbd915b2723d05244cda905a5039780"
+    },
+    {
+      "file": "12 JAHRTAL - Thema für Prkos Drumski.flac",
+      "duration_seconds": 205,
+      "sha256": "738811647e02507a1f9567f5b93ad6c53f1c47a14c05ba21ea2ac9501474d7d3",
+      "fingerprint_sha256": "469701e521466b878197d65ffc4df25092dfdba542a0e963e63274ce3179333f"
+    },
+    {
+      "file": "13 JAHRTAL - Im Jahrtal.flac",
+      "duration_seconds": 565,
+      "sha256": "24d29874786ac935dd6809199d74e87fff0fe96a8575e2d3dea43286b20b6a34",
+      "fingerprint_sha256": "d00b6be9b3d5eb1571e3e57366abf83c0e4cb0d79ba5ddaa08d0b670ea1d6d37"
+    },
+    {
+      "file": "14 JAHRTAL - Reprise 9.flac",
+      "duration_seconds": 96,
+      "sha256": "ed4806fa34a0b6c23b667e7da89d81d23bc2eb15e55fe1db5b248a57b52a0380",
+      "fingerprint_sha256": "482e527aea7f7dfa6d9a3ee89ef03a0e188fc4b9d951ed57133e6a068ed121b2"
+    },
+    {
+      "file": "15 JAHRTAL - Reprise 10.flac",
+      "duration_seconds": 120,
+      "sha256": "511c342581eed93240eb2931345d76b2cbffbec3a1365d6fb122115ee2d43d4f",
+      "fingerprint_sha256": "87b3f63653d5f269c8e9fc8e7ff72a4777f85c512578289f520a869f69538775"
+    },
+    {
+      "file": "16 JAHRTAL - Reprise 11.flac",
+      "duration_seconds": 122,
+      "sha256": "9926a325a34e3846dffb6015e30c1ccb3c2cb0c6920fe1c53089b2add7307c65",
+      "fingerprint_sha256": "26b9c3fcbf2c196b0a6eb3315d614d0cc98b5b631458dc24dcf4c5bd7a547964"
+    },
+    {
+      "file": "17 JAHRTAL - Uebung mit dem Hund.flac",
+      "duration_seconds": 66,
+      "sha256": "a96e7efd120cbac172fbf2e0915c3338c78dc9f47f11c8f0a5998d952fcc59cc",
+      "fingerprint_sha256": "6a1e8a273f17d17a582411683ae1618ce38b07a1dda1df7a6f93af52317e549c"
+    },
+    {
+      "file": "18 JAHRTAL - Morgenstueck.flac",
+      "duration_seconds": 319,
+      "sha256": "1b47a16e756a4e89c011321d4fd5c001c9e0011e482f70a5c144b8689278765e",
+      "fingerprint_sha256": "53ec0630a6a87b8740c4cdff0f4901d9433aade25653a7e806ae510b2934fc00"
+    }
+  ]
 }

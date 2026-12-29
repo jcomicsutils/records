@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/howling-revelation-dedicated-to-saint-elisabeth-of-noise_9f1ccd614e15"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Sevenfold Spirit.flac",
+      "duration_seconds": 2694,
+      "sha256": "2ff6534bfca7d46b8f9d6a447a3dd5bf3674c28dfd53bc8733138315fc847b21",
+      "fingerprint_sha256": "9f1ccd614e1572cc29cfa57662f0e21cd9d9130e97b84f66f05dcd84d5607fa8"
+    }
+  ]
 }

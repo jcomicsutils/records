@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/the-valley-of-unrest_776fbee17f6b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - The Sad Valley’s Restlessness (Live Improvisation).flac",
+      "duration_seconds": 331,
+      "sha256": "d5a542290b11d5e42de0be17af72de2e99298c0ea2523d85c822874e98ed80c6",
+      "fingerprint_sha256": "21111b2569531f637d0af3163253a125a49239ab6a782b8430b40e50289f1c83"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Each Visitor Shall Confess.flac",
+      "duration_seconds": 302,
+      "sha256": "b8cea72e42dcea585e7791d36307e042233dbc5e33a27fc70154dea4234a1a42",
+      "fingerprint_sha256": "132f8fdcd59e8c432287fa07d7b74420c38f40459316f51a4ab91e2615f46209"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Eternal Dews.flac",
+      "duration_seconds": 68,
+      "sha256": "00bda8f003e78b2ac12a052caa83223632e11e87de6ffe82a4da92cdcb26aa52",
+      "fingerprint_sha256": "d745c797c654057cdc096d4777c7cf04551d08a72825fe8776b9b12b395af847"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Unquiet Heaven.flac",
+      "duration_seconds": 211,
+      "sha256": "8da6c54840e503bf7ddc757ebdb0f1b962d52db11efc81dc11dbd2127c0c97c1",
+      "fingerprint_sha256": "49cd4461dcc1fd4f2cf69650ffcfec0eabfbb5ce09f63fc32174ab41318c1c78"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/018-the-rhinestones-continued-to-sing_55c4e7f5e170"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - The Rhinestones Continued to Sing.flac",
+      "duration_seconds": 2429,
+      "sha256": "798c1e4d6fa3cf6f60d32b474e56ca7167238b28e41df188046dea67e5f71c53",
+      "fingerprint_sha256": "55c4e7f5e1706cb253c3345fe41e8782c42da771a6e32cbcaa35ef634b451e0d"
+    }
+  ]
 }

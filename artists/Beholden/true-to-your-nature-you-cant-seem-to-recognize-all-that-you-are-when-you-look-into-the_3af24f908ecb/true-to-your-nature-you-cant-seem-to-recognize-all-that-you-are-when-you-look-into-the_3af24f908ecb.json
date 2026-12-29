@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/true-to-your-nature-you-cant-seem-to-recognize-all-that-you-are-when-you-look-into-the_3af24f908ecb"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - You might not see what I see, but I will always tell you all the same. You are.flac",
+      "duration_seconds": 3790,
+      "sha256": "c1118666f8279dd573879ebc2baa1b0d7b6c0217eb9dc2455573f06c664389a2",
+      "fingerprint_sha256": "3af24f908ecba4fdd6657f5908c5469aeb289817c45441ae4d8a39977c966cea"
+    }
+  ]
 }

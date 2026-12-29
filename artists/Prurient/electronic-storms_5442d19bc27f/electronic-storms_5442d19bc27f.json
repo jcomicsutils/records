@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/electronic-storms_5442d19bc27f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Electronic Storms 1 - Rumors.flac",
+      "duration_seconds": 1724,
+      "sha256": "a481de38388045badd13ba11c6c2b1996e93bc77a79db2ab43c18c709fbac683",
+      "fingerprint_sha256": "2fe300087186c68b0f5e8259afde1c5587a309f27e558960bc438a86f94dd8e7"
+    },
+    {
+      "file": "02 Prurient - Electronic Storms 2 - Buckets of Paint.flac",
+      "duration_seconds": 1180,
+      "sha256": "b61feda193b0d168b43dcd27ac98ed702e84ef9829b846232844831b912faf95",
+      "fingerprint_sha256": "09a83e3fa7924ebe3e3e7b7b86077dfc3cb474688efdb97ebddb0108109c02cd"
+    }
+  ]
 }

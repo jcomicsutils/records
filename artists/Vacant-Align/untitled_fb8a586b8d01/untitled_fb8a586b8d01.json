@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/untitled_fb8a586b8d01"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vacant Align - [untitled].flac",
+      "duration_seconds": 2700,
+      "sha256": "cbb51974b9103f375f75e38a50d44bbeee9a9f7597f2f8d3d11ea1834cc86221",
+      "fingerprint_sha256": "fb8a586b8d013f05ef775e2421b8dafae364e1b7810132826bc5873406b6c289"
+    }
+  ]
 }

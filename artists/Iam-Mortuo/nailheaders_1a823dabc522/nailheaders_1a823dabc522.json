@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/nailheaders_1a823dabc522"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Iam Mortuo - Nailheaders.flac",
+      "duration_seconds": 420,
+      "sha256": "25ecc9b8c7780a96898cd8e308ff5209d88037dc8e3ffea88514bafa5f9df3f9",
+      "fingerprint_sha256": "419ea5e4764b436ac07e5e8b8812b204f0bfb1b877dae1d9c7d005eb54b2ffc9"
+    },
+    {
+      "file": "02 Iam Mortuo - Collective.flac",
+      "duration_seconds": 420,
+      "sha256": "ecb3103e994ac358fa4400a789290b19410b58449c03869456d790d1d60bd6da",
+      "fingerprint_sha256": "f9182a95d4689e6ef499ea26b8ce6869acddbb691b79d84c8bb32a4c30f63e2a"
+    },
+    {
+      "file": "03 Iam Mortuo - Title Of Doom.flac",
+      "duration_seconds": 676,
+      "sha256": "11ac130f47c55b666e3cc8c1ab07027aae208ec895ab4a814feb76d7197a6a54",
+      "fingerprint_sha256": "870dd8417ac38934ce662a50b6c2a736e0c88553fc2d351ee585bf43a84e5c2c"
+    },
+    {
+      "file": "04 Iam Mortuo - Backwards.flac",
+      "duration_seconds": 540,
+      "sha256": "e34fe6ac254038f86d4817813613157ff5399bcb434b99a75f00875cace4b517",
+      "fingerprint_sha256": "935e63cbe39a4c4400e86f568da92ed0166c778c42d9983e132543d5ea5684bd"
+    },
+    {
+      "file": "05 Iam Mortuo - Headernails.flac",
+      "duration_seconds": 300,
+      "sha256": "be86140c731c28d10dc8688f9f09a7d29ef67f06ec7e11c37511e3d366253153",
+      "fingerprint_sha256": "977a093dbdca27a29f6ed5b701a9ddae5600c57eecee8794e31260a764e8c867"
+    }
+  ]
 }

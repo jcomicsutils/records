@@ -35,5 +35,20 @@
         }
       ]
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - He had this story he boasted about. It was the one time in his life where he could say, I.flac",
+      "duration_seconds": 3615,
+      "sha256": "affa6a1b988fb6df18625cd21e331d0d6a053d2f352d27860430f2f9582c7863",
+      "fingerprint_sha256": "1de69117ed041dbab859360071c90d12723e8a66d5b36dcc5635a02e990d1417"
+    },
+    {
+      "file": "02 Narehate - I remember it well because he made me listen to the story every time it happened.flac",
+      "duration_seconds": 3615,
+      "sha256": "53f2b81d0aee18fdf7e0ee8620f505ec99a55a71ad40ee570cc8a9ed793801d6",
+      "fingerprint_sha256": "cb70ce2f2ec5bb7e69903a87114a0f30d3779d845cddf8202ad1f76b7e208029"
+    }
+  ]
 }

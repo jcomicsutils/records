@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/karpantir_41c2d6748eb5"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Handheld Simpleton - Karpantir.flac",
+      "duration_seconds": 251,
+      "sha256": "b235896db22333bcf87197df9d30bfa70ddac329f7fdb144350d92638cd43734",
+      "fingerprint_sha256": "13e5668afd7ea78f422e0dadf7ca6f7cff28d79da88f271a8ba4d42b433990e7"
+    },
+    {
+      "file": "02 Handheld Simpleton - Harlequin.flac",
+      "duration_seconds": 176,
+      "sha256": "0cc59525e1a231124917ac7b7a60f72fefa6f3c8549cc47c442c5b9322d0b4f4",
+      "fingerprint_sha256": "10aa47ec099bb5c0a4368d9d2c88f6f441da7453936b2eb12c52343032ec8090"
+    },
+    {
+      "file": "03 Handheld Simpleton - Plastic Curtains.flac",
+      "duration_seconds": 423,
+      "sha256": "e318a2e03a983f823143489b9405803764c9e32bf2724d5d57f3c485403f06ee",
+      "fingerprint_sha256": "c06c5505b8a5ff591862491bcb117bc2e2b4fb5ecefc76016a50377b91c7f656"
+    }
+  ]
 }

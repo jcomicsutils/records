@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/maggot-swarms_ca84e16695e2"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Maggot Swarms.flac",
+      "duration_seconds": 939,
+      "sha256": "cb72ba7fe9b6755d09155051068679d998f509d83d0dcb6a7b2ddb8742f7bc9f",
+      "fingerprint_sha256": "ca84e16695e2124c4c3a1fa88a7bf8b29819fb2abac13211189a36d586cf1d5f"
+    }
+  ]
 }

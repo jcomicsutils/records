@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/uredinales_ba8c9556bfce"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 David Kirby + Ryan Gregory - Uredinales.mp3",
+      "duration_seconds": 1474,
+      "sha256": "41e607854df94c1a62ae6868eab6b1684c451df278db8e5143c912fd355037cc",
+      "fingerprint_sha256": "ba8c9556bfce898cf7594f937a4c65caf4a47ec55f2a4a313bc0e3a7eb01fcc0"
+    }
+  ]
 }

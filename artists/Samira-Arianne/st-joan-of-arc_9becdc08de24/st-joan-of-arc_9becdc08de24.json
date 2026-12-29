@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/st-joan-of-arc_9becdc08de24"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Samira Arianne - St. Joan of Arc.flac",
+      "duration_seconds": 292,
+      "sha256": "7d490638b7b98199f89e0249332e756cdaabb4ba14dd62f68c33d7dd8f75ab66",
+      "fingerprint_sha256": "ba5a4efe7d207a9929e0c4603f9563e907d4185dc9f6829aa38602414e134e40"
+    },
+    {
+      "file": "02 Samira Arianne - A Woman and Their Vision.flac",
+      "duration_seconds": 324,
+      "sha256": "1bb9624492595c5f6189a75cd3eea34e49f27e970cc3148fda9169e002438624",
+      "fingerprint_sha256": "fce049a4189d633a9fa54872783107d7105a2679c648d14aabeac2c87d5fb0ed"
+    },
+    {
+      "file": "03 Samira Arianne - Calvary of Death.flac",
+      "duration_seconds": 407,
+      "sha256": "9fe5715ccb39d5513442e3f395235ef9c815e98bd1d365f602e9aef61a154286",
+      "fingerprint_sha256": "7381d2b19cb0e65b445b6538852e3159da254755863dbfaad45076842ce3c206"
+    },
+    {
+      "file": "04 Samira Arianne - Triumphant and Successful.flac",
+      "duration_seconds": 193,
+      "sha256": "ae8e5ff0128ac59f6c958c5ab28a87791dd9ac1efc32dd7e0c61c604a293aba4",
+      "fingerprint_sha256": "765bf23e735ee36384d156326fb8a68e101b03f956151d665f8df605099b6be3"
+    }
+  ]
 }

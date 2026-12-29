@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/dionaea-muscipula_d44d60be7d9a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Carnivorae virentia - Dionaea muscipula.flac",
+      "duration_seconds": 2688,
+      "sha256": "2931f9a0f469dd0f5810dd49c67e533bb4a99c621e030a2b53b456baff2795ec",
+      "fingerprint_sha256": "d44d60be7d9a1be648f3ae6b5278440e5bf62a9720fb486c12fbe5833813e438"
+    }
+  ]
 }

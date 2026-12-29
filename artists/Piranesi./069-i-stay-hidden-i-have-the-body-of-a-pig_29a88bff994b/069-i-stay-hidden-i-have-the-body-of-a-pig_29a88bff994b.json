@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/069-i-stay-hidden-i-have-the-body-of-a-pig_29a88bff994b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - I Stay Hidden. I Have the Body of a Pig.flac",
+      "duration_seconds": 2013,
+      "sha256": "dc1d8b6fde8e50953d13fee3e7b6b811fdbec8b53099a3d59c232c40f05eac14",
+      "fingerprint_sha256": "29a88bff994b5db98eb48c1d4fe19c80b27f2b599c7b0853183a61a0a478cc5d"
+    }
+  ]
 }

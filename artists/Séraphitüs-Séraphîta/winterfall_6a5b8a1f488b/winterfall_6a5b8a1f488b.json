@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/winterfall_6a5b8a1f488b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Winterfall.flac",
+      "duration_seconds": 2625,
+      "sha256": "24ec8d6df8b97ced239fe87b339dee9d0465ef41643a3b36731f89d7cda3c7e7",
+      "fingerprint_sha256": "6a5b8a1f488ba49994b8d746691ab1d7eeccfa80c02ea0998c5ccfdb3f948ff4"
+    }
+  ]
 }

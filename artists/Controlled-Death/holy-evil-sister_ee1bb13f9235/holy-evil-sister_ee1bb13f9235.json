@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/holy-evil-sister_ee1bb13f9235"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - [untitled].mp3",
+      "duration_seconds": 899,
+      "sha256": "968ef9255bd1e63ab63b57d7117a691011320bbdaf9428be0154d3a0ed3c9fb7",
+      "fingerprint_sha256": "2a5ea64b8f1b03e2efd4497d984c8ba42bf1b1db97ef0e4df57ea039089f9887"
+    },
+    {
+      "file": "02 Controlled Death - [untitled].mp3",
+      "duration_seconds": 887,
+      "sha256": "aa2b57b09ef4def2f761ebf3045caff653c5f4d2861a70efe82c161cb506d46b",
+      "fingerprint_sha256": "bef6a2de548e63f0adee07f05fa6940d9a388e65983dbcef8f262cc379b29c82"
+    }
+  ]
 }

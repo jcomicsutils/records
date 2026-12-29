@@ -33,5 +33,32 @@
     "archive_org": {
       "url": "https://archive.org/details/love_057e6a907595"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Angel Brügger - Sylvian (Marriage of Flesh).flac",
+      "duration_seconds": 900,
+      "sha256": "08c28c20884ecf5ec0d0e8217289fa08d9e94c5d30f463c4e02eb88c86495994",
+      "fingerprint_sha256": "52f80eec81d92304187e867097636fec30ae893b167c38697c4611dadc39d28e"
+    },
+    {
+      "file": "02 Sado Rituals - Crucified on the Cross of Love.flac",
+      "duration_seconds": 900,
+      "sha256": "ff3526c09811c3243c34f8360228c31404058a18835f179b22808af142b67789",
+      "fingerprint_sha256": "5813a56097554aaaf3a28826acc447e701c1c75f96e6d87397ad3cce48e63972"
+    },
+    {
+      "file": "03 Olion - Towards Love.flac",
+      "duration_seconds": 888,
+      "sha256": "db0b30dbd02ce5722f39d751fe9b3f5d8df53ad372b77996c0ae4034f7275fc1",
+      "fingerprint_sha256": "1bbcad74603f8fefe2ee2a50f709846e5baf3b2ddee84925bd5202eba9e39d37"
+    },
+    {
+      "file": "04 Silver Dove - i'll never miss you, forever moving on.flac",
+      "duration_seconds": 906,
+      "sha256": "7e934738a82006e73ecb9fd64abf2ad41d9ca9c5788886efd6314c9d18993776",
+      "fingerprint_sha256": "81d68579f00a4da5ce3e99a99282a8e1316e557a0b321c1d21dbfaecc77c233d"
+    }
+  ]
 }

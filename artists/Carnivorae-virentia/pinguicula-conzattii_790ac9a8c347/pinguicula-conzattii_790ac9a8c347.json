@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/pinguicula-conzattii_790ac9a8c347"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Carnivorae virentia - Pinguicula conzattii.flac",
+      "duration_seconds": 2240,
+      "sha256": "6f5b91edefe4f77c9c42089eda935a50b4f874ef6d7f7cdcae50230ca2f76408",
+      "fingerprint_sha256": "790ac9a8c347f54d0ba01cdc4ea6a00fdcda8ec4f15582b53b2644cea801ffa3"
+    }
+  ]
 }

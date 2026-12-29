@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/lacridronesa-a-requiem-drone-mass-vol-i_e2a3de391170"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Movement I.flac",
+      "duration_seconds": 282,
+      "sha256": "ff4c0046f8530288f5da4024fea36d8d3314b490224bb3ed824fb616a1933df5",
+      "fingerprint_sha256": "c7b54c7a06629d8ab5b0b7b74e09f41b14810f50762f03c48d00f8d1b671829f"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Movement II.flac",
+      "duration_seconds": 735,
+      "sha256": "d534115f708542e2ccf1e20c3c4d976f6467896f22e90eec4f2d736d257ca7ac",
+      "fingerprint_sha256": "5b034238ee07abfdb413bcfef40392728a5ca6791e02c66a8c36bac0e3eb176f"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Movement III.flac",
+      "duration_seconds": 259,
+      "sha256": "b26c474539526807c796177c88577adb4eb7602123752899781544ebb94d3de9",
+      "fingerprint_sha256": "dd4ea31d1aaec79339b487a91ec5bd7cec70386d707207a76cf8f50d7d7c272f"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Movement IV.flac",
+      "duration_seconds": 1389,
+      "sha256": "5f8acf73634bbba2ad2038765a36298260b58e82ff11ff88f4fa809d144c4650",
+      "fingerprint_sha256": "453394aa5d9448f526c88b304ae84a419014d0e9719a06df4dbc03fea3c9c988"
+    }
+  ]
 }

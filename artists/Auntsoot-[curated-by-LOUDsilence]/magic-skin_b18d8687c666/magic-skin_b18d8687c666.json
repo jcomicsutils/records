@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/magic-skin_b18d8687c666"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta + Auntsoot [curated by LOUDsilence] - Myrrhe - Auntsoot.flac",
+      "duration_seconds": 1944,
+      "sha256": "ae1df0c862525fa0c0d17cf34c351f1ce4140a3d3b20d5287437d42d38e61ec9",
+      "fingerprint_sha256": "9568481915a6ba340bee18a4e726f473d31a346a76b7650b4bfc30a499039035"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta + Auntsoot [curated by LOUDsilence] - The Talisman - Séraphitüs-Séraphîta.flac",
+      "duration_seconds": 1424,
+      "sha256": "5daf169149c05f4955c041a54bbef64d4ef88818fdf37daf7eb9fcb1eb51eeab",
+      "fingerprint_sha256": "4d420e12bdf41e408148d810f4562ae3dbd3cfd0a7737accb6774b141b2b9753"
+    }
+  ]
 }

@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/hunt-in-couples_a5436c478180"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 A.S.D - Findings + Ruins Of... + Turn Me Off + A Tyrant's Mother + Acceptacons.mp3",
+      "duration_seconds": 439,
+      "sha256": "f7ef78f0b58aa1fe3bfd3078fe9f97cb0b6c5b05cdc0375eb8532edb31b76096",
+      "fingerprint_sha256": "2a41e667926a2f99fb08617fd9f0e195fb7c8956b4b72b91cf1be910edd24bf1"
+    },
+    {
+      "file": "02 Prurient - All-in-Good-Time.mp3",
+      "duration_seconds": 384,
+      "sha256": "5425941102ac6b99aa5dda404abc48e4563877fd90da813d553c819cd985f496",
+      "fingerprint_sha256": "e206a5019fd40e9d9ae602b51ac392273e935fdc25237dbc8e7cb8b832baa5e5"
+    }
+  ]
 }

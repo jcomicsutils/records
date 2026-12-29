@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/live-at-the-bulb-clubhouse_3e8d33ce75de"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Live at the Bulb Clubhouse.m4a",
+      "duration_seconds": 554,
+      "sha256": "8f74944e4507072dcca1138d9adc692f85822ddf941cd1f8531d747d2a9f2052",
+      "fingerprint_sha256": "3e8d33ce75deaf193f82403cd70f658d5537c7323429bed1cd560a023eb0c01e"
+    }
+  ]
 }

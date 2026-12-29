@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/seraphitus-seraphita-auntsoot-de-priant-a-martyr-single-1850990448_a7146a74636a"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "Séraphitüs-Séraphîta + Auntsoot - De priant à martyr (single) [1850990448].flac",
+      "duration_seconds": 714,
+      "sha256": "cfea47efd155d6e0a4d55ef56111e5b87e134e195140c1ee2e70cc7d82911698",
+      "fingerprint_sha256": "a7146a74636a0d3bbdf4c02e0a2ec5f637db53e82f9b4f62f791ba25bcc2714c"
+    }
+  ]
 }

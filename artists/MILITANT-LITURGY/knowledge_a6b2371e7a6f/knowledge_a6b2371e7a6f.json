@@ -30,5 +30,32 @@
     "archive_org": {
       "url": "https://archive.org/details/knowledge_a6b2371e7a6f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Desire.flac",
+      "duration_seconds": 611,
+      "sha256": "5d8c109f9b01142a2720104c86be133a3d3ec489af4166c1b58e79f2a387b83c",
+      "fingerprint_sha256": "79bc07a6e184b8b71837da66a1971f9658903835f0dc9421fd195b71e5caaf30"
+    },
+    {
+      "file": "02 Contrite Heart - Knowledge.flac",
+      "duration_seconds": 1714,
+      "sha256": "ab8038751ba2bbcf4bf9841dfea598ea2c19c8ac2f92734feb29939e405c8f84",
+      "fingerprint_sha256": "077a7022ffb1487e7b30da3a7c8c2ad3a4bbfa0c37bd55a44492f3b53c1b30b0"
+    },
+    {
+      "file": "03 Contrite Heart - Covetousness.flac",
+      "duration_seconds": 611,
+      "sha256": "905d22d915a171bf2a1cb9e7adc6677c1b744779e19f01b6a9676e65d7fd4725",
+      "fingerprint_sha256": "93be2e9946c7c56a0f028e80a4f07b5087234341a259d70937781b426212a363"
+    },
+    {
+      "file": "04 Contrite Heart - Little God.flac",
+      "duration_seconds": 611,
+      "sha256": "06bcdd3a207154f7800873d2915a55d1db9de8a00cb1dc09dfe99affd20b332e",
+      "fingerprint_sha256": "d436fb2d0fcbfd4470e71578a466b66cdde77405b27fa897265b69ef2fc0546e"
+    }
+  ]
 }

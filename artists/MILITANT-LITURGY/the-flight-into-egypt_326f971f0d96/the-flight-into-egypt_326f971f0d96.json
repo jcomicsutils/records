@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/the-flight-into-egypt_326f971f0d96"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Desert Fathers - The Slaughter.flac",
+      "duration_seconds": 1420,
+      "sha256": "dbe16a05306e12a5433e6f339784f1c737fdb28cb12a7fcd5c2129165526f7f3",
+      "fingerprint_sha256": "953b547a678a35282842641a036317806595b717a5cf1cc339a8ea90f9919b20"
+    },
+    {
+      "file": "02 The Desert Fathers - The Flight.flac",
+      "duration_seconds": 1420,
+      "sha256": "7c6267aa72175996091bbfae6515187c7f559f99c06fc3c1e2310d3fdc65728c",
+      "fingerprint_sha256": "fbe9c0ae7efe46069c2d7bac613d1c721319986b96ba4ffd65c37a9d033e0c23"
+    },
+    {
+      "file": "03 The Desert Fathers - The Egypt Years.flac",
+      "duration_seconds": 1420,
+      "sha256": "c3dae6f088a94fc3fef4fe602106c069cf3a1a1356e6c597ecb95e90c38a197d",
+      "fingerprint_sha256": "dd726642d28f33b300816bb10eeec4c3c85e7a41c4035bc308119efd73a4d10b"
+    }
+  ]
 }

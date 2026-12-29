@@ -30,5 +30,38 @@
     "archive_org": {
       "url": "https://archive.org/details/notgefass-siebenarm_1676bb33ae78"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ewald Spiss - Notgefäß - Gefäß 1.flac",
+      "duration_seconds": 439,
+      "sha256": "3c3d8fdd7588fb0f4fe0e459e81cf1439a4743340ecee419c70ff945b5ef43cd",
+      "fingerprint_sha256": "ff83cb1650633bbf5dacc3f30c618205ff0d8f5d914477d212dc70fe01778fe1"
+    },
+    {
+      "file": "02 Ewald Spiss - Notgefäß - Gefäß 2.flac",
+      "duration_seconds": 403,
+      "sha256": "b036aa0609911b05fe9ac8ea4c2757c0e12947abcfa7f75e89b4caced73726cd",
+      "fingerprint_sha256": "ed059c05f405ed598d7386fdf26b6b41ecea1bdc032dc3f8f97d81539d2075cc"
+    },
+    {
+      "file": "03 Ewald Spiss - Notgefäß - Gefäß 3.flac",
+      "duration_seconds": 545,
+      "sha256": "ad8848bcc62721a62e8e809a81a320ece1d163a8dd1e382cc55fc269ff6559b7",
+      "fingerprint_sha256": "40e8089342b96467c612161450eb0b92fe76649d608422659ef99c9ea3c7000a"
+    },
+    {
+      "file": "04 Ewald Spiss - Notgefäß - Gefäß 4.flac",
+      "duration_seconds": 441,
+      "sha256": "1e93d238a82b64335a310ac98cf3afad7b802e561f7adadd0c8763df89fc1fb7",
+      "fingerprint_sha256": "897dad6cc7f7bb98e3cefdcba6726834a59617f1b27d2db2f1acdbe28a376ad4"
+    },
+    {
+      "file": "05 Ewald Spiss - Siebenarm.flac",
+      "duration_seconds": 1819,
+      "sha256": "673067c237dd783636d36e4daaedeaca1abc79a3bdbcba08e141f8bae4b212a8",
+      "fingerprint_sha256": "b3f4a8eecad4ea068106de13cb7fe5b754f0790aee6ad6b302ff8451b960747b"
+    }
+  ]
 }

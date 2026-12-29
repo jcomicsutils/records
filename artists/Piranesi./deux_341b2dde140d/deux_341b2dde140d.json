@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/deux_341b2dde140d"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Deux.flac",
+      "duration_seconds": 1800,
+      "sha256": "ee7b32af7c0b59d58419b2d835f38699cc4a6eb38bc2e2bba227bc31580b875a",
+      "fingerprint_sha256": "341b2dde140d297e79e8715cfa5661972abee8697c3784d242cd8dacf8a10c3e"
+    }
+  ]
 }

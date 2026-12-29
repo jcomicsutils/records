@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/white-magic-60-minutes-of-silence-memorial-for-lenka-orlikova_a269aa5a0c88"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - [untitled].mp3",
+      "duration_seconds": 606,
+      "sha256": "72da83ff2d82c462c395b027ab0de7a237a6bd5802276cc5756143d4b569c4fd",
+      "fingerprint_sha256": "7ddd651e0d7da42816f419a9c4f36d3114a297054316c046cfdc6d5001a53990"
+    },
+    {
+      "file": "02 Prurient - [untitled].mp3",
+      "duration_seconds": 605,
+      "sha256": "74333430556df7e8fed8e4fe81edf7e179c7c1189d4e5438f2c0d73f7becfeb9",
+      "fingerprint_sha256": "521d98013fd9dfb6b3989956aa6936ffb7026b9fbd7602583d2c96a4019d12aa"
+    }
+  ]
 }

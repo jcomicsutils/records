@@ -31,5 +31,38 @@
     "archive_org": {
       "url": "https://archive.org/details/an-almighty-noise-kingdom_c10039e85617"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Iam Mortuo - Waiting For The Lord.flac",
+      "duration_seconds": 198,
+      "sha256": "cae9e9981d702f9337bc648880871eee0ac3e1bac496d18128555607ea879f11",
+      "fingerprint_sha256": "73a89383756b1d1086eca4ec789a877bd515e5f81270e3732fb5ad0748148469"
+    },
+    {
+      "file": "02 Iam Mortuo - The Revelation.flac",
+      "duration_seconds": 570,
+      "sha256": "5ebda81fbba0f06d3518d4ac072c85f4026881ad674942b019315c322118e09f",
+      "fingerprint_sha256": "eca74875a32c9ae87f47214a9a5e2c85fe05f64f5aa19e884d4348f11a74d735"
+    },
+    {
+      "file": "03 Iam Mortuo - Moving.flac",
+      "duration_seconds": 520,
+      "sha256": "991aee36ed13d51f20eb43b63fd047d19e5155dba32a36395122b70bfaee4f58",
+      "fingerprint_sha256": "afc99791fba2c868d6a3c61643a497610b3f087075d57582da02eab23a23a750"
+    },
+    {
+      "file": "04 Iam Mortuo - Exiting.flac",
+      "duration_seconds": 840,
+      "sha256": "5223652c5862e7edac42fc5de0d824ca8149f4dba6803c6d71f25dfabeb8d0b3",
+      "fingerprint_sha256": "59a19a4847d6bf849dc53f9ddd2d3ef3a4420332865f05293e9bdf28f7625650"
+    },
+    {
+      "file": "05 Iam Mortuo - An Almighty Noise Kingdom.flac",
+      "duration_seconds": 1200,
+      "sha256": "ce0b74595ec2f4e4b9b25de5b9ee25c9012641714d3de5e6407e8f78e8ee3019",
+      "fingerprint_sha256": "eb4def3b324cf053add2c9158a313ead50985e5a474f7d6f0b3b805aae60f9f2"
+    }
+  ]
 }

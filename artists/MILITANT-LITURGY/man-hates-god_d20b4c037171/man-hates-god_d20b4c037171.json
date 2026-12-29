@@ -36,5 +36,68 @@
     "archive_org": {
       "url": "https://archive.org/details/man-hates-god_d20b4c037171"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ivan Reash - Shelter.flac",
+      "duration_seconds": 1069,
+      "sha256": "69d109b051866b961a141afb09e1b931c1136a89d52460e0187c2a9e3e7be8ca",
+      "fingerprint_sha256": "ea4d83273ad77f6ecaccdbb4d83888945119c762f91e7533a7ec190cea7fb519"
+    },
+    {
+      "file": "02 Ivan Reash - Secret.flac",
+      "duration_seconds": 413,
+      "sha256": "36bbfb75aeb6661d111dcf8a3c0ece9bf83faea53f59977b4f1aa471111fbb55",
+      "fingerprint_sha256": "28869de978733357bfd4c9dbc7e68ebaa417e6a2233a4d62ff1c15a716cd3495"
+    },
+    {
+      "file": "03 Ivan Reash - Hiding.flac",
+      "duration_seconds": 728,
+      "sha256": "b92c226ffa960a85543f98812d7f80a16f97cefff8b97e07fb3593bf4d5e3769",
+      "fingerprint_sha256": "5a831c4ad735869daa5d07c34dd9705ffc0d1f5224999fdb218c7df66180730f"
+    },
+    {
+      "file": "04 Ivan Reash - Missing, Toy No.1.flac",
+      "duration_seconds": 585,
+      "sha256": "a9110fdcb192976828cb466d8e36309d92ccd373799ba2eec2999a65e1fd765c",
+      "fingerprint_sha256": "2c0215ec80c1db10d557ed52cf32fb3dce9f4613bc51a5a19ea187ba87a646c5"
+    },
+    {
+      "file": "05 Ivan Reash - Missing, Toy No.2.flac",
+      "duration_seconds": 352,
+      "sha256": "10b7afe55f1b6bf6f753de918aaff464ed1d3a5d2f2ab9c9a6f00cddab447685",
+      "fingerprint_sha256": "477c6eb0012515f656012361bb6ad3e33ad92cc0717ff2a883e3d9fcbc9df6e5"
+    },
+    {
+      "file": "06 Ivan Reash - Missing, Toy No.3.flac",
+      "duration_seconds": 477,
+      "sha256": "a0ce886f5de50795944a83e76b0faa9dbfeee2049cb95f476e752a76bc98a0c3",
+      "fingerprint_sha256": "9117c2898a3fd0c52ee8c9b0e10693c81090a9a82acefb24d3bbd463cb1549ab"
+    },
+    {
+      "file": "07 Ivan Reash - Missing, Toy No.4.flac",
+      "duration_seconds": 743,
+      "sha256": "e8298d6d4e28e746d3a7da3ac9e8d7e7e606346939314c7efd5a85246877bbc1",
+      "fingerprint_sha256": "f254cf0b74028f3f5d5786bd38a6b2c829dd7bb7a2605e4b99ab7f9d5235c132"
+    },
+    {
+      "file": "08 Ivan Reash - Missing, Toy No.5.flac",
+      "duration_seconds": 832,
+      "sha256": "c3a7a4cbcc89629c8a2eb770893fcbc934ea18611cf6daa3897eee5325c31841",
+      "fingerprint_sha256": "dd9fea244363eadfc8e595d852ba6ce6166871b3e40293fa48e6ac181668b83e"
+    },
+    {
+      "file": "09 Ivan Reash - Missing, Toy No.6.flac",
+      "duration_seconds": 268,
+      "sha256": "8b92e79b941be7370201c723e8cc9da8d65ca2b5917487693e54e477888ceea9",
+      "fingerprint_sha256": "9e18741ff95346b07746aa29e37fb9eb4d281403053364c189d898fc2b04b188"
+    },
+    {
+      "file": "10 Ivan Reash - Man Hates God.flac",
+      "duration_seconds": 466,
+      "sha256": "ff6a7ee3d8a88f8780e2661e73ba17fb2498c6ae20dcf963b9e4fe3c74f4660e",
+      "fingerprint_sha256": "f9a2a757366cf9bf27c24c491947bf06a211488e155beb6dbd82f2ca8a19eb84"
+    }
+  ]
 }

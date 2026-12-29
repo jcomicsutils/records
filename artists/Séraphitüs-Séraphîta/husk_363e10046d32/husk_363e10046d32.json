@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/husk_363e10046d32"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Séraphitüs-Séraphîta - Rapidly Declining Body Composition.flac",
+      "duration_seconds": 575,
+      "sha256": "6d8f08ad24fb5484f44f918aa42dc37788846e6ccfdede03a4a34aa695d0dc23",
+      "fingerprint_sha256": "19832099dd74632b871c57c45304a14285a10ca579f854bc6f4a781109ced99c"
+    },
+    {
+      "file": "02 Séraphitüs-Séraphîta - Immune Dysregulation.flac",
+      "duration_seconds": 759,
+      "sha256": "c34eb3856a0841ab6f4535aea228392da6d9663741d3aa7abe83f6a76dafecb4",
+      "fingerprint_sha256": "98afa7ce9657aa410fd67e4ffb16aa5ea504934d8f9b1e5d553ade962d5627e6"
+    },
+    {
+      "file": "03 Séraphitüs-Séraphîta - Deficiencies.flac",
+      "duration_seconds": 359,
+      "sha256": "4c3c6fe890f4c65015666a6f756bac405d8e7d66f525d97376ee94774f52346b",
+      "fingerprint_sha256": "3bffacc5d6e41e65dc95f772cfdbfcc80df706d0707d881c93c96c94da7a0107"
+    },
+    {
+      "file": "04 Séraphitüs-Séraphîta - Sarcopenia.flac",
+      "duration_seconds": 291,
+      "sha256": "1663cff325c155fe684bd41723eb3a34071c267a32f26c0ae540d635f580e6cd",
+      "fingerprint_sha256": "3337f21fe68a45210bffdc7a299d56d2339265b2751a1e281d747f2f5ddbefe8"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/a-light-that-implies-life-and-memories-of-love-and-home_028f95851203"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Red Brick Stasis - Dust Motes Suspended in Golden Light.flac",
+      "duration_seconds": 1812,
+      "sha256": "35ccc5c370e1ae5950c1df8147d9208778c6abc883fa6ecc53af32b4b8898a59",
+      "fingerprint_sha256": "028f9585120348cfb33f30d24cb09463b92c2c4bc87d25fe82db79250f2eb953"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/091-a-visitor-arrives-without-invitation_0427628a305c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - A Visitor Arrives Without Invitation.flac",
+      "duration_seconds": 1891,
+      "sha256": "fe6302f2aa508f9a9865309ec86c0ea3481c803dbbdb226ae530fdf2643b00e6",
+      "fingerprint_sha256": "0427628a305c80abd6b88aa8bbb6f4e6d0ccea89ecaa60e1e485081683d549b6"
+    }
+  ]
 }

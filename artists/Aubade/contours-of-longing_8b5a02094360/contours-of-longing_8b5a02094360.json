@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/contours-of-longing_8b5a02094360"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Aubade - Maternity Song.flac",
+      "duration_seconds": 702,
+      "sha256": "ca62cb349e00172cb3d139719cba1c5500574d0bec3e801adbfa3bf5ca33190b",
+      "fingerprint_sha256": "a5bce7b04a4b62f19de2d28488676ae0f45ed2a088353ff0fae06025778a87b8"
+    },
+    {
+      "file": "02 Aubade - September.flac",
+      "duration_seconds": 1312,
+      "sha256": "c8a7ea45cefe1bcbde2033ef15febcd5d864aabaa6e1c3462ec25369eeaec6fb",
+      "fingerprint_sha256": "60f5e074255be90e91c53b0e87d96526f9652e779c1055b644ababff0c216b39"
+    },
+    {
+      "file": "03 Aubade - Persona.flac",
+      "duration_seconds": 550,
+      "sha256": "790ef4d686b13aa0ccc281400b8214dc5f9d0dd0b40782b9e341fcc29fd7e881",
+      "fingerprint_sha256": "0711606ddca43739cabc2f175e20bb827853259319cf12c7b0f55bb8da01b69f"
+    },
+    {
+      "file": "04 Aubade - The Shirt You Made for Me.flac",
+      "duration_seconds": 900,
+      "sha256": "da3ab9aad534ad0817b3d75cdf230a5b1e1cbf23def8b4cefba1e837614fbc8f",
+      "fingerprint_sha256": "b1ffb0ed8be696023de2667f7974dbae989542eca28e43e45c11b027ec3d7de1"
+    }
+  ]
 }

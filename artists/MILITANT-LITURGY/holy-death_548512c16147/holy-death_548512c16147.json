@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/holy-death_548512c16147"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 His Haunted Humming - Holy Death I.flac",
+      "duration_seconds": 1200,
+      "sha256": "af303e83804d0a9c14eca487ed68dd20e3d54733072e359d10a278eff05b53b2",
+      "fingerprint_sha256": "a364b3c88f80eb4df9c6133b40248666cf0cc857c3f8065921109a88bd68c8ac"
+    },
+    {
+      "file": "02 His Haunted Humming - Holy Death II.flac",
+      "duration_seconds": 1200,
+      "sha256": "b612564ddb61ae0e7a3662711c1921031aca2a2ba5ebefd3e5a91d3dde646322",
+      "fingerprint_sha256": "2f0afb4ffbd9428aa09ef7baa8335e74a7529148d58ed37fc2f28bf9c564cf9c"
+    }
+  ]
 }

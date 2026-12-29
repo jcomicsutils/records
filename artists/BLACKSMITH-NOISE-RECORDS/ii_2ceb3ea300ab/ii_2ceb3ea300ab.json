@@ -28,5 +28,20 @@
     "archive_org": {
       "url": "https://archive.org/details/ii_2ceb3ea300ab"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Exsomnus - II-I.flac",
+      "duration_seconds": 1493,
+      "sha256": "bc07160ccb0de49725330b6c3560d6618f2750870c497987e51007bdef91d902",
+      "fingerprint_sha256": "c88959670d49fb29c518a816ef289c6586793aa12313d4ab3a1b0ec18dcd47b6"
+    },
+    {
+      "file": "02 Exsomnus - II-II.flac",
+      "duration_seconds": 1458,
+      "sha256": "0d7694498fc2382d563e9b59228799ed1973965b5c1b1ccdd94fbca41444edde",
+      "fingerprint_sha256": "3f5d162144825d9c156726a49ab74ef0189e52c3c01aa074b6d32e157755133d"
+    }
+  ]
 }

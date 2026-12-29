@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/020-it-should-be-noted-that-there-are-significant-concerns-with-the-accuracy-of-this-ac_ce871683312b"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 - It Should Be Noted That There Are Significant Concerns With the Accuracy of This.flac",
+      "duration_seconds": 818,
+      "sha256": "13c16fd2e632f9aff93cbbe5c19e51b5f4fcd63fc131e4089e1df219987e80a4",
+      "fingerprint_sha256": "ce871683312bf8d87b0a3d99b6acafc725d20a0dc6e33d980cf283eef880d2e9"
+    }
+  ]
 }

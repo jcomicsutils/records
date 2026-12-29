@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/fanaticismus_8bfd7827e881"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Salzig Noise - Fanaticismus.flac",
+      "duration_seconds": 720,
+      "sha256": "e0e44de509a7f813b7146c394b03b1bca0d8c5153666caf987152279578f11b7",
+      "fingerprint_sha256": "8bfd7827e8813fb180629f8355237df2d0ce6422d657f2bfa6013ebe5264b73d"
+    }
+  ]
 }

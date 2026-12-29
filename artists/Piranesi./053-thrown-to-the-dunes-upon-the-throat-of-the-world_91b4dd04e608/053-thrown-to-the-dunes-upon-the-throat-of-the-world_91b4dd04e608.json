@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/053-thrown-to-the-dunes-upon-the-throat-of-the-world_91b4dd04e608"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Thrown to the Dunes Upon the Throat of the World.flac",
+      "duration_seconds": 10357,
+      "sha256": "ea960cad3740b2cfc8b6c0c963dcea49605931847a0284471253a736331583d8",
+      "fingerprint_sha256": "91b4dd04e60852ecdebaad6c0ec8fb30bf8cc0fb0fbf79f3e26419087cbfc0a7"
+    }
+  ]
 }

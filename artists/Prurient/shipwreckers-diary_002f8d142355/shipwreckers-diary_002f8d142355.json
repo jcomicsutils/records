@@ -40,5 +40,98 @@
     "archive_org": {
       "url": "https://archive.org/details/shipwreckers-diary_002f8d142355"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Shoestring.flac",
+      "duration_seconds": 62,
+      "sha256": "b6967e04b4639a422bd947fe3bbb5c04cc3cda347ab013fb061179ef8010b3f0",
+      "fingerprint_sha256": "98e412562c617a0f8e4d1994135a98463ceed8bbd4415033451469664c78a915"
+    },
+    {
+      "file": "02 Prurient - Shin.flac",
+      "duration_seconds": 111,
+      "sha256": "9b3a7f930fe6bf3a6579d13c3b9722c7991243a9365d61960d56e5eaaff2e71b",
+      "fingerprint_sha256": "d0a6fc2ade79d29ef06e93e9afd92a089aa0edbd3cfa7401c2cab927645ae6ab"
+    },
+    {
+      "file": "03 Prurient - Calf.flac",
+      "duration_seconds": 37,
+      "sha256": "28e197dcdee80b219ab7ca454589d5a0519a7bc7eeeec59980451d2e36ce8629",
+      "fingerprint_sha256": "3d2ed6ad6e1e6444ab7e276023f27014745b3e94d644a6c295f4940bc1238308"
+    },
+    {
+      "file": "04 Prurient - Belt.flac",
+      "duration_seconds": 165,
+      "sha256": "38c124d446d96566643968de3f291da0ae28fe5850e7f789cc3e799681d99338",
+      "fingerprint_sha256": "7d2a5b008459de34cf1649331d33629e76f7725ae873e118124bab4d19edb9d4"
+    },
+    {
+      "file": "05 Prurient - Finger.flac",
+      "duration_seconds": 268,
+      "sha256": "4633923b0a525b3a04a25ff3c35cc04fa20a25ed3483b0f34c95b62db8193994",
+      "fingerprint_sha256": "aea31cc10e0fe889e8c3373e88a7dd6d8dd29cfc8400406b1356e8e1137010a0"
+    },
+    {
+      "file": "06 Prurient - Palm.flac",
+      "duration_seconds": 490,
+      "sha256": "503ffdf056a9826bad6933c9f47c7a6885717e6a92ccaa4fd7beee1871104b89",
+      "fingerprint_sha256": "2b7a5a4fad32a273be05875d5c884d90113f8d55d63a4ade14fa3ff90615aa2a"
+    },
+    {
+      "file": "07 Prurient - Elbow.flac",
+      "duration_seconds": 230,
+      "sha256": "f114619024262052c6238fdadff94a9b9fbfe17b0aa21b5d8b0cad0564f6d574",
+      "fingerprint_sha256": "1f2e6d36176cd42806be67ee0baf7710364f27c1cc2ebda7a255a327cde50b27"
+    },
+    {
+      "file": "08 Prurient - Button.flac",
+      "duration_seconds": 54,
+      "sha256": "3cf23cfd89f220a1289b7a5f60d64c813c471bc347d9b59407690389f6bd2b9d",
+      "fingerprint_sha256": "0d6b39b036ce39acab30c01a3ce553dcab43797af51f6d2ead47f3f28ee41ceb"
+    },
+    {
+      "file": "09 Prurient - June 19.flac",
+      "duration_seconds": 304,
+      "sha256": "da85b7a8d9a7d724f50ea982ae613ac264848e64d4f47c85ea5e72e3bc5fc50f",
+      "fingerprint_sha256": "9575b92b1dcb4b893107d2525c50adc5132ea5244a716cd3f5d5861054dc6698"
+    },
+    {
+      "file": "10 Prurient - Shoulder.flac",
+      "duration_seconds": 53,
+      "sha256": "8014335d2a6f36c5a07280e69af4bb30a26d8627218cf00d0f3f9d3bcb63fa07",
+      "fingerprint_sha256": "56c81c450c2137793b5436484fd42e3816764ba61598fc3ee632a0d7cf753451"
+    },
+    {
+      "file": "11 Prurient - Neck.flac",
+      "duration_seconds": 87,
+      "sha256": "48ed6e01c78ca3fd5b4547f401858e3c1d513673bba3459b6fc640d4e8d82cfa",
+      "fingerprint_sha256": "00fa9b6ae3e558cc5f3a1b1b1e6ff696e0e567b5d96ea40aff69691c3c7af329"
+    },
+    {
+      "file": "12 Prurient - Jaw.flac",
+      "duration_seconds": 7,
+      "sha256": "f58cd180bde6e0b495509846cd189efd52f7ae81641b896cf2736206170035f8",
+      "fingerprint_sha256": "abdfbd2fd793ba49b9e34079603e5b94d0db3ba07a6230e5d55b8b57144b7ad8"
+    },
+    {
+      "file": "13 Prurient - Earlobe.flac",
+      "duration_seconds": 8,
+      "sha256": "e2ead6c9724099d72a0d1d1065f75b3c2b9261f6cc559839e8f82ecba0937037",
+      "fingerprint_sha256": "a50d37dd03897537f7d446d541052804599887d9e2c3f187d09d6c7f722cc3b7"
+    },
+    {
+      "file": "14 Prurient - Who Are You Anyway.flac",
+      "duration_seconds": 63,
+      "sha256": "0720ea03cb0fcff5bc2cf74328e79312faf891df5c2f5d87a6838e64c8a3610a",
+      "fingerprint_sha256": "6908f2dc59013d45f3bb8763c64eabc2609771eb481c1edf8e0a21af2854ec37"
+    },
+    {
+      "file": "15 Prurient - I Wonder if I'll Be Able to Sleep.flac",
+      "duration_seconds": 58,
+      "sha256": "6a5afcf8aefddfae6adad856a18a876a1705a4a46c780ff72c79cd9d58960e3f",
+      "fingerprint_sha256": "a9e9fd5117791ad641bdbb726703ba229df5f8524b544b007628d31f1f22556d"
+    }
+  ]
 }

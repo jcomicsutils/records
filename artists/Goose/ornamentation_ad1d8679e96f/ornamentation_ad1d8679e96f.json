@@ -29,5 +29,26 @@
     "archive_org": {
       "url": "https://archive.org/details/ornamentation_ad1d8679e96f"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Prurient - Sight for Sore Eyes.mp3",
+      "duration_seconds": 1543,
+      "sha256": "191d7f516e30404253cc271e9289ec189086e44d99efb70045e97a23d5a07eca",
+      "fingerprint_sha256": "53016786c2143a83d894c53c3b6875ca0cc03c01cd3712fe473222191a89606b"
+    },
+    {
+      "file": "02 Goose - Beauty Is in the Eye of the Beholder.mp3",
+      "duration_seconds": 1617,
+      "sha256": "3b197b698766992c4f5657ebb24b264eb89c8a0ac057d746cbb1ed571b580775",
+      "fingerprint_sha256": "383178474fd9888cb32e64d747de24533664d1e1f564c94c6973eb860e08eabe"
+    },
+    {
+      "file": "03 Prurient & Goose - A Marriage of Equals.mp3",
+      "duration_seconds": 1015,
+      "sha256": "bac1461abe8bf1b2773e9b00fbfa0d66408598e9a5acbffe01168c12b70dab62",
+      "fingerprint_sha256": "cb9ef9e57e02b56123fe1efdfc08dd795a89634f4d54294b9d0e5a65f32a4312"
+    }
+  ]
 }

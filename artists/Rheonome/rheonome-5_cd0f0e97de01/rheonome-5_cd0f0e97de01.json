@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/rheonome-5_cd0f0e97de01"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Rheonome - Rheonome 5.1.flac",
+      "duration_seconds": 1808,
+      "sha256": "6dae735e27866742a68ffcfd182408f55d317b0325fbe485291d811c60cf31b2",
+      "fingerprint_sha256": "d29f89f4347e00f14b012b48617853c02ac898b5228b9f1e41f600457a729db4"
+    },
+    {
+      "file": "02 Rheonome - Rheonome 5.2.flac",
+      "duration_seconds": 1814,
+      "sha256": "4517273a7fdb56efa492a5e73353f88502d981c1c7739b77f6a7b301d1adc5e1",
+      "fingerprint_sha256": "a881e386e7a188c687a500628c3aae89b96625ab678b8ce572d0c28ea99eb7e2"
+    }
+  ]
 }

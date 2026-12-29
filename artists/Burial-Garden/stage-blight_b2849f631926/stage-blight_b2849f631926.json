@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/stage-blight_b2849f631926"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Burial Garden - Looming Eyes Lurching Jellyfish Horde Small Distraction Clouds Will Tell You Otherwise.flac",
+      "duration_seconds": 2446,
+      "sha256": "5f1ac7c584dd5fba8fef72cfd12063138dd09b2fbacfc2eb4eee4051fc23c20d",
+      "fingerprint_sha256": "b2849f631926094253c1e23367f7f9800573f4a97fed94e9ee14b488964e43bb"
+    }
+  ]
 }

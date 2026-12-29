@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/anchor_36566a09310e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Contrite Heart - Anchor.flac",
+      "duration_seconds": 867,
+      "sha256": "65af12dd1bc269d541a657b75782aa4d9d3c8b6727cf1a4148e2dc5c1af9789b",
+      "fingerprint_sha256": "36566a09310e948c468ee42c8d10ee69b978808052c49673efac0f67db99d63c"
+    }
+  ]
 }

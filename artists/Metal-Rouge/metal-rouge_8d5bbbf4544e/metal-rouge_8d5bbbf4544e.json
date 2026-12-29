@@ -29,5 +29,32 @@
     "archive_org": {
       "url": "https://archive.org/details/metal-rouge_8d5bbbf4544e"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Metal Rouge - [untitled].flac",
+      "duration_seconds": 243,
+      "sha256": "82ec194d0530b02f3ed36635a27205adc4f9e308fcc56d90f4829b9688428753",
+      "fingerprint_sha256": "4e948dbe433c49fd2e89cbd0adc3141aa312d896d2e3e4b93acdf5a84406aa0e"
+    },
+    {
+      "file": "02 Metal Rouge - [untitled].flac",
+      "duration_seconds": 348,
+      "sha256": "bbb28b81d90a88936552d9c92817eba20d1a32159a9fad60d81739010c16d9fa",
+      "fingerprint_sha256": "fc30dafc66f587b0bea03bad10fef9816dfae968670b82d49b5f02c393703c37"
+    },
+    {
+      "file": "03 Metal Rouge - [untitled].flac",
+      "duration_seconds": 286,
+      "sha256": "418ef45ef6871901c1957671b11aad384f37416ac5083a4b8ec4e57c376a1231",
+      "fingerprint_sha256": "cf2a7e2af0268b9a39ae9090ae313334f432f07ebed5e3f89d87382bc2ffd2b6"
+    },
+    {
+      "file": "04 Metal Rouge - [untitled].flac",
+      "duration_seconds": 351,
+      "sha256": "e6bfb45c1c654f178854342497e7e9842a6d989713aed9f52c44778184a6124d",
+      "fingerprint_sha256": "490f4fb845698635ad47cb0bf7671e92d73ae7916bf87d207c8b52bebbc34678"
+    }
+  ]
 }

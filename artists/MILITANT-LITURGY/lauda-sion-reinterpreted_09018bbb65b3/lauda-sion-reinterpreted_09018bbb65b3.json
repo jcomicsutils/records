@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/lauda-sion-reinterpreted_09018bbb65b3"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ambient Hermit - Lauda Sion (Reinterpreted).flac",
+      "duration_seconds": 9480,
+      "sha256": "27f12e0a04024838da6b576b3214c86bdfbacd468bc25d009001a65fe449a4c7",
+      "fingerprint_sha256": "09018bbb65b37f00bde7db1bf7b22aee340450edabb62abd0b6ed4383a413800"
+    }
+  ]
 }

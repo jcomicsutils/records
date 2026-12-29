@@ -27,5 +27,14 @@
     "archive_org": {
       "url": "https://archive.org/details/bilateral-anophthalmia-tower-spring_f4eec9361d77"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 megalencephalic leukoencephalopathy with subcortical cysts - untitled.flac",
+      "duration_seconds": 982,
+      "sha256": "2d758161387d5566e20249aed7a542a3320fe7c2f2ba2f022fe1551e60ac8d0d",
+      "fingerprint_sha256": "f4eec9361d772c9f908300e87aaf74fd2bd489a93563948714a8541c960eb7d4"
+    }
+  ]
 }

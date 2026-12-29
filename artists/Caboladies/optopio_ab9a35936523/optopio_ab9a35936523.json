@@ -27,5 +27,20 @@
     "archive_org": {
       "url": "https://archive.org/details/optopio_ab9a35936523"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Caboladies - [untitled].mp3",
+      "duration_seconds": 853,
+      "sha256": "6eb8fedd5fccc66ac63c6428f3e2cc2d9ad5b1cf427567f4497069fb09169071",
+      "fingerprint_sha256": "d53873f76a2cd3cf25d2ec505b0e9777f2e2328efd65a168c1e1f29ff6cbb2cd"
+    },
+    {
+      "file": "02 Caboladies - [untitled].mp3",
+      "duration_seconds": 842,
+      "sha256": "733de836f4d3eacfb005eedb30cec97f9bb123889696ea21c8600835fb6cf81e",
+      "fingerprint_sha256": "9457046322041afc4df85675e856774d60de2013e1b83e23f7737252e54c67d4"
+    }
+  ]
 }

@@ -26,5 +26,14 @@
     "archive_org": {
       "url": "https://archive.org/details/059-everything-will-be-alright-in-the-end_0e252abe7d8c"
     }
-  }
+  },
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Piranesi - Everything Will Be Alright in the End.flac",
+      "duration_seconds": 2850,
+      "sha256": "8d93982f59ee67cda5eb413a9e14a278d97d30c87d9a32b541cb9c14eae3b601",
+      "fingerprint_sha256": "0e252abe7d8c5ede13ecf99293c34759e8b8e5caf26825869b96800ebbe275e4"
+    }
+  ]
 }
