@@ -573,6 +573,7 @@
 - [Red Brick Stasis](Red-Brick-Stasis/Red-Brick-Stasis.md)
 - [RED KOSMOS](RED-KOSMOS/RED-KOSMOS.md)
 - [REKOLLEKTOR](REKOLLEKTOR/REKOLLEKTOR.md)
+- [Rene Hell](Rene-Hell/Rene-Hell.md)
 - [Resina](Resina/Resina.md)
 - [Respire](Respire/Respire.md)
 - [Revenence](Revenence/Revenence.md)

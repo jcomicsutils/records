@@ -1,0 +1,36 @@
+{
+  "id": "flower-man-rene-hell_6d74e7eb01c0",
+  "fingerprint": "6d74e7eb01c03403843aa8ef69411737e794b449f5cb4cc7fbd244ae22200f9f",
+  "archived_at": "2026-12-29T17:08:55Z",
+  "metadata": {
+    "title": "Flower Man / Rene Hell",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man",
+      "Rene Hell"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 1094,
+    "duration_human": "00:18:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Flower Man - Ibem Untitled",
+      "02 Flower Man - No Caused Ways",
+      "03 Flower Man - Cappo Nova Vista",
+      "04 Rene Hell - Bishop & Queen D*",
+      "05 Rene Hell - B&W",
+      "06 Rene Hell - 12:05"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s201juuy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/flower-man-rene-hell_6d74e7eb01c0"
+    }
+  }
+}
