@@ -1,0 +1,31 @@
+{
+  "id": "peppermint-steamroom_1ccbaf25b5b0",
+  "fingerprint": "1ccbaf25b5b0876b204090d724bf3aa0530d50e794e6f77f6ef1a7f381c02321",
+  "archived_at": "2026-12-29T17:12:42Z",
+  "metadata": {
+    "title": "Peppermint Steamroom",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1136,
+    "duration_human": "00:18:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Flower Man - [untitled]",
+      "02 Flower Man - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/af4vilw7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/peppermint-steamroom_1ccbaf25b5b0"
+    }
+  }
+}
