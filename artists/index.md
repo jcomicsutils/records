@@ -746,6 +746,7 @@
 - [This Immortal Coil](This-Immortal-Coil/This-Immortal-Coil.md)
 - [Thorjn](Thorjn/Thorjn.md)
 - [Thorr's Hammer](Thorr's-Hammer/Thorr's-Hammer.md)
+- [Three Legged Race](Three-Legged-Race/Three-Legged-Race.md)
 - [Tibetan Funeral](Tibetan-Funeral/Tibetan-Funeral.md)
 - [Timothy Georger](Timothy-Georger/Timothy-Georger.md)
 - [tinymilkjug](tinymilkjug/tinymilkjug.md)

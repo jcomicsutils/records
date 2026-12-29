@@ -1,0 +1,33 @@
+{
+  "id": "three-legged-race-caboladies_1f47dca82886",
+  "fingerprint": "1f47dca82886cfd035ac3ee93f78d561734bdac4a7de0a35a0907c2235095dea",
+  "archived_at": "2026-12-29T19:02:48Z",
+  "metadata": {
+    "title": "Three Legged Race / Caboladies",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies",
+      "Three Legged Race"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2155,
+    "duration_human": "00:35:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Three Legged Race - Live in Saugherties, NY, August 31, 2007",
+      "02 Caboladies - Live in Lexington, KY at the Icehouse, November 24, 2007",
+      "03 Three Legged Race - Live in Lexington, KY at the Blackhorse Parking Garage, July 22, 2007"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/luve6yxr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/three-legged-race-caboladies_1f47dca82886"
+    }
+  }
+}
