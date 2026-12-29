@@ -1,0 +1,33 @@
+{
+  "id": "body-tides_f496eba1ab16",
+  "fingerprint": "f496eba1ab16524ee4b17f65b3d390c960e9d99425cfb18e3488166450880388",
+  "archived_at": "2026-12-29T17:28:08Z",
+  "metadata": {
+    "title": "Body Tides",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2007",
+    "codec": "Opus",
+    "num_tracks": 4,
+    "duration_seconds": 2573,
+    "duration_human": "00:42:53",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]",
+      "03 Caboladies - [untitled]",
+      "04 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7pqo33x8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/body-tides_f496eba1ab16"
+    }
+  }
+}
