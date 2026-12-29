@@ -119,6 +119,7 @@
 - [Burning Star Core](Burning-Star-Core/Burning-Star-Core.md)
 - [Burning Witch](Burning-Witch/Burning-Witch.md)
 - [C. Ward](C.-Ward/C.-Ward.md)
+- [Caboladies](Caboladies/Caboladies.md)
 - [Cadu Tenório](Cadu-Tenório/Cadu-Tenório.md)
 - [Cages](Cages/Cages.md)
 - [Cailc](Cailc/Cailc.md)

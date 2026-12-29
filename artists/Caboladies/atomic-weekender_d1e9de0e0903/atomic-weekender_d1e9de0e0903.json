@@ -1,0 +1,34 @@
+{
+  "id": "atomic-weekender_d1e9de0e0903",
+  "fingerprint": "d1e9de0e09036f1bd6a5c78b7ff9a64d17589a6cde99904825ee23263c60bea5",
+  "archived_at": "2026-12-29T17:22:17Z",
+  "metadata": {
+    "title": "Atomic Weekender",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1877,
+    "duration_human": "00:31:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - Tartar Hologram",
+      "02 Caboladies - Space Ladder Spiritual I",
+      "03 Caboladies - Space Ladder Spiritual II",
+      "04 Caboladies - Atomic Weekender",
+      "05 Caboladies - Space Ladder Spiritual III"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/16ea432q.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/atomic-weekender_d1e9de0e0903"
+    }
+  }
+}
