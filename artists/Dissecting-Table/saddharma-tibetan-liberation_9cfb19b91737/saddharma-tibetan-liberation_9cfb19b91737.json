@@ -1,0 +1,68 @@
+{
+  "id": "saddharma-tibetan-liberation_9cfb19b91737",
+  "fingerprint": "9cfb19b91737afea220cf7478384a68ead8d97cc3eca1ef7f54a27d55a68dad7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Dissecting Table - Saddharma.flac",
+      "duration_seconds": 1906,
+      "sha256": "7c31e38f8c8fff2ccd54df7e080c484a7bbf9640369bb49343d04dcc59932d2b",
+      "fingerprint_sha256": "2da729cc3ed07f8c7372f1c8f78f8a819612064788ff908a276d29a5e707814b"
+    },
+    {
+      "file": "02 Vasilisk - Buddha's Warriors.flac",
+      "duration_seconds": 592,
+      "sha256": "ea8ca694ba614d92ef66428df433a5025e658aad04dab809d74070c5aac913f0",
+      "fingerprint_sha256": "2bac437fb92ce773e507581a92cebe38b87b416dc2a9c6b377eb23a4f543abfb"
+    },
+    {
+      "file": "03 Vasilisk - Grief.flac",
+      "duration_seconds": 375,
+      "sha256": "0112d64d18c32825d49ffb5bf61df39c1ec49f618c428ea3789a0036d4ae74d2",
+      "fingerprint_sha256": "9c4054f9049254197559b57a0bc205f6afab59ca4711f5100cd033864d4bc101"
+    },
+    {
+      "file": "04 Vasilisk - Invocation.flac",
+      "duration_seconds": 354,
+      "sha256": "247781554afa5430f15a7aab1f29fb0bd2c7ebf360bc52b117489d2d92b5e9c3",
+      "fingerprint_sha256": "d2f9a1a9ca5c018efc0312e9b99d39bea2f0d5a02fbd0ccae8fb37a6f3732332"
+    },
+    {
+      "file": "05 Vasilisk - Silent War.flac",
+      "duration_seconds": 326,
+      "sha256": "46a3e59c80c32cdb4098e86f84e88568cd279a64553f9ebfbe870a747838b045",
+      "fingerprint_sha256": "4975dfc53e34d1895202d825d85ec30949f585b81252b5047460affbbd7dc891"
+    }
+  ],
+  "archived_at": "2026-12-29T21:08:24Z",
+  "metadata": {
+    "title": "Saddharma / Tibetan Liberation",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk",
+      "Dissecting Table"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3552,
+    "duration_human": "00:59:12",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Dissecting Table - Saddharma",
+      "02 Vasilisk - Buddha's Warriors",
+      "03 Vasilisk - Grief",
+      "04 Vasilisk - Invocation",
+      "05 Vasilisk - Silent War"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/p8hi735x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/saddharma-tibetan-liberation_9cfb19b91737"
+    }
+  }
+}

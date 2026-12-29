@@ -212,6 +212,7 @@
 - [Diagram A + Prurient + Furisubi](Diagram-A-+-Prurient-+-Furisubi/Diagram-A-+-Prurient-+-Furisubi.md)
 - [Dirty Three](Dirty-Three/Dirty-Three.md)
 - [Dis och Dimma](Dis-och-Dimma/Dis-och-Dimma.md)
+- [Dissecting Table](Dissecting-Table/Dissecting-Table.md)
 - [Dissociate](Dissociate/Dissociate.md)
 - [Distorzce](Distorzce/Distorzce.md)
 - [Divergência Socialista](Divergência-Socialista/Divergência-Socialista.md)
