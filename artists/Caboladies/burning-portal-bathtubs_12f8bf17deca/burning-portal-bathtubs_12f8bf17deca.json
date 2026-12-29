@@ -1,0 +1,35 @@
+{
+  "id": "burning-portal-bathtubs_12f8bf17deca",
+  "fingerprint": "12f8bf17deca9d671de85e07983b3bad6ceae3d6cef6a24ba76b5089a8c4d9ec",
+  "archived_at": "2026-12-29T17:31:40Z",
+  "metadata": {
+    "title": "Burning Portal Bathtubs",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 1833,
+    "duration_human": "00:30:33",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Caboladies - [untitled]",
+      "02 Caboladies - [untitled]",
+      "03 Caboladies - [untitled]",
+      "04 Caboladies - [untitled]",
+      "05 Caboladies - [untitled]",
+      "06 Caboladies - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/wewmwhc2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/burning-portal-bathtubs_12f8bf17deca"
+    }
+  }
+}
