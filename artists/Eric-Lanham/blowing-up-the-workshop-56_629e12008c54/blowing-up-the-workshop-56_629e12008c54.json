@@ -22,6 +22,9 @@
   "hosts": {
     "archive_org": {
       "url": "https://archive.org/details/blowing-up-the-workshop-56_629e12008c54"
+    },
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ftzxn1b1.tar"
     }
   }
 }

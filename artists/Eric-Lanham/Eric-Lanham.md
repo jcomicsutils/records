@@ -2,4 +2,5 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
-| [Blowing Up the Workshop 56](blowing-up-the-workshop-56_629e12008c54/blowing-up-the-workshop-56_629e12008c54.md) |  | MP3 | 01:14:08 | [IA](https://archive.org/details/blowing-up-the-workshop-56_629e12008c54) |
+| [Blowing Up the Workshop 56](blowing-up-the-workshop-56_629e12008c54/blowing-up-the-workshop-56_629e12008c54.md) |  | MP3 | 01:14:08 | [IA](https://archive.org/details/blowing-up-the-workshop-56_629e12008c54) [Pomf](https://pomf2.lain.la/f/ftzxn1b1.tar) |
+| [Objet Dirt](objet-dirt_838b29be2a60/objet-dirt_838b29be2a60.md) | 2022 | FLAC | 00:42:20 | [IA](https://archive.org/details/objet-dirt_838b29be2a60) |

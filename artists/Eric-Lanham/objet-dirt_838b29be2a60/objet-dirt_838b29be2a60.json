@@ -1,0 +1,33 @@
+{
+  "id": "objet-dirt_838b29be2a60",
+  "fingerprint": "838b29be2a60be3ffe43cfea0f4570067cf587690ea084ffd053adaafae2c5d7",
+  "archived_at": "2026-12-29T03:26:47Z",
+  "metadata": {
+    "title": "Objet Dirt",
+    "artist": "Eric Lanham",
+    "creators": [
+      "Eric Lanham"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2540,
+    "duration_human": "00:42:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Eric Lanham - Objet Dirt",
+      "02 Eric Lanham - Pritchel",
+      "03 Eric Lanham - Small Winners",
+      "04 Eric Lanham - CSFEO Alt",
+      "05 Eric Lanham - Rasp",
+      "06 Eric Lanham - Noon Element",
+      "07 Eric Lanham - Loblolly Stroll in Trio"
+    ]
+  },
+  "hosts": {
+    "archive_org": {
+      "url": "https://archive.org/details/objet-dirt_838b29be2a60"
+    }
+  }
+}
