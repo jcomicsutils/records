@@ -1,0 +1,41 @@
+{
+  "id": "exotic-cameo_5af6e1882a46",
+  "fingerprint": "5af6e1882a4606950ecc4ca1b5a13e7953cfcb28111e763312c3ac067a2774ce",
+  "archived_at": "2026-12-29T17:04:58Z",
+  "metadata": {
+    "title": "Exotic Cameo",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2009",
+    "codec": "FLAC",
+    "num_tracks": 12,
+    "duration_seconds": 1614,
+    "duration_human": "00:26:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Flower Man - Behind The Habit Wheel",
+      "02 Flower Man - Exotic Cameo",
+      "03 Flower Man - Channeling",
+      "04 Flower Man - Isn't It Nice To Say Hello Again?",
+      "05 Flower Man - Neptune's Nose",
+      "06 Flower Man - Closed Circuit Seance",
+      "07 Flower Man - Post Op / Distant Lands",
+      "08 Flower Man - Swirling",
+      "09 Flower Man - Have You Just Been Rewinding?",
+      "10 Flower Man - Memory Screen",
+      "11 Flower Man - Perhaps We're Floating On",
+      "12 Flower Man - Mirrors In Orbit"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/saib4u5j.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/exotic-cameo_5af6e1882a46"
+    }
+  }
+}
