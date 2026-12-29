@@ -1,0 +1,34 @@
+{
+  "id": "earth-canal_7d092adc7c9f",
+  "fingerprint": "7d092adc7c9f93727bdcf26392dcb93e345d4350c13dd0a920fa42a78c9af489",
+  "archived_at": "2026-12-29T17:42:26Z",
+  "metadata": {
+    "title": "Earth Canal",
+    "artist": "Caboladies",
+    "creators": [
+      "Caboladies"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1706,
+    "duration_human": "00:28:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Caboladies - Aquarium Railroad",
+      "02 Caboladies - Specular Tea",
+      "03 Caboladies - Limestone Nightlife",
+      "04 Caboladies - Trim Deep",
+      "05 Caboladies - Callous Hysteria"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8cv2hcjc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/earth-canal_7d092adc7c9f"
+    }
+  }
+}

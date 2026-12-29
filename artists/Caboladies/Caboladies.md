@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [Body Tides](body-tides_f496eba1ab16/body-tides_f496eba1ab16.md) | 2007 | Opus | 00:42:53 | [Pomf](https://pomf2.lain.la/f/7pqo33x8.tar) [IA](https://archive.org/details/body-tides_f496eba1ab16) |
 | [Burning Portal Bathtubs](burning-portal-bathtubs_12f8bf17deca/burning-portal-bathtubs_12f8bf17deca.md) | 2008 | MP3 | 00:30:33 | [Pomf](https://pomf2.lain.la/f/wewmwhc2.tar) [IA](https://archive.org/details/burning-portal-bathtubs_12f8bf17deca) |
+| [Earth Canal](earth-canal_7d092adc7c9f/earth-canal_7d092adc7c9f.md) | 2008 | FLAC | 00:28:26 | [Pomf](https://pomf2.lain.la/f/8cv2hcjc.tar) [IA](https://archive.org/details/earth-canal_7d092adc7c9f) |
 | [Constellation Deformity](constellation-deformity_dbcb6d2021c0/constellation-deformity_dbcb6d2021c0.md) | 2009 | MP3 | 00:19:07 | [Pomf](https://pomf2.lain.la/f/m3ghxm80.tar) [IA](https://archive.org/details/constellation-deformity_dbcb6d2021c0) |
 | [Caboladies / Oneohtrix Point Never *(with Oneohtrix Point Never)*](caboladies-oneohtrix-point-never_8c0c126a2a31/caboladies-oneohtrix-point-never_8c0c126a2a31.md) | 2009 | FLAC | 00:30:54 | [Pomf](https://pomf2.lain.la/f/045qr1ng.tar) |
 | [Crowded Out Memory](crowded-out-memory_0b6ae8a44df9/crowded-out-memory_0b6ae8a44df9.md) | 2009 | MP3 | 00:31:26 | [Pomf](https://pomf2.lain.la/f/8t96berh.tar) [IA](https://archive.org/details/crowded-out-memory_0b6ae8a44df9) |
