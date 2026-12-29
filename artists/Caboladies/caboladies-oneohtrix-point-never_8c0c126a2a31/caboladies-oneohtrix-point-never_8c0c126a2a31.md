@@ -1,5 +1,7 @@
 # Caboladies, Oneohtrix Point Never — Caboladies / Oneohtrix Point Never (2009)
 
+![Cover](https://archive.org/download/caboladies-oneohtrix-point-never_8c0c126a2a31/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Caboladies, Oneohtrix Point Never |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/045qr1ng.tar)
+- [Archive.org](https://archive.org/details/caboladies-oneohtrix-point-never_8c0c126a2a31)
 
 ## Tracklist
 

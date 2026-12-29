@@ -28,6 +28,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/045qr1ng.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/caboladies-oneohtrix-point-never_8c0c126a2a31"
     }
   }
 }
