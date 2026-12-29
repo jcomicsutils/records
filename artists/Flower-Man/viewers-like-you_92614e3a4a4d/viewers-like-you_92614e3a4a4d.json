@@ -1,0 +1,31 @@
+{
+  "id": "viewers-like-you_92614e3a4a4d",
+  "fingerprint": "92614e3a4a4d4545edad3b37b372f86df374427db76eb03532e554eff145d199",
+  "archived_at": "2026-12-29T17:20:55Z",
+  "metadata": {
+    "title": "Viewers Like You",
+    "artist": "Flower Man",
+    "creators": [
+      "Flower Man"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1668,
+    "duration_human": "00:27:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Flower Man - [untitled]",
+      "02 Flower Man - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4peitjcs.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/viewers-like-you_92614e3a4a4d"
+    }
+  }
+}
