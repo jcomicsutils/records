@@ -1,0 +1,88 @@
+{
+  "id": "sixth-darshan_0ceb1de02438",
+  "fingerprint": "0ceb1de024387b1a0a70536c4090f0d0abb17909136a2cf3a9837b80b23c622d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vasilisk - Drum Darshan.mp3",
+      "duration_seconds": 446,
+      "sha256": "bc5a121d86c5771d16b5401a3cf21be56cbe13c979910951d8b27a64faf4a445",
+      "fingerprint_sha256": "f6800631f55b62798b42da1ebcfa3f3e0c16ad300783df20786ff2a5d58fa67f"
+    },
+    {
+      "file": "02 Vasilisk - 49 Days.mp3",
+      "duration_seconds": 511,
+      "sha256": "a5497b3a5ea22faa0c7f4df3ec8cf4c5f87d76d7c64f37e8ed1a091c29d37d58",
+      "fingerprint_sha256": "fa4d48a794f657c8a58a7474bcd7f12ff53a3a733bf9baad64067420593cdb52"
+    },
+    {
+      "file": "03 Vasilisk - Mind Overflow.mp3",
+      "duration_seconds": 497,
+      "sha256": "c8f6716d410e2e9fb84fd9c401de3bf22fa6ddc8e55a346899adcf55ca1806d8",
+      "fingerprint_sha256": "7d12ca2f91f26a3b96ad1e3b49be9e4c6a42aedabb38106753de9476127e1de7"
+    },
+    {
+      "file": "04 Vasilisk - Retrogress Imaginary Prophets.mp3",
+      "duration_seconds": 546,
+      "sha256": "adffe753fc6d853536e456d91dd78b67505ac37b37228bf954973b9feac8ef0c",
+      "fingerprint_sha256": "0d8bc38964fec0c44fdca2fabb4b4ac9d25d12397bc2c8ba74a726bed383a4db"
+    },
+    {
+      "file": "05 Vasilisk - Hyper Blood.mp3",
+      "duration_seconds": 612,
+      "sha256": "5249b0c65fe4c9c7094c15252160adecfa3b7e622993fa56bda468df2b7b00b3",
+      "fingerprint_sha256": "2316400e6962ac63a2fab5e4d557ecdafc7db7d373f23fc06dcdebf44f977428"
+    },
+    {
+      "file": "06 Vasilisk - Freeze Soul Dry.mp3",
+      "duration_seconds": 574,
+      "sha256": "cda76320418cc2ab8fa99f3237d7f6ced362781d1b37b44b097a7feb3d55fca5",
+      "fingerprint_sha256": "fe14b565ad7dcb89d5e577e1bf95a55e568e99a1263293392cc04ed6b9752d4b"
+    },
+    {
+      "file": "07 Vasilisk - Harnessing Chaos.mp3",
+      "duration_seconds": 534,
+      "sha256": "76e0338a93bf45b209f6353aaccbfd95a7751dbfdecc00e01f03c3790ed8cb8f",
+      "fingerprint_sha256": "817fdc514f590dd94bf4bcfac9b6fa5a3acc08b40d0d5ab895dd5e1c9e4af014"
+    },
+    {
+      "file": "08 Vasilisk - Sixth Dream.mp3",
+      "duration_seconds": 790,
+      "sha256": "da7640df71d1d6023933ead5818889024cd9d66c200e4275075d46ce08812d7a",
+      "fingerprint_sha256": "a6972445eb50a5de1ae2bb0ffe5474000acc13329fe069ac6dae66d44c73a8ab"
+    }
+  ],
+  "archived_at": "2026-12-29T21:37:10Z",
+  "metadata": {
+    "title": "Sixth Darshan",
+    "artist": "Vasilisk",
+    "creators": [
+      "Vasilisk"
+    ],
+    "year": "1998",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 4509,
+    "duration_human": "01:15:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vasilisk - Drum Darshan",
+      "02 Vasilisk - 49 Days",
+      "03 Vasilisk - Mind Overflow",
+      "04 Vasilisk - Retrogress Imaginary Prophets",
+      "05 Vasilisk - Hyper Blood",
+      "06 Vasilisk - Freeze Soul Dry",
+      "07 Vasilisk - Harnessing Chaos",
+      "08 Vasilisk - Sixth Dream"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/b7wwl10b.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/sixth-darshan_0ceb1de02438"
+    }
+  }
+}

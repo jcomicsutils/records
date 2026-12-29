@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [Acqua](acqua_b765bbb3f96a/acqua_b765bbb3f96a.md) | 1989 | MP3 | 00:46:59 | [Pomf](https://pomf2.lain.la/f/k7fvlubk.tar) [IA](https://archive.org/details/acqua_b765bbb3f96a) |
 | [Liberation and Ecstasy](liberation-and-ecstasy_51df476eebf0/liberation-and-ecstasy_51df476eebf0.md) | 1990 | FLAC | 01:15:00 | [Pomf](https://pomf2.lain.la/f/b1jsce63.tar) [IA](https://archive.org/details/liberation-and-ecstasy_51df476eebf0) |
+| [Sixth Darshan](sixth-darshan_0ceb1de02438/sixth-darshan_0ceb1de02438.md) | 1998 | MP3 | 01:15:09 | [Pomf](https://pomf2.lain.la/f/b7wwl10b.tar) [IA](https://archive.org/details/sixth-darshan_0ceb1de02438) |
 | [Saddharma / Tibetan Liberation *(with Dissecting Table)*](saddharma-tibetan-liberation_9cfb19b91737/saddharma-tibetan-liberation_9cfb19b91737.md) | 2011 | FLAC | 00:59:12 | [Pomf](https://pomf2.lain.la/f/p8hi735x.tar) [IA](https://archive.org/details/saddharma-tibetan-liberation_9cfb19b91737) |
 | [Live Blood](live-blood_e943b53cc6cf/live-blood_e943b53cc6cf.md) | 2014 | MP3 | 00:56:36 | [Pomf](https://pomf2.lain.la/f/9j47ps47.tar) [IA](https://archive.org/details/live-blood_e943b53cc6cf) |
 | [Mkwaju](mkwaju_61073f42901d/mkwaju_61073f42901d.md) | 2014 | MP3 | 00:49:47 | [Pomf](https://pomf2.lain.la/f/u63n0am7.tar) [IA](https://archive.org/details/mkwaju_61073f42901d) |
