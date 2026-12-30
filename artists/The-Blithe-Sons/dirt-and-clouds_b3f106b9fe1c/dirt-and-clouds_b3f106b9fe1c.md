@@ -1,5 +1,7 @@
 # The Blithe Sons — Dirt and Clouds (2000)
 
+![Cover](https://archive.org/download/dirt-and-clouds_b3f106b9fe1c/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/c2ekpmqf.tar)
+- [Archive.org](https://archive.org/details/dirt-and-clouds_b3f106b9fe1c)
 
 ## Tracklist
 
