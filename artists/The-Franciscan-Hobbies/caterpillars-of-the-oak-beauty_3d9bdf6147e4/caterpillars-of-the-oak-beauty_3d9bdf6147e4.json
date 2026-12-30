@@ -1,0 +1,102 @@
+{
+  "id": "caterpillars-of-the-oak-beauty_3d9bdf6147e4",
+  "fingerprint": "3d9bdf6147e4ed4aceaef8107450e5c0ab000c5fedbc82d8f3efb7497d46aadb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Franciscan Hobbies - Caterpillars of Oak Beauty.mp3",
+      "duration_seconds": 182,
+      "sha256": "45f539c1a7152f9f42d7b46b4d7e87f08f55a047ce47913f0e77d8d979e33761",
+      "fingerprint_sha256": "36d72f3c14e50039f3de09451fb76fffa3ae315b17ac707498f760dab80a3d7e"
+    },
+    {
+      "file": "02 The Franciscan Hobbies - The Secret Forces.mp3",
+      "duration_seconds": 167,
+      "sha256": "c58090a790b91a75c1f6e5f2531ec33bcd4a7c555d02a55614e95f7f81de8217",
+      "fingerprint_sha256": "e657514be117f2b2655a9c97958f91a644c398de3353e90f6135065b1ce0dd8f"
+    },
+    {
+      "file": "03 The Franciscan Hobbies - Paralysed by a Grey Dust.mp3",
+      "duration_seconds": 300,
+      "sha256": "8fabf66a3c7009e59e4a5d86b3fcf21fa7e37f2602c2a01eae363b80f396d59e",
+      "fingerprint_sha256": "8402c29e0429d911c84fd580d4d8fa6fc7b4bdc864853b51945059a3ffdb7d0c"
+    },
+    {
+      "file": "04 The Franciscan Hobbies - Magic Matched Against Magic.mp3",
+      "duration_seconds": 419,
+      "sha256": "f99506bc00bca7866d101774d0e53e55004efe54246765dbde2cca5473735166",
+      "fingerprint_sha256": "66c9da45b15f814fb9dc4e01f63d2054f7e66036a679cf06e2a46190eb5d74a0"
+    },
+    {
+      "file": "05 The Franciscan Hobbies - Green Cross.mp3",
+      "duration_seconds": 468,
+      "sha256": "3482790720a2c36ca1d1978e54ccc04381101658dc0b400b613ca4d76aded056",
+      "fingerprint_sha256": "2973fb89c9a9a0b9dfdd0868f57643c8ce6bb6a5f9fd32378efd886625b2735a"
+    },
+    {
+      "file": "06 The Franciscan Hobbies - Boats.mp3",
+      "duration_seconds": 293,
+      "sha256": "c9fcdc3b4bebbf9990a8fd13e844239169d121a1380d487d73049f8f0b2fba79",
+      "fingerprint_sha256": "0ae48843a1bdfc7a064840283df29d4ff67e1ab6f2de578ce6fc83278dd786dd"
+    },
+    {
+      "file": "07 The Franciscan Hobbies - Antiphons.mp3",
+      "duration_seconds": 220,
+      "sha256": "a77cbce5017963e5483d1c37ade83b92a24d368e9691c2cc1383257ee1c1f55c",
+      "fingerprint_sha256": "0db32d9f6eebe3dcd00460346e3ce6cb7fed6ad5917a7b4245995fb2a9819d8e"
+    },
+    {
+      "file": "08 The Franciscan Hobbies - Illusionist Without an Illusion.mp3",
+      "duration_seconds": 649,
+      "sha256": "7e3fc5c01644548592daaa047ae32f4f8148cc4826fa53d94315d49aa28cf89d",
+      "fingerprint_sha256": "c5d7f7b467786489c5cbe0b76b8fb0dcf58c6906d8cfa3c7c7194f818654ddc4"
+    },
+    {
+      "file": "09 The Franciscan Hobbies - The Dawn of Belief.mp3",
+      "duration_seconds": 338,
+      "sha256": "ecd1aca1aaf7737b33ef0eb40ca1679fb2a46cd62ce233b5fcd2028241f336bd",
+      "fingerprint_sha256": "e20866f1072fcd648f8f3898b49de5d6174da4546c0ae3015250dcd14ffbef06"
+    },
+    {
+      "file": "10 The Franciscan Hobbies - Festival of Sticks and Grasses.mp3",
+      "duration_seconds": 436,
+      "sha256": "7ec69b6e04564ebebf9461322cca3b4185bb81ab72f29a0d6313009110a3e232",
+      "fingerprint_sha256": "08575822240c5d5fd5cc160a518ece2e82a0cd993a6f02e217688948c9bdd0cc"
+    }
+  ],
+  "archived_at": "2026-12-30T22:18:02Z",
+  "metadata": {
+    "title": "Caterpillars of the Oak Beauty",
+    "artist": "The Franciscan Hobbies",
+    "creators": [
+      "The Franciscan Hobbies"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 3471,
+    "duration_human": "00:57:51",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Franciscan Hobbies - Caterpillars of Oak Beauty",
+      "02 The Franciscan Hobbies - The Secret Forces",
+      "03 The Franciscan Hobbies - Paralysed by a Grey Dust",
+      "04 The Franciscan Hobbies - Magic Matched Against Magic",
+      "05 The Franciscan Hobbies - Green Cross",
+      "06 The Franciscan Hobbies - Boats",
+      "07 The Franciscan Hobbies - Antiphons",
+      "08 The Franciscan Hobbies - Illusionist Without an Illusion",
+      "09 The Franciscan Hobbies - The Dawn of Belief",
+      "10 The Franciscan Hobbies - Festival of Sticks and Grasses"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/69lxyejj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/caterpillars-of-the-oak-beauty_3d9bdf6147e4"
+    }
+  }
+}
