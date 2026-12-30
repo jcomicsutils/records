@@ -1,0 +1,46 @@
+{
+  "id": "the-foot_30b4af56cbbc",
+  "fingerprint": "30b4af56cbbc410b3241a0c365482a0e9faa24b53f4d3e8c976810d067d5e157",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Id Battery - Sea.mp3",
+      "duration_seconds": 501,
+      "sha256": "b74664205ee00c209720fb435738b65230b0b48137ebdd934be1adcde0885684",
+      "fingerprint_sha256": "09a942677064339423e4284e66473ce4783ba75719a3563bec869125e5739290"
+    },
+    {
+      "file": "02 Id Battery - [untitled].mp3",
+      "duration_seconds": 509,
+      "sha256": "6e8c604588876528a7e97c12b8c6fd7f103e1fb64f8eea76abf0b0a89b7f3d98",
+      "fingerprint_sha256": "429b6e9107b5527f75b9e1b0d4769607d258a86cbb373ef31702c5b402a1c8b7"
+    }
+  ],
+  "archived_at": "2026-12-30T21:51:10Z",
+  "metadata": {
+    "title": "The Foot",
+    "artist": "Id Battery",
+    "creators": [
+      "Id Battery"
+    ],
+    "year": "2002",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1009,
+    "duration_human": "00:16:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Id Battery - Sea",
+      "02 Id Battery - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tigcjzke.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-foot_30b4af56cbbc"
+    }
+  }
+}
