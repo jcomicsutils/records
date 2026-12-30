@@ -1,0 +1,60 @@
+{
+  "id": "the-glass-sponge_e1b78ace168d",
+  "fingerprint": "e1b78ace168d6fa83136fbba1639e68d38dfd029f5e851fd86cf3fd49d545b94",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Coelacanth - The Electric Hydrometer.mp3",
+      "duration_seconds": 1314,
+      "sha256": "80abcebfbd36d8f4efd365060d406fdaa790e9b91a470ffd002e62c284cee5c5",
+      "fingerprint_sha256": "741fe916546fbc246bf17e53571ff6d70d4d6c2afbd0531e73faa08275b5c539"
+    },
+    {
+      "file": "02 Coelacanth - The Hexactinellidae.mp3",
+      "duration_seconds": 1109,
+      "sha256": "71d4f1996171ea1031d47dfd8e203719e957ba5296599a8a3d8c3865fc3e0670",
+      "fingerprint_sha256": "e6ea9a9dd42e2effdb5de57a8353db991af1ae28c128a263ed19f4d605304dd8"
+    },
+    {
+      "file": "03 Coelacanth - The Leaden Sea.mp3",
+      "duration_seconds": 537,
+      "sha256": "6c5ff2b489737bd425055bd4ef2723c413731d5d1055037810202cc8b4f669d8",
+      "fingerprint_sha256": "dac31c3bdf7f038ca977e126e681cfc3df7954938dc8af2705316d4858b28ee2"
+    },
+    {
+      "file": "04 Coelacanth - The Violet Shell & Its Raft.mp3",
+      "duration_seconds": 516,
+      "sha256": "89b71c4dc5b0f1d0dc6d27b5c345bfbdd5fa6deef595329bb39c9f0ebbd8fb8a",
+      "fingerprint_sha256": "18678061f4530cf17fe0c424d1ccb62e61ae24aea7e31b25e6aaabbe4f7ad3f5"
+    }
+  ],
+  "archived_at": "2026-12-30T21:20:23Z",
+  "metadata": {
+    "title": "The Glass Sponge",
+    "artist": "Coelacanth",
+    "creators": [
+      "Coelacanth"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 3476,
+    "duration_human": "00:57:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Coelacanth - The Electric Hydrometer",
+      "02 Coelacanth - The Hexactinellidae",
+      "03 Coelacanth - The Leaden Sea",
+      "04 Coelacanth - The Violet Shell & Its Raft"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/drwgqail.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-glass-sponge_e1b78ace168d"
+    }
+  }
+}
