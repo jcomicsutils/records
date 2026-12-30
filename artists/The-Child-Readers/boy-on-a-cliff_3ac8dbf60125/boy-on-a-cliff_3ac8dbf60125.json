@@ -1,0 +1,67 @@
+{
+  "id": "boy-on-a-cliff_3ac8dbf60125",
+  "fingerprint": "3ac8dbf60125698a674f41f2781a9523277feb7f9dc6f2ba3ce07a5a714aea7e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Child Readers - Darkness Beneath the Trees.mp3",
+      "duration_seconds": 507,
+      "sha256": "f7c19a2f383ec351e7a50d656916da31d59b4781f18feaf235e36c09683d6ee3",
+      "fingerprint_sha256": "d03e5f4b7c7a1d38fde3904014d1c09227539ad9e4732bd2da5d1e54974106c3"
+    },
+    {
+      "file": "02 The Child Readers - Flaming Dawn.mp3",
+      "duration_seconds": 674,
+      "sha256": "d8c67884a8dfed2e640a4125c1e99a91f6796e7786ad68e3211de5dafdde306f",
+      "fingerprint_sha256": "1657b39946d40dc2ff98780a12b4a3b18067767e214415e786e3eb0c1288eac5"
+    },
+    {
+      "file": "03 The Child Readers - Moon on the Grass.mp3",
+      "duration_seconds": 340,
+      "sha256": "13af538484cf9148f73ab70f9c1228341b8ce59e8b6a4a43030f46797a22aa32",
+      "fingerprint_sha256": "492ddbe181b4ff3585d745c75f5b38fb4fc9a633f859b0617c94a97338e27c8f"
+    },
+    {
+      "file": "04 The Child Readers - Poet of Death.mp3",
+      "duration_seconds": 447,
+      "sha256": "49622984c5d269b0be41124f438c0205038b732aa9618b19e9acbe33388cf14b",
+      "fingerprint_sha256": "f2f63162f09bf41ed7c4476f808c6e7647f66a7325c80a7e941e0723260ba086"
+    },
+    {
+      "file": "05 The Child Readers - Reading for Winter.mp3",
+      "duration_seconds": 616,
+      "sha256": "deabac8d61b5ee8d174ddd10a07587796abb974ce67b75dc0c3c73289c179519",
+      "fingerprint_sha256": "e18d0a36f86d8433480fee6423e1ed3e679371f1a7f76e5e4db98a6bfb5783fe"
+    }
+  ],
+  "archived_at": "2026-12-30T00:12:26Z",
+  "metadata": {
+    "title": "Boy on a Cliff",
+    "artist": "The Child Readers",
+    "creators": [
+      "The Child Readers"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 2584,
+    "duration_human": "00:43:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Child Readers - Darkness Beneath the Trees",
+      "02 The Child Readers - Flaming Dawn",
+      "03 The Child Readers - Moon on the Grass",
+      "04 The Child Readers - Poet of Death",
+      "05 The Child Readers - Reading for Winter"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/to5syd4y.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/boy-on-a-cliff_3ac8dbf60125"
+    }
+  }
+}

@@ -719,6 +719,7 @@
 - [The Angel Of The Enemy](The-Angel-Of-The-Enemy/The-Angel-Of-The-Enemy.md)
 - [The Blithe Sons](The-Blithe-Sons/The-Blithe-Sons.md)
 - [The Brave Little Abacus](The-Brave-Little-Abacus/The-Brave-Little-Abacus.md)
+- [The Child Readers](The-Child-Readers/The-Child-Readers.md)
 - [The Desert Fathers](The-Desert-Fathers/The-Desert-Fathers.md)
 - [The Dreams Of Absolem](The-Dreams-Of-Absolem/The-Dreams-Of-Absolem.md)
 - [The Drones Of Absolem](The-Drones-Of-Absolem/The-Drones-Of-Absolem.md)
