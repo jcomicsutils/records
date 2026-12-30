@@ -1,0 +1,74 @@
+{
+  "id": "silvery-branches_af9a55dc6aaa",
+  "fingerprint": "af9a55dc6aaafb4595645f127c4e82607a9ec7edb1b853344d8d13d82f6da36c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Famous Boating Party - White Butterfly.mp3",
+      "duration_seconds": 218,
+      "sha256": "eed66822083290042f9d0cb6782ee5e1e450633769592bd9b541d5cb9f00d4f8",
+      "fingerprint_sha256": "e25c8abc840274a6b71de7ab9323a5d3d7fcd357a9ffd0ede2648bde39958d13"
+    },
+    {
+      "file": "02 Famous Boating Party - The Orange Bears.mp3",
+      "duration_seconds": 217,
+      "sha256": "391c723923c687e5ae6b0d2d55799e6ece275cb353bb1e219554bb30e9fb635b",
+      "fingerprint_sha256": "3d92d2b9651951fef1d6ecd2296155fbae5b23c439e92d21e7deb4ee5074429b"
+    },
+    {
+      "file": "03 Famous Boating Party - Albion Moonlight.mp3",
+      "duration_seconds": 217,
+      "sha256": "214dc4e5c91589d9d43565e4e359961966b862f078700ef7ad7ea4e32da5d7be",
+      "fingerprint_sha256": "ca81352b0b7b1d046257fa9ae2cf94dacd76b6d7c7a277d99c050a2669576896"
+    },
+    {
+      "file": "04 Famous Boating Party - The Great Sled-Makers.mp3",
+      "duration_seconds": 201,
+      "sha256": "033ce88dbf7e1d74ee66fc11605b331d86425d446fbb3fcebcc3e726b406aacf",
+      "fingerprint_sha256": "33555bb35c3b70be870f17b500fcdb7b6a8e0db8d002febdaaeaba7c3195dc62"
+    },
+    {
+      "file": "05 Famous Boating Party - The Deer Is Humble.mp3",
+      "duration_seconds": 161,
+      "sha256": "bdbc0a447914b1ad5c2a73ef18f5d2cd3e6514c557b404a96e9402c1cdbb8b00",
+      "fingerprint_sha256": "892b6260f3f45aa49fc6c475150ddfbd00b69aee6f36b1999c9abdb6551f30f1"
+    },
+    {
+      "file": "06 Famous Boating Party - Follies of Summer.mp3",
+      "duration_seconds": 153,
+      "sha256": "9296bcee766cbf3cabea7fc8fc70afb983cb39591552779050e10824bf6bf0cf",
+      "fingerprint_sha256": "b13582b30422e47dc87ee77861f3f55fd20764f41452c158b9fb65af162be5b3"
+    }
+  ],
+  "archived_at": "2026-12-30T21:33:51Z",
+  "metadata": {
+    "title": "Silvery Branches",
+    "artist": "Famous Boating Party",
+    "creators": [
+      "Famous Boating Party"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 1166,
+    "duration_human": "00:19:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Famous Boating Party - White Butterfly",
+      "02 Famous Boating Party - The Orange Bears",
+      "03 Famous Boating Party - Albion Moonlight",
+      "04 Famous Boating Party - The Great Sled-Makers",
+      "05 Famous Boating Party - The Deer Is Humble",
+      "06 Famous Boating Party - Follies of Summer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ufq36obt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/silvery-branches_af9a55dc6aaa"
+    }
+  }
+}
