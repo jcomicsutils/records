@@ -349,6 +349,7 @@
 - [Hyhan](Hyhan/Hyhan.md)
 - [I Corpi Presentano Tracce Di Violenza Carnale](I-Corpi-Presentano-Tracce-Di-Violenza-Carnale/I-Corpi-Presentano-Tracce-Di-Violenza-Carnale.md)
 - [Iam Mortuo](Iam-Mortuo/Iam-Mortuo.md)
+- [Id Battery](Id-Battery/Id-Battery.md)
 - [If-Then-Else](If-Then-Else/If-Then-Else.md)
 - [ihana](ihana/ihana.md)
 - [ILLMAN](ILLMAN/ILLMAN.md)
