@@ -1,0 +1,81 @@
+{
+  "id": "masks-meanings_289461f14c0f",
+  "fingerprint": "289461f14c0ffdd4da61e3df39161e04c60b4dd378dcf6296c386d3545b92eeb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Franciscan Hobbies - A Preordained Sequence.flac",
+      "duration_seconds": 241,
+      "sha256": "2a3f839c8c17db2acf819283b7eedb809e3cae9e2c2716508e1ca915782523b0",
+      "fingerprint_sha256": "f25059351c4267f22d0f03c40c705f77ad64749c673cb83b7db45b59c5e800e2"
+    },
+    {
+      "file": "02 The Franciscan Hobbies - Wasp Embodiment.flac",
+      "duration_seconds": 500,
+      "sha256": "5d74cc28a38e613b64e18aeb9723162bfb7840158d35733521250855adc4f135",
+      "fingerprint_sha256": "9c22f6b1f8ee1a6f15b61cf318f2f60285f88838d724046fbc98e97d71dab481"
+    },
+    {
+      "file": "03 The Franciscan Hobbies - Withered Spring.flac",
+      "duration_seconds": 93,
+      "sha256": "70c81153b0d4216d6337203798a692efe605a926b94700fc0e6b04f61b602c51",
+      "fingerprint_sha256": "130429845fea7d1cfbf77a83bfa367a035198d191d9e0290c434252cd3d8b321"
+    },
+    {
+      "file": "04 The Franciscan Hobbies - The Animal Performers.flac",
+      "duration_seconds": 185,
+      "sha256": "32f7810c504db18e829e18143edbf795f1794dda0ee81af08e908c8cc64e362e",
+      "fingerprint_sha256": "1d4d7b3c5f8975f7f4084c9ec315148cd215c47eb519d89b966f041a07609361"
+    },
+    {
+      "file": "05 The Franciscan Hobbies - Plough Drawn by Toads.flac",
+      "duration_seconds": 766,
+      "sha256": "097d22abe58e52cf4370485cb8a5fde96c5332d9ea934581793f66f967620d0e",
+      "fingerprint_sha256": "f9892cc8e3456399d77533c0a905370485e5ee7391a944cac1c1f0d7a5febb24"
+    },
+    {
+      "file": "06 The Franciscan Hobbies - Apprehension of Reality.flac",
+      "duration_seconds": 846,
+      "sha256": "1005f430af7bb57d7b84a0d8c7e78b546803ff3b3367946ea3b05a81b2932781",
+      "fingerprint_sha256": "1ed929e1975b52df602afb747e901f6efd13c06c5b56823bbfa5fd7416570356"
+    },
+    {
+      "file": "07 The Franciscan Hobbies - The Matchless Phenomenon.flac",
+      "duration_seconds": 662,
+      "sha256": "a4b77bb915903b34a9a968920dc143ed33446beafe25c02a19a16890fd357b67",
+      "fingerprint_sha256": "10f74059207c2f4270c354daad5e1c5170e310044cee513f59bab624d9deb621"
+    }
+  ],
+  "archived_at": "2026-12-30T22:23:02Z",
+  "metadata": {
+    "title": "Masks & Meanings",
+    "artist": "The Franciscan Hobbies",
+    "creators": [
+      "The Franciscan Hobbies"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3292,
+    "duration_human": "00:54:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Franciscan Hobbies - A Preordained Sequence",
+      "02 The Franciscan Hobbies - Wasp Embodiment",
+      "03 The Franciscan Hobbies - Withered Spring",
+      "04 The Franciscan Hobbies - The Animal Performers",
+      "05 The Franciscan Hobbies - Plough Drawn by Toads",
+      "06 The Franciscan Hobbies - Apprehension of Reality",
+      "07 The Franciscan Hobbies - The Matchless Phenomenon"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3hjg4fnq.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/masks-meanings_289461f14c0f"
+    }
+  }
+}
