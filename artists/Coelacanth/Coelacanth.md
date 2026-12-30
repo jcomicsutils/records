@@ -3,4 +3,4 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Mud Wall](mud-wall_d0be3806c341/mud-wall_d0be3806c341.md) | 2003 | FLAC | 00:41:12 | [Pomf](https://pomf2.lain.la/f/2iih7my2.tar) [IA](https://archive.org/details/mud-wall_d0be3806c341) |
-| [Activating the Medium 2004](activating-the-medium-2004_e1b4d3c655b3/activating-the-medium-2004_e1b4d3c655b3.md) | 2004 | MP3 | 00:54:24 | [Pomf](https://pomf2.lain.la/f/e3763ju3.tar) |
+| [Activating the Medium 2004](activating-the-medium-2004_e1b4d3c655b3/activating-the-medium-2004_e1b4d3c655b3.md) | 2004 | MP3 | 00:54:24 | [Pomf](https://pomf2.lain.la/f/e3763ju3.tar) [IA](https://archive.org/details/activating-the-medium-2004_e1b4d3c655b3) |

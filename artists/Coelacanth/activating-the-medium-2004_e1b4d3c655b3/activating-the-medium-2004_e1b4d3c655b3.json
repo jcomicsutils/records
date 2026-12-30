@@ -31,6 +31,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/e3763ju3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/activating-the-medium-2004_e1b4d3c655b3"
     }
   }
 }
