@@ -408,6 +408,7 @@
 - [Księżyc](Księżyc/Księżyc.md)
 - [KTL](KTL/KTL.md)
 - [Kundu](Kundu/Kundu.md)
+- [Kyrgyz](Kyrgyz/Kyrgyz.md)
 - [L](L/L.md)
 - [La Tène](La-Tène/La-Tène.md)
 - [LARMO](LARMO/LARMO.md)

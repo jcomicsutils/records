@@ -1,0 +1,74 @@
+{
+  "id": "kyrgyz_40f51fa50e97",
+  "fingerprint": "40f51fa50e97be019a3100b0d128a46497489eda075f27b3a90fc1b25667498d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Kyrgyz (Crown Of The Yurt, Window To Heaven).mp3",
+      "duration_seconds": 1427,
+      "sha256": "c0530b47c32b4ac7ce56be991bb99d6b3943dbaaff432fd45608ab330e662a8b",
+      "fingerprint_sha256": "7229a2134a021f89703e88de9b16b1f118ea359ece6b30cc4e4e9aff5a40b652"
+    },
+    {
+      "file": "02 Clown Hands Dokalmak.mp3",
+      "duration_seconds": 668,
+      "sha256": "819be531ba41f91000dbf9c85bcb4417c145bb77e4497814af185faaabad0c83",
+      "fingerprint_sha256": "ca5156049b6f27c0c87dfd78a3c2fb8205514d334cc38efb62dc18de92b3e56d"
+    },
+    {
+      "file": "03 Hirzur Vadisi (Peaceful Valley).mp3",
+      "duration_seconds": 412,
+      "sha256": "ab3e816750300af2c46d18fec8fa491b15c91b08d54c7237fb725225da62131c",
+      "fingerprint_sha256": "b5ced30bf9868536df9b4abb3d000fec342c36fc235b54c2660ba28f902753de"
+    },
+    {
+      "file": "04 Ele Almak.mp3",
+      "duration_seconds": 350,
+      "sha256": "71e81dbf60e08a84d08f3691e6b49bf0a984f8f27b454207c723c2d8fcd6e13d",
+      "fingerprint_sha256": "40c3a43c2c478c416b2040529536caee21213bc3e22e5fe4a7960c940f8c62a2"
+    },
+    {
+      "file": "05 Kyssa.mp3",
+      "duration_seconds": 126,
+      "sha256": "5e4439d10aacab8fcecd106e54af317930c334ae80b1252649be18c71aff2cde",
+      "fingerprint_sha256": "8670edff14ad5083b150f0420b86a2d48dca123283efcc5b9c427a7fee2b3db2"
+    },
+    {
+      "file": "06 Yurt_ Invitation.mp3",
+      "duration_seconds": 697,
+      "sha256": "68499329c16ba1c56b7c7b35551d49b77fabfac85d62080381d4a9acfc5eb013",
+      "fingerprint_sha256": "cc68a6ea0dd5351fb9278417efb199e7e01abb897a4c30df6d8dc4b9f3d5c723"
+    }
+  ],
+  "archived_at": "2026-12-30T21:55:18Z",
+  "metadata": {
+    "title": "Kyrgyz",
+    "artist": "Kyrgyz",
+    "creators": [
+      "Kyrgyz"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 3680,
+    "duration_human": "01:01:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Kyrgyz - Kyrgyz (Crown Of The Yurt, Window To Heaven)",
+      "02 Kyrgyz - Clown Hands Dokalmak",
+      "03 Kyrgyz - Hirzur Vadisi (Peaceful Valley)",
+      "04 Kyrgyz - Ele Almak",
+      "05 Kyrgyz - Kyssa",
+      "06 Kyrgyz - Yurt: Invitation"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mf6s90aa.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/kyrgyz_40f51fa50e97"
+    }
+  }
+}
