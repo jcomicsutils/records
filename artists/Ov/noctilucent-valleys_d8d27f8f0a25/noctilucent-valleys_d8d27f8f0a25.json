@@ -1,0 +1,95 @@
+{
+  "id": "noctilucent-valleys_d8d27f8f0a25",
+  "fingerprint": "d8d27f8f0a259b638f808b3852dcdefb64a9051ac116184151b69877aaf2d125",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ov - Arms of the Mountain.opus",
+      "duration_seconds": 303,
+      "sha256": "4d2338567d57d6fdb2c43df7e652ee7785d63d84df39780532f6fc1571cf2a0c",
+      "fingerprint_sha256": "b3aa86ebded928a1ef1198075c9a2c4efcd8b4884c9fbad79708c8f91cdef46a"
+    },
+    {
+      "file": "02 Ov - Spring Clock.opus",
+      "duration_seconds": 119,
+      "sha256": "b23ccee31aab61a3f64ccb82dc94b154691c26bcd6d599dc5677081b95214d62",
+      "fingerprint_sha256": "fed08d5aae38b0af17b64ac3665f50dccbae6f23dd0bf52ca39d5f24f3f06bba"
+    },
+    {
+      "file": "03 Ov - The Noctilucent Valley.opus",
+      "duration_seconds": 218,
+      "sha256": "cd776c59b7f15fdc52f3b553190193ba01d3a2fd04e8251524043ff35188598a",
+      "fingerprint_sha256": "48a01ba3072bc93ca616ca1e47683c09193582bdf4336457be74829e0eedbcb2"
+    },
+    {
+      "file": "04 Ov - Bone of the Bone Scholar Moon of the Moon Scholar.opus",
+      "duration_seconds": 623,
+      "sha256": "1023d0fee8edb7c80665259c44b15a8c2cf2fe6ef0c6ebf3b95825bbf2697e66",
+      "fingerprint_sha256": "a9c9d7522649b61ffd7cedf92a90e9fa5d7ce1899587ba73e8bbc04b634fbb00"
+    },
+    {
+      "file": "05 Ov - Ghost of the Future.opus",
+      "duration_seconds": 299,
+      "sha256": "21897607222eef6ba6640202ce08476a61efe92866ae6e32ff793c837b69dc78",
+      "fingerprint_sha256": "d882c6a911d38617d2d226bb389e5824688b967e968166f6fbb527ff2c7761f8"
+    },
+    {
+      "file": "06 Ov - Centaur in Saturn.opus",
+      "duration_seconds": 216,
+      "sha256": "b9dd75f3ffd827cf3eff80e15503e8b46048523e7b084000a6910cb5ce3f7878",
+      "fingerprint_sha256": "a50237113ab88bb4d136b060d13d826a0c7ecf126d8532aab7cd0f4677f79675"
+    },
+    {
+      "file": "07 Ov - Soul of Swan.opus",
+      "duration_seconds": 114,
+      "sha256": "49e655d7e3f445f1a0d0662e2f5526b88758c7806aa727f8b9636a4c7d48838c",
+      "fingerprint_sha256": "bbd0c8a87258c91424bbcb9cf13e762597ec0587ead8cd1c0d669dcbb50207cf"
+    },
+    {
+      "file": "08 Ov - The Noctilucent Cloud.opus",
+      "duration_seconds": 483,
+      "sha256": "51e2c9195a7eb0030b967f57b7aca74de550d4e71fa5e3b58acdaa9decc7952e",
+      "fingerprint_sha256": "6f316b78de9185b4c14d22e92adb8c50a9241b7afbbf5f3733c13a56c72c8ff1"
+    },
+    {
+      "file": "09 Ov - Canals.opus",
+      "duration_seconds": 711,
+      "sha256": "0de3e65475c74fa846db92f8d155ba15c00314afb640eb90e42fbf8424ab362d",
+      "fingerprint_sha256": "f5edf473af4d53063b491cddacb513a3366f10f2a8a0eaad05ba90c9e49cc79e"
+    }
+  ],
+  "archived_at": "2026-12-30T22:07:51Z",
+  "metadata": {
+    "title": "Noctilucent Valleys",
+    "artist": "Ov",
+    "creators": [
+      "Ov"
+    ],
+    "year": "2007",
+    "codec": "Opus",
+    "num_tracks": 9,
+    "duration_seconds": 3087,
+    "duration_human": "00:51:27",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ov - Arms of the Mountain",
+      "02 Ov - Spring Clock",
+      "03 Ov - The Noctilucent Valley",
+      "04 Ov - Bone of the Bone Scholar / Moon of the Moon Scholar",
+      "05 Ov - Ghost of the Future",
+      "06 Ov - Centaur in Saturn",
+      "07 Ov - Soul of Swan",
+      "08 Ov - The Noctilucent Cloud",
+      "09 Ov - Canals"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/yxelke67.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/noctilucent-valleys_d8d27f8f0a25"
+    }
+  }
+}
