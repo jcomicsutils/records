@@ -1,5 +1,7 @@
 # Id Battery — Last Blue Before Black (1998)
 
+![Cover](https://archive.org/download/last-blue-before-black_c02ffab01ecb/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/ud0uc1ci.tar)
+- [Archive.org](https://archive.org/details/last-blue-before-black_c02ffab01ecb)
 
 ## Tracklist
 

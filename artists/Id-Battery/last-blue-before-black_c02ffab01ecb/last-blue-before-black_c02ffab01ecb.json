@@ -59,6 +59,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/ud0uc1ci.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/last-blue-before-black_c02ffab01ecb"
     }
   }
 }
