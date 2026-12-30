@@ -381,6 +381,7 @@
 - [Kara](Kara/Kara.md)
 - [Karjalan Sissit](Karjalan-Sissit/Karjalan-Sissit.md)
 - [Kashshapu](Kashshapu/Kashshapu.md)
+- [Keith Evans](Keith-Evans/Keith-Evans.md)
 - [Keith Rowe](Keith-Rowe/Keith-Rowe.md)
 - [Kelly Moran](Kelly-Moran/Kelly-Moran.md)
 - [Kept Woman](Kept-Woman/Kept-Woman.md)

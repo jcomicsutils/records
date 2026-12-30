@@ -1,0 +1,75 @@
+{
+  "id": "wrack-light-in-copper-ruin_26757d974926",
+  "fingerprint": "26757d974926206c1166efd14e82c7a472ff492d469c89c625703fef68bb72c9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Coelacanth & Keith Evans - Choele Choel.mp3",
+      "duration_seconds": 93,
+      "sha256": "537c459964c59d502746a69b119b14ca826bd68689ad2793731e0829501f3c1e",
+      "fingerprint_sha256": "d9e7d9e8db2c9b1e8a9ca83125378050802dd16895a2ea09da7eb2a742cf65c4"
+    },
+    {
+      "file": "02 Coelacanth & Keith Evans - Nerine.mp3",
+      "duration_seconds": 378,
+      "sha256": "049231116c92d3cd94e1ef3d270c5baf1deff337dd832e9104b546548d7b81de",
+      "fingerprint_sha256": "7d5186ab402444e32e37b3b46e0e9b2380b68331f46660bcf1fbbf210b4b57e5"
+    },
+    {
+      "file": "03 Coelacanth & Keith Evans - The Silurian Germ.mp3",
+      "duration_seconds": 665,
+      "sha256": "eaf8dc949c84b5e1aa278b7cd0886b6ec8f0c68e5c0ad886235098475efba028",
+      "fingerprint_sha256": "e235b6dbd080a016b707f32b0d147aa6d05846f3e6a8d27ca9b1c02fe74f3389"
+    },
+    {
+      "file": "04 Coelacanth & Keith Evans - Sessile Rotifer.mp3",
+      "duration_seconds": 809,
+      "sha256": "08fa71fd2a03e0f04257a2f222cf8901ae21fd9c8ea58c78780fc8ea789a3d31",
+      "fingerprint_sha256": "f3c6becfa5d5c075a8387a7415a14c0b4ac60080328b0803f9c25a3ad35422f0"
+    },
+    {
+      "file": "05 Coelacanth & Keith Evans - Ambergris.mp3",
+      "duration_seconds": 381,
+      "sha256": "83c62fb306b752ad9d909221d29220a318253dbc27e05f58799c907ff1df1fbb",
+      "fingerprint_sha256": "ca88c28890b74e7f1be6b201cc66ff30deb87658c37bd61325565210c646611a"
+    },
+    {
+      "file": "06 Coelacanth & Keith Evans - Alluvial Dust.mp3",
+      "duration_seconds": 978,
+      "sha256": "57f3b5f4b176b81807f10e035867f3dfe4d99b6b96f06cbb24b8a27e75f7ffcd",
+      "fingerprint_sha256": "62b151f2981ba17de25e798a572a11f022541f6322fb38992a246b19b1c05fd6"
+    }
+  ],
+  "archived_at": "2026-12-30T21:15:57Z",
+  "metadata": {
+    "title": "Wrack Light in Copper Ruin",
+    "artist": "Coelacanth",
+    "creators": [
+      "Coelacanth",
+      "Keith Evans"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 3302,
+    "duration_human": "00:55:02",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Coelacanth & Keith Evans - Choele Choel",
+      "02 Coelacanth & Keith Evans - Nerine",
+      "03 Coelacanth & Keith Evans - The Silurian Germ",
+      "04 Coelacanth & Keith Evans - Sessile Rotifer",
+      "05 Coelacanth & Keith Evans - Ambergris",
+      "06 Coelacanth & Keith Evans - Alluvial Dust"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tyipsc26.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/wrack-light-in-copper-ruin_26757d974926"
+    }
+  }
+}
