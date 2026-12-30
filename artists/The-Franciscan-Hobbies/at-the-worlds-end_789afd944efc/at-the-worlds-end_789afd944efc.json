@@ -1,0 +1,92 @@
+{
+  "id": "at-the-worlds-end_789afd944efc",
+  "fingerprint": "789afd944efc56f10d00416c37068d98645710cd79f63ffa4e83bc9934f3d1c4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Franciscan Hobbies - Omens From Birds.flac",
+      "duration_seconds": 277,
+      "sha256": "a5fb17f00942a0e495d38eb5b9f49f92160b81dd19c8ebe360797dec0be15819",
+      "fingerprint_sha256": "8e0cd826853a76a7a1269be60e8f842f0c6c066cc071e150fb9b564d28850cda"
+    },
+    {
+      "file": "02 The Franciscan Hobbies - Centaur Envy.flac",
+      "duration_seconds": 226,
+      "sha256": "3425e64d69cab7b97b6262a06b504f6675468a0001e0c106a7ae35004af40b32",
+      "fingerprint_sha256": "52f8a916e3d6e8e3d5805e2e8d054cf288830922fd40c43db5ad6b97e965c48f"
+    },
+    {
+      "file": "03 The Franciscan Hobbies - The Black Chimes.flac",
+      "duration_seconds": 275,
+      "sha256": "4a813eb720b237e0d36b150ec7660f4d5dd3dc446690c74b9b96cb68da777200",
+      "fingerprint_sha256": "72b152a2c402f2ad673f88ea6e6c9ea9745fe053189ccae8da506788f96ee353"
+    },
+    {
+      "file": "04 The Franciscan Hobbies - Seekers in Darkness.flac",
+      "duration_seconds": 212,
+      "sha256": "a0d2d0415ab6ffb4ac6889f2c22fba136cd14f006c0e98e1ed2b8d94070976a4",
+      "fingerprint_sha256": "82012545f9cb9d01bd78b6efda5e0d7d1ffa13e10d5d8818743f96ca619bb8b8"
+    },
+    {
+      "file": "05 The Franciscan Hobbies - The Unicorn Murders.flac",
+      "duration_seconds": 385,
+      "sha256": "e92de2938516957306cd33c78c13966192a57288a63a3dbbc5e57fb42a758de5",
+      "fingerprint_sha256": "a3ac3ecafd8c5feb023b74363e0681a61ff6948efbc306c0de6558425376be9d"
+    },
+    {
+      "file": "06 The Franciscan Hobbies - False-Hearted Love.flac",
+      "duration_seconds": 454,
+      "sha256": "7b51b4704aa30b7bd2b20289deb02bb4afda62b182dfa19d0bb5452342d80bb9",
+      "fingerprint_sha256": "6eec39df6937388d1c913c1815211e30322efb756253c601c9ade8f0134ee7d8"
+    },
+    {
+      "file": "07 The Franciscan Hobbies - Echippus.flac",
+      "duration_seconds": 43,
+      "sha256": "0e595c79c672ff79d6dc8c62f2a0f73fc46e7762d91c7844e387304b7f22559f",
+      "fingerprint_sha256": "432c2a1e0329e3d03ad9cfb005ea90a9a8e59a2394e41b5efbe03054660f3f72"
+    },
+    {
+      "file": "08 The Franciscan Hobbies - Table of Figures.flac",
+      "duration_seconds": 174,
+      "sha256": "2b17bafcfe346893babfe1a96ea7df94274f0d812e1d9a14c58ad765a99a7afd",
+      "fingerprint_sha256": "a0edccec20d97ccbc0ad008c49e18e8e7cd2934b95d075f575bac6e38ff6d32f"
+    },
+    {
+      "file": "09 The Franciscan Hobbies - Secret of the Rose Window.flac",
+      "duration_seconds": 310,
+      "sha256": "cab4ffd44670046f7f73df1a01ced63ba7dc1ec98436adf5e0795bf4594e1e33",
+      "fingerprint_sha256": "eff356163a46c208aa15421136cb99ec29c9a28f832e83062b90cb51816aa3a4"
+    }
+  ],
+  "archived_at": "2026-12-30T22:16:01Z",
+  "metadata": {
+    "title": "At the World's End",
+    "artist": "The Franciscan Hobbies",
+    "creators": [
+      "The Franciscan Hobbies"
+    ],
+    "year": "2002",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2356,
+    "duration_human": "00:39:16",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Franciscan Hobbies - Omens From Birds",
+      "02 The Franciscan Hobbies - Centaur Envy",
+      "03 The Franciscan Hobbies - The Black Chimes",
+      "04 The Franciscan Hobbies - Seekers in Darkness",
+      "05 The Franciscan Hobbies - The Unicorn Murders",
+      "06 The Franciscan Hobbies - False-Hearted Love",
+      "07 The Franciscan Hobbies - Echippus",
+      "08 The Franciscan Hobbies - Table of Figures",
+      "09 The Franciscan Hobbies - Secret of the Rose Window"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/20etsu8z.tar"
+    }
+  }
+}

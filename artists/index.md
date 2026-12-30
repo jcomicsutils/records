@@ -734,6 +734,7 @@
 - [The Eyes, The Mouth](The-Eyes,-The-Mouth/The-Eyes,-The-Mouth.md)
 - [The Fantastic Imagination](The-Fantastic-Imagination/The-Fantastic-Imagination.md)
 - [The Flesh, Full of Black Sand](The-Flesh,-Full-of-Black-Sand/The-Flesh,-Full-of-Black-Sand.md)
+- [The Franciscan Hobbies](The-Franciscan-Hobbies/The-Franciscan-Hobbies.md)
 - [THE GOLDEN SPIRAL](THE-GOLDEN-SPIRAL/THE-GOLDEN-SPIRAL.md)
 - [The Incorruptible Corpse of Saint Bernadette](The-Incorruptible-Corpse-of-Saint-Bernadette/The-Incorruptible-Corpse-of-Saint-Bernadette.md)
 - [The Jim Yoshii Pile-Up](The-Jim-Yoshii-Pile-Up/The-Jim-Yoshii-Pile-Up.md)
