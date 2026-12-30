@@ -1,0 +1,109 @@
+{
+  "id": "walls-are-stuck_eff5dd709e21",
+  "fingerprint": "eff5dd709e210454fdc3bf005e0119f441dafac2bcff9a9c71f84c895c0262d9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Franciscan Hobbies - The Modern Revival.opus",
+      "duration_seconds": 50,
+      "sha256": "80abda78eafed15f2634d933dee566ce428bf333da03fce817bb0df530b52a63",
+      "fingerprint_sha256": "0396a610413abd6fcc319b8ef4768d444f397a630ba1bf9144783c1747f015f2"
+    },
+    {
+      "file": "02 The Franciscan Hobbies - Elijah the Stone.opus",
+      "duration_seconds": 151,
+      "sha256": "89347d6d33ba3698db4e9d733ad82297493ba409e87754c045f1e305cc42ffcb",
+      "fingerprint_sha256": "dba7b6326bee124095572cb6aebe3d810b750bd7372138321636070e5355cdc4"
+    },
+    {
+      "file": "03 The Franciscan Hobbies - Satan Crystals.opus",
+      "duration_seconds": 298,
+      "sha256": "d00d1ebb39c1c8cdb0851fe468db0a352de2cf7f55c65047164c3e9a9d9e4d0c",
+      "fingerprint_sha256": "a9eb92e0316f29edb06136cd9a0776903ab06787e8095ebd7763c3206728d707"
+    },
+    {
+      "file": "04 The Franciscan Hobbies - Empty Hands.opus",
+      "duration_seconds": 60,
+      "sha256": "27250dfddcbb798320f3e9824b0c76b1c6c00a55dc86f42fb54c5d58312ee6c0",
+      "fingerprint_sha256": "38f878abc4cfe1274a26a21f167ceb8c8dc5b0dff782e9e8de42ce06b9d72a2c"
+    },
+    {
+      "file": "05 The Franciscan Hobbies - Goat With the Dolphin Face.opus",
+      "duration_seconds": 190,
+      "sha256": "48ff2a21246bc4f351b0604f2e390223336d05d52a579dca8614099b47dfe88f",
+      "fingerprint_sha256": "dfee2f99eb77636334c189db7ca529178b293ee31b53b89d3601b2ba6aaef2ce"
+    },
+    {
+      "file": "06 The Franciscan Hobbies - The Happy Burial.opus",
+      "duration_seconds": 172,
+      "sha256": "03953d9b075b11c0a797a66bb48b1f2055fc63859e3333600e24cf8547e593b0",
+      "fingerprint_sha256": "9423e2c5959337e3dcd7aff216b8e6889e9c6275e91cc7c1005be84bc659af10"
+    },
+    {
+      "file": "07 The Franciscan Hobbies - Placing of the Flowers.opus",
+      "duration_seconds": 149,
+      "sha256": "54b0751108fc19c880dc962190b7b28411109973dea452f936c75bd4e4f28610",
+      "fingerprint_sha256": "e2cee2b72d766c5841d00ee14e85d6cb060bb5f72f2bb0cca65b34a8e94ed006"
+    },
+    {
+      "file": "08 The Franciscan Hobbies - Asmodeus.opus",
+      "duration_seconds": 555,
+      "sha256": "c87b364f4e5768e79cd33102a60a84cb2dea5e473433658071fc4253009705df",
+      "fingerprint_sha256": "e27d70213994ae2e36774d948be2181450d16cdddf0121043521618ae4581f85"
+    },
+    {
+      "file": "09 The Franciscan Hobbies - Lake of Holy Fishes.opus",
+      "duration_seconds": 262,
+      "sha256": "684bfa28a57dd12979a8d7b3d52baebabc703c8e8b1c1c3b7875329611824f7a",
+      "fingerprint_sha256": "3c0d436469ed6aff6d73cf5b5e43b932de85b876e97aff19858d67b4b7361fe7"
+    },
+    {
+      "file": "10 The Franciscan Hobbies - Death Music.opus",
+      "duration_seconds": 287,
+      "sha256": "5ae009fc49f3136c7e17b39f77e4cfd8b035b698c94ed1020a2d848777c26c50",
+      "fingerprint_sha256": "9835176d5aae4280279226f094d25887b5d04bf36394235cf146011c2641f8f8"
+    },
+    {
+      "file": "11 The Franciscan Hobbies - The Etheric Double.opus",
+      "duration_seconds": 311,
+      "sha256": "ea8c9316efde9d808317334edae14777ca48a706b4516a03fb33398de2009069",
+      "fingerprint_sha256": "ffa558a152f93f3507e6aace9a8fa707d2e049b1f49851dcdf58b0a499db12df"
+    }
+  ],
+  "archived_at": "2026-12-30T22:30:42Z",
+  "metadata": {
+    "title": "Walls Are Stuck",
+    "artist": "The Franciscan Hobbies",
+    "creators": [
+      "The Franciscan Hobbies"
+    ],
+    "year": "2005",
+    "codec": "Opus",
+    "num_tracks": 11,
+    "duration_seconds": 2484,
+    "duration_human": "00:41:24",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Franciscan Hobbies - The Modern Revival",
+      "02 The Franciscan Hobbies - Elijah the Stone",
+      "03 The Franciscan Hobbies - Satan Crystals",
+      "04 The Franciscan Hobbies - Empty Hands",
+      "05 The Franciscan Hobbies - Goat With the Dolphin Face",
+      "06 The Franciscan Hobbies - The Happy Burial",
+      "07 The Franciscan Hobbies - Placing of the Flowers",
+      "08 The Franciscan Hobbies - Asmodeus",
+      "09 The Franciscan Hobbies - Lake of Holy Fishes",
+      "10 The Franciscan Hobbies - Death Music",
+      "11 The Franciscan Hobbies - The Etheric Double"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3th6wwmf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/walls-are-stuck_eff5dd709e21"
+    }
+  }
+}
