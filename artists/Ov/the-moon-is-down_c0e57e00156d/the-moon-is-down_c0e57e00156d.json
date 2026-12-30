@@ -1,0 +1,36 @@
+{
+  "id": "the-moon-is-down_c0e57e00156d",
+  "fingerprint": "c0e57e00156d937435bf9ea5f56f4e40d9e0e7076629b3e08b74c7da324b34ac",
+  "archived_at": "2026-12-30T22:10:01Z",
+  "metadata": {
+    "title": "The Moon Is Down",
+    "artist": "Ov",
+    "creators": [
+      "Ov"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 7,
+    "duration_seconds": 2535,
+    "duration_human": "00:42:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ov - The Chambers of the Hand",
+      "02 Ov - Spiritual Magnetism",
+      "03 Ov - The Earth Was Once a Giant Animal",
+      "04 Ov - Song Inside the Bower",
+      "05 Ov - The Moonlit Door",
+      "06 Ov - The Moon Is Down",
+      "07 Ov - Devoted Realms"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/l41kgxiu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-moon-is-down_c0e57e00156d"
+    }
+  }
+}
