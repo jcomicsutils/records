@@ -1,0 +1,60 @@
+{
+  "id": "the-chronograph_bae2ca85fa78",
+  "fingerprint": "bae2ca85fa788a686434e2264d9a025fb39f5ca4ebe91f702142cc86ad271f4e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Coelacanth - A Peculiar Stone or the Iron Molecule.mp3",
+      "duration_seconds": 1509,
+      "sha256": "43b2531ebbcb614c6d52fd0cf606982ba8902c2e9edfbdc3f34aec73fd5a57d5",
+      "fingerprint_sha256": "bc5817c258224823817b7ba3ca4a52493a8a16a630cf7c55926364eb2fcd0254"
+    },
+    {
+      "file": "02 Coelacanth - Method of Extricating a Live Wire.mp3",
+      "duration_seconds": 508,
+      "sha256": "077d9a7ca17ecd1e143fff7e2672468a4ed12a8d455d7090e60e6f7651170f49",
+      "fingerprint_sha256": "681a57d7cf060b26398d7aa78498ee8ee936c997128efb33c06552be772ba80d"
+    },
+    {
+      "file": "03 Coelacanth - How Bodies Become Phosphorescent.mp3",
+      "duration_seconds": 637,
+      "sha256": "96dce0f29524c08f5c713738e188aabc65fde14dbb9a102407a6feff826a17a5",
+      "fingerprint_sha256": "18e5c5de90545f1c3417a7c54dd0f57116a4898e963633c8e11b47d7122a93ad"
+    },
+    {
+      "file": "04 Coelacanth - Vaporization or Convergence.mp3",
+      "duration_seconds": 389,
+      "sha256": "2bba9fbb581bf28be8d68ddd241c8447af9ef72abaaeb4e849fd14e036545de3",
+      "fingerprint_sha256": "1167f6a927ce8557321513162afa31af3b0bc8fcc56eeacc9a15c8e25a9a38e7"
+    }
+  ],
+  "archived_at": "2026-12-30T21:12:10Z",
+  "metadata": {
+    "title": "The Chronograph",
+    "artist": "Coelacanth",
+    "creators": [
+      "Coelacanth"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 3044,
+    "duration_human": "00:50:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Coelacanth - A Peculiar Stone or the Iron Molecule",
+      "02 Coelacanth - Method of Extricating a Live Wire",
+      "03 Coelacanth - How Bodies Become Phosphorescent",
+      "04 Coelacanth - Vaporization or Convergence"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ukylrj0y.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-chronograph_bae2ca85fa78"
+    }
+  }
+}
