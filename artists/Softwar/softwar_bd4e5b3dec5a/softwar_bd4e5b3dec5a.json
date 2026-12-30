@@ -1,0 +1,102 @@
+{
+  "id": "softwar_bd4e5b3dec5a",
+  "fingerprint": "bd4e5b3dec5ac4bc8e8183e574117e1d8065c70224d5bb167b1b004e0e8f93b9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Softwar - Psychic - Shake.mp3",
+      "duration_seconds": 429,
+      "sha256": "1b9c7076ae4c851e9136f87d2c42fd47bbc0033086bbb2ba92dbaeccfe6a4294",
+      "fingerprint_sha256": "de6958b701531e194d03781ae08c445aadf6e40f53fc3f4d04509014a432df41"
+    },
+    {
+      "file": "02 Softwar - Hagoo (The Victory Over Moods).mp3",
+      "duration_seconds": 454,
+      "sha256": "f07b552d0e355bfb3913c0f29e257de321b03b917bf5c40c029f7a8f190dd027",
+      "fingerprint_sha256": "99760405ca3a1ff86a07c50f8134e5fbddddc8d35f4f7eecf027d371b94ad12e"
+    },
+    {
+      "file": "03 Softwar - The Soft War.mp3",
+      "duration_seconds": 357,
+      "sha256": "0a8e8ab608abef3b2e98260f4df1d9b2adb5f915e9c2496916a091ced12850db",
+      "fingerprint_sha256": "2d4fa54f4a8c2f5ebf7617e2474d660064286b6a0e179682e4aaa5cbb1806dbb"
+    },
+    {
+      "file": "04 Softwar - Fraha.mp3",
+      "duration_seconds": 298,
+      "sha256": "ebf670654d345cba0dee5f0bb5c265917b1aa85371e835f1e1ac4248ae310ded",
+      "fingerprint_sha256": "c5ac66b6f66e5f10078bc5082e4a01bc29ce0a129006e2fbba65d88c8a3f09f4"
+    },
+    {
+      "file": "05 Softwar - Earth Volley.mp3",
+      "duration_seconds": 181,
+      "sha256": "9936126f1d79a9a27fda3f6b87e4df1e68ffb299ec526dea68c92fb3b72f6069",
+      "fingerprint_sha256": "a85ccdb459cfe796c32843d7a70217652ff6edd60b527a22bfa82db1617cc5ff"
+    },
+    {
+      "file": "06 Softwar - Immul (The Children's Crusade) Or, The Unplumbed Potential.mp3",
+      "duration_seconds": 377,
+      "sha256": "a741994c081b6a668f4df0ff53d8e3d169eebc8d13b1142579b86380d87b097d",
+      "fingerprint_sha256": "1712efd3886bf860db60f257bc9e329b04875941f8ebabf578f9e780b697acd8"
+    },
+    {
+      "file": "07 Softwar - The Human Spring.mp3",
+      "duration_seconds": 140,
+      "sha256": "e5d8ab059779154774814cb72518140de5729b30b049f36e537b2b0502cc82f8",
+      "fingerprint_sha256": "2cc561aafe955ae782f9f020a699e60f292f49ed4141e6b84e6c17298dcddb1d"
+    },
+    {
+      "file": "08 Softwar - Soft Love.mp3",
+      "duration_seconds": 140,
+      "sha256": "dc84279b78d9f548a7eb7e7f82bcb8b3f3e610407c55561a64eee8cc98d7a1bc",
+      "fingerprint_sha256": "42e722b5796d7b28e7f8d6d15703691f8ee076a9fc3dc3e4d4cfa80f117ec19a"
+    },
+    {
+      "file": "09 Softwar - Sightless Sculpture.mp3",
+      "duration_seconds": 261,
+      "sha256": "d084620b334d9ab9c69a8bd4d8a496aed7e598a2ff93fe90d0e7e4031f7e3520",
+      "fingerprint_sha256": "cb77700b286e8ce7e173276ecd47c9c12212b35a3ee11d1566743496b25eaa2d"
+    },
+    {
+      "file": "10 Softwar - Prui.mp3",
+      "duration_seconds": 540,
+      "sha256": "75c2f768d333f41d3f3e4928c60f48d7a37824dc492f8a088588b67f781351c2",
+      "fingerprint_sha256": "7740ae0eece8e493218a15fff3817e63a37921f6f797faa3d645b43a5e48a985"
+    }
+  ],
+  "archived_at": "2026-12-30T22:12:33Z",
+  "metadata": {
+    "title": "Softwar",
+    "artist": "Softwar",
+    "creators": [
+      "Softwar"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 3177,
+    "duration_human": "00:52:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Softwar - Psychic - Shake",
+      "02 Softwar - Hagoo (The Victory Over Moods)",
+      "03 Softwar - The Soft War",
+      "04 Softwar - Fraha",
+      "05 Softwar - Earth Volley",
+      "06 Softwar - Immul (The Children's Crusade) Or, The Unplumbed Potential",
+      "07 Softwar - The Human Spring",
+      "08 Softwar - Soft Love",
+      "09 Softwar - Sightless Sculpture",
+      "10 Softwar - Prui"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7ztv9unz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/softwar_bd4e5b3dec5a"
+    }
+  }
+}

@@ -661,6 +661,7 @@
 - [Sneila](Sneila/Sneila.md)
 - [Snowhowling](Snowhowling/Snowhowling.md)
 - [Soccer Committee](Soccer-Committee/Soccer-Committee.md)
+- [Softwar](Softwar/Softwar.md)
 - [Sokushinbutsu](Sokushinbutsu/Sokushinbutsu.md)
 - [Soloman Tump](Soloman-Tump/Soloman-Tump.md)
 - [Solomon Solomon](Solomon-Solomon/Solomon-Solomon.md)
