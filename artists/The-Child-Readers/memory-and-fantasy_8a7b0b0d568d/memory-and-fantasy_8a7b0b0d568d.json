@@ -1,0 +1,37 @@
+{
+  "id": "memory-and-fantasy_8a7b0b0d568d",
+  "fingerprint": "8a7b0b0d568d6c0d7691c3dd2ec07bd2307f0b04e44277bca60de26fe29b302c",
+  "archived_at": "2026-12-30T00:24:16Z",
+  "metadata": {
+    "title": "Memory and Fantasy",
+    "artist": "The Child Readers",
+    "creators": [
+      "The Child Readers"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 2874,
+    "duration_human": "00:47:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Child Readers - Voyaging (The Reds, Pinks and Purples)",
+      "02 The Child Readers - The Rainy Valley Including Gale at Dawn",
+      "03 The Child Readers - Death's Death",
+      "04 The Child Readers - Sexual Anguish Including the Psychic Castle",
+      "05 The Child Readers - Mystery",
+      "06 The Child Readers - The Shark Airplane Including the Children",
+      "07 The Child Readers - Pouring Out Living Flowers",
+      "08 The Child Readers - Cry of Mind, the Winter Capital"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5qgpn6tk.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/memory-and-fantasy_8a7b0b0d568d"
+    }
+  }
+}
