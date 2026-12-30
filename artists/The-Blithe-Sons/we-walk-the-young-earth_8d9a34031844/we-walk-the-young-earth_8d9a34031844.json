@@ -1,0 +1,67 @@
+{
+  "id": "we-walk-the-young-earth_8d9a34031844",
+  "fingerprint": "8d9a34031844bd6b191ee729a6c0f96d7b92067dd432966fccf36667645ee7d8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - The Book of Names.flac",
+      "duration_seconds": 646,
+      "sha256": "0264cc99ff0fed7b3793233e5f05685fa58ac4e3e5338df4aa177688b5dd562e",
+      "fingerprint_sha256": "a77dab7a0c3fbb4068feb16293f579eb7c310ad1118140bb6071bd19cdadc8a2"
+    },
+    {
+      "file": "02 The Blithe Sons - Green Patterns.flac",
+      "duration_seconds": 445,
+      "sha256": "f25f04081fabb61f99d6d32e1f53d6611ef62b356c9e302b51b89f9aab219bf9",
+      "fingerprint_sha256": "24349e23531d126068cb8d06283a39692fb282dcbc40f67006c3a064300a086d"
+    },
+    {
+      "file": "03 The Blithe Sons - All Children's Faces Looking Upwards.flac",
+      "duration_seconds": 678,
+      "sha256": "b13a0cde9fd72b703068fc8855382c5ef25efd7e71802b75e978ace26a048bda",
+      "fingerprint_sha256": "95004adb8cb13c8ce033436993e85c2313ab57cb935066b6e592c796070cffb9"
+    },
+    {
+      "file": "04 The Blithe Sons - The Oldest Living Thing.flac",
+      "duration_seconds": 1084,
+      "sha256": "0e3d3ac6709c8f8975b602e5e13d7072ae8671c930b48363d41be17139842300",
+      "fingerprint_sha256": "49309153543f10a6512ea874f3d058ec9c4bd6329878200ab731529690d6f784"
+    },
+    {
+      "file": "05 The Blithe Sons - We Walk the Young Earth.flac",
+      "duration_seconds": 317,
+      "sha256": "2c560319f00755d0dfb69c91c82379496f3e4682550df7265a046ba1496b3638",
+      "fingerprint_sha256": "f60209ae0b1feaf9576dea554040621199085bf5a970bd8c4fb2099e9f89f7ca"
+    }
+  ],
+  "archived_at": "2026-12-30T00:08:59Z",
+  "metadata": {
+    "title": "We Walk the Young Earth",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3170,
+    "duration_human": "00:52:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Blithe Sons - The Book of Names",
+      "02 The Blithe Sons - Green Patterns",
+      "03 The Blithe Sons - All Children's Faces Looking Upwards",
+      "04 The Blithe Sons - The Oldest Living Thing",
+      "05 The Blithe Sons - We Walk the Young Earth"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jr5sfdri.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/we-walk-the-young-earth_8d9a34031844"
+    }
+  }
+}
