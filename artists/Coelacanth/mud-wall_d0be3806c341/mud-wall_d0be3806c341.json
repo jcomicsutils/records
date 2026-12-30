@@ -1,0 +1,39 @@
+{
+  "id": "mud-wall_d0be3806c341",
+  "fingerprint": "d0be3806c3417136a1980b2bdc5bec1d6bf79760c6d81c651316faef061c2629",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Coelacanth - Mud Wall.flac",
+      "duration_seconds": 2472,
+      "sha256": "fd0ae14faf4c2f478a217196e625c2c400096ade1474548ccc723b26e538ecb9",
+      "fingerprint_sha256": "d0be3806c3417136a1980b2bdc5bec1d6bf79760c6d81c651316faef061c2629"
+    }
+  ],
+  "archived_at": "2026-12-30T17:43:00Z",
+  "metadata": {
+    "title": "Mud Wall",
+    "artist": "Coelacanth",
+    "creators": [
+      "Coelacanth"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2472,
+    "duration_human": "00:41:12",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Coelacanth - Mud Wall"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2iih7my2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mud-wall_d0be3806c341"
+    }
+  }
+}
