@@ -1,0 +1,81 @@
+{
+  "id": "lily-events_58ba5b4c43f8",
+  "fingerprint": "58ba5b4c43f8d3c3e1bed05d0a33d5bff746249f17f786b15f6f27f71ab10073",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Id Battery - [untitled].mp3",
+      "duration_seconds": 67,
+      "sha256": "8d7044d039ddce1ba421c91ad9a982a4d070f310115d4631ee3d410abb654221",
+      "fingerprint_sha256": "84fe978f1dfd71c2fc43201131c25f2733b2be8b1743bc1e6c0c741d980e91b3"
+    },
+    {
+      "file": "02 Id Battery - [untitled].mp3",
+      "duration_seconds": 306,
+      "sha256": "fbeda116545e8531f5adf9c5fd16ca6b370c41f1cfb502cd22eb1b085c548d20",
+      "fingerprint_sha256": "ca31574041c5d990591de62e56327c94f83a9770a99eeadb7c144842d47ee306"
+    },
+    {
+      "file": "03 Id Battery - [untitled].mp3",
+      "duration_seconds": 773,
+      "sha256": "bab2cd3b179de506912e20d9df5791e7533ad408d4cf288bc9c3d42bd82422eb",
+      "fingerprint_sha256": "7b83fc7a1a813d229ce355f8c1a5ac09c0ecda67f18f4072321df1acc380ccd0"
+    },
+    {
+      "file": "04 Id Battery - [untitled].mp3",
+      "duration_seconds": 567,
+      "sha256": "6c0d798f03e98822be52b960ee33ef24696816f67238af587c2c4d1a303f7d35",
+      "fingerprint_sha256": "e50ef418dc7d50e9c1298f6997c0964929c37ca39ac0d07c70e9d815599dced3"
+    },
+    {
+      "file": "05 Id Battery - [untitled].mp3",
+      "duration_seconds": 350,
+      "sha256": "afe9513fe43bc3ba59b649da15e00f992bb7c86d404119ffc453308427720d2d",
+      "fingerprint_sha256": "9604fbdb9e5d46674df12203c7efbb4ce03bf54b1bb73499858e94e1158da285"
+    },
+    {
+      "file": "06 Id Battery - [untitled].mp3",
+      "duration_seconds": 223,
+      "sha256": "4dc8bfe1703677442a9c815695e66db34a2107ca30d0b1701de75ccf3374bcb6",
+      "fingerprint_sha256": "b65a94c05ed8296c333f2ef9a93e1227b61cccbfab17c90d363d31aa947bf5eb"
+    },
+    {
+      "file": "07 Id Battery - [untitled].mp3",
+      "duration_seconds": 1023,
+      "sha256": "ece555da3d6d54a66922126d2a54e252b835c05ee3cf70d1450caa3c18a846df",
+      "fingerprint_sha256": "f47fb75940137100b32e20715ab709db2ef069dcf569fbb4d4d28636b1412e7b"
+    }
+  ],
+  "archived_at": "2026-12-30T21:44:52Z",
+  "metadata": {
+    "title": "Lily Events",
+    "artist": "Id Battery",
+    "creators": [
+      "Id Battery"
+    ],
+    "year": "1997",
+    "codec": "MP3",
+    "num_tracks": 7,
+    "duration_seconds": 3308,
+    "duration_human": "00:55:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Id Battery - [untitled]",
+      "02 Id Battery - [untitled]",
+      "03 Id Battery - [untitled]",
+      "04 Id Battery - [untitled]",
+      "05 Id Battery - [untitled]",
+      "06 Id Battery - [untitled]",
+      "07 Id Battery - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/uclulxh6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lily-events_58ba5b4c43f8"
+    }
+  }
+}
