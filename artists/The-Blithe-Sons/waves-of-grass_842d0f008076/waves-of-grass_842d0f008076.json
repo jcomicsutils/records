@@ -1,0 +1,81 @@
+{
+  "id": "waves-of-grass_842d0f008076",
+  "fingerprint": "842d0f00807602393446c4985290479e03a0bcb4666cf43c72a013016bb34e1e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - Sun & Rocks The Constant Leaf.flac",
+      "duration_seconds": 536,
+      "sha256": "1069c734312a1e5da9d9aa61dc47ff819058e5ee57e29dfa18d5ada9585dd7be",
+      "fingerprint_sha256": "421c514991b66d08ffa9e27720cdd90bae4cdcde3249f9bebe2d7a7589650b20"
+    },
+    {
+      "file": "02 The Blithe Sons - Waves of Grass.flac",
+      "duration_seconds": 143,
+      "sha256": "0aadb6c15594a5a219a95b749e39e796d6c0635c7700cd3eac1cda71ea595d4f",
+      "fingerprint_sha256": "82a87d9bd71f1837bc19c8fc43850918d6395a8543586cb0d9f9bac849da6b05"
+    },
+    {
+      "file": "03 The Blithe Sons - I Know You Forever.flac",
+      "duration_seconds": 153,
+      "sha256": "e606c81050ee4742c0c761865b9e264018c9fe500145a58006507cfcae36efd6",
+      "fingerprint_sha256": "f671c6f1e0811cfa96cc5b5eeec17051010b133e1c7cb90b171f901c890f52ce"
+    },
+    {
+      "file": "04 The Blithe Sons - Season.flac",
+      "duration_seconds": 355,
+      "sha256": "924dd6d8aa8580a36c51ea47720fbdd36f48830a41776077d4a4a6016fb9eca0",
+      "fingerprint_sha256": "c9206f7bd713b40849b6e2b4a9b42f291d94b8ee3dbf0c3b39ee0fe40aae392d"
+    },
+    {
+      "file": "05 The Blithe Sons - Direction.flac",
+      "duration_seconds": 122,
+      "sha256": "46ae4f565d22be3168d711d5c5b04aa47568dbdba0a69d312b39934c946e88aa",
+      "fingerprint_sha256": "36a16a4ea3652680d4c53bf45a6e28a0427a613a63b287dee17fb1c29a851675"
+    },
+    {
+      "file": "06 The Blithe Sons - Summer Blazes.flac",
+      "duration_seconds": 208,
+      "sha256": "f2eca31fa48798b33f4f4f89e7845762dfa1b6a4bc007d8f8654cf1b5d12f106",
+      "fingerprint_sha256": "4b348d3f66963ba338e706d3611714f66ff632ed09905702311c4f3f951001cb"
+    },
+    {
+      "file": "07 The Blithe Sons - Tree-Lined Road.flac",
+      "duration_seconds": 403,
+      "sha256": "fe4e931022c6fa234e522152e249d8ea885e917af88ab9c246b09b2b17fc1f7e",
+      "fingerprint_sha256": "66d52a19bc2ff235046af350ace0fb05af5cd6006c72a5be27b0d3b021da4a78"
+    }
+  ],
+  "archived_at": "2026-12-29T23:59:55Z",
+  "metadata": {
+    "title": "Waves of Grass",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 1919,
+    "duration_human": "00:31:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Blithe Sons - Sun & Rocks/The Constant Leaf",
+      "02 The Blithe Sons - Waves of Grass",
+      "03 The Blithe Sons - I Know You Forever",
+      "04 The Blithe Sons - Season",
+      "05 The Blithe Sons - Direction",
+      "06 The Blithe Sons - Summer Blazes",
+      "07 The Blithe Sons - Tree-Lined Road"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/uyjvfpgq.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/waves-of-grass_842d0f008076"
+    }
+  }
+}
