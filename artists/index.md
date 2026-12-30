@@ -155,6 +155,7 @@
 - [Cloud Ensemble](Cloud-Ensemble/Cloud-Ensemble.md)
 - [Club Rialto](Club-Rialto/Club-Rialto.md)
 - [CMKK](CMKK/CMKK.md)
+- [Coelacanth](Coelacanth/Coelacanth.md)
 - [Coffret de Bijoux](Coffret-de-Bijoux/Coffret-de-Bijoux.md)
 - [Cold Cave](Cold-Cave/Cold-Cave.md)
 - [Concealed By Leaves](Concealed-By-Leaves/Concealed-By-Leaves.md)

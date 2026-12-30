@@ -1,0 +1,36 @@
+{
+  "id": "activating-the-medium-2004_e1b4d3c655b3",
+  "fingerprint": "e1b4d3c655b3083b8713e0dd4d42c86fbb920b7d23dfd6fa0bb507a80c1c0078",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Coelacanth - Activating the Medium 2004, at Cuesta College, San Luis Obispo.mp3",
+      "duration_seconds": 3264,
+      "sha256": "4cfe4bb05dda076d1abbb961684f9391fff59a2c434e76fe65c566d879f45e62",
+      "fingerprint_sha256": "e1b4d3c655b3083b8713e0dd4d42c86fbb920b7d23dfd6fa0bb507a80c1c0078"
+    }
+  ],
+  "archived_at": "2026-12-30T17:41:54Z",
+  "metadata": {
+    "title": "Activating the Medium 2004",
+    "artist": "Coelacanth",
+    "creators": [
+      "Coelacanth"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 3264,
+    "duration_human": "00:54:24",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Coelacanth - Activating the Medium 2004, at Cuesta College, San Luis Obispo"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e3763ju3.tar"
+    }
+  }
+}
