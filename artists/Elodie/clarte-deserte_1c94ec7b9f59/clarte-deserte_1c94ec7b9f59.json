@@ -1,0 +1,102 @@
+{
+  "id": "clarte-deserte_1c94ec7b9f59",
+  "fingerprint": "1c94ec7b9f59f947357b83d574fc964337d38038e7cbba3c2436502bc6a83ee7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Aumone.flac",
+      "duration_seconds": 158,
+      "sha256": "10e3264221fd47f4ee6591221a7599e307624ab4b196de589a7f9254ccb08cc0",
+      "fingerprint_sha256": "fae70174cfddcd5174339a5cae89aa4996be975c173326e5db36806281904160"
+    },
+    {
+      "file": "02 Elodie - Venu d'en haut.flac",
+      "duration_seconds": 201,
+      "sha256": "ce5d54e399033ef8309e6d806d82d9d736d5b99bffdb1b8ab8515b7d42873452",
+      "fingerprint_sha256": "9d546b9972b01e8bbf214166569d39ac99cdc06980972e4ffcd86dbddc0d6bdf"
+    },
+    {
+      "file": "03 Elodie - Vent blanc.flac",
+      "duration_seconds": 286,
+      "sha256": "85b1210a5bf628229d3533306d3a1f90ba2f94a402232fb5794b31be475783b1",
+      "fingerprint_sha256": "0084eea8f17043472bdb2fb560b6885122895deacc4a2e40bb2f36abbb90979c"
+    },
+    {
+      "file": "04 Elodie - Le berceau.flac",
+      "duration_seconds": 123,
+      "sha256": "f84a1e5d60068d58cb892bc77b6a560267d397892bd3b72e3c94f4ff3835e117",
+      "fingerprint_sha256": "62e85944c406552d338b66ae834f33717d1e5f59b2ecff205764017c02e3ebc2"
+    },
+    {
+      "file": "05 Elodie - Cieux scellés.flac",
+      "duration_seconds": 193,
+      "sha256": "f032db396444918b7c7e1e2774b6492fab59f96db8a8578158ad1d789621139e",
+      "fingerprint_sha256": "acc8750e329a4513b358502be6c247f62efdf6b399921eedd657be56d754e80c"
+    },
+    {
+      "file": "06 Elodie - Arc de lys.flac",
+      "duration_seconds": 160,
+      "sha256": "174fc999bd1601c16a980e7922f2eed56b5846e8070e0a19558139a14da02f5f",
+      "fingerprint_sha256": "5bf2b30d00d997feb844d40bb021909113c950e29da9a96bc68914721d2492d5"
+    },
+    {
+      "file": "07 Elodie - Lumière tremblante.flac",
+      "duration_seconds": 105,
+      "sha256": "ec2423e0dfa0b45add0f81e44caa16451eebfd72d7b2636c32a3e8adbe4b8499",
+      "fingerprint_sha256": "2aeb6737b880ac528b974cc91c67b10934266e908c76205f2adef70e1e62a93c"
+    },
+    {
+      "file": "08 Elodie - Floréal.flac",
+      "duration_seconds": 278,
+      "sha256": "2c0db53038170e4167e6bb4d65e4bb32bc7e0d12c8fcfcd9ccf18501981e3433",
+      "fingerprint_sha256": "6431a4626f9a378f86112a3c7aca646b1c7ffe27e3914d505d426f2ebc09c96b"
+    },
+    {
+      "file": "09 Elodie - Le néant flottant.flac",
+      "duration_seconds": 250,
+      "sha256": "718aa92dc172417345f333127efbce53f2139b465d3bea66bcf27a26dfd879f4",
+      "fingerprint_sha256": "109966c9ce6802b97b68305286bef373c1f0c96504a5b7782960716c1013a342"
+    },
+    {
+      "file": "10 Elodie - Cantique.flac",
+      "duration_seconds": 238,
+      "sha256": "f997a99942ad20e74f1e0433b3aacebc8f6897414721ce5d465eb46e97c12f9a",
+      "fingerprint_sha256": "299b752c47475b9835d17b1977448a7f57f8979266962dc71448188c7f83df7a"
+    }
+  ],
+  "archived_at": "2026-12-31T20:10:32Z",
+  "metadata": {
+    "title": "Clarté déserte",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2023",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 1993,
+    "duration_human": "00:33:13",
+    "sampling_rate": "48kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Aumone",
+      "02 Elodie - Venu d'en haut",
+      "03 Elodie - Vent blanc",
+      "04 Elodie - Le berceau",
+      "05 Elodie - Cieux scellés",
+      "06 Elodie - Arc de lys",
+      "07 Elodie - Lumière tremblante",
+      "08 Elodie - Floréal",
+      "09 Elodie - Le néant flottant",
+      "10 Elodie - Cantique"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qiiq755x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/clarte-deserte_1c94ec7b9f59"
+    }
+  }
+}
