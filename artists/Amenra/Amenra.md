@@ -12,6 +12,7 @@
 | [Amenra / VVONDS *(with VVONDS)*](amenra-vvonds_44b41627351a/amenra-vvonds_44b41627351a.md) | 2014 | MP3 | 00:23:09 | [Pomf](https://pomf2.lain.la/f/kna9y99u.tar) [IA](https://archive.org/details/amenra-vvonds_44b41627351a) |
 | [De messe / De metanoia](de-messe-de-metanoia_3aefb9a7f734/de-messe-de-metanoia_3aefb9a7f734.md) | 2015 | FLAC | 00:30:22 | [Pomf](https://pomf2.lain.la/f/xqm9vgwx.tar) [IA](https://archive.org/details/de-messe-de-metanoia_3aefb9a7f734) |
 | [Alive](alive_d9e533ca0c2e/alive_d9e533ca0c2e.md) | 2017 | FLAC | 00:48:38 | [Pomf](https://pomf2.lain.la/f/750dwnye.tar) [IA](https://archive.org/details/alive_d9e533ca0c2e) |
+| [Le Cercle - Mass VI Live](le-cercle-mass-vi-live_01550d4d788c/le-cercle-mass-vi-live_01550d4d788c.md) | 2020 | FLAC | 00:41:53 | [Pomf](https://pomf2.lain.la/f/vux2e9lf.tar) [IA](https://archive.org/details/le-cercle-mass-vi-live_01550d4d788c) |
 | [Acoustic Live \(Vivid\)](acoustic-live-vivid_5042101439d3/acoustic-live-vivid_5042101439d3.md) | 2020 | FLAC | 00:44:07 | [Pomf](https://pomf2.lain.la/f/6zro510x.tar) [IA](https://archive.org/details/acoustic-live-vivid_5042101439d3) |
 | [A Flood of Light](a-flood-of-light_71545bfeab18/a-flood-of-light_71545bfeab18.md) | 2020 | FLAC | 01:25:52 | [Pomf](https://pomf2.lain.la/f/bbouoels.tar) [IA](https://archive.org/details/a-flood-of-light_71545bfeab18) |
 | [De doorn](de-doorn_00950808d582/de-doorn_00950808d582.md) | 2021 | FLAC | 00:46:55 | [Pomf](https://pomf2.lain.la/f/zxihhcj9.tar) [IA](https://archive.org/details/de-doorn_00950808d582) |

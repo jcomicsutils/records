@@ -1,0 +1,60 @@
+{
+  "id": "le-cercle-mass-vi-live_01550d4d788c",
+  "fingerprint": "01550d4d788c0edad3b62fb00f03f5edd808a9326f408cb2ad8940accfc8559e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Children of the Eye.flac",
+      "duration_seconds": 706,
+      "sha256": "fc5b2a29024409edb55ede89f05ecdf2584cea8dadaa06473099006aa5605ba9",
+      "fingerprint_sha256": "e19759f8136a489bb22a84cc559b10361aba6854d4a3e3124d50c83083cc267b"
+    },
+    {
+      "file": "02 Amenra - Plus Près De Toi.flac",
+      "duration_seconds": 510,
+      "sha256": "757bf078524c2cf2cee0db887295d5f69de23382e699ba940ea7b82bf81b81cf",
+      "fingerprint_sha256": "b051575117721ca15a7392fd96b197e1203acf7923d600ed0f6f7c7b015c3dfb"
+    },
+    {
+      "file": "03 Amenra - A Solitary Reign.flac",
+      "duration_seconds": 584,
+      "sha256": "e64e21ef3cc1749966f32e87d7e5652dea492aa953f436cb470084206c3a90eb",
+      "fingerprint_sha256": "f56e9819435c5194650fb5edb9b8f25328ea40f6d556b439b7b96fdd73876742"
+    },
+    {
+      "file": "04 Amenra - Diaken.flac",
+      "duration_seconds": 713,
+      "sha256": "eb2ddc0595377ab9590209e1ce11337ae7d87dab551518c350f66addb36aa8f2",
+      "fingerprint_sha256": "d6b5ce3e4a76d352c598c4a57f5a4f52429b22dfc9aa8eca72b0c08a1682e1f2"
+    }
+  ],
+  "archived_at": "2026-12-31T16:57:33Z",
+  "metadata": {
+    "title": "Le Cercle - Mass VI Live",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2513,
+    "duration_human": "00:41:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Children of the Eye",
+      "02 Amenra - Plus Près De Toi",
+      "03 Amenra - A Solitary Reign",
+      "04 Amenra - Diaken"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vux2e9lf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/le-cercle-mass-vi-live_01550d4d788c"
+    }
+  }
+}
