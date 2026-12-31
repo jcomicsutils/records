@@ -1,5 +1,7 @@
 # Amenra — Mass IIII (2013)
 
+![Cover](https://archive.org/download/mass-iiii_470f377437bb/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/hep4747u.tar)
+- [Archive.org](https://archive.org/details/mass-iiii_470f377437bb)
 
 ## Tracklist
 

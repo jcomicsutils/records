@@ -73,6 +73,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/hep4747u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mass-iiii_470f377437bb"
     }
   }
 }
