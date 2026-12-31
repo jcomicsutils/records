@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Gameness / Amenra / Gantz / Vuur *(with Gameness, Gantz, Vuur)*](gameness-amenra-gantz-vuur_6dc89c9986cb/gameness-amenra-gantz-vuur_6dc89c9986cb.md) | 2004 | MP3 | 00:37:15 | [Pomf](https://pomf2.lain.la/f/i06kgl5d.tar) [IA](https://archive.org/details/gameness-amenra-gantz-vuur_6dc89c9986cb) |
 | [Amenra / Hitch *(with Hitch)*](amenra-hitch_6cada1f3c49e/amenra-hitch_6cada1f3c49e.md) | 2007 | MP3 | 00:09:37 | [Pomf](https://pomf2.lain.la/f/735pjesc.tar) [IA](https://archive.org/details/amenra-hitch_6cada1f3c49e) |
 | [Afterlife](afterlife_0dacc975ef7c/afterlife_0dacc975ef7c.md) | 2009 | FLAC | 00:30:04 | [Pomf](https://pomf2.lain.la/f/edifhdsq.tar) [IA](https://archive.org/details/afterlife_0dacc975ef7c) |
 | [Amenra / The Black Heart Rebellion *(with The Black Heart Rebellion)*](amenra-the-black-heart-rebellion_8be2b3d5a38b/amenra-the-black-heart-rebellion_8be2b3d5a38b.md) | 2011 | FLAC | 00:14:41 | [Pomf](https://pomf2.lain.la/f/06jlv8fs.tar) [IA](https://archive.org/details/amenra-the-black-heart-rebellion_8be2b3d5a38b) |

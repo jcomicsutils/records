@@ -1,0 +1,98 @@
+{
+  "id": "gameness-amenra-gantz-vuur_6dc89c9986cb",
+  "fingerprint": "6dc89c9986cb9d6946544de70ef6923970702fcaab548565c0b2a8594540550e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Gameness - Ressucites et remeurs.mp3",
+      "duration_seconds": 359,
+      "sha256": "3605d68c4e82a32a39bb64a40960988c7142ddc2a90baafe1987147561403d88",
+      "fingerprint_sha256": "191b303f482ea3faf5329fc234d82b0d67c92f9b838c0940d51b3a771ab845bd"
+    },
+    {
+      "file": "02 Gameness - Immobile Destinée.mp3",
+      "duration_seconds": 222,
+      "sha256": "a0d0547e2abafc5e654479c4fd63c67052ec43809b2363cbad77543178f69619",
+      "fingerprint_sha256": "59adacff337f82691cf60add2ca314fbaa1fdf11b4c35a2cd1e377d0218a95ea"
+    },
+    {
+      "file": "03 Amenra - A Promise to Make.mp3",
+      "duration_seconds": 257,
+      "sha256": "224740079bdc6d478b4351893f5525279d12f95e88d50f2765e40cf4e7bb8264",
+      "fingerprint_sha256": "74a383766e1e37a905c930b11f80bebed03d886137b7c064211359d6136344d6"
+    },
+    {
+      "file": "04 Amenra - Offerande .This Is the Body of Christ.mp3",
+      "duration_seconds": 240,
+      "sha256": "6380d7bb15a325f402ae8a0a27e7c9a29ef8d38087926673d24f2c93c73f6eea",
+      "fingerprint_sha256": "6982d3b0a64562d53ebdd91e9ac3e990eae19f6c773a5e48fdf49d254f1f16cc"
+    },
+    {
+      "file": "05 Gantz - Hors conditions (La mélodie du chaos).mp3",
+      "duration_seconds": 425,
+      "sha256": "9b64baafcaf4601ec681c2e921bdd7b0a74c38ddc4d99f67c1540e9c26cead44",
+      "fingerprint_sha256": "926a6a701534d14b59e144d400bd8020042d90cc9c68e89ed2b7cb573db533d8"
+    },
+    {
+      "file": "06 Gantz - Porté Par Le Vide.mp3",
+      "duration_seconds": 309,
+      "sha256": "2fa3349b0c097681b1e6cd3b4dcd02b639f6362c59dfebc50e07cc85b57b8297",
+      "fingerprint_sha256": "e1b466c89d18473298d75fdf85f4b9901a03b2439b3e86e797c5e28cda29a048"
+    },
+    {
+      "file": "07 Vuur - State One.mp3",
+      "duration_seconds": 119,
+      "sha256": "d210f03cd1dbbec83e3691c2395e2efff9331d9d7a08af2a42e47eda267fbcd0",
+      "fingerprint_sha256": "ad90f4ba6ce3238f9cdb2bf49f3b02f739ebd29122fb73a55335539dffec7189"
+    },
+    {
+      "file": "08 Vuur - Dying Breed.mp3",
+      "duration_seconds": 187,
+      "sha256": "31a9035e0118ff7803701c34a13a34db8e24fbc6f7c45a3754755313c0fbbd4c",
+      "fingerprint_sha256": "a9075669505c3881dddc1fab966d4598762e455ade5776fbc09a32576c10f337"
+    },
+    {
+      "file": "09 Vuur - Bitter.mp3",
+      "duration_seconds": 116,
+      "sha256": "de69a3b89ec6897dcb15f60ad55c386900aac11daedbf9c4d914c189ffcabe1c",
+      "fingerprint_sha256": "8e8c202146044143508cd7d61db779c0976c0a8aa6aed185e98936f4db34f136"
+    }
+  ],
+  "archived_at": "2026-12-31T16:50:09Z",
+  "metadata": {
+    "title": "Gameness / Amenra / Gantz / Vuur",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Gameness",
+      "Gantz",
+      "Vuur"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 9,
+    "duration_seconds": 2235,
+    "duration_human": "00:37:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Gameness - Ressucites et remeurs",
+      "02 Gameness - Immobile Destinée",
+      "03 Amenra - A Promise to Make",
+      "04 Amenra - Offerande .This Is the Body of Christ.",
+      "05 Gantz - Hors conditions (La mélodie du chaos)",
+      "06 Gantz - Porté Par Le Vide",
+      "07 Vuur - State One",
+      "08 Vuur - Dying Breed",
+      "09 Vuur - Bitter"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/i06kgl5d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/gameness-amenra-gantz-vuur_6dc89c9986cb"
+    }
+  }
+}
