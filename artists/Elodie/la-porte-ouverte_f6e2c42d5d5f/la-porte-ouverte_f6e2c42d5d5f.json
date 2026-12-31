@@ -1,0 +1,88 @@
+{
+  "id": "la-porte-ouverte_f6e2c42d5d5f",
+  "fingerprint": "f6e2c42d5d5f67fae44a2119ceefd3d9e49ce5bf09aa23b816fed243cdb84f9f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Matin de marbre.flac",
+      "duration_seconds": 149,
+      "sha256": "118404ee63571bf1796471dc3b6231f99a47c4255669a990e01f6ef3a9794a61",
+      "fingerprint_sha256": "44c4ef15a2e87a001b1e2014d4a817b06d82fe3e50c5fe07e2b7808b142c70c0"
+    },
+    {
+      "file": "02 Elodie - La marche.flac",
+      "duration_seconds": 175,
+      "sha256": "1675937ab1a9684638eeb3e67e30d3ec2594f78a2ec8fb530f1f7a45b26e29c7",
+      "fingerprint_sha256": "c88b22e5de4e960cf9e83cf25fb21f5821d838efb97bf1e62a5bce234e6d6eff"
+    },
+    {
+      "file": "03 Elodie - Le jardin onirique.flac",
+      "duration_seconds": 287,
+      "sha256": "278ef2ebef460a6b1b99a74192af4711d752a43405f393ccb2af9150fde8232f",
+      "fingerprint_sha256": "3349737b59cb0f6303a07ebb7bd2e84873db55c571b1eea6522d3ec6bec8b781"
+    },
+    {
+      "file": "04 Elodie - Par la main.flac",
+      "duration_seconds": 135,
+      "sha256": "0f0198a10f227003f4091d499d51826660addeb1cab2dd112e2d4bc614c006ab",
+      "fingerprint_sha256": "966a46980a4eed5b094da8aeaca5fc6e7c5205c33183033f6ff5d6566be26470"
+    },
+    {
+      "file": "05 Elodie - Insula.flac",
+      "duration_seconds": 146,
+      "sha256": "f9a4359d8e6213465806925cd56fce973921c35249ff0d8217bce57a94625ff9",
+      "fingerprint_sha256": "146bb37fa81976e9fe22c0dfaa87772b911b3b5e17ad8c3111338a525bff0120"
+    },
+    {
+      "file": "06 Elodie - La porte ouverte.flac",
+      "duration_seconds": 346,
+      "sha256": "50f925589727fbc25705431d3bf629e2cf7a9f1506d9745108340140b6e46a8a",
+      "fingerprint_sha256": "f27a95116c5fa8ab44878ed2f8a0264071e35ecb20b92b03a3b801e61bdeea06"
+    },
+    {
+      "file": "07 Elodie - Lumen.flac",
+      "duration_seconds": 239,
+      "sha256": "60320bb552b6fd904d0f5760560a04b25f3edbe634d2b9e39c8208ef716054ce",
+      "fingerprint_sha256": "0b81f041e29ac43d6b442d63f5d54e64519c1c804b7548fb2d92f3034003ab5b"
+    },
+    {
+      "file": "08 Elodie - Chant du cygne.flac",
+      "duration_seconds": 327,
+      "sha256": "23d65da8d95a06a0b7e65068139e1a62853198ac9d349b2b63ca0cd50db39431",
+      "fingerprint_sha256": "9dcfa3158f133f108c0f5f8f0509657d707eda5d61b25c7eb1f3ef57d6dab37e"
+    }
+  ],
+  "archived_at": "2026-12-31T20:24:04Z",
+  "metadata": {
+    "title": "La porte ouverte",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 1804,
+    "duration_human": "00:30:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Matin de marbre",
+      "02 Elodie - La marche",
+      "03 Elodie - Le jardin onirique",
+      "04 Elodie - Par la main",
+      "05 Elodie - Insula",
+      "06 Elodie - La porte ouverte",
+      "07 Elodie - Lumen",
+      "08 Elodie - Chant du cygne"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/h9kkw6yh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/la-porte-ouverte_f6e2c42d5d5f"
+    }
+  }
+}
