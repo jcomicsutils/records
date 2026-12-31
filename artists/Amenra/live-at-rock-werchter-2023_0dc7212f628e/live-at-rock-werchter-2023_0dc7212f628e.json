@@ -1,0 +1,74 @@
+{
+  "id": "live-at-rock-werchter-2023_0dc7212f628e",
+  "fingerprint": "0dc7212f628e3aeb122193493c3fdff9512b7fc0e3e3f52d26b0bcbd6435c025",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Boden.mp3",
+      "duration_seconds": 573,
+      "sha256": "18db40176c3bd578a93338cbcb2d129a8e4b8feb0fa8feb2e4713d5418446933",
+      "fingerprint_sha256": "e797827a262ca6530c8ff0234aa0302c2f2277625e35c628565cf4cd5bde8286"
+    },
+    {
+      "file": "02 Amenra - Plus Prés De Toi.mp3",
+      "duration_seconds": 447,
+      "sha256": "b6d0fe4f583d4ad3e0b735d0e7d2ac48e793d818bc6066efc9efa9538e18a051",
+      "fingerprint_sha256": "c7a8901da00220d743380d5ef18f5025bf482051eb017965c1490cf4f2a535aa"
+    },
+    {
+      "file": "03 Amenra - De Evenmens.mp3",
+      "duration_seconds": 447,
+      "sha256": "957cd30d654003962eecfebdce88696ab01a2ec70082f2c30c534e84985d527e",
+      "fingerprint_sha256": "59c3972102097f2926bb41a12c0ecbdb3c42a452076fb5ddc01df838e3e5f122"
+    },
+    {
+      "file": "04 Amenra - Am Kreuz.mp3",
+      "duration_seconds": 450,
+      "sha256": "e0d5cafb9cb52874a2b092ede4523a90593a32884d480813a546b0eba4b5d064",
+      "fingerprint_sha256": "d7d1605eec3a9f03b71b70c4cac37a41a096121d27259b2d9944408f1ef421c6"
+    },
+    {
+      "file": "05 Amenra - A Solitary Reign.mp3",
+      "duration_seconds": 560,
+      "sha256": "ce5deb814fed0cd14cc584f18a7a5118c25df5d63611f7c06cf2e3edc3dc3359",
+      "fingerprint_sha256": "32711cdcd4bfbfaf661ec3dc691b8441ba3baac31f45a02922fb3207569c999e"
+    },
+    {
+      "file": "06 Amenra - Diaken.mp3",
+      "duration_seconds": 653,
+      "sha256": "834396515787e676286254d413be2b78b08e8264e6e71f506ee5cdc5bedd1d6c",
+      "fingerprint_sha256": "980e1ed5f24f67579a894d5523d907151368d8bfc7d24327b500ce0f58d00c8f"
+    }
+  ],
+  "archived_at": "2026-12-31T17:20:15Z",
+  "metadata": {
+    "title": "Live at Rock Werchter 2023",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2024",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 3129,
+    "duration_human": "00:52:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Boden",
+      "02 Amenra - Plus Prés De Toi",
+      "03 Amenra - De Evenmens",
+      "04 Amenra - Am Kreuz",
+      "05 Amenra - A Solitary Reign",
+      "06 Amenra - Diaken"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vx0gag8n.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-at-rock-werchter-2023_0dc7212f628e"
+    }
+  }
+}
