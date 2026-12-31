@@ -1,0 +1,109 @@
+{
+  "id": "live-at-dunk2021_e4aa484d1e33",
+  "fingerprint": "e4aa484d1e338bfca005498f1a74d2620590dbf657f1b02c1d0486356606bcd3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Diaken.mp3",
+      "duration_seconds": 334,
+      "sha256": "bd77b32f8a49355553c5a022c8da2b14a8e3b589394cdc7bd6d47c0d0d6868ec",
+      "fingerprint_sha256": "8f64da6bd9fb8f26f841f52e65367af5af121a129257303485939b27d94fe1ff"
+    },
+    {
+      "file": "02 Amenra - De Evenmens.mp3",
+      "duration_seconds": 542,
+      "sha256": "9b78f833091f41359948f239947d7a401aa8f77b8f22196222c3aa5734a17f59",
+      "fingerprint_sha256": "75221a507950df8ab47e30715f4093c200196bbde15e39f312011b6e5387958e"
+    },
+    {
+      "file": "03 Amenra - Kathleen.mp3",
+      "duration_seconds": 212,
+      "sha256": "ef5403b20b60c0d8291330d239aa70f71801d084b3bb44d0743f6345df0bf892",
+      "fingerprint_sha256": "15cc653116bb3ea9c6524a3b42b5eb947144a351bc13871dd6d53df3d187b779"
+    },
+    {
+      "file": "04 Amenra - Wear My Crown.mp3",
+      "duration_seconds": 313,
+      "sha256": "4c74f85462a78a7c9639c9ce0f9f860a39490a18c581a07c24aab0559a192d6b",
+      "fingerprint_sha256": "869e40cd88eb12a8d1d99d6f1aea865db9819ea8c1cc2b509c414f7857c94cfb"
+    },
+    {
+      "file": "05 Amenra - Ritual.mp3",
+      "duration_seconds": 248,
+      "sha256": "fd4d4104a9ad57255aaf990b376a5a47253a9c8a5c6c14b61ed005e3630061d8",
+      "fingerprint_sha256": "89ef840944829bff590ac1bdbf1ca4d862ae26cdea3b44cdb1370c066fc444a0"
+    },
+    {
+      "file": "06 Amenra - Razoreater.mp3",
+      "duration_seconds": 520,
+      "sha256": "8ed5ce8038a8c7c264ac50c23efb4f77a33de52002bb6a10012452701a097402",
+      "fingerprint_sha256": "5164643f0f95079389429882aa18e5c30e846509decf4c7462c4decf750d4f72"
+    },
+    {
+      "file": "07 Amenra - Aorte.mp3",
+      "duration_seconds": 324,
+      "sha256": "21d0b1690e123a6ea0519f35678daed0f8d10c89c735885a4cc5145e16636009",
+      "fingerprint_sha256": "dc7e2b858f0a17d354399b5648d489cd48eb5cb6f0f967f555eb56c04b456338"
+    },
+    {
+      "file": "08 Amenra - Het Dorp.mp3",
+      "duration_seconds": 261,
+      "sha256": "4a2013e00aa56dccc1fa689cdfa8325ff4435abf9745c971c8b8fecba6dce7c9",
+      "fingerprint_sha256": "57faf002609ca51909876ab558b78387bddd6fb96fdaeed9c0b526ddfb9124b3"
+    },
+    {
+      "file": "09 Amenra - A Solitary Reign.mp3",
+      "duration_seconds": 274,
+      "sha256": "6857c4a1108d6feb97c4905859ae52a1789b424d74ca5d7bba2c283da71b74fc",
+      "fingerprint_sha256": "b38b3d4f1de866b4b3847b5a67bd684309fcad964fbab31ffe433066a54d55a0"
+    },
+    {
+      "file": "10 Amenra - The Longest Night.mp3",
+      "duration_seconds": 405,
+      "sha256": "474719ceae1f1ec862cf00d05e2a442a1ef8078f2ec89a6a329f7c2646d3601a",
+      "fingerprint_sha256": "6bd080d2b58279cf5bc27f3408e7812ef0ed3200e17f2319ee73fbcfb1ed6a7b"
+    },
+    {
+      "file": "11 Amenra - To Go On. And Live With. Out.mp3",
+      "duration_seconds": 447,
+      "sha256": "d3059721e92599b5eb9ec3545e8b3b806d82fb11d243dea1e5cb345f39ebdd7f",
+      "fingerprint_sha256": "317ac9b4decd64524e8692f6131cbd7141a0c33516c6732e1cbcf4e256b35f9c"
+    }
+  ],
+  "archived_at": "2026-12-31T17:14:03Z",
+  "metadata": {
+    "title": "Live at dunk!2021",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2022",
+    "codec": "MP3",
+    "num_tracks": 11,
+    "duration_seconds": 3878,
+    "duration_human": "01:04:38",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Diaken",
+      "02 Amenra - De Evenmens",
+      "03 Amenra - Kathleen",
+      "04 Amenra - Wear My Crown",
+      "05 Amenra - Ritual",
+      "06 Amenra - Razoreater",
+      "07 Amenra - Aorte",
+      "08 Amenra - Het Dorp",
+      "09 Amenra - A Solitary Reign",
+      "10 Amenra - The Longest Night",
+      "11 Amenra - To Go On.: And Live With. Out."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/dyj3xlja.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-at-dunk2021_e4aa484d1e33"
+    }
+  }
+}
