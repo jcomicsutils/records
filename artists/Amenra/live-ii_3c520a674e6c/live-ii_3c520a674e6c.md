@@ -1,5 +1,7 @@
 # Amenra — Live II (2015)
 
+![Cover](https://archive.org/download/live-ii_3c520a674e6c/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/sedgkcvb.tar)
+- [Archive.org](https://archive.org/details/live-ii_3c520a674e6c)
 
 ## Tracklist
 

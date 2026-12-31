@@ -87,6 +87,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/sedgkcvb.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-ii_3c520a674e6c"
     }
   }
 }
