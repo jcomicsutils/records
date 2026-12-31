@@ -1,5 +1,7 @@
 # Amenra — De doorn (Alternate Mix) (2022)
 
+![Cover](https://archive.org/download/de-doorn-alternate-mix_1342690b17fb/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/vtho87r7.tar)
+- [Archive.org](https://archive.org/details/de-doorn-alternate-mix_1342690b17fb)
 
 ## Tracklist
 
