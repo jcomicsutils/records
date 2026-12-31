@@ -1,0 +1,116 @@
+{
+  "id": "the-bridge-of-dreams_381e7425bdb2",
+  "fingerprint": "381e7425bdb2b3e65bed1966f39729092918f546a50800b081ecb69b76a4337c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Circaea - The First Song of the Year.mp3",
+      "duration_seconds": 214,
+      "sha256": "1df83382a2a57a43415739bb488bd056c90fe2f9aae23891d1eb42f5e36f86d0",
+      "fingerprint_sha256": "8f933f1c50cba5ea3ddbc0e36fc968710cae9950b6b61220d4311db93efc8b26"
+    },
+    {
+      "file": "02 Circaea - The Flute.mp3",
+      "duration_seconds": 128,
+      "sha256": "37ef8999bf57732f404212b80b1dcfe9947ae1920f9921fb8c88889e98cf9ae5",
+      "fingerprint_sha256": "a3974c489edb00152c60d06aeb9e54c2d918dd5e9ee7957e9ea511650467e9ac"
+    },
+    {
+      "file": "03 Circaea - Tangled Woods.mp3",
+      "duration_seconds": 144,
+      "sha256": "1a273a25c5cc9042bea657e62814ad97c8732f9afcca693a351b7b7b792f63f8",
+      "fingerprint_sha256": "f0d170fa764912624ae7db5bc88dc672cf9a5bbe8c9623730af94fb22bae3623"
+    },
+    {
+      "file": "04 Circaea - Red Leaves.mp3",
+      "duration_seconds": 205,
+      "sha256": "32da481343a7adc939fc4d313c140ff21c76f1f5949570e45d83ef98d9553514",
+      "fingerprint_sha256": "77a6590f931de603657471ab86b7c567e92ed9a79f597c2348b8f39071466158"
+    },
+    {
+      "file": "05 Circaea - Butterflies.mp3",
+      "duration_seconds": 238,
+      "sha256": "4066cce1d4b4c642ebfb0db91c470dbdbe1e0c1c5611e9bd234b054ab3ce2e09",
+      "fingerprint_sha256": "5c8125c16b896a173c6f9e7705b89c2806446b7308401ff161822e42d1957d91"
+    },
+    {
+      "file": "06 Circaea - Ao.mp3",
+      "duration_seconds": 218,
+      "sha256": "0e4d46aa9bfa2f2392077bc6aef7fa3290287b0b037a551401eba2cc48beb7bb",
+      "fingerprint_sha256": "64d37bb8584dad91a00d83857d6de105c75d02648376156dfc6938721b033240"
+    },
+    {
+      "file": "07 Circaea - The Bridge of Dreams.mp3",
+      "duration_seconds": 88,
+      "sha256": "d94e76b9b4dbfd42fbe5e4c4cedd32fe2e71834c33599e2dc73e4cb3c5d0044d",
+      "fingerprint_sha256": "09b5556fdbd774a9bcb5f3d977f94b4a7b33cdaadadf0347010a082875a9166e"
+    },
+    {
+      "file": "08 Circaea - The Saffron-Flower.mp3",
+      "duration_seconds": 136,
+      "sha256": "d2f0a3acc85fd03fc04c0bfeab9b4f6e831d43324b861d0c8c92d857b71668f0",
+      "fingerprint_sha256": "e6bdb2f7757c9670dd98accba9a00ec11fa4fdf00fec1f1fb6864511f61a7cee"
+    },
+    {
+      "file": "09 Circaea - Mirages.mp3",
+      "duration_seconds": 222,
+      "sha256": "077742bd67aa777f72e82d93e05b1d01c0ea970ec6e70c864adb012ec64062e9",
+      "fingerprint_sha256": "c8aa540999433c02561a8c51936527bf5399782d4423063cb44613782ca64780"
+    },
+    {
+      "file": "10 Circaea - A Wreath of Cloud.mp3",
+      "duration_seconds": 395,
+      "sha256": "da25ff3508f55c77ba0dee211bd91f227e64fd389e37e28a796e7e16b88eba3e",
+      "fingerprint_sha256": "632614944b3989361ade5573431baae9e3818064214be93a5a6c13e23631aef7"
+    },
+    {
+      "file": "11 Circaea - Falling Flowers.mp3",
+      "duration_seconds": 151,
+      "sha256": "b6681c0eebbebad0e149c3c557be8e22f61b1161cbbd6d55efeaac85df28b234",
+      "fingerprint_sha256": "fc7a61802d29a04f8ed695c3b94483b38a41623221f79b5f517be6bea7251f9d"
+    },
+    {
+      "file": "12 Circaea - The Blue Light.mp3",
+      "duration_seconds": 138,
+      "sha256": "ac7c237e655f71110b188e03ef1f354e6f7019c58fbea68dc124dd0f96061ece",
+      "fingerprint_sha256": "2f79c18993145b145b7883cc344885ee706d2b3304a231b925a686e0ddb136d2"
+    }
+  ],
+  "archived_at": "2026-12-31T20:03:11Z",
+  "metadata": {
+    "title": "The Bridge of Dreams",
+    "artist": "Circaea",
+    "creators": [
+      "Circaea"
+    ],
+    "year": "2019",
+    "codec": "MP3",
+    "num_tracks": 12,
+    "duration_seconds": 2277,
+    "duration_human": "00:37:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Circaea - The First Song of the Year",
+      "02 Circaea - The Flute",
+      "03 Circaea - Tangled Woods",
+      "04 Circaea - Red Leaves",
+      "05 Circaea - Butterflies",
+      "06 Circaea - Ao",
+      "07 Circaea - The Bridge of Dreams",
+      "08 Circaea - The Saffron-Flower",
+      "09 Circaea - Mirages",
+      "10 Circaea - A Wreath of Cloud",
+      "11 Circaea - Falling Flowers",
+      "12 Circaea - The Blue Light"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/olb974do.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-bridge-of-dreams_381e7425bdb2"
+    }
+  }
+}
