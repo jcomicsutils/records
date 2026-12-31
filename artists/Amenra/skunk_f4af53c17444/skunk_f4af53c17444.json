@@ -1,0 +1,81 @@
+{
+  "id": "skunk_f4af53c17444",
+  "fingerprint": "f4af53c174440778853448f9bb8d989c327f3f4cb8e8418e877b6813fc16c5cb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Second Coming.flac",
+      "duration_seconds": 258,
+      "sha256": "88a3722319780b433b944212803f8099f5ca5eda0719ce98328327e2befcf5d6",
+      "fingerprint_sha256": "11d79864359ac13ded18eaab848e8559f1c4b3e2f91b9470069c445ced5c2c30"
+    },
+    {
+      "file": "02 Amenra - Tar.flac",
+      "duration_seconds": 216,
+      "sha256": "6d407a740da45fd2ddfaa3d6937aff5d6262d208ff52f3f2985a847347fd03d8",
+      "fingerprint_sha256": "a19f758ebc0a8917afba1e2846ee64209e9f4a2a4d340c72c14e19696da95ff9"
+    },
+    {
+      "file": "03 Amenra - Execution.flac",
+      "duration_seconds": 176,
+      "sha256": "77d134a7983f1b8f6d3ceda27a681fd9930228db07c84823d885b8b6a543ab48",
+      "fingerprint_sha256": "3f7638d8855cf431c3620d5adbae164363ffdcc8a6645d464a1b4344115b84f6"
+    },
+    {
+      "file": "04 Amenra - The Purest Form.flac",
+      "duration_seconds": 160,
+      "sha256": "fdc427f26c8b0eeabe730bfd3bdc20bc0f2d59b784ba375b630dc786432ed54c",
+      "fingerprint_sha256": "595bac37e597ea333dc49ef9ea90cd3bb25636bfd0d508a8867315cb5ac13ffb"
+    },
+    {
+      "file": "05 Amenra - Uit Handen.flac",
+      "duration_seconds": 184,
+      "sha256": "cecd0c25b08d622bbaa461664f767d909e511ff66055fd35dac7644f31b4b124",
+      "fingerprint_sha256": "eee165fb74f19f25099d34bd919462382b05649519a2f5405f6fb162fa0b2af1"
+    },
+    {
+      "file": "06 Amenra - Song to the Siren.flac",
+      "duration_seconds": 244,
+      "sha256": "da039321a2feb0434505bba49f709e6ea0db6ec8204a2c1a616fe35d77766ad3",
+      "fingerprint_sha256": "a5cf0f4e4986f32ad1c82f63a7d685acab57fc1186ae96ce3af090bf62b2b247"
+    },
+    {
+      "file": "07 Amenra - Small God.flac",
+      "duration_seconds": 192,
+      "sha256": "4ac0b1de704f8802c3259292efd67dc4f5da7d79c59b1984716de06738e7af47",
+      "fingerprint_sha256": "d66bdbb11be2a30e7525008d9c69f3333331ad15b3f8b706bda31f079b72f733"
+    }
+  ],
+  "archived_at": "2026-12-31T19:14:55Z",
+  "metadata": {
+    "title": "Skunk",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 1430,
+    "duration_human": "00:23:50",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Amenra - Second Coming",
+      "02 Amenra - Tar",
+      "03 Amenra - Execution",
+      "04 Amenra - The Purest Form",
+      "05 Amenra - Uit Handen",
+      "06 Amenra - Song to the Siren",
+      "07 Amenra - Small God"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vhlvdv1x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/skunk_f4af53c17444"
+    }
+  }
+}

@@ -27,5 +27,6 @@
 | [De doorn](de-doorn_00950808d582/de-doorn_00950808d582.md) | 2021 | FLAC | 00:46:55 | [Pomf](https://pomf2.lain.la/f/zxihhcj9.tar) [IA](https://archive.org/details/de-doorn_00950808d582) |
 | [De doorn \(Alternate Mix\)](de-doorn-alternate-mix_1342690b17fb/de-doorn-alternate-mix_1342690b17fb.md) | 2022 | FLAC | 00:47:26 | [Pomf](https://pomf2.lain.la/f/vtho87r7.tar) [IA](https://archive.org/details/de-doorn-alternate-mix_1342690b17fb) |
 | [Live at dunk!2021](live-at-dunk2021_e4aa484d1e33/live-at-dunk2021_e4aa484d1e33.md) | 2022 | MP3 | 01:04:38 | [Pomf](https://pomf2.lain.la/f/dyj3xlja.tar) [IA](https://archive.org/details/live-at-dunk2021_e4aa484d1e33) |
+| [Skunk](skunk_f4af53c17444/skunk_f4af53c17444.md) | 2024 | FLAC | 00:23:50 | [Pomf](https://pomf2.lain.la/f/vhlvdv1x.tar) [IA](https://archive.org/details/skunk_f4af53c17444) |
 | [Live at Rock Werchter 2023](live-at-rock-werchter-2023_0dc7212f628e/live-at-rock-werchter-2023_0dc7212f628e.md) | 2024 | MP3 | 00:52:09 | [Pomf](https://pomf2.lain.la/f/vx0gag8n.tar) [IA](https://archive.org/details/live-at-rock-werchter-2023_0dc7212f628e) |
 | [De toorn](de-toorn_853fa817f933/de-toorn_853fa817f933.md) | 2025 | FLAC | 00:25:43 | [Pomf](https://pomf2.lain.la/f/4n7g6ova.tar) [IA](https://archive.org/details/de-toorn_853fa817f933) |
