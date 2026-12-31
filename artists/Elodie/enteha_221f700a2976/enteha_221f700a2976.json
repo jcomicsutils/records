@@ -1,0 +1,46 @@
+{
+  "id": "enteha_221f700a2976",
+  "fingerprint": "221f700a297646abe1753e250c2a14c8610e8b39a175a71426baf8d7230ea3cb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - I.flac",
+      "duration_seconds": 1021,
+      "sha256": "fad9d00675238cded7a38dac23bcd4a0899f11f335e01b9128b81a81158974a8",
+      "fingerprint_sha256": "6f96dd39c5c59d39ec1661b8345762aeaa01ab0718b26d57b31c68b9db1959e2"
+    },
+    {
+      "file": "02 Elodie - II.flac",
+      "duration_seconds": 949,
+      "sha256": "cda9999690506c1274f80099ddbcf8a79bb83997cb5e03a0dbd765c6055c0ee6",
+      "fingerprint_sha256": "30a26466aa8bdeacf2a5f40648a47b7466801d466193b88c1044609a4dc1ae6c"
+    }
+  ],
+  "archived_at": "2026-12-31T20:19:05Z",
+  "metadata": {
+    "title": "Enteha",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1969,
+    "duration_human": "00:32:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Elodie - I",
+      "02 Elodie - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/efinnmav.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/enteha_221f700a2976"
+    }
+  }
+}
