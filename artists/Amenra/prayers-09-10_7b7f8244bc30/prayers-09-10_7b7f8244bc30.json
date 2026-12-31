@@ -1,0 +1,46 @@
+{
+  "id": "prayers-09-10_7b7f8244bc30",
+  "fingerprint": "7b7f8244bc3029e360ebd3226ad465927ec942abf211d2d7d158e277a13565f9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - From Birth to Grave.mp3",
+      "duration_seconds": 356,
+      "sha256": "5005865d2db68423ea1919075e68eeb4249608b7cf0a8bb2bfc40e5b2a4fe5b1",
+      "fingerprint_sha256": "ca256e62224e71c319e6bf5a508bd808347197e435728321a8419b28ee49a8d5"
+    },
+    {
+      "file": "02 Amenra - Ritual.mp3",
+      "duration_seconds": 482,
+      "sha256": "a4aaf1baab7c2369a656dd703f21cb5a30a82b5d780c5c687e1dc9fa1428de9c",
+      "fingerprint_sha256": "d159a4faf9afe2e8dbb93c57b9d2c5dddf1e804e7610dc00406bcf78d02a80e5"
+    }
+  ],
+  "archived_at": "2026-12-31T19:38:43Z",
+  "metadata": {
+    "title": "Prayers 09 + 10",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 837,
+    "duration_human": "00:13:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - From Birth to Grave",
+      "02 Amenra - Ritual"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ilt9p7dv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prayers-09-10_7b7f8244bc30"
+    }
+  }
+}
