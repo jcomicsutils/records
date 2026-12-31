@@ -1,0 +1,74 @@
+{
+  "id": "the-cradle-demos_4524153c0694",
+  "fingerprint": "4524153c0694350a08e8dfb23e39d0c2a323b8ad88c52d75e74067c128594e82",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - The Children of the Eye.flac",
+      "duration_seconds": 586,
+      "sha256": "9c117d916c1c9d0b81af6208bd22b41d81dc5e58ee42c15c57e4b82727b29063",
+      "fingerprint_sha256": "295ce6eb02cf1a63e8ecc79fcd837c5272770b25a7b5e27457eaf1bb526f7ebf"
+    },
+    {
+      "file": "02 Amenra - Plus Près De Toi.flac",
+      "duration_seconds": 462,
+      "sha256": "c139edde1a56d35df31fea7a678368b0175feb2dc2e2e42dc583921a7e6214f7",
+      "fingerprint_sha256": "d02cf7a50549e9e5e5dd769245546fe21fa668bf5a718935e116394e3193ec3f"
+    },
+    {
+      "file": "03 Amenra - A Solitary Reign.flac",
+      "duration_seconds": 572,
+      "sha256": "8b2fa3517e78dcdfbfd3c92d9c886904bfc7c013afd68f16443b1c582f3efca7",
+      "fingerprint_sha256": "31385e55b0cbeaa45366515520afe079529646677702cfffc0bab3c61c0aa18f"
+    },
+    {
+      "file": "04 Amenra - Diaken.flac",
+      "duration_seconds": 718,
+      "sha256": "60aa1ae2da1c374a8905be9262d0535a9c3dc1460903daba9552d3911c7409cd",
+      "fingerprint_sha256": "f5130cfc2dd6d29cc4fb9be32fe51bc508f7859bdcebdd9670537acb92b23358"
+    },
+    {
+      "file": "05 Amenra - 5.1.flac",
+      "duration_seconds": 327,
+      "sha256": "9c128c6207520ac60280d8973d1af382a03f775a31dff2e77daed7338166cc4b",
+      "fingerprint_sha256": "b834de77290602217e78af852071e996af3459b647c9b527af0efbdff3cecc83"
+    },
+    {
+      "file": "06 Amenra - Nachtschade.flac",
+      "duration_seconds": 440,
+      "sha256": "f52ec8bc61370eb605fbc60400ff0aee74de2c8c614d851a8052553d87b3a8ee",
+      "fingerprint_sha256": "376e1e8e952f6e6d446bed24e50c470ca4554ce6c767cc8219ccbdd5c19adb8f"
+    }
+  ],
+  "archived_at": "2026-12-31T19:40:26Z",
+  "metadata": {
+    "title": "The Cradle: Demos",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 3105,
+    "duration_human": "00:51:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Amenra - The Children of the Eye",
+      "02 Amenra - Plus Près De Toi",
+      "03 Amenra - A Solitary Reign",
+      "04 Amenra - Diaken",
+      "05 Amenra - 5.1",
+      "06 Amenra - Nachtschade"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4we2e3mn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-cradle-demos_4524153c0694"
+    }
+  }
+}
