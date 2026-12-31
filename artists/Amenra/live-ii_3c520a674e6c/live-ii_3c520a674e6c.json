@@ -1,0 +1,92 @@
+{
+  "id": "live-ii_3c520a674e6c",
+  "fingerprint": "3c520a674e6c90c3e39331fba0dd9643f2ba28466539ea4ac4edffccd16c52db",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - The Pain It Is Shapeless.flac",
+      "duration_seconds": 669,
+      "sha256": "2e7438a030ad2dc8c3a177be6ff26a574942e71d6edac7ae6f119e181bf6a644",
+      "fingerprint_sha256": "2b4b386ea00372de58db2281f4ccb6831d125de646ee1cbbdbbd301044fffbfa"
+    },
+    {
+      "file": "02 Amenra - Razoreater.flac",
+      "duration_seconds": 410,
+      "sha256": "24799cccd10fdae2fbafe22e2bc2f0763e75cced9c018fb61cdaae574bb51212",
+      "fingerprint_sha256": "e02f3cb4c341265a45cee0f0b37a0f6ce62be536d721d40129203f78ec2832e9"
+    },
+    {
+      "file": "03 Amenra - Aorte.flac",
+      "duration_seconds": 515,
+      "sha256": "37399b00308f7d95baad7c8a7cd3ac6f38d7559fc3c8071bbc1e535021b13518",
+      "fingerprint_sha256": "ecb9caa260c0d6648318c87b46902a1aa4fc7a41f126fdc94a153262cdeec985"
+    },
+    {
+      "file": "04 Amenra - Boden.flac",
+      "duration_seconds": 599,
+      "sha256": "2cb02be9aeeac07ed4c859304a1b436ff1e927962cf1b9e0f7e8ee0b030eabac",
+      "fingerprint_sha256": "a27bd3f287e80ba604f25b7ad6b6d07bd72ecf5807b22702d64308ab27e8dd6f"
+    },
+    {
+      "file": "05 Amenra - Nowena.flac",
+      "duration_seconds": 373,
+      "sha256": "a19f8b03c9ae44abb46b161266e1d4f1c087a360262088e601b8286b3127dcc4",
+      "fingerprint_sha256": "e8cd01a906eeca64605b0ba6c2525d0d4b56aa881fe5125a00aeaf32a47a9e92"
+    },
+    {
+      "file": "06 Amenra - Silver Needle Golden Nail.flac",
+      "duration_seconds": 548,
+      "sha256": "80d3ce951489a25898eeeaf9073abc817f34693161d61663b0f5abf02ed94e5e",
+      "fingerprint_sha256": "7e2deeb40100116e26f2a9baa9a95f742c33229bdbbf15537996e646746b2b22"
+    },
+    {
+      "file": "07 Amenra - Dearborn.flac",
+      "duration_seconds": 463,
+      "sha256": "0fee0f7b01d08a040f8f6f60af362edf12d84932e6949099389c7c391c7cfe18",
+      "fingerprint_sha256": "770a4f6e357035742524848bd15b985709046a875504d1d677cbf9bd062d7f3d"
+    },
+    {
+      "file": "08 Amenra - A mon âme.flac",
+      "duration_seconds": 630,
+      "sha256": "a6a61c8eee2a1098e80d0411230bec7e8fb53700b0dec821275b26f2afa3d56d",
+      "fingerprint_sha256": "2f358dc80b324568cc0dd577857219c94bc0ba30f91a2317ba1e4c102831e437"
+    },
+    {
+      "file": "09 Amenra - Terziele. Am Kreuz.flac",
+      "duration_seconds": 621,
+      "sha256": "9b9180b81eb6b74e7a18e7ee0389b0ab45d85eb5369dfe2eeb3809b5c8ac3c75",
+      "fingerprint_sha256": "23dcf71b88d94e555d152f4b2884cafd6b6bd3764f232a64a450f077af769610"
+    }
+  ],
+  "archived_at": "2026-12-31T17:28:07Z",
+  "metadata": {
+    "title": "Live II",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 4829,
+    "duration_human": "01:20:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - The Pain It Is Shapeless",
+      "02 Amenra - Razoreater",
+      "03 Amenra - Aorte",
+      "04 Amenra - Boden",
+      "05 Amenra - Nowena",
+      "06 Amenra - Silver Needle Golden Nail",
+      "07 Amenra - Dearborn",
+      "08 Amenra - A mon âme",
+      "09 Amenra - Terziele. Am Kreuz"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sedgkcvb.tar"
+    }
+  }
+}
