@@ -1,0 +1,120 @@
+{
+  "id": "echos-pastoraux_54bb437ae80a",
+  "fingerprint": "54bb437ae80aad0628ccb0d5b88112a7de28e7578aa8bac67f58380a9ff28453",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Ayre.flac",
+      "duration_seconds": 314,
+      "sha256": "6a28f257dcd48a4e64d648e7758b9debc2c8605b55c448a6e75b0e8e14706296",
+      "fingerprint_sha256": "0ff549e71ae02192167c5ab3aece053d041aff811bc6bbe79ad216689681258f"
+    },
+    {
+      "file": "02 Elodie - Gouttes lumineuses.flac",
+      "duration_seconds": 323,
+      "sha256": "f51797d69da8344ae6113a5016a64d17dbe7f5466171399195df536793447ce7",
+      "fingerprint_sha256": "16be2fc13264582839a02ebbaedc99ecba55cbcd5c42ddc8d840fa5584d13fa8"
+    },
+    {
+      "file": "03 Elodie - Récolte de silence.flac",
+      "duration_seconds": 47,
+      "sha256": "f3946554d0fd99d204a2505f0b1506c8ea625e4defe8a4042197365c82e1830b",
+      "fingerprint_sha256": "eec6c04dd52a9f7cff341b99155c95f5b3db59af647859561a56221697ee077e"
+    },
+    {
+      "file": "04 Elodie - Volatile.flac",
+      "duration_seconds": 43,
+      "sha256": "43eebacbfe6374ac0d1bb626c9d57635f6a8c725bd63ea8d1185d0624142e47b",
+      "fingerprint_sha256": "c1d5f4613444df73014ae0fd77bfb5d084c574cedc1af42b0d0f600e90862769"
+    },
+    {
+      "file": "05 Elodie - La fontaine.flac",
+      "duration_seconds": 196,
+      "sha256": "d1f83bc865691c533bed7f27b2faad8604e3d0af02dd2c308b70290a77f507fe",
+      "fingerprint_sha256": "b78880ac24a4eec1c2eaf0b75c9cca2029510487feb3847c51a7289f5d76cdcf"
+    },
+    {
+      "file": "06 Elodie - Récit inouï.flac",
+      "duration_seconds": 138,
+      "sha256": "bdfa2e56c52829efb808e33de1a4b94ca87fb5f55e39ef90aca921274a188d82",
+      "fingerprint_sha256": "9e777836f4392d2e41430598d555b0b082eb9ca8eefdb00b756f0b01248423c1"
+    },
+    {
+      "file": "07 Elodie - Le champ d'or.flac",
+      "duration_seconds": 129,
+      "sha256": "805021b9b63c9c9eade1e6906eacd79ef214750eb51f89e8f0df915b537e6f56",
+      "fingerprint_sha256": "5e8eab34e1e7a5e4ac82a721f190246ef37e4fdbc8a31e117740070b7649e8b5"
+    },
+    {
+      "file": "08 Elodie - Cadence en pente douce.flac",
+      "duration_seconds": 197,
+      "sha256": "0222beb816db10087eb12a2f9e71edc93a74c65775ea2957442ac5892a3e71e6",
+      "fingerprint_sha256": "8b5bd59df799e2beeb96f4a47d69a6faabd3de6616a6bff980223e972979f487"
+    },
+    {
+      "file": "09 Elodie - Petrichor.flac",
+      "duration_seconds": 214,
+      "sha256": "7dcf4cde543b949134957d1453af89997bfc75a103aeeb5e62696f8d77a10ea3",
+      "fingerprint_sha256": "c16309751e55a252bf09fdec3e49ee4786cefb5668663f05b623afd9b5f6370c"
+    },
+    {
+      "file": "10 Elodie - En aval.flac",
+      "duration_seconds": 47,
+      "sha256": "f195a77bf51a6c7f86419ac52021b5405275c6cb61c01534a3cd0bdc2196258e",
+      "fingerprint_sha256": "3d06b6d428ab7117af6a696dbde1cb8452065a3b85186d270fd1d616c06c148a"
+    },
+    {
+      "file": "11 Elodie - Racines eternelles.flac",
+      "duration_seconds": 351,
+      "sha256": "2fcfd384da9dc94d2bb175723b7dedcedb04e8d56744646d49e8167251118e24",
+      "fingerprint_sha256": "39799f9dbbac24a437f029187f3db47e89c71058a94a73eba9241ddd8cc8c1bc"
+    },
+    {
+      "file": "12 Elodie - Au bord de l'eau.flac",
+      "duration_seconds": 303,
+      "sha256": "aa1169e2d2c2d81e975dedeb898cd349b99fda7073afca3da90068ee49d46687",
+      "fingerprint_sha256": "95a25b8dc2bc5e520bbfee54567a96687f04a606997cbe5e754553fc6251d4b1"
+    },
+    {
+      "file": "13 Elodie - Impression lointaine.flac",
+      "duration_seconds": 60,
+      "sha256": "c2eea7a51138b8f734fa8b101972d0d94d5ed262469c20839c155e5f48fa3a95",
+      "fingerprint_sha256": "97f3d9e44941c12d27f5cdb4739fd2f0623d68a46c1f151d7e8b312b22c37963"
+    }
+  ],
+  "archived_at": "2026-12-31T20:15:21Z",
+  "metadata": {
+    "title": "Echos pastoraux",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 13,
+    "duration_seconds": 2362,
+    "duration_human": "00:39:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Ayre",
+      "02 Elodie - Gouttes lumineuses",
+      "03 Elodie - Récolte de silence",
+      "04 Elodie - Volatile",
+      "05 Elodie - La fontaine",
+      "06 Elodie - Récit inouï",
+      "07 Elodie - Le champ d'or",
+      "08 Elodie - Cadence en pente douce",
+      "09 Elodie - Petrichor",
+      "10 Elodie - En aval",
+      "11 Elodie - Racines eternelles",
+      "12 Elodie - Au bord de l'eau",
+      "13 Elodie - Impression lointaine"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vn3ke5zo.tar"
+    }
+  }
+}
