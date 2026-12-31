@@ -1,5 +1,7 @@
 # Amenra — De toorn (2025)
 
+![Cover](https://archive.org/download/de-toorn_853fa817f933/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/4n7g6ova.tar)
+- [Archive.org](https://archive.org/details/de-toorn_853fa817f933)
 
 ## Tracklist
 
