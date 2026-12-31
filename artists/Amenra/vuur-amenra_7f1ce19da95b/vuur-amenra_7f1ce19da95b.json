@@ -1,0 +1,54 @@
+{
+  "id": "vuur-amenra_7f1ce19da95b",
+  "fingerprint": "7f1ce19da95bacc0b189147828375bf17e8ee0f3ccc01ff72e7e69bb635a0817",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vuur - Blue Idea.mp3",
+      "duration_seconds": 168,
+      "sha256": "3cff42188a602e2de3dea1dfc1e975b1f489775eff25addb1406d64caf66092b",
+      "fingerprint_sha256": "2b35ab02a2eefe8ffdeea00f8ce46bee1f307d3710ca9ba4a0d9ef14d78f6d09"
+    },
+    {
+      "file": "02 Vuur - Get Away.mp3",
+      "duration_seconds": 113,
+      "sha256": "442f7375467b7370d2a285b6212f9e8b22ef5107f88aa9864679ee8714d52c9b",
+      "fingerprint_sha256": "1c33abac70ae0823349477fbd2193e4407a4af392e7f2eade1c22420cbc03c0e"
+    },
+    {
+      "file": "03 Amenra - Prayer 8 Offerande.mp3",
+      "duration_seconds": 236,
+      "sha256": "556f61302f6e59b1d89a1590d580e8a31e7c383ec62f13b541dd69a495cbbaf6",
+      "fingerprint_sha256": "6e30e57da32b7b260a2b792c3811386937244006fc788a29cd02ec47d70dba9b"
+    }
+  ],
+  "archived_at": "2026-12-31T19:52:18Z",
+  "metadata": {
+    "title": "Vuur / Amenra",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Vuur"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 516,
+    "duration_human": "00:08:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Vuur - Blue Idea",
+      "02 Vuur - Get Away",
+      "03 Amenra - Prayer 8: Offerande"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xyewfjca.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/vuur-amenra_7f1ce19da95b"
+    }
+  }
+}

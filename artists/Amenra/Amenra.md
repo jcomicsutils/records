@@ -3,6 +3,7 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Mass I: Prayer I - VI](mass-i-prayer-i-vi_e3f5d6c07e90/mass-i-prayer-i-vi_e3f5d6c07e90.md) | 2003 | FLAC | 00:26:47 | [Pomf](https://pomf2.lain.la/f/0vab2ir6.tar) [IA](https://archive.org/details/mass-i-prayer-i-vi_e3f5d6c07e90) |
+| [Vuur / Amenra *(with Vuur)*](vuur-amenra_7f1ce19da95b/vuur-amenra_7f1ce19da95b.md) | 2004 | MP3 | 00:08:36 | [Pomf](https://pomf2.lain.la/f/xyewfjca.tar) [IA](https://archive.org/details/vuur-amenra_7f1ce19da95b) |
 | [Prayers 09 + 10](prayers-09-10_7b7f8244bc30/prayers-09-10_7b7f8244bc30.md) | 2004 | MP3 | 00:13:57 | [Pomf](https://pomf2.lain.la/f/ilt9p7dv.tar) [IA](https://archive.org/details/prayers-09-10_7b7f8244bc30) |
 | [Gameness / Amenra / Gantz / Vuur *(with Gameness, Gantz, Vuur)*](gameness-amenra-gantz-vuur_6dc89c9986cb/gameness-amenra-gantz-vuur_6dc89c9986cb.md) | 2004 | MP3 | 00:37:15 | [Pomf](https://pomf2.lain.la/f/i06kgl5d.tar) [IA](https://archive.org/details/gameness-amenra-gantz-vuur_6dc89c9986cb) |
 | [Amenra / Hitch *(with Hitch)*](amenra-hitch_6cada1f3c49e/amenra-hitch_6cada1f3c49e.md) | 2007 | MP3 | 00:09:37 | [Pomf](https://pomf2.lain.la/f/735pjesc.tar) [IA](https://archive.org/details/amenra-hitch_6cada1f3c49e) |
