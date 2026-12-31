@@ -1,0 +1,97 @@
+{
+  "id": "songs-of-townes-van-zandt-vol-iii_86e66ed4692c",
+  "fingerprint": "86e66ed4692cc2a7278eebb2c6fb5a94d61e0640f6c4554c92ec9c7754c59c03",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Marissa Nadler - Quicksilver Daydreams of Maria.flac",
+      "duration_seconds": 286,
+      "sha256": "b5058913dabbd002af0e87cf0dd52ea0a95dc00890e4c3ceeceb7f8c11d23098",
+      "fingerprint_sha256": "f6ad706290f56149b171019beb2b8f355fa8bbb0953eebed82003e40953d210e"
+    },
+    {
+      "file": "02 Amenra - Black Crow Blues.flac",
+      "duration_seconds": 165,
+      "sha256": "e6421fb73464e5c1e87abb9914b390d763791b349cce305ac0ae5a680ec9cd3b",
+      "fingerprint_sha256": "8d40d864da850e40d20ac4195d131b46b4cc6142db4423984ce9486c41af6d39"
+    },
+    {
+      "file": "03 Cave In - Nothin'.flac",
+      "duration_seconds": 257,
+      "sha256": "24b557a515b7aefd31683ec307f4600aa6d7e1847b618894bdcdd6c9c8318b19",
+      "fingerprint_sha256": "d38a83f62582e83fb45d4c20aad2b68a88b9a66ce5cbe2e243ecce22647e3631"
+    },
+    {
+      "file": "04 Amenra - Kathleen.flac",
+      "duration_seconds": 207,
+      "sha256": "29134c5809572c0a6c3f124a8405d6bc20e829b3d9763e29c644f0aedb183377",
+      "fingerprint_sha256": "1feba427f9b47129f8072a4439834ad7c16291e91d4e956a8937e3551077cf7c"
+    },
+    {
+      "file": "05 Cave In - The Hole.flac",
+      "duration_seconds": 402,
+      "sha256": "743138795dbf20fde850260764e1fe0b032003d5f6c47f525221cd30c490d1bf",
+      "fingerprint_sha256": "7e08076f1b47f8c5992717d1cd43ce8ba26fa2ec744c681818b01dd1d984ae23"
+    },
+    {
+      "file": "06 Amenra - Flyin' Shoes.flac",
+      "duration_seconds": 383,
+      "sha256": "73da72b9215a4643d0dd295ae4d9ef88831ecd05bcad64af4d5b4e62455e47bd",
+      "fingerprint_sha256": "1aea731f16b53d411915e0183e8d99165f6943cda77917a01acdb360cc3fcad9"
+    },
+    {
+      "file": "07 Marissa Nadler - Sad Cinderella.flac",
+      "duration_seconds": 280,
+      "sha256": "79127f81bcb80b3c9e716de375e0a23abb65e1425927a2d16dc78c1e364880d9",
+      "fingerprint_sha256": "18a52c9768243f97fb7321ea14700a67de754b7afb9bf69ae321152c3b699cb1"
+    },
+    {
+      "file": "08 Cave In - At My Window.flac",
+      "duration_seconds": 471,
+      "sha256": "bb27b7304e21b4044da3c346dada35b7271eec8797d2874dfc8815ae9e9ad76d",
+      "fingerprint_sha256": "56adcd763e2deb174687e013fb0adf9ee703911cf57d97b65f951e2d0063e11f"
+    },
+    {
+      "file": "09 Marissa Nadler - None but the Rain.flac",
+      "duration_seconds": 208,
+      "sha256": "21a9b3fb260d2efc85a30ab7166c497437edeea4224762ab0fce3834c57e69e6",
+      "fingerprint_sha256": "595530e2a0c024f0d8319840a663d402346a04f691ee13b0f133e5625a5e02ea"
+    }
+  ],
+  "archived_at": "2026-12-31T19:23:39Z",
+  "metadata": {
+    "title": "Songs of Townes Van Zandt Vol. III",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Marissa Nadler",
+      "Cave In"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2658,
+    "duration_human": "00:44:18",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Marissa Nadler - Quicksilver Daydreams of Maria",
+      "02 Amenra - Black Crow Blues",
+      "03 Cave In - Nothin'",
+      "04 Amenra - Kathleen",
+      "05 Cave In - The Hole",
+      "06 Amenra - Flyin' Shoes",
+      "07 Marissa Nadler - Sad Cinderella",
+      "08 Cave In - At My Window",
+      "09 Marissa Nadler - None but the Rain"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/spieski5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/songs-of-townes-van-zandt-vol-iii_86e66ed4692c"
+    }
+  }
+}
