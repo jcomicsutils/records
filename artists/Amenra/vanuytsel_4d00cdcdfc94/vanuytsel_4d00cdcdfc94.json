@@ -1,0 +1,46 @@
+{
+  "id": "vanuytsel_4d00cdcdfc94",
+  "fingerprint": "4d00cdcdfc94fb158930f17d2425e0f542e39c37ac92ec8bc6caacff195f523d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Het Dorp.flac",
+      "duration_seconds": 206,
+      "sha256": "b3491085ae0e06dfdc352a9ce5f7afb1f7110008fc410adb81c781ca15c670ce",
+      "fingerprint_sha256": "402be6236583f4a26c1554589e338f738e68c6205d81c1bfc16390486d67fbd1"
+    },
+    {
+      "file": "02 Amenra - De Zotte Morgen.flac",
+      "duration_seconds": 245,
+      "sha256": "e665e972b6dc466c833fcd4de4be816e8ec36f9fa3c827bf6d660d49973dcede",
+      "fingerprint_sha256": "3eb2278baec57c68c709e60ce987e478f3237c4bba37eb5051aa5b41eed87580"
+    }
+  ],
+  "archived_at": "2026-12-31T19:51:14Z",
+  "metadata": {
+    "title": "Vanuytsel",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 450,
+    "duration_human": "00:07:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Het Dorp",
+      "02 Amenra - De Zotte Morgen"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qbhzmezn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/vanuytsel_4d00cdcdfc94"
+    }
+  }
+}
