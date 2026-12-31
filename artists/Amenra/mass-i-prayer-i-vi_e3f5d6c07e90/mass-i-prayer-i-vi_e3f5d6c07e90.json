@@ -1,0 +1,74 @@
+{
+  "id": "mass-i-prayer-i-vi_e3f5d6c07e90",
+  "fingerprint": "e3f5d6c07e905e5037860a33ab45a3842845397eaa48016e3dbe13a9db26256f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Change Is Always.flac",
+      "duration_seconds": 263,
+      "sha256": "f486754ac021713148566a31b5e8053b180518b05a24d36a28fa7b409b4822eb",
+      "fingerprint_sha256": "c39717eb9b036b6e7fb6c1b39ee92a77d5b844a00576ffaeb093ffb577c39bca"
+    },
+    {
+      "file": "02 Amenra - Dance of the Dead.flac",
+      "duration_seconds": 350,
+      "sha256": "e6e7872f46d572eed8077338db8eb1e175bbe47ae144dfbde6c781fd89db2eae",
+      "fingerprint_sha256": "14fcefb715f281169cf4d59c263cabc73ef1ad02529ee6ba0df623241645d225"
+    },
+    {
+      "file": "03 Amenra - Discrimen.flac",
+      "duration_seconds": 125,
+      "sha256": "42b277848695b3b16ad9fc54d514e93bb366bd6a777a35d4133fdaab245aab3d",
+      "fingerprint_sha256": "997e248721df141c2440c9e0ee70e79148fe919f57db384a236a92be246006ad"
+    },
+    {
+      "file": "04 Amenra - Hibernate.flac",
+      "duration_seconds": 240,
+      "sha256": "db79c95bce4f1df9d662a365a71bf31fdff1a7c6b8cf9efb1b3f33542ae50949",
+      "fingerprint_sha256": "48d5d09b0badae57786f22d836f4fec94724aa0050c2f2215c256324524a73c8"
+    },
+    {
+      "file": "05 Amenra - Silent Pause.flac",
+      "duration_seconds": 332,
+      "sha256": "ed172b673833474df2200fc99361b2207e2f9e5d1db83e829f87e457cd37980f",
+      "fingerprint_sha256": "751dbefbff4256cb5d9b7a10e83f2b150414bdd9c1a7daaffa708542949f302b"
+    },
+    {
+      "file": "06 Amenra - Ode to a Broken Doll.flac",
+      "duration_seconds": 297,
+      "sha256": "53375bfbc70224490fdf247acde07917ed0c5a6a102a30b91c36d4c0621729d9",
+      "fingerprint_sha256": "e5888c890ac76d2a8a32c7f7ff5026f54da43a23ba84b8600ef965e60763cd53"
+    }
+  ],
+  "archived_at": "2026-12-31T17:36:55Z",
+  "metadata": {
+    "title": "Mass I: Prayer I - VI",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 1607,
+    "duration_human": "00:26:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Change Is Always",
+      "02 Amenra - Dance of the Dead",
+      "03 Amenra - Discrimen",
+      "04 Amenra - Hibernate",
+      "05 Amenra - Silent Pause",
+      "06 Amenra - Ode to a Broken Doll"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0vab2ir6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mass-i-prayer-i-vi_e3f5d6c07e90"
+    }
+  }
+}
