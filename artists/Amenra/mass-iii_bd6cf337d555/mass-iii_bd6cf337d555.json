@@ -1,0 +1,71 @@
+{
+  "id": "mass-iii_bd6cf337d555",
+  "fingerprint": "bd6cf337d5555b83dd28a964249c4a4528ed63c8ce765cc27043347f43af09e0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - The Pain. It Is Shapeless.flac",
+      "duration_seconds": 617,
+      "sha256": "58c297c91cc27a4315895132d754cf783ee9d027458860624dbd2ccd6ec102a1",
+      "fingerprint_sha256": "9bd838e0e31d2c8a307e3789608558aee59f31ec1fc4de74928b5dfbe1eccabc"
+    },
+    {
+      "file": "02 Amenra - Némelèndèlle.flac",
+      "duration_seconds": 459,
+      "sha256": "645f2381ff3c0a607c256d47cbdf06a24bd49ce2ee5a8de6a94640eb06e2f7d1",
+      "fingerprint_sha256": "9d4b71435a72ff8e711a020dcdfffb9aad9d4037145e22751f53d45973fe4217"
+    },
+    {
+      "file": "03 Amenra - Am Kreuz.flac",
+      "duration_seconds": 435,
+      "sha256": "9976092bd4f5500c8720f0326e7d30a4f53f5333df86abba16ba3ab1ceafdc22",
+      "fingerprint_sha256": "7ab96ac127fc45ff7c49951d5c054763baae10931e4bda8c0181149e36368588"
+    },
+    {
+      "file": "04 Amenra - Le fils des faux.flac",
+      "duration_seconds": 452,
+      "sha256": "fb3fc6637054ef698535ff0bce68a323a12aeaaf146ba1571e61964919dcf2af",
+      "fingerprint_sha256": "2f068d6439d8d4fb165c7ba418146182b909679d8b88d9753cf13a67cd12cda6"
+    },
+    {
+      "file": "05 Amenra - From Birth to Grave. From Shadow to Light.flac",
+      "duration_seconds": 341,
+      "sha256": "2fb541d14749fab4762277d3d8b042fb13fad96a983cb6eb30c559a75019726a",
+      "fingerprint_sha256": "a627c1ec1dbcf7eb91bc52e4a2649e25a06cf9abf93a0f54b886cf68a0337f2e"
+    },
+    {
+      "file": "06 Amenra - Ritual.flac",
+      "duration_seconds": 480,
+      "sha256": "8b02fe29229bdc6127c619c7e4b10560810f1952f214948e00d14b2ac2a41f84",
+      "fingerprint_sha256": "a23563eb0414d84c59f368259f04dae9f9df2141f1c003a9817a665b9a315508"
+    }
+  ],
+  "archived_at": "2026-12-31T17:47:32Z",
+  "metadata": {
+    "title": "Mass III",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2784,
+    "duration_human": "00:46:24",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - The Pain. It Is Shapeless",
+      "02 Amenra - Némelèndèlle",
+      "03 Amenra - Am Kreuz",
+      "04 Amenra - Le fils des faux",
+      "05 Amenra - From Birth to Grave. From Shadow to Light",
+      "06 Amenra - Ritual"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6awadnyo.tar"
+    }
+  }
+}
