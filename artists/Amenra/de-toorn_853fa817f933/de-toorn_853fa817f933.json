@@ -1,0 +1,43 @@
+{
+  "id": "de-toorn_853fa817f933",
+  "fingerprint": "853fa817f933167f88c14fe0219112d19f9281c82e34cd1af70e6c99fc53320b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Heden.flac",
+      "duration_seconds": 811,
+      "sha256": "d650d80f4d46cfd1d59eff6538eb6ede3108e15a0e9f5d5dc1c75255994b13f3",
+      "fingerprint_sha256": "7fbf7fdf87581c2a684df61277e3bca485117fd399d69ca825bac4954a4bf03d"
+    },
+    {
+      "file": "02 Amenra - De Toorn (Talisman).flac",
+      "duration_seconds": 732,
+      "sha256": "140253780b4bc87a7d2276ca3f6baa7d72cc91f63c12f4cfa7779ba38d28b04e",
+      "fingerprint_sha256": "5cc58ebba7d0cfa8bb6946137f9d895a84cca474d8eef39efeb5793344ce1840"
+    }
+  ],
+  "archived_at": "2026-12-31T16:22:06Z",
+  "metadata": {
+    "title": "De toorn",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1543,
+    "duration_human": "00:25:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Amenra - Heden",
+      "02 Amenra - De Toorn (Talisman)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4n7g6ova.tar"
+    }
+  }
+}

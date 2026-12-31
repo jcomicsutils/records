@@ -1,0 +1,88 @@
+{
+  "id": "acoustic-live-vivid_5042101439d3",
+  "fingerprint": "5042101439d385c04c0303fb69ab1a8995d153fe8820b6c99bcc02f8b60cd5ae",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Razoreater.flac",
+      "duration_seconds": 484,
+      "sha256": "9aa6bc5275001cf6644e2a9251d9aed0c56525dd0a543630be64dc5dcc0c9b69",
+      "fingerprint_sha256": "39512cd14fe905ea4494342549d66ff3c8d957f22b4a70af054ddafb2dcb90b7"
+    },
+    {
+      "file": "02 Amenra - Plus Près De Toi.flac",
+      "duration_seconds": 346,
+      "sha256": "7b8a7c5e66e49d6e72d2861f3a28c037ab3cd90fa7a62a17011db3191ed6eebc",
+      "fingerprint_sha256": "c98d58058f23df8cb97fedffbae122782dedf3977e388e7d585b6f7e9f9455cb"
+    },
+    {
+      "file": "03 Amenra - Diaken.flac",
+      "duration_seconds": 316,
+      "sha256": "f549703f72828c3309de97508960f6b88e946bd4a3c31a02f440159a4959628d",
+      "fingerprint_sha256": "101f0f3c6562fe4cb87f24ea39fbea21e14dfca20b98f36402c1a09782f6f9f8"
+    },
+    {
+      "file": "04 Amenra - The Dying of Light.flac",
+      "duration_seconds": 226,
+      "sha256": "62ec49271ca491da7a789c6d02b9ce9bc019a44209d703fc27733e541b5eef02",
+      "fingerprint_sha256": "e4cbf9b30c0916aa6ea62151e177b88d5022ab50891210aa55b3b69eaaba4cbe"
+    },
+    {
+      "file": "05 Amenra - Wear My Crown.flac",
+      "duration_seconds": 286,
+      "sha256": "9547105d3530f0fb50323b52db214c954a534766f70ca5ff14d5207e488d45bd",
+      "fingerprint_sha256": "610b97f99881845e9b39e3fa79de90b2d7ed26026b82b84b1d6bc9bacb55a3ab"
+    },
+    {
+      "file": "06 Amenra - A Solitary Reign.flac",
+      "duration_seconds": 238,
+      "sha256": "b00b57ce084652b2f5d949e6c93d958eae7febbdf05027fadba954e678e9019e",
+      "fingerprint_sha256": "a30f56313fdf9e15c6fd04590dd8bf708ce0f5aeb2f69a7ada8b27143e1bf177"
+    },
+    {
+      "file": "07 Amenra - The Longest Night.flac",
+      "duration_seconds": 361,
+      "sha256": "66c8e41a8d17e4eb9b10a397f511908a40d1904198947d1a5f9ba417d62afbfb",
+      "fingerprint_sha256": "f5550ed2105b10cbff34d79f7276765a6a904358cdbd941fa3e8610766c1bca3"
+    },
+    {
+      "file": "08 Amenra - To Go On. And Live With. Out.flac",
+      "duration_seconds": 392,
+      "sha256": "795a9706d11fd01af1f82ad29214ff2dbd870f00043fc1f9f936b2c5d1ad9719",
+      "fingerprint_sha256": "fbe7b7088ad0df4c42c42c951d6cfa9746ef120bcf34b2030fc7678cd388732f"
+    }
+  ],
+  "archived_at": "2026-12-31T15:19:53Z",
+  "metadata": {
+    "title": "Acoustic Live (Vivid)",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2647,
+    "duration_human": "00:44:07",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Razoreater",
+      "02 Amenra - Plus Près De Toi",
+      "03 Amenra - Diaken",
+      "04 Amenra - The Dying of Light",
+      "05 Amenra - Wear My Crown",
+      "06 Amenra - A Solitary Reign",
+      "07 Amenra - The Longest Night",
+      "08 Amenra - To Go On.: And Live With. Out."
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6zro510x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/acoustic-live-vivid_5042101439d3"
+    }
+  }
+}

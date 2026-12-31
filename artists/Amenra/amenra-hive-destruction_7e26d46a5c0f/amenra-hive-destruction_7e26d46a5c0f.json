@@ -1,0 +1,47 @@
+{
+  "id": "amenra-hive-destruction_7e26d46a5c0f",
+  "fingerprint": "7e26d46a5c0f7bde76852a0c8198296ab2251a4ef53890c9255f902e019dee32",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Dodenakker - Nemelendelle.mp3",
+      "duration_seconds": 600,
+      "sha256": "6f03c81646f0e968c9cfc82ca1291d78120b325754fed34794aa531989bcad3e",
+      "fingerprint_sha256": "7b7d455ab52cac526c3504660ea259369893592b85af83d165e9468f5297e218"
+    },
+    {
+      "file": "02 Hive Destruction - We're All Instruments of Purpose The Second Coming.mp3",
+      "duration_seconds": 750,
+      "sha256": "f973facedc13a309fd53316dfb02accbd04259ab4501923251ae3dccc00b1253",
+      "fingerprint_sha256": "2fc9f4b79599731a73a62da1cb25a27f35c29acaede8321c1b8a787c968500f3"
+    }
+  ],
+  "archived_at": "2026-12-31T15:48:23Z",
+  "metadata": {
+    "title": "Amenra / Hive Destruction",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Hive Destruction"
+    ],
+    "year": "2011",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1350,
+    "duration_human": "00:22:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Dodenakker - Nemelendelle",
+      "02 Hive Destruction - We're All Instruments of Purpose / The Second Coming"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4r8np25s.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-hive-destruction_7e26d46a5c0f"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amenra-madensuyu_f6ac72bbc639",
+  "fingerprint": "f6ac72bbc639400f361e1158e4154b67f8bdec744ac01d5cc32cfff60bc4f41c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Razoreater (Acoustic).mp3",
+      "duration_seconds": 473,
+      "sha256": "45f56fcf3849332e3a52b02738bd04f87d58ac707939f3bd23ab71a708b613c7",
+      "fingerprint_sha256": "52e4759e01c774b474c2a1460835cba1339de73c4cf890891522172393d0a31a"
+    },
+    {
+      "file": "02 Madensuyu - On the Long Run.mp3",
+      "duration_seconds": 291,
+      "sha256": "277ca68bb523dba974fafa59524d68794274f6551656dfa46e25cd69178a43d3",
+      "fingerprint_sha256": "f42bd74429994e1b95cf6d7dd87b036201f13eabd4fd607fab67489efdabd722"
+    }
+  ],
+  "archived_at": "2026-12-31T15:49:28Z",
+  "metadata": {
+    "title": "Amenra / Madensuyu",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Madensuyu"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 763,
+    "duration_human": "00:12:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Razoreater (Acoustic)",
+      "02 Madensuyu - On the Long Run"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m29ufvl3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-madensuyu_f6ac72bbc639"
+    }
+  }
+}

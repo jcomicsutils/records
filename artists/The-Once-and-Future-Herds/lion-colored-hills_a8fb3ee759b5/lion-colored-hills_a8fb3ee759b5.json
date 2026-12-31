@@ -1,0 +1,67 @@
+{
+  "id": "lion-colored-hills_a8fb3ee759b5",
+  "fingerprint": "a8fb3ee759b5bceb89ea30b1e225a5e7751280940ef5cabb83bb0988a23b5dd7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Once and Future Herds - Locust Parade.mp3",
+      "duration_seconds": 53,
+      "sha256": "39caea18b89650b33bea632dcf3427233ca91e04bb22cc91db771b443652f411",
+      "fingerprint_sha256": "5d6cdb8c325f4fc526ebe26515e2c7328e4f9c35c2afa9b7641108287ff7f0b5"
+    },
+    {
+      "file": "02 The Once and Future Herds - Ranch Raga.mp3",
+      "duration_seconds": 429,
+      "sha256": "da4e42aa65d7fdba88ca5595866f6e73fd3e6ea162d45cca998f1fe511925842",
+      "fingerprint_sha256": "ddb8580dc1fdc464a35e371dcf2e40c4aba34d6647d7026cca0edd3935c8876a"
+    },
+    {
+      "file": "03 The Once and Future Herds - Who Will Weep for the Sparrow.mp3",
+      "duration_seconds": 101,
+      "sha256": "6e43e215bc5987557c3e778d1e491ce5d73d34f6f6aa8830fdcdeb56ab4da3d9",
+      "fingerprint_sha256": "01f5610468a81dc0858be60d3524ae4dfbf420355067d1c4fa8682c67ff87a43"
+    },
+    {
+      "file": "04 The Once and Future Herds - Wild Blue Air.mp3",
+      "duration_seconds": 282,
+      "sha256": "b12f715dac129bc6544b3086d0b58b7bc01fb9b23a4e92cefb2ce44e2b4d0bda",
+      "fingerprint_sha256": "b926a763448513cbaf4ef3ba8fb7abf1c099d595b65c88a49ad74fd1da8b39df"
+    },
+    {
+      "file": "05 The Once and Future Herds - New Hills.mp3",
+      "duration_seconds": 219,
+      "sha256": "2b82073d7b3373c0e292f45a05db62f16c314f0d1a941fe3689b4546d3b58d6a",
+      "fingerprint_sha256": "f459e93ac4d6362fc14da7d018734e2233236c6aaec47d33d7e1da18b9e3ef76"
+    }
+  ],
+  "archived_at": "2026-12-30T23:47:14Z",
+  "metadata": {
+    "title": "Lion-Colored Hills",
+    "artist": "The Once and Future Herds",
+    "creators": [
+      "The Once and Future Herds"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1084,
+    "duration_human": "00:18:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Once and Future Herds - Locust Parade",
+      "02 The Once and Future Herds - Ranch Raga",
+      "03 The Once and Future Herds - Who Will Weep for the Sparrow",
+      "04 The Once and Future Herds - Wild Blue Air",
+      "05 The Once and Future Herds - New Hills"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/t1so7e6l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/lion-colored-hills_a8fb3ee759b5"
+    }
+  }
+}

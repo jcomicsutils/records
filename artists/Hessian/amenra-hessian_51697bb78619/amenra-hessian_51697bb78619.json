@@ -1,0 +1,47 @@
+{
+  "id": "amenra-hessian_51697bb78619",
+  "fingerprint": "51697bb7861949177b2690c0d35daec42f9e55a25a64790ac71d76a9ef803ed9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Shapeless Pain II.mp3",
+      "duration_seconds": 340,
+      "sha256": "6669f163f0766434bae38cb80fe5b6ce19538fd7e693df82a77c1a7e8e83b7b3",
+      "fingerprint_sha256": "9a0753b7cd486ff07dfa9bbc2b66f7108367887e17f3fd9bde93d09cb8775a5c"
+    },
+    {
+      "file": "02 Hessian - Manégarmr.mp3",
+      "duration_seconds": 309,
+      "sha256": "59dab5bb2335cf20403394c8a061d14410d838729ecdf18245892e380ea6e2ec",
+      "fingerprint_sha256": "dfa273f29987051686f39f3d13ca685e6278c60a9c0e4042df652bc8ae4e15d1"
+    }
+  ],
+  "archived_at": "2026-12-31T15:45:29Z",
+  "metadata": {
+    "title": "Amenra / Hessian",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Hessian"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 649,
+    "duration_human": "00:10:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Shapeless Pain II",
+      "02 Hessian - Manégarmr"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/t88bnj9h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-hessian_51697bb78619"
+    }
+  }
+}

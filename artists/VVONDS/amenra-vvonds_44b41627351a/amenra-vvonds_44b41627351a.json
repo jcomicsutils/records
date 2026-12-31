@@ -1,0 +1,89 @@
+{
+  "id": "amenra-vvonds_44b41627351a",
+  "fingerprint": "44b41627351adff1757eb6f54c072d0ff425964ceb84cbaf31e678a6da5b215f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Aorte. Nous sommes du même sang.mp3",
+      "duration_seconds": 292,
+      "sha256": "cfcdbbfe236ecbd88c4b80456fb4311c994e127a4bdf0c672ce358100fe6cce7",
+      "fingerprint_sha256": "ffafa644e548601ffe68727eea51d94af8818dcd754b3143480dbe98a64f48f9"
+    },
+    {
+      "file": "02 Amenra - Wear My Crown.mp3",
+      "duration_seconds": 240,
+      "sha256": "840911874f3177646546da58d417619da31001abcacc2d55b30198e66c13b54c",
+      "fingerprint_sha256": "6f696116bba7b6da7b518b0edfff2ea518a68ef582b6ecdd1822ead103050e47"
+    },
+    {
+      "file": "03 Amenra - To Go on and Live Without.mp3",
+      "duration_seconds": 408,
+      "sha256": "f9882125c296688d765370648285b32ba4a3876478c8fe7762d7306ae8f54121",
+      "fingerprint_sha256": "13db9efc1e612c3ca9f5081e193205090961a263fd7093ce0c9be8038b2dbfa7"
+    },
+    {
+      "file": "04 VVONDS - Zwarte Zunne.mp3",
+      "duration_seconds": 47,
+      "sha256": "611ee2eb7f70d83b34b672b7b03255e883e757eb639caa225232927dd197e1b2",
+      "fingerprint_sha256": "85480deaf4b1e8f5dec06f2909e262e5618fc7eec6058859fd3ab51d0c187492"
+    },
+    {
+      "file": "05 VVONDS - No Love.mp3",
+      "duration_seconds": 88,
+      "sha256": "35b06d65663728ca1894b99b58a3a86ce6b92cd9e604905c7e1638b3d5927525",
+      "fingerprint_sha256": "cc612dc617c69d3147a4c700932c50972cc11c7ec1c2e54281dc9bc2c2a3b79c"
+    },
+    {
+      "file": "06 VVONDS - Bricks.mp3",
+      "duration_seconds": 195,
+      "sha256": "4f18e6b2cd0610a4a08a561c4b08dfd9dc9756401eecfcda8e895bdae1ce2400",
+      "fingerprint_sha256": "0b6cd21987e6c0b4cbea3f746326a1866a27bdb606724d92dec23a39de99f25f"
+    },
+    {
+      "file": "07 VVONDS - Optimist Pessimist.mp3",
+      "duration_seconds": 45,
+      "sha256": "e8467bbd1c01d8d3f213bc13688698ac3e4000f96babb6cfc5a450ba2278ea56",
+      "fingerprint_sha256": "8d3adc0da5835f091a1ab27a8d3593338a631a19c8062e686f36d5b4a784c9f5"
+    },
+    {
+      "file": "08 VVONDS - Hexentanz.mp3",
+      "duration_seconds": 75,
+      "sha256": "be18718965480fe7115bfcf3288c9f9f4d24d6504613c50c623eaf97de37ec2d",
+      "fingerprint_sha256": "623ea914e5cec7664f63039ce5fe117989b6219364f33c14f43897ed97c37482"
+    }
+  ],
+  "archived_at": "2026-12-31T16:02:24Z",
+  "metadata": {
+    "title": "Amenra / VVONDS",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "VVONDS"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 1389,
+    "duration_human": "00:23:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Aorte. Nous sommes du même sang",
+      "02 Amenra - Wear My Crown",
+      "03 Amenra - To Go on and Live Without",
+      "04 VVONDS - Zwarte Zunne",
+      "05 VVONDS - No Love",
+      "06 VVONDS - Bricks",
+      "07 VVONDS - Optimist/Pessimist",
+      "08 VVONDS - Hexentanz"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kna9y99u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-vvonds_44b41627351a"
+    }
+  }
+}

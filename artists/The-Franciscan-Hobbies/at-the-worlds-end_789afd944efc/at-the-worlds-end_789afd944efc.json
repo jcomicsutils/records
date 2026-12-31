@@ -87,6 +87,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/20etsu8z.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/at-the-worlds-end_789afd944efc"
     }
   }
 }

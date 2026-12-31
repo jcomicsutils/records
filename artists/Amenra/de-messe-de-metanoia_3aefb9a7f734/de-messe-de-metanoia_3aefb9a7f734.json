@@ -1,0 +1,39 @@
+{
+  "id": "de-messe-de-metanoia_3aefb9a7f734",
+  "fingerprint": "3aefb9a7f7346b9a6d2f607063a24f10e3680fdf2a9221f171f3799027f17ebf",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - De Messe De Metanoia.flac",
+      "duration_seconds": 1822,
+      "sha256": "9422b07b73ad01501836633242bb189cab407518a0eb2debcf67e3a781f4c4dc",
+      "fingerprint_sha256": "3aefb9a7f7346b9a6d2f607063a24f10e3680fdf2a9221f171f3799027f17ebf"
+    }
+  ],
+  "archived_at": "2026-12-31T16:17:17Z",
+  "metadata": {
+    "title": "De messe / De metanoia",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1822,
+    "duration_human": "00:30:22",
+    "sampling_rate": "48kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - De Messe / De Metanoia"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xqm9vgwx.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/de-messe-de-metanoia_3aefb9a7f734"
+    }
+  }
+}

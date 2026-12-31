@@ -1,0 +1,53 @@
+{
+  "id": "as-far-as-anything-nothing_2a7db2884921",
+  "fingerprint": "2a7db2884921b2cab67804af458285b8e2f2c6d53e05eb4cbd76cc4a2ef3683b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Ways of God to Man - Nothing.flac",
+      "duration_seconds": 578,
+      "sha256": "1088010148cec264488c78cf624e7c0081be1c78e55e42b9c123c7c8f2a7c3cc",
+      "fingerprint_sha256": "1aafefbcfb40acee70de297e8256ce7a0bad3f3e6a57e5460a1c721df2213e35"
+    },
+    {
+      "file": "02 The Ways of God to Man - Everything.flac",
+      "duration_seconds": 687,
+      "sha256": "fd8ecc46879716c020b1fa6cfd45575b5116ab6917cc9ecbb9e005e0b6437cde",
+      "fingerprint_sha256": "c75a8a8732db52675f58661340d000be5e702ad6b635ba07b8f6960b560263a0"
+    },
+    {
+      "file": "03 The Ways of God to Man - Anything.flac",
+      "duration_seconds": 438,
+      "sha256": "5fde509e380c37af58d3895a1866c2af82900c2e0f1171fe3a31869529071cc0",
+      "fingerprint_sha256": "7e39b0d5666ab3e1689f6f305880a4e60ce94e11695830200b27220a6b4966c6"
+    }
+  ],
+  "archived_at": "2026-12-30T23:50:04Z",
+  "metadata": {
+    "title": "As Far as Anything, Nothing",
+    "artist": "The Ways Of God To Man",
+    "creators": [
+      "The Ways Of God To Man"
+    ],
+    "year": "",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1703,
+    "duration_human": "00:28:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 The Ways of God to Man - Nothing",
+      "02 The Ways of God to Man - Everything",
+      "03 The Ways of God to Man - Anything"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/me18z2p5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/as-far-as-anything-nothing_2a7db2884921"
+    }
+  }
+}

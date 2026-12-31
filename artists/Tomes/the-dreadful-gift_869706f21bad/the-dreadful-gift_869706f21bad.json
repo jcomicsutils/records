@@ -1,0 +1,46 @@
+{
+  "id": "the-dreadful-gift_869706f21bad",
+  "fingerprint": "869706f21bad0bf42bee14ab3986547dcd8eae2befd5f5c9cdeb3d5981fd24e1",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Tomes - Part 1.flac",
+      "duration_seconds": 605,
+      "sha256": "13c977805cb8b79c3ec4ef26ad777c824d42c2955cb0a239cbb11097d712cc1b",
+      "fingerprint_sha256": "44c7e416a0ae8d43566cbe7eea3fb065b7e67733eb0898acd73daf601933eb0d"
+    },
+    {
+      "file": "02 Tomes - Part 2.flac",
+      "duration_seconds": 635,
+      "sha256": "c0aff201746c573f3e385e44da43aaaa59db1566b8d2b4f72a3e931a200abbf9",
+      "fingerprint_sha256": "4321458ca272f53e102d592cb714f01f962d6fec5b4743bb59e825bc713bc25d"
+    }
+  ],
+  "archived_at": "2026-12-30T23:51:21Z",
+  "metadata": {
+    "title": "The Dreadful Gift",
+    "artist": "Tomes",
+    "creators": [
+      "Tomes"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 1239,
+    "duration_human": "00:20:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Tomes - Part 1",
+      "02 Tomes - Part 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tnv1tgs4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-dreadful-gift_869706f21bad"
+    }
+  }
+}

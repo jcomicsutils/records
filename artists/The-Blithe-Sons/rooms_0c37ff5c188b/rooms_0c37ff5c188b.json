@@ -1,0 +1,46 @@
+{
+  "id": "rooms_0c37ff5c188b",
+  "fingerprint": "0c37ff5c188b599df9f4e99ce640fb46e29768816c948afbd756fdbe5acd6993",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Blithe Sons - Room One.mp3",
+      "duration_seconds": 1659,
+      "sha256": "391ce6226f4eeb1270ecdba1e35fb46922df48bdac7c6bb18e132153bccf53fe",
+      "fingerprint_sha256": "2ab94eac6b3a0d2fad9764bafef83f5f306d65aba3a42ce02678ffbc43133b8c"
+    },
+    {
+      "file": "02 The Blithe Sons - Room Two.mp3",
+      "duration_seconds": 179,
+      "sha256": "5b5d98104266bb967011952af363bb3eec9dd769954a693a0a2461385ab0bade",
+      "fingerprint_sha256": "d093cc6096aef453bf40550ad000fc43019645ab2607a5cf93352c2e44bdbce2"
+    }
+  ],
+  "archived_at": "2026-12-31T14:21:03Z",
+  "metadata": {
+    "title": "Rooms",
+    "artist": "The Blithe Sons",
+    "creators": [
+      "The Blithe Sons"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1837,
+    "duration_human": "00:30:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 The Blithe Sons - Room One",
+      "02 The Blithe Sons - Room Two"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s2b9ve3g.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rooms_0c37ff5c188b"
+    }
+  }
+}

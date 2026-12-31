@@ -1,5 +1,7 @@
 # The Franciscan Hobbies — At the World's End (2002)
 
+![Cover](https://archive.org/download/at-the-worlds-end_789afd944efc/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/20etsu8z.tar)
+- [Archive.org](https://archive.org/details/at-the-worlds-end_789afd944efc)
 
 ## Tracklist
 

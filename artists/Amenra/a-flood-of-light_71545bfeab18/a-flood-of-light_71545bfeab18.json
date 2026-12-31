@@ -1,0 +1,46 @@
+{
+  "id": "a-flood-of-light_71545bfeab18",
+  "fingerprint": "71545bfeab18b5717f88f0220f282ae35318c1cc9aba8976e4e361fb2396de51",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - I.flac",
+      "duration_seconds": 2618,
+      "sha256": "a103d8bf38d87c8f35a0c62c8e99ddb1a08cfc190ca75a655927d566feb483ef",
+      "fingerprint_sha256": "764abb8b9a46757fe44dfdbdaf6c5dff29292282fecd63b8c81c5e393358ef0f"
+    },
+    {
+      "file": "02 Amenra - II.flac",
+      "duration_seconds": 2534,
+      "sha256": "6bb854969714950a9ac3aeedd097ed1f03387e409f6c186db1e512ae6bccc83e",
+      "fingerprint_sha256": "a2cf1520a8c9ab6482f0622b5009f0fe91b33247f395f18e29e7c18844387022"
+    }
+  ],
+  "archived_at": "2026-12-31T15:04:05Z",
+  "metadata": {
+    "title": "A Flood of Light",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 5152,
+    "duration_human": "01:25:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - I",
+      "02 Amenra - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bbouoels.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-flood-of-light_71545bfeab18"
+    }
+  }
+}

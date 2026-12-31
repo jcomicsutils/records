@@ -1,0 +1,47 @@
+{
+  "id": "amenra-the-black-heart-rebellion_8be2b3d5a38b",
+  "fingerprint": "8be2b3d5a38beb1f201add685b6a8b70fd114c5967bb9188a71adb5c0111dcd4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 The Black Heart Rebellion - Crawling Low and Eating Dust.flac",
+      "duration_seconds": 462,
+      "sha256": "c455000c71af664ab76a699050b095e3e9b706c2decd429923a4b495b82daa2e",
+      "fingerprint_sha256": "5f1d0ea147b1b0786be7e7238adc159788fa97e7212cc58eeaec1b2602aadae3"
+    },
+    {
+      "file": "02 Amenra - Aorte Ritual.flac",
+      "duration_seconds": 420,
+      "sha256": "01869bafaeb1d226f79c99248186636c28864ee3f1fa4d8c86fb83edcc22d98d",
+      "fingerprint_sha256": "ba53d2c5bcb38c6fcc047fa365141ca69fbc9254d103652aba6ba6f7ed33c9ab"
+    }
+  ],
+  "archived_at": "2026-12-31T15:51:22Z",
+  "metadata": {
+    "title": "Amenra / The Black Heart Rebellion",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "The Black Heart Rebellion"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 881,
+    "duration_human": "00:14:41",
+    "sampling_rate": "96kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 The Black Heart Rebellion - Crawling Low and Eating Dust",
+      "02 Amenra - Aorte / Ritual"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/06jlv8fs.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-the-black-heart-rebellion_8be2b3d5a38b"
+    }
+  }
+}

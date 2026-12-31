@@ -1,0 +1,64 @@
+{
+  "id": "de-doorn-alternate-mix_1342690b17fb",
+  "fingerprint": "1342690b17fb4a4c4d13bc3de940292e9ddeb4884d646f7967df636dc64c9c23",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Ogentroost.flac",
+      "duration_seconds": 622,
+      "sha256": "77bdbfe256db36308e8af0c844097ac0dcb68f953a15a3fceb89e07ba0fceb0b",
+      "fingerprint_sha256": "fdf21d1188787034ea47b9c2bbd1500ed1bdb75d90783d481705680d48372bf8"
+    },
+    {
+      "file": "02 Amenra - De Dood in Bloei.flac",
+      "duration_seconds": 282,
+      "sha256": "78f66b01af7a934400e2b6f0c16d25e97b9ec599610aeac0c1db8e4879abb97c",
+      "fingerprint_sha256": "3f4df7df114c4c5fd1567f35ce5bbed54ad8994b8c41f80248f5f16c166f3cd7"
+    },
+    {
+      "file": "03 Amenra - De Evenmens (We Zijn Even Mens).flac",
+      "duration_seconds": 485,
+      "sha256": "5ce1e585e21c9f4799f5f873192ae5bfb964229ac0df7adc842a4e1191d5fa3b",
+      "fingerprint_sha256": "fe4209e9b6ac1a50db6771f541057da58761979db3870a2cc68ad0339cb69d92"
+    },
+    {
+      "file": "04 Amenra - Het Gloren.flac",
+      "duration_seconds": 693,
+      "sha256": "0b74fde61365693184f736b618a1bb2d30516855e85f764e689498acfc2771d9",
+      "fingerprint_sha256": "d1ab80923d6bb025f846db5ae60a86d70d679af0c59f2e13029ef74cbadae473"
+    },
+    {
+      "file": "05 Amenra - Voor Immer.flac",
+      "duration_seconds": 764,
+      "sha256": "894e604cad8d154a11d10764b5048b6f54c5bb3d676495860218d2547a929313",
+      "fingerprint_sha256": "6f9d5953a7b20108fe7ba6ccb0d486cf1a75cb11614cf196256c4ff236c3913f"
+    }
+  ],
+  "archived_at": "2026-12-31T16:16:34Z",
+  "metadata": {
+    "title": "De doorn (Alternate Mix)",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2846,
+    "duration_human": "00:47:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Ogentroost",
+      "02 Amenra - De Dood in Bloei",
+      "03 Amenra - De Evenmens (We Zijn Even Mens)",
+      "04 Amenra - Het Gloren",
+      "05 Amenra - Voor Immer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vtho87r7.tar"
+    }
+  }
+}

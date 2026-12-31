@@ -1,0 +1,102 @@
+{
+  "id": "prescient-legend_2b8736ba7345",
+  "fingerprint": "2b8736ba7345f5e1f5fd3d1e0f67e9e661a1c3ae5a01c577e40074ce10daa81f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Search Ensembles - CP DL EL MR.mp3",
+      "duration_seconds": 246,
+      "sha256": "fd96b250d5b28b6367960a576a7987d7c60db7da15fd2def47da3ef25ec0f917",
+      "fingerprint_sha256": "5eb5acd289c5bdcb872ddc347ffe6618be16b6b3eddcef61a41624f8fe245f02"
+    },
+    {
+      "file": "02 Search Ensembles - DL MH MN.mp3",
+      "duration_seconds": 221,
+      "sha256": "258acada9fcf042ccbd61d0ff54296aee0ecf1cfad84da0d0b5d9a89d811d3a8",
+      "fingerprint_sha256": "d28e726dca2978fa4d6951b390585290a3733f0b07dd54f8ac8f1f0fde793a54"
+    },
+    {
+      "file": "03 Search Ensembles - DL JT.mp3",
+      "duration_seconds": 229,
+      "sha256": "cd9dc2f6a5c563c986ccb17c5288e94355dcb118545d1badb5dcd231e9e2e6f7",
+      "fingerprint_sha256": "d53ea7e700cd39228156bf1a8ecd4f76f024e47e8e6fc3c249bc468de54168b9"
+    },
+    {
+      "file": "04 Search Ensembles - AC DL CP SK.mp3",
+      "duration_seconds": 288,
+      "sha256": "9c26c20cbc564181e33e401bc30a611d371eba749483bd1f48c045d45161440c",
+      "fingerprint_sha256": "a47a8ac94f8284a9c9d77385d8d370c09d238dd71b05f983d4adfc3ccbe4dce8"
+    },
+    {
+      "file": "05 Search Ensembles - CP SK.mp3",
+      "duration_seconds": 185,
+      "sha256": "cd4949c6bf291447eb22744c677c9a8e8ca2b62afe4d8d2c152f0041cd7ad49d",
+      "fingerprint_sha256": "05c2c56a9d5c408978b48c930deefbcb3dde15a94f8c2ffe474b0ea768950955"
+    },
+    {
+      "file": "06 Search Ensembles - CP DL.mp3",
+      "duration_seconds": 152,
+      "sha256": "2e17d5466a5624e9d97210e01c3b0cb97135f37b0e5c4a757250fdea469b6c27",
+      "fingerprint_sha256": "6ba02a003a248ff65d76e26eaa61d198d42ef5289c850a6a2d8c43dd24ead1e3"
+    },
+    {
+      "file": "07 Search Ensembles - CH CP.mp3",
+      "duration_seconds": 138,
+      "sha256": "4c787d53a0929fa131853368cab3cf4cf44964322fe1374c72dec960cddf86ac",
+      "fingerprint_sha256": "8cd1de529b355772708adf2b61ce0a020424532b45ad869bc9b4eda2a367dd91"
+    },
+    {
+      "file": "08 Search Ensembles - DL EL PL.mp3",
+      "duration_seconds": 793,
+      "sha256": "6089e99a36aad21de59e52fd4bb48a36a8376e20c98673eec866e9db6a3602d7",
+      "fingerprint_sha256": "95eb34be3a0c9558ef74ac7baf436ef2bf9d06744b3e1871bce5a439f9251ec6"
+    },
+    {
+      "file": "09 Search Ensembles - JH MN.mp3",
+      "duration_seconds": 130,
+      "sha256": "fcf5a5a33decfd048d563a6e993816afaff8188ffa1218ba5a11b1ec049c5383",
+      "fingerprint_sha256": "60cb2e65531888e5c411e627cb6b0e286d20579b6be4e2dce45705670d6bab01"
+    },
+    {
+      "file": "10 Search Ensembles - MN.mp3",
+      "duration_seconds": 973,
+      "sha256": "fb3420e6e988ad490d7b3088af8b5a0a1081e9d453a9cfd3f2860b411728d8bd",
+      "fingerprint_sha256": "6bf78e071d7ab1f326ea0e1546156ef699702c259315b719b8c2cc4694bb9329"
+    }
+  ],
+  "archived_at": "2026-12-30T23:54:05Z",
+  "metadata": {
+    "title": "Prescient / Legend",
+    "artist": "Search Ensembles",
+    "creators": [
+      "Search Ensembles"
+    ],
+    "year": "2019",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 3355,
+    "duration_human": "00:55:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Search Ensembles - CP DL EL MR",
+      "02 Search Ensembles - DL MH MN",
+      "03 Search Ensembles - DL JT",
+      "04 Search Ensembles - AC DL CP SK",
+      "05 Search Ensembles - CP SK",
+      "06 Search Ensembles - CP DL",
+      "07 Search Ensembles - CH CP",
+      "08 Search Ensembles - DL EL PL",
+      "09 Search Ensembles - JH MN",
+      "10 Search Ensembles - MN"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jrsmulf1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/prescient-legend_2b8736ba7345"
+    }
+  }
+}

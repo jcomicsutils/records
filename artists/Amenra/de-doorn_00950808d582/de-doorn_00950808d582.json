@@ -1,0 +1,67 @@
+{
+  "id": "de-doorn_00950808d582",
+  "fingerprint": "00950808d582231a5a7650638e63740795ccca79c10a932df6c851aff56e6db8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Ogentroost.flac",
+      "duration_seconds": 601,
+      "sha256": "9caf86813883f5c383a6fdf4c67112c4179154464483f87996315df5f21491da",
+      "fingerprint_sha256": "dce034299e60994257eb7df26a29eb33713e85b6d2efc4a46dccd94f55b94d89"
+    },
+    {
+      "file": "02 Amenra - De Dood in Bloei.flac",
+      "duration_seconds": 279,
+      "sha256": "7db854714f516926b85318ab37eba39308cd234029ecdebb1f93b72ea42e16c5",
+      "fingerprint_sha256": "4ea464b53f94cfb0dacb9927052f28d02d781e39e528ae2cb09685b3f685017f"
+    },
+    {
+      "file": "03 Amenra - De Evenmens.flac",
+      "duration_seconds": 482,
+      "sha256": "6f83d23b6e2368e760cfbdd0d30f9a4948e70b51550f59c9b4549fa0c0d9e987",
+      "fingerprint_sha256": "ad146634b4b2b48940650a08adc382e4eefc4e5770422d719b99192f1490e916"
+    },
+    {
+      "file": "04 Amenra - Het Gloren.flac",
+      "duration_seconds": 691,
+      "sha256": "9516ae7ec2e449dcd483b37f6f10d8c3d7110b6b8af546d281559ced162032fe",
+      "fingerprint_sha256": "2e08622198956f81f0b94a76a67d7f16768b23d942f7585b48ccd4d37e1933ea"
+    },
+    {
+      "file": "05 Amenra - Voor Immer.flac",
+      "duration_seconds": 762,
+      "sha256": "0bf302c7edb85ce3bf912e66fb8f1c3adb4514ac2f2aaaae091b4a895d24112d",
+      "fingerprint_sha256": "94f6febcbec81022d432377cccc3036d30ff669fd4126a3ab24a3d3155223b49"
+    }
+  ],
+  "archived_at": "2026-12-31T16:07:21Z",
+  "metadata": {
+    "title": "De doorn",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2815,
+    "duration_human": "00:46:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Amenra - Ogentroost",
+      "02 Amenra - De Dood in Bloei",
+      "03 Amenra - De Evenmens",
+      "04 Amenra - Het Gloren",
+      "05 Amenra - Voor Immer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zxihhcj9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/de-doorn_00950808d582"
+    }
+  }
+}

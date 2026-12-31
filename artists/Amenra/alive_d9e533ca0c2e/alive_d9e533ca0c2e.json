@@ -1,0 +1,102 @@
+{
+  "id": "alive_d9e533ca0c2e",
+  "fingerprint": "d9e533ca0c2e9236054cf1c01278719152af048ab0e979e124071cda51892e3a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Dying of the Light.flac",
+      "duration_seconds": 239,
+      "sha256": "855204d1fa479ebe61ec0efded287d55d2eadd86ae4c9356b5742a036d19b417",
+      "fingerprint_sha256": "9b65ebff8790fa49f425dd391632bcfcdbf5b3d52fbadc20672da1cd25d990cd"
+    },
+    {
+      "file": "02 Amenra - Wear My Crown.flac",
+      "duration_seconds": 233,
+      "sha256": "ea844380c7126083e2d8e62bbca8dd3e0961d71d29ec61250c03b109712bd7fc",
+      "fingerprint_sha256": "5bad766eabcf7f1e83275104785b808b9532d99e85e6e011e1a32a6b2411611b"
+    },
+    {
+      "file": "03 Amenra - To Go On. And Live With. Out.flac",
+      "duration_seconds": 366,
+      "sha256": "93db5c13c481379593a9eff33cb49bb3d5e6268d769ee8ea4313f2a52096b03d",
+      "fingerprint_sha256": "94f0439b5923a117caa8ac871b7b79b4c8d7347a2f41c35eb5c8a318e9cb560a"
+    },
+    {
+      "file": "04 Amenra - Parabol.flac",
+      "duration_seconds": 228,
+      "sha256": "297e23483a77b07406084ae8baa29e77d8f934bbeb4d8dc03e2b8886b40d878d",
+      "fingerprint_sha256": "1a51539a9abad9ca4c6a69c193ece19e5de94fc9d05b0a9ed3946f7a70c7c537"
+    },
+    {
+      "file": "05 Amenra - Buiten Datum.flac",
+      "duration_seconds": 420,
+      "sha256": "39609f7e0ec29dff3ef901fa1c54ab60df286e0f3fe673fbbb177a9c0e2ac5b3",
+      "fingerprint_sha256": "f8662320a218dedd5dc96a91ba4ad46a33fa1c83cb1fb711b0c2ab5e8cd5cb99"
+    },
+    {
+      "file": "06 Amenra - The Longest Night.flac",
+      "duration_seconds": 308,
+      "sha256": "211036f72b60598cba1e80bf7bc2b661104285a210df1d2989cf0dd95913ebae",
+      "fingerprint_sha256": "76a5d10a6716111314a0ea1770c85ed8b0126db4438834d16d98c10db0757f7d"
+    },
+    {
+      "file": "07 Amenra - September.flac",
+      "duration_seconds": 122,
+      "sha256": "f318492b9d5167e90dd57c96bd542cc17f85f3d04d4b238713cc52adf59e3eac",
+      "fingerprint_sha256": "da3e8a0c60b0d5894a73c756e4566a279fa6e32bdfa82f999c44d77203583ab5"
+    },
+    {
+      "file": "08 Amenra - Aorte.flac",
+      "duration_seconds": 299,
+      "sha256": "27f9c165837cfb5a8002cdef24573ae48aff3be4a958f667ff40e8969b9dcc25",
+      "fingerprint_sha256": "74260d4690f2fe8dee70eccf086c1ca2013d58ef0316078800cde8f3696769c8"
+    },
+    {
+      "file": "09 Amenra - Razoreater.flac",
+      "duration_seconds": 472,
+      "sha256": "9a93dec0ae75c58f9187c1fa4b3bb669ba3a40ea40b3d29babb8b403dc4b2fa8",
+      "fingerprint_sha256": "f2e90b0c3ed09538b1c0f381c2b5718deb0540ac34dd533078cbb96b972fcb5c"
+    },
+    {
+      "file": "10 Amenra - Het Dorp.flac",
+      "duration_seconds": 231,
+      "sha256": "a0d9670a6d12d7c3ae8fb21fb4ee3172b0632881503e9bb599bb6a50e4d2d6d2",
+      "fingerprint_sha256": "dc365f45a483857a9dd40c188e9f2635846a339b46f94b10fad9f39737082788"
+    }
+  ],
+  "archived_at": "2026-12-31T15:37:01Z",
+  "metadata": {
+    "title": "Alive",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 2918,
+    "duration_human": "00:48:38",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Dying of the Light",
+      "02 Amenra - Wear My Crown",
+      "03 Amenra - To Go On.: And Live With. Out",
+      "04 Amenra - Parabol",
+      "05 Amenra - Buiten Datum",
+      "06 Amenra - The Longest Night",
+      "07 Amenra - September",
+      "08 Amenra - Aorte",
+      "09 Amenra - Razoreater",
+      "10 Amenra - Het Dorp"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/750dwnye.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/alive_d9e533ca0c2e"
+    }
+  }
+}

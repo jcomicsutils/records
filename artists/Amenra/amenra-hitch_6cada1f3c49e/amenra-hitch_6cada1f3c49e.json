@@ -1,0 +1,47 @@
+{
+  "id": "amenra-hitch_6cada1f3c49e",
+  "fingerprint": "6cada1f3c49ebfa7f616a38746d0d5525e88b4d6afef273340899f1292e0539c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Razoreater.mp3",
+      "duration_seconds": 342,
+      "sha256": "8cec17b1b9bd0b24fb4c3ef1963c6581259b3be210b36dcf73c916b61592754e",
+      "fingerprint_sha256": "931b203456ff682976d9349482efe04b895d2633d97786297754c3ed485ec3df"
+    },
+    {
+      "file": "02 Hitch - Slavonski Brod.mp3",
+      "duration_seconds": 236,
+      "sha256": "5be87a839904b5c710ba2ef4690004d394954c398d1ed6b2d9505f242529eda1",
+      "fingerprint_sha256": "dd696573ec142162447b8c39a310f09055b42a032a8a9adf6bf5ed96f41889f3"
+    }
+  ],
+  "archived_at": "2026-12-31T15:46:38Z",
+  "metadata": {
+    "title": "Amenra / Hitch",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Hitch"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 577,
+    "duration_human": "00:09:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Razoreater",
+      "02 Hitch - Slavonski Brod"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/735pjesc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amenra-hitch_6cada1f3c49e"
+    }
+  }
+}
