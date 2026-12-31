@@ -1,5 +1,7 @@
 # Amenra — Mass III (2017)
 
+![Cover](https://archive.org/download/mass-iii_bd6cf337d555/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/6awadnyo.tar)
+- [Archive.org](https://archive.org/details/mass-iii_bd6cf337d555)
 
 ## Tracklist
 
