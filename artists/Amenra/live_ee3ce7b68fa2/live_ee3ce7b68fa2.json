@@ -1,0 +1,88 @@
+{
+  "id": "live_ee3ce7b68fa2",
+  "fingerprint": "ee3ce7b68fa2daf00ce02533aed08ec9951d5d09c7f05fb136128912d99e9eef",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Dodenakker - Nemelendelle.flac",
+      "duration_seconds": 606,
+      "sha256": "7b42db78fa5858b80cedfa3fc18ece9aaedab6312be51c7fa8c8e2049ef35dac",
+      "fingerprint_sha256": "9c16d2c656d46d857cd3f03e6a4f6b046f66ce14360dd581faae7653a0009568"
+    },
+    {
+      "file": "02 Amenra - Your Shapeless Pain.flac",
+      "duration_seconds": 698,
+      "sha256": "1ec2115c65a05a6c52485bd37572eb2c7c073058f10082cbc2d390b5a1206bfb",
+      "fingerprint_sha256": "3d6e7c34f43da2502c1e28bc863838cfe721b36d0b3700292102423c791e771a"
+    },
+    {
+      "file": "03 Amenra - Aorte-Ritual.flac",
+      "duration_seconds": 900,
+      "sha256": "6e9450eae22d78ab8453668f156cc65b386575005e1b28813c62e029459e6097",
+      "fingerprint_sha256": "0db7b06b9bda067f9d4d06f786b8bf4472977b627f3c0caf4b1b23c0ad20e10e"
+    },
+    {
+      "file": "04 Amenra - Thurifer.flac",
+      "duration_seconds": 398,
+      "sha256": "e7e90e8bc42c1e25c429f9de1235641b6b06f9bc301ca65eefced2efa3f4e0b4",
+      "fingerprint_sha256": "fcbc6b59559fbcbbcb5d64e625d5e1ee28b33151869c634b18a93bbf43118135"
+    },
+    {
+      "file": "05 Amenra - Silver Needle Golden Nail.flac",
+      "duration_seconds": 498,
+      "sha256": "93f8b21dfc7d1158e883c69b960c900d377e1ab74d1cf6e96a0f956b953a46cc",
+      "fingerprint_sha256": "79bd53af09733731b7334c468a93ccf4c79e193916df3f6cc8380d4675ad8738"
+    },
+    {
+      "file": "06 Amenra - Razoreater.flac",
+      "duration_seconds": 389,
+      "sha256": "a8c059328a015f23aade459b1f25c68cb648050d5e9a658bdfeb4202c907ffb1",
+      "fingerprint_sha256": "e9584fa2e27914e0f09f05386690c1d313f02ee8bb91d772af502c5288a62cc6"
+    },
+    {
+      "file": "07 Amenra - Nemelendelle.flac",
+      "duration_seconds": 364,
+      "sha256": "cf1133b9fcaf202c825075329359838011a8857bc15deb7a12fdc8aa631ff0f0",
+      "fingerprint_sha256": "32183af8412fe068fb118bf32f02ac76d4be7c6de012c623d17059ad11387cb3"
+    },
+    {
+      "file": "08 Amenra - Am Kreuz.flac",
+      "duration_seconds": 420,
+      "sha256": "3bf58a5274b89d1571c9164e1d4304b15bba8d04cc32496d65c90c32702fba4c",
+      "fingerprint_sha256": "0f729b9b5ddb5d6fc4f84e894d5bb600cdb486c9fe917f1083bb9bd838bb37ea"
+    }
+  ],
+  "archived_at": "2026-12-31T17:07:37Z",
+  "metadata": {
+    "title": "Live",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 4273,
+    "duration_human": "01:11:13",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Dodenakker - Nemelendelle",
+      "02 Amenra - Your Shapeless Pain",
+      "03 Amenra - Aorte-Ritual",
+      "04 Amenra - Thurifer",
+      "05 Amenra - Silver Needle Golden Nail",
+      "06 Amenra - Razoreater",
+      "07 Amenra - Nemelendelle",
+      "08 Amenra - Am Kreuz"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mhzyl6xd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live_ee3ce7b68fa2"
+    }
+  }
+}
