@@ -1,0 +1,39 @@
+{
+  "id": "eglise-saint-merri_6d11982b3c1a",
+  "fingerprint": "6d11982b3c1adf5546dbf81258a629222321b289a8f34ef73188077dab70a326",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - [Untitled].flac",
+      "duration_seconds": 2021,
+      "sha256": "34c2aaa9964f0f2565e751d231eeaa3e3f13ba1411a5bd640b3688e799f7d114",
+      "fingerprint_sha256": "6d11982b3c1adf5546dbf81258a629222321b289a8f34ef73188077dab70a326"
+    }
+  ],
+  "archived_at": "2026-12-31T20:16:21Z",
+  "metadata": {
+    "title": "Eglise Saint Merri",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2020,
+    "duration_human": "00:33:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - [Untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5g0u2qgt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/eglise-saint-merri_6d11982b3c1a"
+    }
+  }
+}
