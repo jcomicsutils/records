@@ -1,0 +1,74 @@
+{
+  "id": "balayes-de-la-main-du-hasard_8e9b44dbcaa7",
+  "fingerprint": "8e9b44dbcaa7c17aa5ee80762b0796194e7e89ffe40b85ebd8021c9790d78b8c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - La solitude derrière soi.flac",
+      "duration_seconds": 211,
+      "sha256": "0c5d69581c393b01942433d0f74a430a4b4a23254f893cd40bab3c850fe33d2b",
+      "fingerprint_sha256": "9cd68698ab2a7aecd6e6bee2f08cc48dd7f3937fa84ba6f9b5de5553ab695322"
+    },
+    {
+      "file": "02 Elodie - Dans l'air assombri.flac",
+      "duration_seconds": 264,
+      "sha256": "dda7ac5eae321cdaa63d402ec262bf21e5bcc4413ee0016589a5bafbcab083b9",
+      "fingerprint_sha256": "9b2f8a645fab826031b7e996dc1a2cedaa61866fa85699afb518c9384cbea026"
+    },
+    {
+      "file": "03 Elodie - Tombé du nuage d'or.flac",
+      "duration_seconds": 323,
+      "sha256": "e3f59c64a56128419ccaddf4f8424d7644d59e59f6ae75a6a5f62399c8e9193b",
+      "fingerprint_sha256": "3bc1676165d2e803e09ca275ea98e690130d8e1c22ac7a2f6cfe480e84d1c579"
+    },
+    {
+      "file": "04 Elodie - Les ombres parmi les arbres.flac",
+      "duration_seconds": 111,
+      "sha256": "f523a7d89962716dae365c4b507a4691063fddf0df77993de1b206c597a1e4d4",
+      "fingerprint_sha256": "5302281d1c5da0346f3adb2c54069a4b1fd02ff234d95a7fb6cb217c3a76b088"
+    },
+    {
+      "file": "05 Elodie - Une ronde.flac",
+      "duration_seconds": 348,
+      "sha256": "4abbf2155f1bc5672ad352e974d35969fbcb49a986ca14167be8e5805293b2d7",
+      "fingerprint_sha256": "5affc4125c0a80d90b14b3d0c1ce1e16a7652b165fd9c2a3b6cf783aa6f8af58"
+    },
+    {
+      "file": "06 Elodie - Le voile des années.flac",
+      "duration_seconds": 391,
+      "sha256": "3772df7092d48fa47980d4ea0c9f3e63419a1d94103ef1d8f4ea5dbb19564200",
+      "fingerprint_sha256": "a61452171ea909cbd87a117e907cfcd8780845b358ffab274c6030b5e88c473f"
+    }
+  ],
+  "archived_at": "2026-12-31T20:07:38Z",
+  "metadata": {
+    "title": "Balayes de la main du hasard",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 1647,
+    "duration_human": "00:27:27",
+    "sampling_rate": "48kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - La solitude derrière soi",
+      "02 Elodie - Dans l'air assombri",
+      "03 Elodie - Tombé du nuage d'or",
+      "04 Elodie - Les ombres parmi les arbres",
+      "05 Elodie - Une ronde",
+      "06 Elodie - Le voile des années"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s7mwfxds.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/balayes-de-la-main-du-hasard_8e9b44dbcaa7"
+    }
+  }
+}
