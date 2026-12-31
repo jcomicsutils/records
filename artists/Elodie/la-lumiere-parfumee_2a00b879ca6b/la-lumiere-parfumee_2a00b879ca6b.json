@@ -1,0 +1,85 @@
+{
+  "id": "la-lumiere-parfumee_2a00b879ca6b",
+  "fingerprint": "2a00b879ca6b856a02e955ee3d20b698aa34867d64cd837eab79f6a53931e28a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Aubade.flac",
+      "duration_seconds": 337,
+      "sha256": "db0eaaf2fd28040c3383cfc829e0600be24505806f2cd3698fc210e7927aa2ca",
+      "fingerprint_sha256": "d4b7a05864dba7149056ebead142dac40594f1bc208f57c409b97f10bee10fab"
+    },
+    {
+      "file": "02 Elodie - La boîte aux souvenirs.flac",
+      "duration_seconds": 195,
+      "sha256": "c923f00d99987de4bb7055191b46c9ad81cefed95bc94208a9c5556065dfc90c",
+      "fingerprint_sha256": "c68a6927808f61b91a5df32c52faf2be8b0fd237c724bd6ebc8b7e5f10a80725"
+    },
+    {
+      "file": "03 Elodie - Ame pâle.flac",
+      "duration_seconds": 240,
+      "sha256": "221cfab79504ba79e7ba9388b9f7fb005b9c9e997c2760b22ac087ae1a6da79e",
+      "fingerprint_sha256": "69e4e32f06fae6c48c0e4bbe22adf104916af26ccf273e62e2372a2bb78334af"
+    },
+    {
+      "file": "04 Elodie - Mirage.flac",
+      "duration_seconds": 402,
+      "sha256": "a1957650257c18fafe92c99e8b22c59aa9cbf7855d233bd815813f92f9b73320",
+      "fingerprint_sha256": "835d05d07064d7acaf4147f922f125a323cb4d1e2c16ee413cfe7e00276d54a3"
+    },
+    {
+      "file": "05 Elodie - Rayons irisés.flac",
+      "duration_seconds": 261,
+      "sha256": "2b6bf0024e07fc8f6038d8592ed966ebd79524e4ab0b4e1b3309b2d076880b86",
+      "fingerprint_sha256": "2fbaf43964273223b7ddbfae2ac01144f96c7e0c19c4bc715b8e3ca9a3ff2e94"
+    },
+    {
+      "file": "06 Elodie - La voix du lac.flac",
+      "duration_seconds": 314,
+      "sha256": "94b8aa58275ceddc4c37a6c38985ecf7feafc744a18f7161af5fae3fa0e62ef4",
+      "fingerprint_sha256": "1520c0f2f37b4f8682836095a03cbf0330d9f23395db4ef1aebd3833ad2d9e6b"
+    },
+    {
+      "file": "07 Elodie - Arcade oblique.flac",
+      "duration_seconds": 246,
+      "sha256": "9752bc05c2e90a2769a982ff71dc08d249222aa4096b39390089578ec0fded1a",
+      "fingerprint_sha256": "b6628437afcfc7a608040bcb3d94e3a630e565cc6600ba169c681aa7f5d1b7a6"
+    },
+    {
+      "file": "08 Elodie - Souffle de cendres.flac",
+      "duration_seconds": 444,
+      "sha256": "00b22de3ada4f76ad182d7395e76da53453fc110ffc2a33b5f00171cf9e2bcf0",
+      "fingerprint_sha256": "7384e1bea0842dee67f7f94a4e09c30af28653578c4313798efdf2c051e958cc"
+    }
+  ],
+  "archived_at": "2026-12-31T20:23:03Z",
+  "metadata": {
+    "title": "La lumiere parfumee",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2441,
+    "duration_human": "00:40:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Aubade",
+      "02 Elodie - La boîte aux souvenirs",
+      "03 Elodie - Ame pâle",
+      "04 Elodie - Mirage",
+      "05 Elodie - Rayons irisés",
+      "06 Elodie - La voix du lac",
+      "07 Elodie - Arcade oblique",
+      "08 Elodie - Souffle de cendres"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7ig0ozsu.tar"
+    }
+  }
+}
