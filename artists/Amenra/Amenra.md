@@ -9,6 +9,7 @@
 | [Amenra / The Black Heart Rebellion *(with The Black Heart Rebellion)*](amenra-the-black-heart-rebellion_8be2b3d5a38b/amenra-the-black-heart-rebellion_8be2b3d5a38b.md) | 2011 | FLAC | 00:14:41 | [Pomf](https://pomf2.lain.la/f/06jlv8fs.tar) [IA](https://archive.org/details/amenra-the-black-heart-rebellion_8be2b3d5a38b) |
 | [Amenra / Hive Destruction *(with Hive Destruction)*](amenra-hive-destruction_7e26d46a5c0f/amenra-hive-destruction_7e26d46a5c0f.md) | 2011 | MP3 | 00:22:30 | [Pomf](https://pomf2.lain.la/f/4r8np25s.tar) [IA](https://archive.org/details/amenra-hive-destruction_7e26d46a5c0f) |
 | [Live](live_ee3ce7b68fa2/live_ee3ce7b68fa2.md) | 2012 | FLAC | 01:11:13 | [Pomf](https://pomf2.lain.la/f/mhzyl6xd.tar) [IA](https://archive.org/details/live_ee3ce7b68fa2) |
+| [Mass V](mass-v_addfa850cb06/mass-v_addfa850cb06.md) | 2012 | FLAC | 00:40:39 | [Pomf](https://pomf2.lain.la/f/0opdd6u8.tar) [IA](https://archive.org/details/mass-v_addfa850cb06) |
 | [Amenra / Hessian *(with Hessian)*](amenra-hessian_51697bb78619/amenra-hessian_51697bb78619.md) | 2012 | MP3 | 00:10:49 | [Pomf](https://pomf2.lain.la/f/t88bnj9h.tar) [IA](https://archive.org/details/amenra-hessian_51697bb78619) |
 | [Mass II](mass-ii_fa3e29a3db13/mass-ii_fa3e29a3db13.md) | 2013 | FLAC | 00:32:37 | [Pomf](https://pomf2.lain.la/f/xlkrwgh0.tar) [IA](https://archive.org/details/mass-ii_fa3e29a3db13) |
 | [Mass IIII](mass-iiii_470f377437bb/mass-iiii_470f377437bb.md) | 2013 | FLAC | 00:52:51 | [Pomf](https://pomf2.lain.la/f/hep4747u.tar) [IA](https://archive.org/details/mass-iiii_470f377437bb) |

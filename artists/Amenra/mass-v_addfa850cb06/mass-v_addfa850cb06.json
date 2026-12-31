@@ -1,0 +1,67 @@
+{
+  "id": "mass-v_addfa850cb06",
+  "fingerprint": "addfa850cb065d021446046031edda3ef081a4243aab771e1bd5af0855712c21",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Amenra - Dearborn and Buried.flac",
+      "duration_seconds": 552,
+      "sha256": "75c42d934534d014df9711593902f40ea3ce7701201235a8dc4a6db493595002",
+      "fingerprint_sha256": "92830f10e70c96f59474f1d1cf7d7d6141bc91e752e14fb55595c3ea9cf79955"
+    },
+    {
+      "file": "1-02 Amenra - Boden.flac",
+      "duration_seconds": 553,
+      "sha256": "d9f6c5a26212edcdb3ed39b6b3f71e7b3e51d9b33ecc544ca2b06e61026ee6ca",
+      "fingerprint_sha256": "45f1abdefcee0ff0f1268ddfdf4489e00ba154725786f77e3592ca4aeecb3aa8"
+    },
+    {
+      "file": "1-03 Amenra - A mon âme.flac",
+      "duration_seconds": 629,
+      "sha256": "71da7ef4d2007dcb0c2ff931c624f495bf28d6214722ed7ae126c79375acdb17",
+      "fingerprint_sha256": "c2cbea630ff0206ad167c5fba09d6250f95e3b0994554272c4cf9e456e9fc46c"
+    },
+    {
+      "file": "2-01 Amenra - Memoire.flac",
+      "duration_seconds": 208,
+      "sha256": "b653db40ecccf1eb91e191c4fa0e3a40ac67010c729ac2fd965496e8a398eab3",
+      "fingerprint_sha256": "8203aa540cb327abb7e2b8d6f071e0c472a75cd9a2e8f748bb9b93511beba5a7"
+    },
+    {
+      "file": "2-02 Amenra - Nowena 9.10.flac",
+      "duration_seconds": 498,
+      "sha256": "b671a7fe1276c8d393d0b5e0edb0cd79ee9b24b6ad3d2566c3118d843f4fb0ca",
+      "fingerprint_sha256": "0e7ee3a271f9aa65df9cb9c614242e905a798cf18336e7ba026fdfa930208278"
+    }
+  ],
+  "archived_at": "2026-12-31T18:56:47Z",
+  "metadata": {
+    "title": "Mass V",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2012",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2439,
+    "duration_human": "00:40:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Amenra - Dearborn and Buried",
+      "1-02 Amenra - Boden",
+      "1-03 Amenra - A mon âme",
+      "2-01 Amenra - Memoire",
+      "2-02 Amenra - Nowena 9.10"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0opdd6u8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mass-v_addfa850cb06"
+    }
+  }
+}
