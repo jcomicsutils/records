@@ -1,0 +1,67 @@
+{
+  "id": "mass-ii_fa3e29a3db13",
+  "fingerprint": "fa3e29a3db133ead0e9c826f028883b20a4cb98c60aabc117b6fe38c9e55cbaa",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - From Birth to Grave. From Shadow to Light.flac",
+      "duration_seconds": 344,
+      "sha256": "762a1b773c19272bfaca22ba004d5ba4568cdb790005dd4ddfb8c14db1965621",
+      "fingerprint_sha256": "871a36650a9aae6dc335789d60913287c7e9ea4e403dde61938901d760e21c32"
+    },
+    {
+      "file": "02 Amenra - A Promise to Make.flac",
+      "duration_seconds": 259,
+      "sha256": "89b70f96955a5850ed9be6b1f414442a9911db90606b44bfd5c2f360cdbb232e",
+      "fingerprint_sha256": "48f80c17660dc205a86df2b86a71965df7e2e0afb247cd434ebf0730729d7890"
+    },
+    {
+      "file": "03 Amenra - Offerande.flac",
+      "duration_seconds": 238,
+      "sha256": "dd176d2a07c5e0e59dd3676c3009d479b0ddc36f4807cf2694a6c4108cb2be0b",
+      "fingerprint_sha256": "7bc784d412201b0af55c16710020dada5ecfb96704cff6626e1e7bc3c95a4d31"
+    },
+    {
+      "file": "04 Amenra - Ritual I.flac",
+      "duration_seconds": 482,
+      "sha256": "7ffa3883a516cdccada8e461d7c005124a6c354a336c2c3b7e236c8828795f7c",
+      "fingerprint_sha256": "0bb1e2d3bd463dc06a7c914a4fe474856ae39697530134392e72b803a1882be2"
+    },
+    {
+      "file": "05 Amenra - Ritual II.flac",
+      "duration_seconds": 634,
+      "sha256": "5245950cc82bebd899ce90de11ce61a4f2adfe76c4c7c6f65397a266e9a1c4a8",
+      "fingerprint_sha256": "0c8800cbd0b8bf42f6fe55317879a907a9dd470257dd455fedfbf8a62fc91937"
+    }
+  ],
+  "archived_at": "2026-12-31T17:39:19Z",
+  "metadata": {
+    "title": "Mass II",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1957,
+    "duration_human": "00:32:37",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Amenra - From Birth to Grave. From Shadow to Light",
+      "02 Amenra - A Promise to Make",
+      "03 Amenra - Offerande",
+      "04 Amenra - Ritual I",
+      "05 Amenra - Ritual II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xlkrwgh0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mass-ii_fa3e29a3db13"
+    }
+  }
+}
