@@ -1,0 +1,47 @@
+{
+  "id": "nachtschade-bohr_683fa9fd3916",
+  "fingerprint": "683fa9fd3916cc2c29c59022bc8d4f46b2d6eac6cb38d7164d0e2877acd1c8ab",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Nachtschade.mp3",
+      "duration_seconds": 440,
+      "sha256": "137890785fd71b8178ff3780f35e74f70e14c60bd730668d76659c69129d2cb8",
+      "fingerprint_sha256": "527d8a5f4405f41b15aeccca20924b0ebe14e702a46903b72c8285447035f290"
+    },
+    {
+      "file": "02 Raketkanon - Bohr.mp3",
+      "duration_seconds": 332,
+      "sha256": "cf26c2d03a940b29773057f4353e6b89cabc786fdbec23129b4197da07608fb0",
+      "fingerprint_sha256": "79b34de24618d01438a8f3fdd24ce19af0bc04ecdfbddfb39a54910c8fac3b95"
+    }
+  ],
+  "archived_at": "2026-12-31T19:10:36Z",
+  "metadata": {
+    "title": "Nachtschade / Bohr",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra",
+      "Raketkanon"
+    ],
+    "year": "2017",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 772,
+    "duration_human": "00:12:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Amenra - Nachtschade",
+      "02 Raketkanon - Bohr"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/omcm0si3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nachtschade-bohr_683fa9fd3916"
+    }
+  }
+}

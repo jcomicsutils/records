@@ -17,6 +17,7 @@
 | [Amenra / VVONDS *(with VVONDS)*](amenra-vvonds_44b41627351a/amenra-vvonds_44b41627351a.md) | 2014 | MP3 | 00:23:09 | [Pomf](https://pomf2.lain.la/f/kna9y99u.tar) [IA](https://archive.org/details/amenra-vvonds_44b41627351a) |
 | [De messe / De metanoia](de-messe-de-metanoia_3aefb9a7f734/de-messe-de-metanoia_3aefb9a7f734.md) | 2015 | FLAC | 00:30:22 | [Pomf](https://pomf2.lain.la/f/xqm9vgwx.tar) [IA](https://archive.org/details/de-messe-de-metanoia_3aefb9a7f734) |
 | [Live II](live-ii_3c520a674e6c/live-ii_3c520a674e6c.md) | 2015 | FLAC | 01:20:29 | [Pomf](https://pomf2.lain.la/f/sedgkcvb.tar) [IA](https://archive.org/details/live-ii_3c520a674e6c) |
+| [Nachtschade / Bohr *(with Raketkanon)*](nachtschade-bohr_683fa9fd3916/nachtschade-bohr_683fa9fd3916.md) | 2017 | MP3 | 00:12:52 | [Pomf](https://pomf2.lain.la/f/omcm0si3.tar) [IA](https://archive.org/details/nachtschade-bohr_683fa9fd3916) |
 | [Mass VI](mass-vi_517ff59190d5/mass-vi_517ff59190d5.md) | 2017 | FLAC | 00:57:14 | [Pomf](https://pomf2.lain.la/f/d4p8pqqq.tar) |
 | [Mass III](mass-iii_bd6cf337d555/mass-iii_bd6cf337d555.md) | 2017 | FLAC | 00:46:24 | [Pomf](https://pomf2.lain.la/f/6awadnyo.tar) [IA](https://archive.org/details/mass-iii_bd6cf337d555) |
 | [Alive](alive_d9e533ca0c2e/alive_d9e533ca0c2e.md) | 2017 | FLAC | 00:48:38 | [Pomf](https://pomf2.lain.la/f/750dwnye.tar) [IA](https://archive.org/details/alive_d9e533ca0c2e) |

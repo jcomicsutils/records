@@ -586,6 +586,7 @@
 - [R](R/R.md)
 - [Raamma](Raamma/Raamma.md)
 - [Rabit](Rabit/Rabit.md)
+- [Raketkanon](Raketkanon/Raketkanon.md)
 - [Rave Exorcist](Rave-Exorcist/Rave-Exorcist.md)
 - [Raw Sun Of Endless Dust Valley](Raw-Sun-Of-Endless-Dust-Valley/Raw-Sun-Of-Endless-Dust-Valley.md)
 - [RDKPL](RDKPL/RDKPL.md)
