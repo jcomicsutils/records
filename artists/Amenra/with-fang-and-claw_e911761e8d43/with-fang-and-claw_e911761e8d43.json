@@ -1,0 +1,46 @@
+{
+  "id": "with-fang-and-claw_e911761e8d43",
+  "fingerprint": "e911761e8d43d654ba3534ba7ac7c1ce2f4c86bc36a985a63dd3f5f5cf7491b7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Forlorn.flac",
+      "duration_seconds": 480,
+      "sha256": "76b4f8d3497f3723b48d5f7344beb561d510589d7e1814bd7677e09f95423c2d",
+      "fingerprint_sha256": "d050743dcfe64c14de53be80c81183967492cf41b9834611a562ebe16c664b64"
+    },
+    {
+      "file": "02 Amenra - Salve Mater.flac",
+      "duration_seconds": 353,
+      "sha256": "2fb6bfe7414abf31ccb782326cf980b0a8ef840ae626e34b4f8b502a58d6b847",
+      "fingerprint_sha256": "892cb2f97f7fc15faaa66e3dbd830aa362adab8b81c1fcfbac8c01fdc8406dd1"
+    }
+  ],
+  "archived_at": "2026-12-31T19:54:19Z",
+  "metadata": {
+    "title": "With Fang and Claw",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 833,
+    "duration_human": "00:13:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Amenra - Forlorn",
+      "02 Amenra - Salve Mater"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/h6h16vyn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/with-fang-and-claw_e911761e8d43"
+    }
+  }
+}

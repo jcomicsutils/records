@@ -35,3 +35,4 @@
 | [Skunk](skunk_f4af53c17444/skunk_f4af53c17444.md) | 2024 | FLAC | 00:23:50 | [Pomf](https://pomf2.lain.la/f/vhlvdv1x.tar) [IA](https://archive.org/details/skunk_f4af53c17444) |
 | [Live at Rock Werchter 2023](live-at-rock-werchter-2023_0dc7212f628e/live-at-rock-werchter-2023_0dc7212f628e.md) | 2024 | MP3 | 00:52:09 | [Pomf](https://pomf2.lain.la/f/vx0gag8n.tar) [IA](https://archive.org/details/live-at-rock-werchter-2023_0dc7212f628e) |
 | [De toorn](de-toorn_853fa817f933/de-toorn_853fa817f933.md) | 2025 | FLAC | 00:25:43 | [Pomf](https://pomf2.lain.la/f/4n7g6ova.tar) [IA](https://archive.org/details/de-toorn_853fa817f933) |
+| [With Fang and Claw](with-fang-and-claw_e911761e8d43/with-fang-and-claw_e911761e8d43.md) | 2025 | FLAC | 00:13:53 | [Pomf](https://pomf2.lain.la/f/h6h16vyn.tar) [IA](https://archive.org/details/with-fang-and-claw_e911761e8d43) |
