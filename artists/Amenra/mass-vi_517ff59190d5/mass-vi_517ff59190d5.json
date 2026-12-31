@@ -1,0 +1,92 @@
+{
+  "id": "mass-vi_517ff59190d5",
+  "fingerprint": "517ff59190d51d222c4f9be6e265deef22419d4a8eeeec43ae7ba55d6dee0237",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Children of the Eye.flac",
+      "duration_seconds": 710,
+      "sha256": "46d415701693f3960847cd1e493485beaf06a9721460ddc4a93d961a066b1ad5",
+      "fingerprint_sha256": "5ad3115a0a1ca37b3a92d7642f1a56d416def27d028dd530828c0a89ab7a4d20"
+    },
+    {
+      "file": "02 Amenra - Edelkroone.flac",
+      "duration_seconds": 24,
+      "sha256": "8b985d6600f192ca75a3c30cfc6362e0aac9f42976fa614af059ac7f5d69592e",
+      "fingerprint_sha256": "70a1f81913be6ab400baf83606bdc0a3b5efc9bf59d335d18857a84313fbcfcb"
+    },
+    {
+      "file": "03 Amenra - Plus près de toi (Closer to You).flac",
+      "duration_seconds": 524,
+      "sha256": "d1c46a9474410e7ebd772aa757b6eac142d76f7c4adf25efc8c17faeb2da4df2",
+      "fingerprint_sha256": "91566e7abcadf77fac7fb9457b2022f54bee8d5865103faef0510a311c839e48"
+    },
+    {
+      "file": "04 Amenra - Spijt.flac",
+      "duration_seconds": 120,
+      "sha256": "b156d6462575dfa6837756180eab4d52030af1a2bb1b22f61da9ebe83f52305e",
+      "fingerprint_sha256": "41e1c9a1b122faeff3f10f97d5fea5b78809232addf17d4a5e9725031126d355"
+    },
+    {
+      "file": "05 Amenra - A Solitary Reign.flac",
+      "duration_seconds": 539,
+      "sha256": "3c5ae3d27a37c399084d53dd0eeeb1eb7ed2a41a824dbf08271c9b03dc100c6e",
+      "fingerprint_sha256": "24152de64ea03f767244e7afef020dc82591bb9a05dcbc86ee2db78077399306"
+    },
+    {
+      "file": "06 Amenra - Diaken.flac",
+      "duration_seconds": 666,
+      "sha256": "156cedb84142877f5bed76e37afc748faf34205a62065b07b22714ff27988ea6",
+      "fingerprint_sha256": "f9d3d45247984b9c87a2203bafbb8cac8015f133b7aa648d0f4a1fb1096d4d60"
+    },
+    {
+      "file": "07 Amenra - Plus Près De Toi (Acoustic Live).flac",
+      "duration_seconds": 346,
+      "sha256": "9bb27306b1d8054d817bb72f2ac89f2aeb5e0b36341816fdfd3d40455ad3fab4",
+      "fingerprint_sha256": "7347316e8da571ce304c61f849a1250524a885dd0e50c31d1053944555072760"
+    },
+    {
+      "file": "08 Amenra - A Solitary Reign (Acoustic Live).flac",
+      "duration_seconds": 240,
+      "sha256": "5a831e3944da683e1c4e953016f7e8e81694e499f2885361f0057d1c9b04e5be",
+      "fingerprint_sha256": "a025d2c64214a55b7bea3426f67d81c6b0b42c77d42fd8d9cf865390a4a8346c"
+    },
+    {
+      "file": "09 Amenra - Diaken (Acoustic Live).flac",
+      "duration_seconds": 266,
+      "sha256": "7648e63345737bf337ac9fab29636a57f471abb9ad86fd8dbf63ddc7b2a18ed4",
+      "fingerprint_sha256": "26b2721dcc693e4576a930d53948f1ad352be24082061a489d5234be6b020062"
+    }
+  ],
+  "archived_at": "2026-12-31T19:02:52Z",
+  "metadata": {
+    "title": "Mass VI",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 3434,
+    "duration_human": "00:57:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Children of the Eye",
+      "02 Amenra - Edelkroone",
+      "03 Amenra - Plus près de toi (Closer to You)",
+      "04 Amenra - Spijt",
+      "05 Amenra - A Solitary Reign",
+      "06 Amenra - Diaken",
+      "07 Amenra - Plus Près De Toi (Acoustic Live)",
+      "08 Amenra - A Solitary Reign (Acoustic Live)",
+      "09 Amenra - Diaken (Acoustic Live)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/d4p8pqqq.tar"
+    }
+  }
+}
