@@ -1,0 +1,78 @@
+{
+  "id": "mass-iiii_470f377437bb",
+  "fingerprint": "470f377437bb809236c044335665ff26b1ff37e72d0a4f57692679a6c9e754b2",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Amenra - Silver Needle Golden Nail.flac",
+      "duration_seconds": 505,
+      "sha256": "50f26e7b15c6086930c07f52d15b5e06492f6146f5342c15ec3d95f3512fc48d",
+      "fingerprint_sha256": "8f42e8a900e888926a1bf7c92b6fb3fb555ba543a65a14b778b1b51add60f16e"
+    },
+    {
+      "file": "02 Amenra - Le gardien des rêves.flac",
+      "duration_seconds": 276,
+      "sha256": "65144396730a6a2feb700e01bbbff2a9240264be1fdf877c81474851e3ad7f74",
+      "fingerprint_sha256": "1e0ce3250996cee14f66f23c14654e00ce8c4a382b53b1ddfb06d62f6a5ad038"
+    },
+    {
+      "file": "03 Amenra - De Dodenakker.flac",
+      "duration_seconds": 606,
+      "sha256": "ec3d58a138045795d960f367f2a2515dc257ad67ac994a92c0648ab5e1ab96b9",
+      "fingerprint_sha256": "8932b003ffd3a3944fc0a27995c58e1040418bc50b86651f0950321bb910bf79"
+    },
+    {
+      "file": "04 Amenra - Terziele Tottedood.flac",
+      "duration_seconds": 410,
+      "sha256": "d3211a25a63086132a5c0ab8abe98d191b524f4dfdda6b9fed6a070a974300ff",
+      "fingerprint_sha256": "7255890619b63dac057ddd004b2a6f8d1ad4b202fb8d627ccef330574fef788d"
+    },
+    {
+      "file": "05 Amenra - Razoreater.flac",
+      "duration_seconds": 422,
+      "sha256": "9f20d80a25aedcbddc90b9438d0e47ece049f74806c34b7207a97c968845aa4d",
+      "fingerprint_sha256": "2b4469089400e68050c1a6431ae3244b427d7234009adb3943a61fc9c60c6e25"
+    },
+    {
+      "file": "06 Amenra - Aorte. Nous sommes du même sang.flac",
+      "duration_seconds": 541,
+      "sha256": "7df22f504f20e5d2df33c7bfaa6e2de11cce9746502c1950d85c5667e0b17445",
+      "fingerprint_sha256": "d427905e2e997f89be5d4567e8f2e67a9aca6cbdf4f427171bc028ba5e807a4d"
+    },
+    {
+      "file": "07 Amenra - Thurifer. Et Clamor Ad Te Veniat.flac",
+      "duration_seconds": 413,
+      "sha256": "60107c6567a31cfbab2dd471b82edd6f1d3c1ac65b2423d46ec6de3cc8d0a74c",
+      "fingerprint_sha256": "9bbee9bf05d8dd213cb8b8eb73f60a44003c37e720a340bd38cdd2dea962090e"
+    }
+  ],
+  "archived_at": "2026-12-31T17:48:43Z",
+  "metadata": {
+    "title": "Mass IIII",
+    "artist": "Amenra",
+    "creators": [
+      "Amenra"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 3171,
+    "duration_human": "00:52:51",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Amenra - Silver Needle Golden Nail",
+      "02 Amenra - Le gardien des rêves",
+      "03 Amenra - De Dodenakker",
+      "04 Amenra - Terziele / Tottedood",
+      "05 Amenra - Razoreater",
+      "06 Amenra - Aorte. Nous sommes du même sang",
+      "07 Amenra - Thurifer. Et Clamor Ad Te Veniat"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hep4747u.tar"
+    }
+  }
+}
