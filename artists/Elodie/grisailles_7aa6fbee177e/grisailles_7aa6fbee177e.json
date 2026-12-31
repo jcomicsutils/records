@@ -1,0 +1,64 @@
+{
+  "id": "grisailles_7aa6fbee177e",
+  "fingerprint": "7aa6fbee177e0bd59c973b6062ab4c54e95f3ca6700c62a1a6c4c7a8e1e520fe",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Une parole muette.m4a",
+      "duration_seconds": 365,
+      "sha256": "c703cc04a81369d27645c8ba82d9a9153324c6bb8b1fdbe5f1845616432255d1",
+      "fingerprint_sha256": "f312ec58be945a5065e4b3a8438d1e944f9058905176eadf1194a6ffdb9da2f9"
+    },
+    {
+      "file": "02 Elodie - Jadis.m4a",
+      "duration_seconds": 314,
+      "sha256": "066cadb6f45c86b59106b76f1d9ff167a8e576c84012bed134e6771f38bac4ae",
+      "fingerprint_sha256": "ad634590c9fa523e23639368ccc90d099ff38656454141896bc83b00a78c39f4"
+    },
+    {
+      "file": "03 Elodie - Haleine ailée.m4a",
+      "duration_seconds": 469,
+      "sha256": "77efe86c2e86a46d86225ba54274b8966d474b1e31c894f98345c688aef32983",
+      "fingerprint_sha256": "2ea08aa52e0e611339d0ee87b86f275c1bb01a51ca842bbdb38faab246ac0649"
+    },
+    {
+      "file": "04 Elodie - Le souhait.m4a",
+      "duration_seconds": 144,
+      "sha256": "c5bd7b01393f9ee0f961978112535b5431411349795906191ecb1ca7f801f025",
+      "fingerprint_sha256": "32d552214cdf2558b23af26bd162ad0c3f81a85b8de444caf67cecce88789f46"
+    },
+    {
+      "file": "05 Elodie - En dehors de toi.m4a",
+      "duration_seconds": 1070,
+      "sha256": "2f23ffb3ff4be114db00e25c74b950780a310f13a7e96b8c2f4fade3c78398ce",
+      "fingerprint_sha256": "b2073d37a453aa059fee83ce7d11ad923eed9e9d97e488c9f128197ae820adf6"
+    }
+  ],
+  "archived_at": "2026-12-31T20:21:44Z",
+  "metadata": {
+    "title": "Grisailles",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2016",
+    "codec": "ALAC",
+    "num_tracks": 5,
+    "duration_seconds": 2361,
+    "duration_human": "00:39:21",
+    "sampling_rate": "96kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Une parole muette",
+      "02 Elodie - Jadis",
+      "03 Elodie - Haleine ailée",
+      "04 Elodie - Le souhait",
+      "05 Elodie - En dehors de toi"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/12f58r3d.tar"
+    }
+  }
+}
