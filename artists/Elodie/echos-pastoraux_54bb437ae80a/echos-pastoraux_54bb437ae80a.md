@@ -1,5 +1,7 @@
 # Elodie — Echos pastoraux (2011)
 
+![Cover](https://archive.org/download/echos-pastoraux_54bb437ae80a/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/vn3ke5zo.tar)
+- [Archive.org](https://archive.org/details/echos-pastoraux_54bb437ae80a)
 
 ## Tracklist
 

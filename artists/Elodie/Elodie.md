@@ -3,7 +3,7 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [La lumiere parfumee](la-lumiere-parfumee_2a00b879ca6b/la-lumiere-parfumee_2a00b879ca6b.md) | 2011 | FLAC | 00:40:41 | [Pomf](https://pomf2.lain.la/f/7ig0ozsu.tar) |
-| [Echos pastoraux](echos-pastoraux_54bb437ae80a/echos-pastoraux_54bb437ae80a.md) | 2011 | FLAC | 00:39:22 | [Pomf](https://pomf2.lain.la/f/vn3ke5zo.tar) |
+| [Echos pastoraux](echos-pastoraux_54bb437ae80a/echos-pastoraux_54bb437ae80a.md) | 2011 | FLAC | 00:39:22 | [Pomf](https://pomf2.lain.la/f/vn3ke5zo.tar) [IA](https://archive.org/details/echos-pastoraux_54bb437ae80a) |
 | [Eglise Saint Merri](eglise-saint-merri_6d11982b3c1a/eglise-saint-merri_6d11982b3c1a.md) | 2012 | FLAC | 00:33:40 | [Pomf](https://pomf2.lain.la/f/5g0u2qgt.tar) [IA](https://archive.org/details/eglise-saint-merri_6d11982b3c1a) |
 | [La porte ouverte](la-porte-ouverte_f6e2c42d5d5f/la-porte-ouverte_f6e2c42d5d5f.md) | 2016 | FLAC | 00:30:04 | [Pomf](https://pomf2.lain.la/f/h9kkw6yh.tar) [IA](https://archive.org/details/la-porte-ouverte_f6e2c42d5d5f) |
 | [Grisailles](grisailles_7aa6fbee177e/grisailles_7aa6fbee177e.md) | 2016 | ALAC | 00:39:21 | [Pomf](https://pomf2.lain.la/f/12f58r3d.tar) |

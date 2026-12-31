@@ -115,6 +115,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/vn3ke5zo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/echos-pastoraux_54bb437ae80a"
     }
   }
 }
