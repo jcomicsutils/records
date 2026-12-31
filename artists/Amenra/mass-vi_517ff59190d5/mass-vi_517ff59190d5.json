@@ -87,6 +87,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/d4p8pqqq.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mass-vi_517ff59190d5"
     }
   }
 }
