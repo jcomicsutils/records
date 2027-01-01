@@ -1,0 +1,88 @@
+{
+  "id": "puppet-island_60ae0a912a85",
+  "fingerprint": "60ae0a912a852503bfe9c8edb0a3844c88137db27b6d5fda6fb8786d7e30818c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Call Me.mp3",
+      "duration_seconds": 308,
+      "sha256": "1a414146bc1dbb731e1fa335d2763961ca9ccb6a07ee1010c620866be29e8ec6",
+      "fingerprint_sha256": "3695de02a8cf15ec64066dbe9398372ba5f14d49ebeba1531e142388afda5bf8"
+    },
+    {
+      "file": "02 Menstruation Sisters - Puppet #1 (My Love).mp3",
+      "duration_seconds": 525,
+      "sha256": "1e282034283e05ebd50183e57613b1b264d0755d21eabe33b9861dfe521675c3",
+      "fingerprint_sha256": "92759f91ffb0bfa4f5c29b168303a907a138e2d6beceab50159f4f9a1e412702"
+    },
+    {
+      "file": "03 Menstruation Sisters - Funsuckers.mp3",
+      "duration_seconds": 338,
+      "sha256": "f8f0e9aca06eaef0e7acc2e803138704d22732f616fb80cbf3942b91023c11f5",
+      "fingerprint_sha256": "cf2745d52ba6b1e05a85212a57a55484c486f130e89d45f661bc4d0c33d00f03"
+    },
+    {
+      "file": "04 Menstruation Sisters - Princess.mp3",
+      "duration_seconds": 445,
+      "sha256": "e1e0f27a5553716e224bed63e77d79d1a0a9e48f55aa9acd34e8af2610911194",
+      "fingerprint_sha256": "372fb569946a3bb0dfafb0419e204cdd773cf853725d754fc3b8f47c96acf2c8"
+    },
+    {
+      "file": "05 Menstruation Sisters - Apricot.mp3",
+      "duration_seconds": 256,
+      "sha256": "e32a65647ed57a543a10d73adeaf32e4c5888e10c68e7bf56c257e3b2c2d27e9",
+      "fingerprint_sha256": "380e003af4983a201e6ed51438687521904134f1d71e5dad28eae69c8749bbc4"
+    },
+    {
+      "file": "06 Menstruation Sisters - Green to Red.mp3",
+      "duration_seconds": 619,
+      "sha256": "ff967a998be2e131b3b2d1ecc3ffc601995050052fb5e1b6e4d0c18b408356ae",
+      "fingerprint_sha256": "1d51df336f4e8e817df043861c193ff958c47da42b5c16ba18de04bc373fe497"
+    },
+    {
+      "file": "07 Menstruation Sisters - Dodo.mp3",
+      "duration_seconds": 138,
+      "sha256": "c54419538e6ecc8f7dbd455b8182d0cf1be19cee4c74977edb524d6eb8215b71",
+      "fingerprint_sha256": "8bd11b32bbdfa16c38d5bc5b41ab969195b27d0e9d9ce2e3d301d73b4ecb585b"
+    },
+    {
+      "file": "08 Menstruation Sisters - My Skull and Your Face.mp3",
+      "duration_seconds": 650,
+      "sha256": "e8d25016879f954743fa0a32853a060404ac2185bfbd3e0ba18419206a3e5c34",
+      "fingerprint_sha256": "ce539ff3e0265ac50defcdd223639992efcd060b841bc3ece2e240de99cfc4a6"
+    }
+  ],
+  "archived_at": "2027-01-01T16:50:36Z",
+  "metadata": {
+    "title": "Puppet Island",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2011",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 3279,
+    "duration_human": "00:54:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Call Me",
+      "02 Menstruation Sisters - Puppet #1 (My Love)",
+      "03 Menstruation Sisters - Funsuckers",
+      "04 Menstruation Sisters - Princess",
+      "05 Menstruation Sisters - Apricot",
+      "06 Menstruation Sisters - Green to Red",
+      "07 Menstruation Sisters - Dodo",
+      "08 Menstruation Sisters - My Skull and Your Face"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6xzwcs1s.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/puppet-island_60ae0a912a85"
+    }
+  }
+}
