@@ -1,0 +1,46 @@
+{
+  "id": "the-towering-sky_d3ccbfc99070",
+  "fingerprint": "d3ccbfc99070f14a7f0e8d576187dbce8c0635da4ce0f0c0bacf59a3d4483cbc",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Marsfield - Marsfield Cathedral.mp3",
+      "duration_seconds": 1237,
+      "sha256": "7921dcf9cdd7fae5852f6adfa6d7b0ee6878e029c49ca5e0c2993fa0e117cece",
+      "fingerprint_sha256": "1509eebb6c1cb68aad3a32dc8d97a3244210bc081816d18558b38393d0af32dc"
+    },
+    {
+      "file": "02 Marsfield - Marsfield Common.mp3",
+      "duration_seconds": 1008,
+      "sha256": "aa54754418b8753c5eb4dcac2e141a728b4e359e91bd284e86865d8cabdfcf05",
+      "fingerprint_sha256": "ce99b493c0ec6a184100a3c1e7184fe61d6769d833c3260bbfe8ae8d5fa9334e"
+    }
+  ],
+  "archived_at": "2027-01-01T02:45:25Z",
+  "metadata": {
+    "title": "The Towering Sky",
+    "artist": "Marsfield",
+    "creators": [
+      "Marsfield"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2245,
+    "duration_human": "00:37:25",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Marsfield - Marsfield Cathedral",
+      "02 Marsfield - Marsfield Common"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ljjphr07.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-towering-sky_d3ccbfc99070"
+    }
+  }
+}
