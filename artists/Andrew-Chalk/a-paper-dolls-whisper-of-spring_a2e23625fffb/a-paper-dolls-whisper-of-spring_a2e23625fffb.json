@@ -1,0 +1,89 @@
+{
+  "id": "a-paper-dolls-whisper-of-spring_a2e23625fffb",
+  "fingerprint": "a2e23625fffb3506cb5c48a689738ef6fd02011b4a245f32167fe540df0b0504",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Mist.flac",
+      "duration_seconds": 51,
+      "sha256": "0343ff940d17cf187bbd685bc0de07d97172c480bac0c68b1cc80167a96caeb5",
+      "fingerprint_sha256": "fda1b112b05064ab1c23db37d363ec62c8de8a26039baed8fbf555ae21803aa8"
+    },
+    {
+      "file": "02 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Nami.flac",
+      "duration_seconds": 511,
+      "sha256": "094e9743c750fba5368521d221a9cb2fe2b9430b259db00c77c2ccacfaabc687",
+      "fingerprint_sha256": "b5e43ff72a3d08a1e89da0a8e5b223a2f069cf4af5eb50e0824250e4262207e0"
+    },
+    {
+      "file": "03 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Snowflake.flac",
+      "duration_seconds": 522,
+      "sha256": "3b47eb8640f531b92fbea8aad1789b872b77c4013963a0e6e967db95c467964c",
+      "fingerprint_sha256": "3fb0d711e20dd1acbf03dbcdc7477392fb946b3a9c032739b3c3e9c829ccfb73"
+    },
+    {
+      "file": "04 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Miru.flac",
+      "duration_seconds": 244,
+      "sha256": "721c37ec1c910aa92622480a02c32f8a8697c4089c580dfcd7e03232a54368bc",
+      "fingerprint_sha256": "8a75f191220162f58006d6206921f9bf319ad56c42ff334303256608694d13d9"
+    },
+    {
+      "file": "05 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Magnolia.flac",
+      "duration_seconds": 788,
+      "sha256": "f369ae51a232b60382b83ab8d14842bdc9dd3df17343f6cf64ff9409a74b50bc",
+      "fingerprint_sha256": "4256a929670cf267a30891d5bf32e171102f7cd0b8481664e61c288ea0e30458"
+    },
+    {
+      "file": "06 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Wandering.flac",
+      "duration_seconds": 195,
+      "sha256": "b3c318e554c637fb131ca8f87b933b2c63b505b25ee36eda1e77798051ac95bd",
+      "fingerprint_sha256": "655886a254d1ae37a1b743793586aa408260274ecaa305a6e60e7aeff9ac766a"
+    },
+    {
+      "file": "07 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Plume.flac",
+      "duration_seconds": 107,
+      "sha256": "ab68c190dd8cc9c07ffa5ce4ffe15d8775ccf08c938bd600ff3a563e4d7bbd5e",
+      "fingerprint_sha256": "e434301ae2cdd93bf129afaf6ed16b70403db203f3b1d6a9132afa6a837da577"
+    },
+    {
+      "file": "08 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Whisper.flac",
+      "duration_seconds": 154,
+      "sha256": "23033fe4561d9e40fe4f33f0eff5cb4b648db13b5b214b414514aa28f8007fca",
+      "fingerprint_sha256": "766a8feafe3ba434855e036b4827686309183221c4fc20b6f1f580d0007862fc"
+    }
+  ],
+  "archived_at": "2027-01-01T20:50:21Z",
+  "metadata": {
+    "title": "A Paper Doll's Whisper of Spring",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2572,
+    "duration_human": "00:42:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Mist",
+      "02 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Nami",
+      "03 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Snowflake",
+      "04 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Miru",
+      "05 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Magnolia",
+      "06 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Wandering",
+      "07 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Plume",
+      "08 Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly - Whisper"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jsn7vlxw.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-paper-dolls-whisper-of-spring_a2e23625fffb"
+    }
+  }
+}
