@@ -1,0 +1,46 @@
+{
+  "id": "i-paint-for-love-of-color_6b0643bbdff9",
+  "fingerprint": "6b0643bbdff9439044f97caed65935318a99b6bfc8fc39086c4be669fe4747b2",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 1442,
+      "sha256": "925873a2093c176ce6250b1c0b92cf8aa59a7f61999d7b999938d5da4c183636",
+      "fingerprint_sha256": "9f0b73396f7bfee9b7ff5b33cde707e2a6fcaf93f09da80eefc4d729e5b6020a"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 1406,
+      "sha256": "9058fe521607b7d73ea62b9975381a4cd1e8715df08cdcdb818edbb8c5679f6d",
+      "fingerprint_sha256": "dbcd1421aaa8270a8ae604488418406ea9fcc4bbbb6eeca346b7e4dff605bf5b"
+    }
+  ],
+  "archived_at": "2027-01-01T03:12:04Z",
+  "metadata": {
+    "title": "I Paint for Love of Color",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2848,
+    "duration_human": "00:47:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zjm4pkr1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/i-paint-for-love-of-color_6b0643bbdff9"
+    }
+  }
+}
