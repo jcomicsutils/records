@@ -2,4 +2,5 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Cassia Fistula](cassia-fistula_efc7822af902/cassia-fistula_efc7822af902.md) | 2002 | MP3 | 00:48:35 | [Pomf](https://pomf2.lain.la/f/64czeh8z.tar) [IA](https://archive.org/details/cassia-fistula_efc7822af902) |
 | [Aftertaste *(with Daisuke Suzuki)*](aftertaste_0a310373dce9/aftertaste_0a310373dce9.md) | 2003 | MP3 | 00:32:05 | [Pomf](https://pomf2.lain.la/f/nf7ziqe7.tar) [IA](https://archive.org/details/aftertaste_0a310373dce9) |

@@ -1,0 +1,53 @@
+{
+  "id": "cassia-fistula_efc7822af902",
+  "fingerprint": "efc7822af902148cff67ec4aa22c1b4bb96029ae0d3ce0ba7c83f013842ecf04",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Brendan Walls - Section One.mp3",
+      "duration_seconds": 1029,
+      "sha256": "a548f542810eb496088dc734311a48564fdc620d60936736dfb80033f93cf96c",
+      "fingerprint_sha256": "3e0431e7cafbfcc9d668da244108135780fa6a7ab7b66450ef1b4f6bcbd66db4"
+    },
+    {
+      "file": "02 Brendan Walls - Section Two.mp3",
+      "duration_seconds": 1126,
+      "sha256": "1bdceaeced73179dbb4f3dca294fa9850a0ebed1ef28cb2530e087a8deaf66aa",
+      "fingerprint_sha256": "8dbd5efd7e489679bf11430e4de620705102f80ce6840e1e5b35cacd5193823f"
+    },
+    {
+      "file": "03 Brendan Walls - Section Three.mp3",
+      "duration_seconds": 760,
+      "sha256": "c86356887923066b2f360c67450316ab89461dce383b7563a28637db65e49a96",
+      "fingerprint_sha256": "c4362ca13528dcf247ae50b5ff1950b8521164a72ce6a52c494e5cbb8f903a2d"
+    }
+  ],
+  "archived_at": "2027-01-01T16:08:17Z",
+  "metadata": {
+    "title": "Cassia Fistula",
+    "artist": "Brendan Walls",
+    "creators": [
+      "Brendan Walls"
+    ],
+    "year": "2002",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2915,
+    "duration_human": "00:48:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Brendan Walls - Section One",
+      "02 Brendan Walls - Section Two",
+      "03 Brendan Walls - Section Three"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/64czeh8z.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/cassia-fistula_efc7822af902"
+    }
+  }
+}
