@@ -5,6 +5,7 @@
 | [Daac](daac_729115708c62/daac_729115708c62.md) | 1992 | MP3 | 00:16:50 | [Pomf](https://pomf2.lain.la/f/ay21e47l.tar) [IA](https://archive.org/details/daac_729115708c62) |
 | [The Door of Possibilities *(with Alio Die)*](the-door-of-possibilities_c51aeb38741d/the-door-of-possibilities_c51aeb38741d.md) | 1994 | FLAC | 01:13:59 | [Pomf](https://pomf2.lain.la/f/9wqduto2.tar) [IA](https://archive.org/details/the-door-of-possibilities_c51aeb38741d) |
 | [Isle](isle_33e01c32149d/isle_33e01c32149d.md) | 1994 | MP3 | 00:35:05 | [Pomf](https://pomf2.lain.la/f/hacp6x5o.tar) [IA](https://archive.org/details/isle_33e01c32149d) |
+| [The Toper](the-toper_e4e520160068/the-toper_e4e520160068.md) | 1994 | FLAC | 00:36:32 | [Pomf](https://pomf2.lain.la/f/n9f0kzkz.tar) [IA](https://archive.org/details/the-toper_e4e520160068) |
 | [Rosea](rosea_cec282919bbd/rosea_cec282919bbd.md) | 1996 | FLAC | 00:59:22 | [Pomf](https://pomf2.lain.la/f/zvoafzmj.tar) [IA](https://archive.org/details/rosea_cec282919bbd) |
 | [Live](live_6173418b7034/live_6173418b7034.md) | 1998 | MP3 | 00:53:56 | [Pomf](https://pomf2.lain.la/f/gfmwn5wc.tar) [IA](https://archive.org/details/live_6173418b7034) |
 | [Distances](distances_e111b6257f10/distances_e111b6257f10.md) | 1999 | MP3 | 00:56:21 | [Pomf](https://pomf2.lain.la/f/56f9861m.tar) [IA](https://archive.org/details/distances_e111b6257f10) |

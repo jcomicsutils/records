@@ -1,0 +1,53 @@
+{
+  "id": "the-toper_e4e520160068",
+  "fingerprint": "e4e5201600681c5a4e5df28d6d14746f28139f9232680f7a8b01c51d4410b202",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Arkose.flac",
+      "duration_seconds": 729,
+      "sha256": "81ead5d437272035cf9618f50a20faeacb346f0a1672d175c501cf5645f6b0d6",
+      "fingerprint_sha256": "8206e664958d03f7b8c7943853e23fd8bc5ce76cc24e1f549b2bb1718ead38c5"
+    },
+    {
+      "file": "02 Ora - Knapton.flac",
+      "duration_seconds": 353,
+      "sha256": "e070d0714b4f08c7db8e6f114e9f259a20d9b9335f76b99fe016f424e5b4e417",
+      "fingerprint_sha256": "e9ad0fee43cc605363680b1dc28bdd18e447a277f1e9bd82d0f892e8c3672a12"
+    },
+    {
+      "file": "03 Ora - The Toper.flac",
+      "duration_seconds": 1110,
+      "sha256": "882838eadff9b876672f68419f9321f1c534296a58814871d14af13911075041",
+      "fingerprint_sha256": "9b2c5d7f741f4433ac169b2a368e67676e5ae15aabf24b99802e38b67cbb1f7d"
+    }
+  ],
+  "archived_at": "2027-01-01T16:04:38Z",
+  "metadata": {
+    "title": "The Toper",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1994",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2192,
+    "duration_human": "00:36:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ora - Arkose",
+      "02 Ora - Knapton",
+      "03 Ora - The Toper"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/n9f0kzkz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-toper_e4e520160068"
+    }
+  }
+}
