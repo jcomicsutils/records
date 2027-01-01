@@ -501,6 +501,7 @@
 - [Miniature Garden](Miniature-Garden/Miniature-Garden.md)
 - [Minimalist](Minimalist/Minimalist.md)
 - [Minimalistic Sweden](Minimalistic-Sweden/Minimalistic-Sweden.md)
+- [Mirror](Mirror/Mirror.md)
 - [Misery//Pleasure](MiseryPleasure/MiseryPleasure.md)
 - [Mizpah](Mizpah/Mizpah.md)
 - [Mizpah HNW](Mizpah-HNW/Mizpah-HNW.md)

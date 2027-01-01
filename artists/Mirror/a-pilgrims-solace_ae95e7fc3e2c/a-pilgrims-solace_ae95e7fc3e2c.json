@@ -1,0 +1,39 @@
+{
+  "id": "a-pilgrims-solace_ae95e7fc3e2c",
+  "fingerprint": "ae95e7fc3e2c566f4a2be2015c883c510e73d6c35963389825c79bfdbf731165",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - A Pilgrim's Solace.mp3",
+      "duration_seconds": 1923,
+      "sha256": "26930a27aaa55915eb127318a804e73e817d87f8dc07b7c2e19eddadaa128c10",
+      "fingerprint_sha256": "ae95e7fc3e2c566f4a2be2015c883c510e73d6c35963389825c79bfdbf731165"
+    }
+  ],
+  "archived_at": "2027-01-01T02:49:30Z",
+  "metadata": {
+    "title": "A Pilgrim's Solace",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1923,
+    "duration_human": "00:32:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - A Pilgrim's Solace"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/095aic71.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-pilgrims-solace_ae95e7fc3e2c"
+    }
+  }
+}
