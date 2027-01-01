@@ -1,0 +1,36 @@
+{
+  "id": "muons_9a1b89fb3221",
+  "fingerprint": "9a1b89fb32212480b00d935ba3499a383a7dc74786246b5eb20fb280703de4a8",
+  "archived_at": "2027-01-01T05:37:14Z",
+  "metadata": {
+    "title": "Muons",
+    "artist": "Muons",
+    "creators": [
+      "Muons"
+    ],
+    "year": "2002",
+    "codec": "MP3",
+    "num_tracks": 7,
+    "duration_seconds": 1613,
+    "duration_human": "00:26:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Muons - The Green Man",
+      "02 Muons - Under a Tree",
+      "03 Muons - Weeds",
+      "04 Muons - Fishes",
+      "05 Muons - Hopping Katydids",
+      "06 Muons - Floating Cities",
+      "07 Muons - The Dove Song"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6wjenk21.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/muons_9a1b89fb3221"
+    }
+  }
+}
