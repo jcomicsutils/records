@@ -392,6 +392,7 @@
 - [James Shearman](James-Shearman/James-Shearman.md)
 - [Jason Campbell](Jason-Campbell/Jason-Campbell.md)
 - [JEAN ALBA](JEAN-ALBA/JEAN-ALBA.md)
+- [Jean-Nöel Rebilly](Jean-Nöel-Rebilly/Jean-Nöel-Rebilly.md)
 - [Jessica Ekomane](Jessica-Ekomane/Jessica-Ekomane.md)
 - [Jim Mckenna](Jim-Mckenna/Jim-Mckenna.md)
 - [Jo David Meyer Lysne](Jo-David-Meyer-Lysne/Jo-David-Meyer-Lysne.md)

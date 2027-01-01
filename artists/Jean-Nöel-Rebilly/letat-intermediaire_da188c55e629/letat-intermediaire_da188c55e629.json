@@ -1,0 +1,103 @@
+{
+  "id": "letat-intermediaire_da188c55e629",
+  "fingerprint": "da188c55e6290383b294ee2ed4b21795828d0b91e82e7969e166198a1df3bdb4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Jean-Nöel Rebilly - Royaume d'écume.mp3",
+      "duration_seconds": 111,
+      "sha256": "5d920f4928cad55ba0448e0c80ce03bdf22e4521aec37953ec468eb1af7528ce",
+      "fingerprint_sha256": "a8ae63164be429d79f856a67c5fd506f65f6cf11356d5ee07a9fb834b3b883f6"
+    },
+    {
+      "file": "02 Andrew Chalk & Jean-Nöel Rebilly - La lumière bleue.mp3",
+      "duration_seconds": 251,
+      "sha256": "efb85a1a098366cd29c674fcb1218cfdfc02155cbbaa8aa43703435ff8ffd1b9",
+      "fingerprint_sha256": "0909131aa904866b0f62b0473aacc9f2d7744119ae83fef77fa928fa40d673dd"
+    },
+    {
+      "file": "03 Andrew Chalk & Jean-Nöel Rebilly - L'état intermédiaire.mp3",
+      "duration_seconds": 214,
+      "sha256": "79c698207e8adf62cdac290c0ae9a00bd32b138b13370f42c9934d1cddab5f60",
+      "fingerprint_sha256": "ddb36c2ded7dab342a0ed160d0e7e9875e1a0d2405dc64bfe761dc17887b381b"
+    },
+    {
+      "file": "04 Andrew Chalk & Jean-Nöel Rebilly - La traversée.mp3",
+      "duration_seconds": 91,
+      "sha256": "97aa13b134c906efd7573d4cc4dc4f780cd75f2fe1a4b10e4d567df1cdec4704",
+      "fingerprint_sha256": "5c293800faed65170cf4e36a4d7d2d12575bc12a098b81168ba204653ad06b86"
+    },
+    {
+      "file": "05 Andrew Chalk & Jean-Nöel Rebilly - Ascension.mp3",
+      "duration_seconds": 356,
+      "sha256": "01eed4e52c6dd70c82a596072d9be9c23b59447426d39ff9313c28ea7e6c46c1",
+      "fingerprint_sha256": "b06b13e48958d5ec0ae093f38866929391f60f2dbe68712e6f1f8ceeda860b14"
+    },
+    {
+      "file": "06 Andrew Chalk & Jean-Nöel Rebilly - En résonance.mp3",
+      "duration_seconds": 358,
+      "sha256": "2795b981a21f13b22411e4cb8e9405b0d3cf6701906c12897edcc6a2515de06f",
+      "fingerprint_sha256": "894ff4331a4ae927b7332a8153339ffbe53e6a2ce08b500b2c9e506a7944a588"
+    },
+    {
+      "file": "07 Andrew Chalk & Jean-Nöel Rebilly - Incertitudes.mp3",
+      "duration_seconds": 273,
+      "sha256": "d35fb653313038cbab3fc1e2b5acd563a4fd95a2aea8bb389b745ed00cc1937f",
+      "fingerprint_sha256": "e9e3a154dacea83cb01c0caa6578613054f1009e5743ba98b15565eacdb199a3"
+    },
+    {
+      "file": "08 Andrew Chalk & Jean-Nöel Rebilly - Ondulations.mp3",
+      "duration_seconds": 156,
+      "sha256": "19040970344c835b75e57ea1b5483c0539e44c5c8d388ad70e4fce83863eaf90",
+      "fingerprint_sha256": "403708eff637430d32afc0ccc1461372c08e2c9dfbc8dea12eccbc6aa707a32c"
+    },
+    {
+      "file": "09 Andrew Chalk & Jean-Nöel Rebilly - L'étoile morte.mp3",
+      "duration_seconds": 160,
+      "sha256": "27d7ecd6cac12e3ff2f852a28c19a26e7f8a46e89e2d47401fd218e0ddd302df",
+      "fingerprint_sha256": "2f90dd6fc9e4da00742a5910f903747a74d9b6802fbbabc3886aaa36a59abc95"
+    },
+    {
+      "file": "10 Andrew Chalk & Jean-Nöel Rebilly - Continuum.mp3",
+      "duration_seconds": 245,
+      "sha256": "3079a0c9cfe5619530403666517a652fb27ea77543772c0bddf69bead0071813",
+      "fingerprint_sha256": "5d3d5d0ece8627f463c239598d0126f0f50721a2e1dc290e5d41ce1297b8071a"
+    }
+  ],
+  "archived_at": "2027-01-01T21:57:12Z",
+  "metadata": {
+    "title": "L'état intermédiaire",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Jean-Nöel Rebilly"
+    ],
+    "year": "2018",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 2214,
+    "duration_human": "00:36:54",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Andrew Chalk & Jean-Nöel Rebilly - Royaume d'écume",
+      "02 Andrew Chalk & Jean-Nöel Rebilly - La lumière bleue",
+      "03 Andrew Chalk & Jean-Nöel Rebilly - L'état intermédiaire",
+      "04 Andrew Chalk & Jean-Nöel Rebilly - La traversée",
+      "05 Andrew Chalk & Jean-Nöel Rebilly - Ascension",
+      "06 Andrew Chalk & Jean-Nöel Rebilly - En résonance",
+      "07 Andrew Chalk & Jean-Nöel Rebilly - Incertitudes",
+      "08 Andrew Chalk & Jean-Nöel Rebilly - Ondulations",
+      "09 Andrew Chalk & Jean-Nöel Rebilly - L'étoile morte",
+      "10 Andrew Chalk & Jean-Nöel Rebilly - Continuum"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/x7bocjnv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/letat-intermediaire_da188c55e629"
+    }
+  }
+}
