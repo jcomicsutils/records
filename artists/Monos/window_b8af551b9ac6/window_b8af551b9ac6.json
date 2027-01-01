@@ -1,0 +1,46 @@
+{
+  "id": "window_b8af551b9ac6",
+  "fingerprint": "b8af551b9ac6986934a8188baeaba4f9dc4884b144a7b50d69cde7bc1b4059f7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - That Dream.mp3",
+      "duration_seconds": 2338,
+      "sha256": "15a1583004d0e46e3bb6b7c41d5db50e2a8470c6425c16cc3e75d8d4867b215b",
+      "fingerprint_sha256": "00f6e85c6fdf610a4c0ba08b87cfe7e7c7ca67af7954c04530812d9da3bb90db"
+    },
+    {
+      "file": "02 Monos - Alone.mp3",
+      "duration_seconds": 1536,
+      "sha256": "85ba181fcc2e725f6e389088cb302b8db2a2206fe285f29e4bf52f2b3174fc1a",
+      "fingerprint_sha256": "78a9dd8200ce195c9a2bf15738d533d1780c9fa9bb6e13bd42fbe34e99397750"
+    }
+  ],
+  "archived_at": "2027-01-01T20:08:40Z",
+  "metadata": {
+    "title": "Window",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3873,
+    "duration_human": "01:04:33",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - That Dream",
+      "02 Monos - Alone"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lwy2zkx8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/window_b8af551b9ac6"
+    }
+  }
+}
