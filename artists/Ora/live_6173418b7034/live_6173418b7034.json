@@ -1,0 +1,53 @@
+{
+  "id": "live_6173418b7034",
+  "fingerprint": "6173418b703416626fe98f142cbb72c15707ef6279abcbbc83b8980e49b69d53",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - [untitled].mp3",
+      "duration_seconds": 1491,
+      "sha256": "e165c539e254a9d408ef31ab8cd882b30e7e01029748e2c83a8ddae5afacb462",
+      "fingerprint_sha256": "cea28c98841032850b1b5416ad35bb66634a42945036d2e4ec0d1a8dcaba2912"
+    },
+    {
+      "file": "02 Ora - [untitled].mp3",
+      "duration_seconds": 766,
+      "sha256": "5fc1300f691dc3f3b77f7780027b485b7ac55cc34cac4130755e19074a7c06a2",
+      "fingerprint_sha256": "66620b2c0593dc93106b05a4e489bcd6b7029b419c45a900f02acb62f1f59414"
+    },
+    {
+      "file": "03 Ora - [untitled].mp3",
+      "duration_seconds": 980,
+      "sha256": "47a9e9bdb4eed60667c180ccccf1703a7e95c50ccfb62c12cdc3dfc3b6116ba1",
+      "fingerprint_sha256": "8eefc722f9f9ad020d48b609fdab730f271ca60eae7be642c7c245d8b7df7907"
+    }
+  ],
+  "archived_at": "2027-01-01T15:40:02Z",
+  "metadata": {
+    "title": "Live",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1998",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 3236,
+    "duration_human": "00:53:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - [untitled]",
+      "02 Ora - [untitled]",
+      "03 Ora - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gfmwn5wc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live_6173418b7034"
+    }
+  }
+}
