@@ -1,0 +1,39 @@
+{
+  "id": "shadows-from-the-album-skies_20973bb52459",
+  "fingerprint": "20973bb524598499343eb42060d4740466a936e78084368ee9bdd33a09bf6ed7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Shadows From the Album Skies.flac",
+      "duration_seconds": 1637,
+      "sha256": "3753063d57aa9777ed94ec90adb3eac7e6415ae0578a6436809aaf692ffc1143",
+      "fingerprint_sha256": "20973bb524598499343eb42060d4740466a936e78084368ee9bdd33a09bf6ed7"
+    }
+  ],
+  "archived_at": "2027-01-01T23:09:41Z",
+  "metadata": {
+    "title": "Shadows From the Album Skies",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1637,
+    "duration_human": "00:27:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Shadows From the Album Skies"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m5agw273.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shadows-from-the-album-skies_20973bb52459"
+    }
+  }
+}

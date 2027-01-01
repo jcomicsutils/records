@@ -8,6 +8,7 @@
 | [Crescent](crescent_b17774e38988/crescent_b17774e38988.md) | 2000 | FLAC | 00:44:20 | [Pomf](https://pomf2.lain.la/f/68nc73e5.tar) [IA](https://archive.org/details/crescent_b17774e38988) |
 | [Cassia Fistula *(with Christoph Heemann)*](cassia-fistula_4cafa90ec00f/cassia-fistula_4cafa90ec00f.md) | 2002 | MP3 | 00:06:49 | [Pomf](https://pomf2.lain.la/f/p8300ehy.tar) [IA](https://archive.org/details/cassia-fistula_4cafa90ec00f) |
 | [Over the Edges](over-the-edges_e15ab51eea3e/over-the-edges_e15ab51eea3e.md) | 2003 | FLAC | 00:49:45 | [Pomf](https://pomf2.lain.la/f/f2bjvqg7.tar) [IA](https://archive.org/details/over-the-edges_e15ab51eea3e) |
+| [Shadows From the Album Skies](shadows-from-the-album-skies_20973bb52459/shadows-from-the-album-skies_20973bb52459.md) | 2005 | FLAC | 00:27:17 | [Pomf](https://pomf2.lain.la/f/m5agw273.tar) [IA](https://archive.org/details/shadows-from-the-album-skies_20973bb52459) |
 | [Goldfall](goldfall_6a8a5413ace3/goldfall_6a8a5413ace3.md) | 2006 | MP3 | 00:34:06 | [Pomf](https://pomf2.lain.la/f/ja94qjvz.tar) [IA](https://archive.org/details/goldfall_6a8a5413ace3) |
 | [Blue Eyes of the March](blue-eyes-of-the-march_e259b2f70dd1/blue-eyes-of-the-march_e259b2f70dd1.md) | 2006 | FLAC | 00:51:04 | [Pomf](https://pomf2.lain.la/f/es96p3yp.tar) [IA](https://archive.org/details/blue-eyes-of-the-march_e259b2f70dd1) |
 | [East of the Sun](east-of-the-sun_782e4fa6bef0/east-of-the-sun_782e4fa6bef0.md) | 2006 | FLAC | 00:58:36 | [Pomf](https://pomf2.lain.la/f/ueamm5zm.tar) [IA](https://archive.org/details/east-of-the-sun_782e4fa6bef0) |
