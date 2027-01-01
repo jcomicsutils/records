@@ -1,0 +1,36 @@
+{
+  "id": "footsteps-overhead_f36d13cb0dc8",
+  "fingerprint": "f36d13cb0dc8450d8e196ea89526f14533d46c8d8b71704d34dce5194849a82d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Dada Lives - Footsteps Overhead.mp3",
+      "duration_seconds": 1703,
+      "sha256": "5778fa413d09f9529e1313089ed56999cdc1f6938b8553492b2ff9d82edb3db1",
+      "fingerprint_sha256": "f36d13cb0dc8450d8e196ea89526f14533d46c8d8b71704d34dce5194849a82d"
+    }
+  ],
+  "archived_at": "2027-01-01T17:02:16Z",
+  "metadata": {
+    "title": "Footsteps Overhead",
+    "artist": "Dada Lives",
+    "creators": [
+      "Dada Lives"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1702,
+    "duration_human": "00:28:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Dada Lives - Footsteps Overhead"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mvlg9mla.tar"
+    }
+  }
+}

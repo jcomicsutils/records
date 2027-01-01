@@ -187,6 +187,7 @@
 - [D L F](D-L-F/D-L-F.md)
 - [D. Haines](D.-Haines/D.-Haines.md)
 - [d.silvestre](d.silvestre/d.silvestre.md)
+- [Dada Lives](Dada-Lives/Dada-Lives.md)
 - [Dafake](Dafake/Dafake.md)
 - [Dagure](Dagure/Dagure.md)
 - [Daisuke Suzuki](Daisuke-Suzuki/Daisuke-Suzuki.md)
