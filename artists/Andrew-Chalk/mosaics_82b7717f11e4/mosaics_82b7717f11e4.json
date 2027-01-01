@@ -1,0 +1,281 @@
+{
+  "id": "mosaics_82b7717f11e4",
+  "fingerprint": "82b7717f11e425c4f0a37ea7c4941a34c4a8bf9d5857ded88e2aaef2172e72c0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - I.flac",
+      "duration_seconds": 102,
+      "sha256": "143c7857b044518e06739b054351328f90078b8ba19bd16db3076dbb27e9e1c9",
+      "fingerprint_sha256": "204e3e830d4d0bccce6a5f0be5e8468b5f18f1000895cff0fa40bfcb95e8332d"
+    },
+    {
+      "file": "02 Andrew Chalk - II.flac",
+      "duration_seconds": 94,
+      "sha256": "10f71283dbbbe6be81129f0d5f683f16f273880964eb912da30327410b8953db",
+      "fingerprint_sha256": "55d683bcd1fafea65c0b2d8b51fc97e1783c08b4cbdb2d1fce19686fcc6b0751"
+    },
+    {
+      "file": "03 Andrew Chalk - III.flac",
+      "duration_seconds": 120,
+      "sha256": "95dbd4fb96c02208d7a6bbbb1861a7a2ad459f155c68d83cdef2b1500e3b88db",
+      "fingerprint_sha256": "518435da433993fa4b01ee7dfeeb6c9d3846e8acfd8e0f48a5328fdba2d8202f"
+    },
+    {
+      "file": "04 Andrew Chalk - IV.flac",
+      "duration_seconds": 113,
+      "sha256": "149f1f1adb6c6e08b5b9033b6b16c973ba0bcb3dc88c2ce997199bd034bf943b",
+      "fingerprint_sha256": "c4eb12c7c250833aca8047b9a6e90cd29382ea4e640996cbf8ebcb810ea033da"
+    },
+    {
+      "file": "05 Andrew Chalk - V.flac",
+      "duration_seconds": 146,
+      "sha256": "4e9f054e091f4c7d5da0559a6bbcc73ceac95066a4fc489404fba291f2fef008",
+      "fingerprint_sha256": "0a0bd9cb74fa4f22e2169887437e04b1b80c9886c9f0486fedcc9f5fc2c18d69"
+    },
+    {
+      "file": "06 Andrew Chalk - VI.flac",
+      "duration_seconds": 104,
+      "sha256": "58015a32b61aa8e13896472caecf3a67cb09bf26e745b7588420997c5ef5ae85",
+      "fingerprint_sha256": "209cfad2c897b12d04f26fdf58b6769c0fb5fdcc5f7481c01856f951a2433b97"
+    },
+    {
+      "file": "07 Andrew Chalk - VII.flac",
+      "duration_seconds": 133,
+      "sha256": "9cf90e8818915bb7a2506ab7fc3b0b0169262dd171e9bf442ec5b7838268aac9",
+      "fingerprint_sha256": "fda97d690728f46323200edab24931c427492656920e2b7a8a6333097a204a7d"
+    },
+    {
+      "file": "08 Andrew Chalk - VIII.flac",
+      "duration_seconds": 177,
+      "sha256": "ffe5ead4de226cff0bac79e02607baacb7af675eae92667a6ac7d726f386f969",
+      "fingerprint_sha256": "f5bc6315d875695187e2efae2de67439d890813714487b870a4af9ad02df3944"
+    },
+    {
+      "file": "09 Andrew Chalk - IX.flac",
+      "duration_seconds": 174,
+      "sha256": "3d2bc37b5f5acffe2284b7c58f7e0c21f87d2c0d0bfb59e25281b9af0a55efc4",
+      "fingerprint_sha256": "34a625815463521432a71dc72d3e253f0cbb7d9274ac4e5e8185ed21cebadcbf"
+    },
+    {
+      "file": "10 Andrew Chalk - X.flac",
+      "duration_seconds": 148,
+      "sha256": "084e1c881ee622f9822c1b7b9e6196431ccaf9d50dfc49db6ba3e4e83581ccc9",
+      "fingerprint_sha256": "18437aebabe3937e24e9c7808581ec32ff0c9dfaa4a312b8bf40d6a2b72dbbd3"
+    },
+    {
+      "file": "11 Andrew Chalk - XI.flac",
+      "duration_seconds": 158,
+      "sha256": "dd5a7f422360f68077aa0fbc8570c9e709749b698cd08d52bd1b85fff0a52c2e",
+      "fingerprint_sha256": "2b1e26b4a0195418c4c2014b1768c8025d5f1fdc904868a61729a7823c6b23cd"
+    },
+    {
+      "file": "12 Andrew Chalk - XII.flac",
+      "duration_seconds": 97,
+      "sha256": "b02888aa528de3ef039f53ccb1c02d9c9dca0da3c44255b3d3bdb2d8bb86988f",
+      "fingerprint_sha256": "6838b4817b6ee73240ecaab6ff621018cc9a0cb28911c15ed21bc8bd5fd91510"
+    },
+    {
+      "file": "13 Andrew Chalk - XIII.flac",
+      "duration_seconds": 136,
+      "sha256": "facdbe93fd62b12bd223c8232aa39fe32b7a50754071e3a875d5038d4b1389d5",
+      "fingerprint_sha256": "08d13f5975bc4c5ee7a3b0f76d0094139facad4b62093fdf0ef61758142a0227"
+    },
+    {
+      "file": "14 Andrew Chalk - XIV.flac",
+      "duration_seconds": 160,
+      "sha256": "7be72e1cef3695462b954b30e57e83a4f76c0468d9a5a4313a4ca373a9e18dbf",
+      "fingerprint_sha256": "623a0e60229f8c56c4fe74424da612ded73c67b5ade5e001dd4db6dfe1fd5f59"
+    },
+    {
+      "file": "15 Andrew Chalk - XV.flac",
+      "duration_seconds": 77,
+      "sha256": "3c318782a1239fb5e79bd0b22bd60062087a8493c145920b135409e9a570aec8",
+      "fingerprint_sha256": "532f1e99b9846a3b8e6fc998a3ab2494ab6c9c3a8c652800223728beb27510ec"
+    },
+    {
+      "file": "16 Andrew Chalk - XVI.flac",
+      "duration_seconds": 157,
+      "sha256": "5ebeb9ad3af00e92618dcf274ff5a729c950c0c5c9518b5c85eceef7180c5f48",
+      "fingerprint_sha256": "7399293bc93e5dda375450e642680a4edf4f91da0c1b56c29e1bb093b8d9111b"
+    },
+    {
+      "file": "17 Andrew Chalk - XVII.flac",
+      "duration_seconds": 147,
+      "sha256": "2e5d45c0d03cadb0b4418195f61146e77b0bd6fc28b8f72a463908cac7ae9928",
+      "fingerprint_sha256": "92be84d528518b9c5c9f3e247d81cd1763a880220ee851ec05b46ce6dd3e38f1"
+    },
+    {
+      "file": "18 Andrew Chalk - XVIII.flac",
+      "duration_seconds": 210,
+      "sha256": "f84c828ddea4aaf024a8a9caf874e7de4bd9b921b01f5ce58d512f502d75ec31",
+      "fingerprint_sha256": "8351b69da2379b66f8b2c06f0c4520494c61c885d395f955d7ade72a91a68657"
+    },
+    {
+      "file": "19 Andrew Chalk - XIX.flac",
+      "duration_seconds": 135,
+      "sha256": "42d2ded60ffbdaf1af030b135f4e0d08f7c8d418ed047525e40d48fdc37aa4af",
+      "fingerprint_sha256": "12e897ec7b80136c566227231395d30a842dd699ddcf746aa6bb7edd23bbd7af"
+    },
+    {
+      "file": "20 Andrew Chalk - XX.flac",
+      "duration_seconds": 119,
+      "sha256": "4c6502db3a17322b0831b62a8a9499354e97d254a501ca02abadbb56589a277e",
+      "fingerprint_sha256": "99d9196b6d40943bdfa90695fee4f66f1bca28b173a2be1461617528e727995c"
+    },
+    {
+      "file": "21 Andrew Chalk - XXI.flac",
+      "duration_seconds": 105,
+      "sha256": "69abc1ae61c94df9f31efde19d371b4c166749b377f1c1592a7c5d58698c78d1",
+      "fingerprint_sha256": "2c924bbbc85f61b293452fd8cd4559971c21c102840937b4159d28baeb84912d"
+    },
+    {
+      "file": "22 Andrew Chalk - XXII.flac",
+      "duration_seconds": 110,
+      "sha256": "7dcf0a42d55d18022e53fb67d56cfa9620c9b926cee839e324e0893323e2913b",
+      "fingerprint_sha256": "3030cb9e119aba71fc254b91640be2b6cc41098cea4840d0d48f13b43c832724"
+    },
+    {
+      "file": "23 Andrew Chalk - XXIII.flac",
+      "duration_seconds": 162,
+      "sha256": "8adb0586ee0a839ddd82502a221097eef8f101b523231307e1a902ef3341d9c7",
+      "fingerprint_sha256": "ad1e3b4de2abdc63e55c254f0953f59bf0eef26c0d207f8a5d8e379177ed2950"
+    },
+    {
+      "file": "24 Andrew Chalk - XXIV.flac",
+      "duration_seconds": 211,
+      "sha256": "c3b002e8203868c2e800ec1ba8836de67affa149c82e8a144d3f85e059166216",
+      "fingerprint_sha256": "9798b33233dfe2a192000acd122f783b74eeedc38d3828a1b2433567ce05c58d"
+    },
+    {
+      "file": "25 Andrew Chalk - XXV.flac",
+      "duration_seconds": 164,
+      "sha256": "429bcceb2b86d0b1dbf9fd9e389c1b8206f48b21501c28cc4d6c63d1f6324408",
+      "fingerprint_sha256": "e66e844c552142d5f607eeba397981b9cbfff33eaf838a3dc9b54d7cf07366f0"
+    },
+    {
+      "file": "26 Andrew Chalk - XXVI.flac",
+      "duration_seconds": 111,
+      "sha256": "40fb2e8c039da87bd407e0538148ed769974ff84467bac73282fe0416c6d2062",
+      "fingerprint_sha256": "5e412f362b5de59101a98c0e30a83939d6f1ad8d910c03aaee6009534f79a9a7"
+    },
+    {
+      "file": "27 Andrew Chalk - XXVII.flac",
+      "duration_seconds": 191,
+      "sha256": "f9ea0f00b86d7c40f14bd9f4ed64a1e3aba83e42548d030ecb222cd6e2a1a5bb",
+      "fingerprint_sha256": "a061f42a8ae43ded5165a228cfd3a9bdf81332b75274750cc64b2a51315b3d8f"
+    },
+    {
+      "file": "28 Andrew Chalk - XXVIII.flac",
+      "duration_seconds": 176,
+      "sha256": "1177ba22bdcb1be6fb7245ee68cb7da3d2df91d972205dc8105bcc80b08b18d5",
+      "fingerprint_sha256": "7bb9ac8e4840d64971c08486cbae2b78a6363bb12815cc650fcb73243c6fb0e0"
+    },
+    {
+      "file": "29 Andrew Chalk - XXIX.flac",
+      "duration_seconds": 110,
+      "sha256": "ace6a656039670687d798b07cfcad8b37e720db3066dc1f031f554b5659e3c74",
+      "fingerprint_sha256": "7c23d08f02ef3cd62085eddc3a8866475b263dcb6ff507aa88bbc30561220e29"
+    },
+    {
+      "file": "30 Andrew Chalk - XXX.flac",
+      "duration_seconds": 126,
+      "sha256": "4bb11b34e1438b54e152e9584a60a6500fe8384e7ec11c6496d6777ce19b523b",
+      "fingerprint_sha256": "71530898b52a8b4b786728ce14cb41a92612e86c01af4cf1e8327abc3b1e1280"
+    },
+    {
+      "file": "31 Andrew Chalk - XXXI.flac",
+      "duration_seconds": 272,
+      "sha256": "a8d4ebf173079bddaefc7c20627d76734fc113ef24764333c7020ec4849039fe",
+      "fingerprint_sha256": "c6b91bad25ab5566c7432c24c83d737190326f3dfcf4d90eeb452efb57c005d5"
+    },
+    {
+      "file": "32 Andrew Chalk - XXXII.flac",
+      "duration_seconds": 159,
+      "sha256": "6a964e14e4c6e346b2b9ae0b516e87b65404106c306e38ea3c14986ce94e7bf0",
+      "fingerprint_sha256": "b1cbd5c3a0fe1a078d202c2086240c137683bbe7de9d41768cbbfb9ca5a1bd27"
+    },
+    {
+      "file": "33 Andrew Chalk - XXXIII.flac",
+      "duration_seconds": 143,
+      "sha256": "62de61c395bc268e9a933c0a105be8a7a723348664686140750f97a7e0f96a0d",
+      "fingerprint_sha256": "5e5d29d5f54fb00a1a94fb0525a4f6180d26a88ab007745f79ccc7ef1150bfba"
+    },
+    {
+      "file": "34 Andrew Chalk - XXXIV.flac",
+      "duration_seconds": 136,
+      "sha256": "d5448151978d6f02d6a61f00b910de30e65bc697cc5e958f5aea457c7abd2b4d",
+      "fingerprint_sha256": "f69fb0de7a3c049647814ce8f8daebb80451f26025a9d9c8519d0ef76c073350"
+    },
+    {
+      "file": "35 Andrew Chalk - XXXV.flac",
+      "duration_seconds": 109,
+      "sha256": "3f07c991a9c2e8b2f53c3046acf54f5ed19686c5397255d51cedbc7232dadfaa",
+      "fingerprint_sha256": "bf304255f8bc4780c64fb77948e881fcbf4bdae664472abc7cf5a5d1341c4a84"
+    },
+    {
+      "file": "36 Andrew Chalk - XXXVI.flac",
+      "duration_seconds": 360,
+      "sha256": "8e0693115761c46a4a7619445913ddb6cbebc8a8e8121f7fc8dfddc43b86f550",
+      "fingerprint_sha256": "da6592f7e0f694937b12da1f43f6d761129c7c9199da01ff9f96ab221e473163"
+    }
+  ],
+  "archived_at": "2027-01-01T22:04:21Z",
+  "metadata": {
+    "title": "Mosaics",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 36,
+    "duration_seconds": 5350,
+    "duration_human": "01:29:10",
+    "sampling_rate": "48kHz",
+    "bit_depth": "Mixed bit depth",
+    "tracklist": [
+      "01 Andrew Chalk - I",
+      "02 Andrew Chalk - II",
+      "03 Andrew Chalk - III",
+      "04 Andrew Chalk - IV",
+      "05 Andrew Chalk - V",
+      "06 Andrew Chalk - VI",
+      "07 Andrew Chalk - VII",
+      "08 Andrew Chalk - VIII",
+      "09 Andrew Chalk - IX",
+      "10 Andrew Chalk - X",
+      "11 Andrew Chalk - XI",
+      "12 Andrew Chalk - XII",
+      "13 Andrew Chalk - XIII",
+      "14 Andrew Chalk - XIV",
+      "15 Andrew Chalk - XV",
+      "16 Andrew Chalk - XVI",
+      "17 Andrew Chalk - XVII",
+      "18 Andrew Chalk - XVIII",
+      "19 Andrew Chalk - XIX",
+      "20 Andrew Chalk - XX",
+      "21 Andrew Chalk - XXI",
+      "22 Andrew Chalk - XXII",
+      "23 Andrew Chalk - XXIII",
+      "24 Andrew Chalk - XXIV",
+      "25 Andrew Chalk - XXV",
+      "26 Andrew Chalk - XXVI",
+      "27 Andrew Chalk - XXVII",
+      "28 Andrew Chalk - XXVIII",
+      "29 Andrew Chalk - XXIX",
+      "30 Andrew Chalk - XXX",
+      "31 Andrew Chalk - XXXI",
+      "32 Andrew Chalk - XXXII",
+      "33 Andrew Chalk - XXXIII",
+      "34 Andrew Chalk - XXXIV",
+      "35 Andrew Chalk - XXXV",
+      "36 Andrew Chalk - XXXVI"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bxl7c7j3.tar"
+    }
+  }
+}
