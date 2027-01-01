@@ -1,0 +1,47 @@
+{
+  "id": "the-final-recordings_b6d717299711",
+  "fingerprint": "b6d717299711186880e33590c23997b019710222365ce66724d745d8480435bd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 New Blockaders With Ferial Confine - [untitled].mp3",
+      "duration_seconds": 1008,
+      "sha256": "656b1d16b9cfb1ca6c22a68b6c56b514af862654a6e255888e40e542d0838ab2",
+      "fingerprint_sha256": "686229febc6d873fa294d8ae0fe2e6a958cdcf4fa54912076121a3e61c106e6d"
+    },
+    {
+      "file": "02 New Blockaders With Ferial Confine - [untitled].mp3",
+      "duration_seconds": 1096,
+      "sha256": "e9842d2d5eba344fa9c6b61e59091bea1efc0b53ec56fa07a6b5aa6688e11952",
+      "fingerprint_sha256": "f7592b3caf527e445116b34ad7f3998a76420e0032df60cef837a5700f2657e9"
+    }
+  ],
+  "archived_at": "2027-01-01T01:31:54Z",
+  "metadata": {
+    "title": "The Final Recordings",
+    "artist": "Ferial Confine",
+    "creators": [
+      "Ferial Confine",
+      "New Blockaders"
+    ],
+    "year": "1990",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2103,
+    "duration_human": "00:35:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 New Blockaders With Ferial Confine - [untitled]",
+      "02 New Blockaders With Ferial Confine - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/usnavm1v.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-final-recordings_b6d717299711"
+    }
+  }
+}
