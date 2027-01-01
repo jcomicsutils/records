@@ -563,6 +563,7 @@
 - [Oneohtrix Point Never](Oneohtrix-Point-Never/Oneohtrix-Point-Never.md)
 - [Opera for Infantry](opera-for-infantry/opera-for-infantry.md)
 - [Operation Cleansweep](Operation-Cleansweep/Operation-Cleansweep.md)
+- [Ora](Ora/Ora.md)
 - [Ordo Equilibrio](Ordo-Equilibrio/Ordo-Equilibrio.md)
 - [Ordo Rosarius Equilibrio](Ordo-Rosarius-Equilibrio/Ordo-Rosarius-Equilibrio.md)
 - [Orquesta de las Nubes](Orquesta-de-las-Nubes/Orquesta-de-las-Nubes.md)

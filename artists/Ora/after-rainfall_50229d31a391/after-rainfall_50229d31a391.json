@@ -1,0 +1,67 @@
+{
+  "id": "after-rainfall_50229d31a391",
+  "fingerprint": "50229d31a391d901117f7d224f07ca8859f2ce75c92913f4276de61f11bf6b1d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Gnome Culture.flac",
+      "duration_seconds": 554,
+      "sha256": "1c0548697b615cc07fb8ffb171be2569a0ab48dd908a980e82c4c471a27c82af",
+      "fingerprint_sha256": "cf5c68a484dcabee56fc3b5d85c8aad05dfb4adbbb38bada80ec7cc0c5ecdd64"
+    },
+    {
+      "file": "02 Ora - The Slope.flac",
+      "duration_seconds": 744,
+      "sha256": "b765ae4be4802151b09a7c47fbc16a1c3282c49bf1a2d7671a063f11919a43b0",
+      "fingerprint_sha256": "98e67d81396e84d4201b6a693c7f7e5be23a7b359df3fd3c6b553a76ced48ee7"
+    },
+    {
+      "file": "03 Ora - Darkness.flac",
+      "duration_seconds": 696,
+      "sha256": "4ca4c03b03c2719b93e7742712d7bbada1f7f016a27fc9ed69a3c6953cfcfb74",
+      "fingerprint_sha256": "b0a4a97823a11331e514b93e61ef2266775dba7afb821967942ac81e8feb0717"
+    },
+    {
+      "file": "04 Ora - Attribution to Memory.flac",
+      "duration_seconds": 773,
+      "sha256": "78cfd02e2199de6c372bb7ec9660f37fdaecfe3634c47e5ea969502e52cdf25b",
+      "fingerprint_sha256": "6b55f13d0fb41be0d70ee9176fbbd0297ce8f7fcb92f94ec4f32cc1658978312"
+    },
+    {
+      "file": "05 Ora - After Rainfall.flac",
+      "duration_seconds": 1285,
+      "sha256": "ebed653d072d0483d209bb2e8b701f12e8f32a2b134690cf77e0ddd77c295483",
+      "fingerprint_sha256": "82dfae5012fbc37264f85e541a87a53c2dc69d0c12e6b9d1205d330d0b76eeda"
+    }
+  ],
+  "archived_at": "2027-01-01T05:30:07Z",
+  "metadata": {
+    "title": "After Rainfall",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 4052,
+    "duration_human": "01:07:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ora - Gnome Culture",
+      "02 Ora - The Slope",
+      "03 Ora - Darkness",
+      "04 Ora - Attribution to Memory",
+      "05 Ora - After Rainfall"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jazrhr2x.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/after-rainfall_50229d31a391"
+    }
+  }
+}
