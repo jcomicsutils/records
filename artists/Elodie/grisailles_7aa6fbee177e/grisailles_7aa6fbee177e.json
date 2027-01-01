@@ -59,6 +59,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/12f58r3d.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/grisailles_7aa6fbee177e"
     }
   }
 }

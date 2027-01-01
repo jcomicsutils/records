@@ -1,5 +1,7 @@
 # Elodie — Grisailles (2016)
 
+![Cover](https://archive.org/download/grisailles_7aa6fbee177e/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | ALAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/12f58r3d.tar)
+- [Archive.org](https://archive.org/details/grisailles_7aa6fbee177e)
 
 ## Tracklist
 
