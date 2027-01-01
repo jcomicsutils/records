@@ -1,0 +1,102 @@
+{
+  "id": "ma_b2fd6c8022dc",
+  "fingerprint": "b2fd6c8022dc7dfab1e9e0bedcf97d622645f766ce25d6295507cdd1a386de12",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 91,
+      "sha256": "81d2f6526b7fe2ee5e08e5530b020311eb971ba44edf23f3fbc7c3dfe80e80eb",
+      "fingerprint_sha256": "f0ed109bd4cbd3be49af829298812d9e99059642213aa1d0f617a70b167d09d6"
+    },
+    {
+      "file": "02 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 274,
+      "sha256": "d9927cc8d158aea5d6d8434a01c6540f593b81a4410fe6db6fc7a3252942705b",
+      "fingerprint_sha256": "701400a5841fa83c8814bb2accf87aa486a9428c653eadb34c218e6a7047066b"
+    },
+    {
+      "file": "03 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 380,
+      "sha256": "419fa642f601ef0dbf52c18a864c236922201c19f482661325b2e8dee5aa0cbd",
+      "fingerprint_sha256": "fab86d641c17274c0cd7d89591bac2f4d9c090c2e1cd36cb2e1ad30e7c6d4c18"
+    },
+    {
+      "file": "04 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 101,
+      "sha256": "577e4602c09c2aa7a48ec248395d0f721e5ce11b9009814ec631bc3260716a31",
+      "fingerprint_sha256": "cb04d8499f41acb0839bc34ee5a9e527d0ba0bd754cfe62ab8e3d4e6f478c6ea"
+    },
+    {
+      "file": "05 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 88,
+      "sha256": "4486fae1a342e81cc014660e4bc60b9d053056ece75cb7c1e5ea0b6c48810b8a",
+      "fingerprint_sha256": "a7fdb6ecfe190cb764a7091c9f92eb3e5cfa179c3accd1ce3fbc0909fd2ed0f5"
+    },
+    {
+      "file": "06 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 125,
+      "sha256": "157a566325f5f6d3a14301652c7904a1373cd3db2ff697e23428f53d9c58edc9",
+      "fingerprint_sha256": "fd4ce6ab3e047fbe62752883441a843ddc09d38acf89dfbadde246f0768bd682"
+    },
+    {
+      "file": "07 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 85,
+      "sha256": "9ca3c2dcb2519a561a68726cc26920b430f3f8698143aa812e0a61055f35e4d8",
+      "fingerprint_sha256": "20680df56ab1ca913f207d80d768c7df56a6e60987603ec8c3b8f088019190bc"
+    },
+    {
+      "file": "08 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 95,
+      "sha256": "e36757a18105bcda1a008b1979a3f7d9768ed59546d10f934cadd45e3463a5a4",
+      "fingerprint_sha256": "194d11c1ff07aaf868813e0f055e84dc64bdaa54580b1dc738ca808bbff831cd"
+    },
+    {
+      "file": "09 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 97,
+      "sha256": "5f7a5b50fb59ef039e1a7f0c8d7f0f755d08258aac6474ffd0dc3ceb95876d6c",
+      "fingerprint_sha256": "0e6ba1dd1ef29b27ac57eb71c240f97a7d9d48a079a1f12bc0bcef9783f21626"
+    },
+    {
+      "file": "10 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 105,
+      "sha256": "74af4cb25e2243a953eba7d71b45d4bdeaea1bf3375edcfad2ae72f1fa1caa61",
+      "fingerprint_sha256": "2fb5fb4dae5b8faeaf4350f331a10c54baef8cdd71d2b189de4e684be9b140e0"
+    }
+  ],
+  "archived_at": "2027-01-01T16:46:16Z",
+  "metadata": {
+    "title": "Ma",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 1443,
+    "duration_human": "00:24:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - [untitled]",
+      "02 Menstruation Sisters - [untitled]",
+      "03 Menstruation Sisters - [untitled]",
+      "04 Menstruation Sisters - [untitled]",
+      "05 Menstruation Sisters - [untitled]",
+      "06 Menstruation Sisters - [untitled]",
+      "07 Menstruation Sisters - [untitled]",
+      "08 Menstruation Sisters - [untitled]",
+      "09 Menstruation Sisters - [untitled]",
+      "10 Menstruation Sisters - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ysnjiesd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ma_b2fd6c8022dc"
+    }
+  }
+}
