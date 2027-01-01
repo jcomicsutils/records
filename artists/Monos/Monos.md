@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Sunny Day in Saginomiya](sunny-day-in-saginomiya_996da8eba629/sunny-day-in-saginomiya_996da8eba629.md) | 2001 | MP3 | 00:45:50 | [Pomf](https://pomf2.lain.la/f/mf5y8uir.tar) [IA](https://archive.org/details/sunny-day-in-saginomiya_996da8eba629) |
 | [360º](360o_8672b6b37f0a/360o_8672b6b37f0a.md) | 2001 | FLAC | 00:47:34 | [Pomf](https://pomf2.lain.la/f/3c4m7mrn.tar) [IA](https://archive.org/details/360o_8672b6b37f0a) |
 | [Nightfall Sunshine](nightfall-sunshine_da5bbc9ed6db/nightfall-sunshine_da5bbc9ed6db.md) | 2002 | MP3 | 00:50:33 | [Pomf](https://pomf2.lain.la/f/ufczi1ql.tar) [IA](https://archive.org/details/nightfall-sunshine_da5bbc9ed6db) |
 | [Collage](collage_7b9bf083bd12/collage_7b9bf083bd12.md) | 2003 | MP3 | 00:47:14 | [Pomf](https://pomf2.lain.la/f/jzsma9xo.tar) [IA](https://archive.org/details/collage_7b9bf083bd12) |

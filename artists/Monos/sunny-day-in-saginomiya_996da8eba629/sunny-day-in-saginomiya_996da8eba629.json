@@ -1,0 +1,46 @@
+{
+  "id": "sunny-day-in-saginomiya_996da8eba629",
+  "fingerprint": "996da8eba629722c29b1eb6b0b9e7d63e9e1db67091d9a14b93678d9422fc301",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - Sunny Day.mp3",
+      "duration_seconds": 1272,
+      "sha256": "faf570219c9e569f8e7fd3121bbf66fff23eea2a5a7126bbc04acd295eaabcd6",
+      "fingerprint_sha256": "ce1181b83174a29f94f71f59a0ee0b3cc6dffc7d1cf7567ad1b673a204fb7891"
+    },
+    {
+      "file": "02 Monos - October.mp3",
+      "duration_seconds": 1479,
+      "sha256": "a7d7615460052212db4393a6556b223fbf4da000e121561f63811e1d525ced96",
+      "fingerprint_sha256": "67c0312696c9737ca0ed10aec1009a9a23074e0e240ec59d69afa55247ddbca4"
+    }
+  ],
+  "archived_at": "2027-01-01T20:07:12Z",
+  "metadata": {
+    "title": "Sunny Day in Saginomiya",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2750,
+    "duration_human": "00:45:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - Sunny Day",
+      "02 Monos - October"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mf5y8uir.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/sunny-day-in-saginomiya_996da8eba629"
+    }
+  }
+}
