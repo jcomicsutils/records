@@ -1,0 +1,53 @@
+{
+  "id": "over-the-edges_e15ab51eea3e",
+  "fingerprint": "e15ab51eea3e6ecd9952d3ad625782044ec318d045ebddb46800d83482efce42",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 777,
+      "sha256": "b205e6f2fe2ce03e65b4f77c196bb35176676a8d55ddeeb069a1ffae0c0b88dd",
+      "fingerprint_sha256": "50b4762d6c4491a23c4e6a5dd50c8ee67a994c0f87164fefd9079bc644b5e6c3"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1375,
+      "sha256": "3134aa2608507eefd02385af3bca7d2335bc332b57ad5667f3865a9c1d7ffd7a",
+      "fingerprint_sha256": "95daafec017671bf9446cf5d18461fd5b4dc29dd7d7bc04d0880e812bd981ea8"
+    },
+    {
+      "file": "03 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 834,
+      "sha256": "25ad3b92ab946da5fbf16e7d313a8383134be8a1decbaf8134d9aae5a54b3eed",
+      "fingerprint_sha256": "9fed8b23e1a0fc483351703a6ba534d27955f297ab622478c45b55de5d142771"
+    }
+  ],
+  "archived_at": "2027-01-01T23:00:50Z",
+  "metadata": {
+    "title": "Over the Edges",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2985,
+    "duration_human": "00:49:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]",
+      "03 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/f2bjvqg7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/over-the-edges_e15ab51eea3e"
+    }
+  }
+}
