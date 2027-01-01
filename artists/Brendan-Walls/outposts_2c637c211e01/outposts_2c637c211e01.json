@@ -1,0 +1,46 @@
+{
+  "id": "outposts_2c637c211e01",
+  "fingerprint": "2c637c211e01c75c53dd3b6b9f7044d80402223a1a4131e9886944bf49605061",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Brendan Walls - Outposts - Part 1.mp3",
+      "duration_seconds": 1207,
+      "sha256": "2f56aac1ec811051140436b151eb2c3a7dc690f3a4fce1138191e30bf39aee20",
+      "fingerprint_sha256": "8fd83255e91a36d453e7a30aa1a1dc76de41dbc5697893c586b11b13996b463f"
+    },
+    {
+      "file": "02 Brendan Walls - Outposts - Part 2.mp3",
+      "duration_seconds": 1103,
+      "sha256": "4bb101be6454cc2abd06357a6ec60591ab8bcfc11cbbde5079257f2ea0b239db",
+      "fingerprint_sha256": "971ea87f4c746e80bf8f1fb1b27f028933636d1e53572a70765436e8a3ff57f2"
+    }
+  ],
+  "archived_at": "2027-01-01T16:18:25Z",
+  "metadata": {
+    "title": "Outposts",
+    "artist": "Brendan Walls",
+    "creators": [
+      "Brendan Walls"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2310,
+    "duration_human": "00:38:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Brendan Walls - Outposts - Part 1",
+      "02 Brendan Walls - Outposts - Part 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/yv2f89ig.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/outposts_2c637c211e01"
+    }
+  }
+}
