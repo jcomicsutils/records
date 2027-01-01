@@ -1,0 +1,40 @@
+{
+  "id": "aftertaste_0a310373dce9",
+  "fingerprint": "0a310373dce9fae80fbdb805114c9deb90e329e00a28248a348920754a3e3042",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Daisuke Suzuki & Brendan Walls - Aftertaste.mp3",
+      "duration_seconds": 1925,
+      "sha256": "5b3406669bb31ed7526be42e3cc25d12fd03123db1b20d42c2bcba30e54d562f",
+      "fingerprint_sha256": "0a310373dce9fae80fbdb805114c9deb90e329e00a28248a348920754a3e3042"
+    }
+  ],
+  "archived_at": "2027-01-01T16:06:33Z",
+  "metadata": {
+    "title": "Aftertaste",
+    "artist": "Brendan Walls",
+    "creators": [
+      "Brendan Walls",
+      "Daisuke Suzuki"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1925,
+    "duration_human": "00:32:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Daisuke Suzuki & Brendan Walls - Aftertaste"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nf7ziqe7.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/aftertaste_0a310373dce9"
+    }
+  }
+}
