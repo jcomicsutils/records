@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Cassia Fistula *(with Christoph Heemann)*](cassia-fistula_4cafa90ec00f/cassia-fistula_4cafa90ec00f.md) | 2002 | MP3 | 00:06:49 | [Pomf](https://pomf2.lain.la/f/p8300ehy.tar) [IA](https://archive.org/details/cassia-fistula_4cafa90ec00f) |
 | [Blue Eyes of the March](blue-eyes-of-the-march_e259b2f70dd1/blue-eyes-of-the-march_e259b2f70dd1.md) | 2006 | FLAC | 00:51:04 | [Pomf](https://pomf2.lain.la/f/es96p3yp.tar) [IA](https://archive.org/details/blue-eyes-of-the-march_e259b2f70dd1) |
 | [A Paper Doll's Whisper of Spring *(with Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly)*](a-paper-dolls-whisper-of-spring_a2e23625fffb/a-paper-dolls-whisper-of-spring_a2e23625fffb.md) | 2013 | FLAC | 00:42:52 | [Pomf](https://pomf2.lain.la/f/jsn7vlxw.tar) [IA](https://archive.org/details/a-paper-dolls-whisper-of-spring_a2e23625fffb) |
 | [A Light at the Edge of the World](a-light-at-the-edge-of-the-world_069469bb881c/a-light-at-the-edge-of-the-world_069469bb881c.md) | 2015 | FLAC | 00:40:43 | [Pomf](https://pomf2.lain.la/f/igl4elxd.tar) [IA](https://archive.org/details/a-light-at-the-edge-of-the-world_069469bb881c) |

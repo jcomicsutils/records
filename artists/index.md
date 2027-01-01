@@ -148,6 +148,7 @@
 - [Chino Amobi](Chino-Amobi/Chino-Amobi.md)
 - [Christian Brown](Christian-Brown/Christian-Brown.md)
 - [Christine Jeanine](Christine-Jeanine/Christine-Jeanine.md)
+- [Christoph Heemann](Christoph-Heemann/Christoph-Heemann.md)
 - [Christoph Heemann & Andrew Chalk](Christoph-Heemann-&-Andrew-Chalk/Christoph-Heemann-&-Andrew-Chalk.md)
 - [Chuquimamani-Condori](Chuquimamani-Condori/Chuquimamani-Condori.md)
 - [CICADA 3301](CICADA-3301/CICADA-3301.md)

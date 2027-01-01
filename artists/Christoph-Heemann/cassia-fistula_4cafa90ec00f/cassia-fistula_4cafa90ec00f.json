@@ -1,0 +1,47 @@
+{
+  "id": "cassia-fistula_4cafa90ec00f",
+  "fingerprint": "4cafa90ec00f8aae8ea1acfac20722e44255f2e42d7c6fe0d0c2386116934190",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Christoph Heemann - Cassia Fistula.mp3",
+      "duration_seconds": 215,
+      "sha256": "5cb4cbd56f198af639889a80387f98d784e05b24e2ccb63993aa9d5871fb3425",
+      "fingerprint_sha256": "ae6df8ee4d8ab7ca9b7ed6b34be8608136f1c38c019a0a0dbd4a46fd3b346773"
+    },
+    {
+      "file": "02 Andrew Chalk - Cassia Fistula.mp3",
+      "duration_seconds": 194,
+      "sha256": "3eb33a41e2ae2987810efab51e9cdb4d662fb5e8b8d643c8b1e6ee95c4954c35",
+      "fingerprint_sha256": "0d785677792d839e57083335a038d3e9850accba4742fadd306262dab87b73bf"
+    }
+  ],
+  "archived_at": "2027-01-01T21:06:03Z",
+  "metadata": {
+    "title": "Cassia Fistula",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Christoph Heemann"
+    ],
+    "year": "2002",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 409,
+    "duration_human": "00:06:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Christoph Heemann - Cassia Fistula",
+      "02 Andrew Chalk - Cassia Fistula"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/p8300ehy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/cassia-fistula_4cafa90ec00f"
+    }
+  }
+}
