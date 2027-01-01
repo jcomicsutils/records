@@ -38,6 +38,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/2rg5488p.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/three-sunsets-over-marsfield_5df49aed2fed"
     }
   }
 }

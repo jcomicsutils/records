@@ -1,5 +1,7 @@
 # Marsfield — Three Sunsets Over Marsfield (2010)
 
+![Cover](https://archive.org/download/three-sunsets-over-marsfield_5df49aed2fed/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | MP3 |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/2rg5488p.tar)
+- [Archive.org](https://archive.org/details/three-sunsets-over-marsfield_5df49aed2fed)
 
 ## Tracklist
 
