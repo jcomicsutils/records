@@ -1,0 +1,67 @@
+{
+  "id": "music-for-the-ritual-desecration-of-corpses_00bcfe2bfdda",
+  "fingerprint": "00bcfe2bfddaa2956a57cbe0a56aadeb0868d223811783ef5ae3a11d494f87c9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Controlled Death - Ritual Desecration of Corpses, Act 1.m4a",
+      "duration_seconds": 475,
+      "sha256": "1dd792d680003ab2c1806bba6eff8986109296ae210d0a6e610041c6264af80d",
+      "fingerprint_sha256": "ebd831506d09c45563e5a883566f7cf9ce396c00a7d92297e051265f738d814b"
+    },
+    {
+      "file": "02 Controlled Death - Ritual Desecration of Corpses, Act 2.m4a",
+      "duration_seconds": 452,
+      "sha256": "e0149767e7a2e0c845060b6628e607a1b8689210ec26da7976ab124a92e72745",
+      "fingerprint_sha256": "9d861c784e6d53e72d2f3d972b6689a6136699a6643a54febe4a592fdc83ac85"
+    },
+    {
+      "file": "03 Controlled Death - Intermission; To Feast on Corpses.m4a",
+      "duration_seconds": 294,
+      "sha256": "3edd2e6ed9b627cc7e9e27ddfddadd8c7c99cae9c7633a3b08b0434aba7a11c8",
+      "fingerprint_sha256": "1237f02216458424c602e9a2d7d5708d6094e6d213a60a98c66b34c9d641abd3"
+    },
+    {
+      "file": "04 Controlled Death - Ritual Desecration of Corpses, Act 3.m4a",
+      "duration_seconds": 396,
+      "sha256": "47918b7ed8f1645c1178b86b3ee50d2826d8728cd952246827fbddb3a0771a5d",
+      "fingerprint_sha256": "e5ef3bdda3121ffb6af8e1cc62754cc4229ade121c8398ead356ac8d4f750e6f"
+    },
+    {
+      "file": "05 Controlled Death - Ritual Desecration of Corpses, Act 4.m4a",
+      "duration_seconds": 979,
+      "sha256": "8a39d0729aac45ff52037bbd264d2cab78818e66db1bdbebd683dbb43299e1f0",
+      "fingerprint_sha256": "3b43b6dd4597b87bc9a6bc498b9159445ce8c105840dcf7c9359dfe60e1d27f2"
+    }
+  ],
+  "archived_at": "2027-01-01T16:12:34Z",
+  "metadata": {
+    "title": "Music for the Ritual Desecration of Corpses",
+    "artist": "Controlled Death",
+    "creators": [
+      "Controlled Death"
+    ],
+    "year": "2026",
+    "codec": "ALAC",
+    "num_tracks": 5,
+    "duration_seconds": 2596,
+    "duration_human": "00:43:16",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Controlled Death - Ritual Desecration of Corpses, Act 1",
+      "02 Controlled Death - Ritual Desecration of Corpses, Act 2",
+      "03 Controlled Death - Intermission; To Feast on Corpses",
+      "04 Controlled Death - Ritual Desecration of Corpses, Act 3",
+      "05 Controlled Death - Ritual Desecration of Corpses, Act 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/opje357j.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/music-for-the-ritual-desecration-of-corpses_00bcfe2bfdda"
+    }
+  }
+}
