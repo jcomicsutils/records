@@ -1,0 +1,106 @@
+{
+  "id": "meiosis_1596c5438db8",
+  "fingerprint": "1596c5438db8fa35410b4a1aa0145dafdf670b8d211ecff208ba99c12729a2ee",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ferial Confine - Prelude.flac",
+      "duration_seconds": 344,
+      "sha256": "5a2f3af470aad9e529e19e42172859b69deb9b9978d72e7c672be3fbf7afca3b",
+      "fingerprint_sha256": "e12c4e5d337b07b5f694cae21332eb343a625d25d2018a4096e7db52ea8c1f37"
+    },
+    {
+      "file": "02 Ferial Confine - Meiosis, Part 1.flac",
+      "duration_seconds": 586,
+      "sha256": "424d906418ede04c0d724281525fe10abae0196ef0a0496d854a3aa88cda9047",
+      "fingerprint_sha256": "e2d0a364372c5a1c06a88b07ca82a3e4d3711c64f3f65151dee3858a18f714e2"
+    },
+    {
+      "file": "03 Ferial Confine - Meiosis, Part 2.flac",
+      "duration_seconds": 898,
+      "sha256": "7b58589824ade3eb7d85a7327123400c16af346eb930744623e6f89e470fc735",
+      "fingerprint_sha256": "340a1e5fd7f219f2888068a1433761430f1e21cdb908ca0cfecfb9436d02813e"
+    },
+    {
+      "file": "04 Ferial Confine - Departures.flac",
+      "duration_seconds": 326,
+      "sha256": "bcdc6fc0ac6c49c62a6893ecb857b923e5d2300f56ac1b41442feeae2b652bd0",
+      "fingerprint_sha256": "218a32fb295004e18158c9d12a36c04666d802bcfbb4610b8248c616b9dc3ea0"
+    },
+    {
+      "file": "05 Ferial Confine - Waiting.flac",
+      "duration_seconds": 78,
+      "sha256": "7daa6ab4e29ef8e79dee4ea853bb817b4c672e4572261453fb7af7a4158ec27b",
+      "fingerprint_sha256": "3351ef8a0abde6c4cdcd323fd9c59970b15aa9c662f88a98b3da02b7c0326f00"
+    },
+    {
+      "file": "06 Ferial Confine - Eight Bright Cycles.flac",
+      "duration_seconds": 355,
+      "sha256": "a7cb2011ffb2cc2e6f0887f61f1004134d650777392729b0469d5a696ef17983",
+      "fingerprint_sha256": "6a23fd71972d96b84a13a5952feb5c300f0f807c9e8a42bec98d05b78e4c454b"
+    },
+    {
+      "file": "07 Ferial Confine - Melwood Dialogue.flac",
+      "duration_seconds": 102,
+      "sha256": "30547b35e111eb28d7b85ce1a00443240a57c51b1c66abdf6ec2c55ca5eca2f3",
+      "fingerprint_sha256": "331636aa11c2836c690ec08ea14706ace86cb08b4046e0c3396c116c696e37ce"
+    },
+    {
+      "file": "08 Ferial Confine - Melodique.flac",
+      "duration_seconds": 211,
+      "sha256": "4ed39e8b80ff453d1d5538b49a0a65a8a6165a60017560b06690a1e1d56e283d",
+      "fingerprint_sha256": "49a029f95ab3736ebb86cf2211b059b007ce58a0323f302e84bf7af9f9787885"
+    },
+    {
+      "file": "09 Ferial Confine - Sunday Afternoon.flac",
+      "duration_seconds": 29,
+      "sha256": "6f46ccc0496988a82a2a8a409bdc15afd167491d293773bae7ef9a6c2873f64f",
+      "fingerprint_sha256": "b0bf7dd58e8142c3341ac87ea777a44e146360e727a5ddb31f42624ca3f4eb47"
+    },
+    {
+      "file": "10 Ferial Confine - Fires Through Opaque Fog.flac",
+      "duration_seconds": 211,
+      "sha256": "fa8074b75dd617cf761276a8daa7d02af701ccc2b0978b181d62d1de47f59c2b",
+      "fingerprint_sha256": "677fe9f9b060ab1c7c14908eda9c211b84ef76a33f80ed4a3a773ad39a8e70eb"
+    },
+    {
+      "file": "11 Ferial Confine - Gothic Window.flac",
+      "duration_seconds": 353,
+      "sha256": "1fb4952952c323e1f50fe4ebdf88f5c025f56f1022ef688420c803f46b8048e7",
+      "fingerprint_sha256": "6530b1728615e77754567c6e9ad13a4214dbb58dddb7253a7d6a54b2709109d0"
+    }
+  ],
+  "archived_at": "2027-01-01T01:13:32Z",
+  "metadata": {
+    "title": "Meiosis",
+    "artist": "Ferial Confine",
+    "creators": [
+      "Ferial Confine"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 11,
+    "duration_seconds": 3491,
+    "duration_human": "00:58:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ferial Confine - Prelude",
+      "02 Ferial Confine - Meiosis, Part 1",
+      "03 Ferial Confine - Meiosis, Part 2",
+      "04 Ferial Confine - Departures",
+      "05 Ferial Confine - Waiting",
+      "06 Ferial Confine - Eight Bright Cycles",
+      "07 Ferial Confine - Melwood Dialogue",
+      "08 Ferial Confine - Melodique",
+      "09 Ferial Confine - Sunday Afternoon",
+      "10 Ferial Confine - Fires Through Opaque Fog",
+      "11 Ferial Confine - Gothic Window"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bxs83uge.tar"
+    }
+  }
+}

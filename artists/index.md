@@ -279,6 +279,7 @@
 - [FELLAHEAN](FELLAHEAN/FELLAHEAN.md)
 - [Female Stint](Female-Stint/Female-Stint.md)
 - [Feminist Improvising Group](Feminist-Improvising-Group/Feminist-Improvising-Group.md)
+- [Ferial Confine](Ferial-Confine/Ferial-Confine.md)
 - [FFH](FFH/FFH.md)
 - [Finally Happy](Finally-Happy/Finally-Happy.md)
 - [Fire on Fire](Fire-on-Fire/Fire-on-Fire.md)
