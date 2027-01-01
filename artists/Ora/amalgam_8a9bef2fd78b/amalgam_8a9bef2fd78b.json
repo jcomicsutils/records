@@ -1,0 +1,96 @@
+{
+  "id": "amalgam_8a9bef2fd78b",
+  "fingerprint": "8a9bef2fd78b9bd3aab5c9ede41ed884493e8000ffcff0a9c8f5fe77ac47c096",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Amalgam (In a Forest on a Glacial Till Formation on the Puget Sound).flac",
+      "duration_seconds": 672,
+      "sha256": "465f792e5bb549b87e2afd7e15544ffddf7033e91906c029418b6c48819e6fa8",
+      "fingerprint_sha256": "33c554fe3726bf43882ee22b618cc5ce6e12b30f0a409afe69e874377728ea05"
+    },
+    {
+      "file": "02 Ora - Dome (Below Dhaulagiri on a Path Along the Kali Gandaki River Valley).flac",
+      "duration_seconds": 754,
+      "sha256": "e3a530f27b508fb27ef5ac9a78b396f7640a8622b1d5803bdb3b39b8962086c9",
+      "fingerprint_sha256": "b87c8558c75481d4bc41487aa398e0731b9de1d6377942506dcea2b24b442833"
+    },
+    {
+      "file": "03 Ora - Colours Magnify (On a Stone Structure From a Granite Protrusion in the Gulf of Finland).flac",
+      "duration_seconds": 452,
+      "sha256": "b485838528f5994259dd106c20cbc3e97b5312b510451848639e32fba5dd0985",
+      "fingerprint_sha256": "acba771d2bf7e5b1dfa6c5100e6599b3046d8bc7a58fd5aa248f4204a7cb7eb6"
+    },
+    {
+      "file": "04 Ora - Circle (In a Shed Above an Aquifer at the Eastern Edge of the Lower Edwards Plateau).flac",
+      "duration_seconds": 522,
+      "sha256": "71f194ca9d3c0300d5c430b51a6bf29550112bb7caf0b2c5913ae56a22d22bff",
+      "fingerprint_sha256": "c635cca67bcbb6ac60b782ac1d1c47cffd505299edfc081221cf3a38c938f055"
+    },
+    {
+      "file": "05 Ora - Pan (Under the Watertable of the Glacial Lowlands West of the White River).flac",
+      "duration_seconds": 620,
+      "sha256": "fb3b850cbb0874f2b412c0b6d8d41c31a109fa243b3f7cebfc40e494cf0d3fc8",
+      "fingerprint_sha256": "5283455943ff8c6e05edab97033ee743fe6ee0158b0c38c54c4a6ae320b4982d"
+    },
+    {
+      "file": "06 Ora - Influx (Inside Structures on Either Side of the Meuse River).flac",
+      "duration_seconds": 540,
+      "sha256": "dc59062967cf7b2a2ee6e2dbce54dcf22cb424dcb88d4748665a35d24ccfe169",
+      "fingerprint_sha256": "eb855f075f04ff409632ceda2448278f19f3674939946bfdcf04d961a4cd5908"
+    },
+    {
+      "file": "07 Ora - Crop (From a High Structure Near the Odra River).flac",
+      "duration_seconds": 528,
+      "sha256": "f54fa126f223cae55024a29fdcde73c8aa71b4e3137d42de4243fc4c70ab0981",
+      "fingerprint_sha256": "78000403e6762a9baa4c4c4af3daf38966aa16c19247d7fa6248d372279ccbf6"
+    },
+    {
+      "file": "08 Ora - Raven (Inside a Watertower in Lancashire).flac",
+      "duration_seconds": 584,
+      "sha256": "78ec39610bf408200945b8155181ed07dd7464da7c47929a73a65f994d5510fd",
+      "fingerprint_sha256": "2ce5b95510170d0ffc7b67c61244f1484eaec121dab4654a6b823031e8b01a43"
+    }
+  ],
+  "archived_at": "2027-01-01T05:42:59Z",
+  "metadata": {
+    "title": "Amalgam",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 4672,
+    "duration_human": "01:17:52",
+    "sampling_rate": "96kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Ora - Amalgam (In a Forest on a Glacial Till Formation on the Puget Sound)",
+      "02 Ora - Dome (Below Dhaulagiri on a Path Along the Kali Gandaki River Valley)",
+      "03 Ora - Colours Magnify (On a Stone Structure From a Granite Protrusion in the Gulf of Finland)",
+      "04 Ora - Circle (In a Shed Above an Aquifer at the Eastern Edge of the Lower Edwards Plateau)",
+      "05 Ora - Pan (Under the Watertable of the Glacial Lowlands West of the White River)",
+      "06 Ora - Influx (Inside Structures on Either Side of the Meuse River)",
+      "07 Ora - Crop (From a High Structure Near the Odra River)",
+      "08 Ora - Raven (Inside a Watertower in Lancashire)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/37wuf75r.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/2jdaa0zg.tar"
+        }
+      ]
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/amalgam_8a9bef2fd78b"
+    }
+  }
+}
