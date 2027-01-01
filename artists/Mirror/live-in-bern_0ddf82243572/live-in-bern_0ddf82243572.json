@@ -1,0 +1,39 @@
+{
+  "id": "live-in-bern_0ddf82243572",
+  "fingerprint": "0ddf8224357232f02532070447ce51b0c3b99a0744711608980cfde0d6377180",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Live in Bern.mp3",
+      "duration_seconds": 2833,
+      "sha256": "39f93356c4fd1c0e52c76196f37dae666c2233c820f9b886b42a177c8a3bca81",
+      "fingerprint_sha256": "0ddf8224357232f02532070447ce51b0c3b99a0744711608980cfde0d6377180"
+    }
+  ],
+  "archived_at": "2027-01-01T03:52:35Z",
+  "metadata": {
+    "title": "Live in Bern",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2833,
+    "duration_human": "00:47:13",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - Live in Bern"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/st63jieh.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/live-in-bern_0ddf82243572"
+    }
+  }
+}
