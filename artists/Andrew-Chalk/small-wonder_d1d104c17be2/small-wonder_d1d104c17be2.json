@@ -1,0 +1,81 @@
+{
+  "id": "small-wonder_d1d104c17be2",
+  "fingerprint": "d1d104c17be25866a9c301dcbcacf1929e5e314c52fe890548bda6368168f71e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Of a Dream.flac",
+      "duration_seconds": 318,
+      "sha256": "75bda2fc2d69354cf798d8a2418124a80da1266843ad5a56544dae32d488940a",
+      "fingerprint_sha256": "e201b460a26cdd880799135942a8dcd16ff5892317597daa592a2e295f7ed5c3"
+    },
+    {
+      "file": "02 Andrew Chalk - Blossom.flac",
+      "duration_seconds": 356,
+      "sha256": "41fbc2a133a76954dd19e278345a71e49715a9225e957c27cb31e9de1e35e497",
+      "fingerprint_sha256": "8c15a1caa5a846e6a47a55660e5455ef653687835279eb705b910b1e650b29bc"
+    },
+    {
+      "file": "03 Andrew Chalk - Voice of the Angel.flac",
+      "duration_seconds": 334,
+      "sha256": "9474e734e5fe68414e06b4f891d366a2cfcfdd030aa00a87c45c22e0f2a460a4",
+      "fingerprint_sha256": "27d348c88c288eb8769963845c0d0a0d25a4fa4347f166b3482164fafffe9860"
+    },
+    {
+      "file": "04 Andrew Chalk - The Ecchoing Green.flac",
+      "duration_seconds": 333,
+      "sha256": "99025dba75ffb58b386c510e89ec17925c877fc26efb676b67f96edd1c71907e",
+      "fingerprint_sha256": "ee3adc91c6cb5ccdbcabb2de64a43c60ed8952d235c4868cc0d8d971c7d3740d"
+    },
+    {
+      "file": "05 Andrew Chalk - Divine Light.flac",
+      "duration_seconds": 289,
+      "sha256": "e6687da444f9d38d6b95a1681f6fbd4ce77b071ea5e213450f87b630e87a8c89",
+      "fingerprint_sha256": "fd538e04dd1d3ec6480138c83e25f1b48062ddadb028c9a93f18bebc90080b27"
+    },
+    {
+      "file": "06 Andrew Chalk - Interlude.flac",
+      "duration_seconds": 243,
+      "sha256": "3a316731d07226aa7b7eefaa8ca0116417e0ff0863fef8eb30ccd2748d88b3e0",
+      "fingerprint_sha256": "6ce9c562042c32912e20b17e37712fbdd5f7c51f87a6495fc42dfee8c8bf34ea"
+    },
+    {
+      "file": "07 Andrew Chalk - Night.flac",
+      "duration_seconds": 299,
+      "sha256": "882ab9606b8c3bace2ba309ae4c81f010a3b88c9d9d77c435af87b8d57c4d937",
+      "fingerprint_sha256": "43a217a73cd4f460dbd7eb5cee54ca545f0b5712fb4dfee5a1a9bffd69864caf"
+    }
+  ],
+  "archived_at": "2027-01-01T23:25:46Z",
+  "metadata": {
+    "title": "Small Wonder",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2171,
+    "duration_human": "00:36:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Of a Dream",
+      "02 Andrew Chalk - Blossom",
+      "03 Andrew Chalk - Voice of the Angel",
+      "04 Andrew Chalk - The Ecchoing Green",
+      "05 Andrew Chalk - Divine Light",
+      "06 Andrew Chalk - Interlude",
+      "07 Andrew Chalk - Night"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0lmtvkqc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/small-wonder_d1d104c17be2"
+    }
+  }
+}
