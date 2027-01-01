@@ -1,0 +1,60 @@
+{
+  "id": "painted-screens_ed5e1672da2a",
+  "fingerprint": "ed5e1672da2ac570acfad61174b8dbfa99c508313f4737db07fa4886945214ea",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Bird of Paradise.flac",
+      "duration_seconds": 222,
+      "sha256": "25ba847ec6a8bd77a5c59dee7c838bdec469654fc4299571e5715143d33ae753",
+      "fingerprint_sha256": "239ad2cefd3393b17e8243b435122124036e53551e51e3310ed4d9c4c913eafd"
+    },
+    {
+      "file": "02 Andrew Chalk - Lucia and Dante.flac",
+      "duration_seconds": 241,
+      "sha256": "bebac631426be2d52807f139688039a712d255ddbc56e8b24a539a69e766f040",
+      "fingerprint_sha256": "ee08adc110e29f6b99bf4546e3fb05ec57923b3ba9005380aac749f3fa9fec2a"
+    },
+    {
+      "file": "03 Andrew Chalk - Nocturne St. Matthew.flac",
+      "duration_seconds": 334,
+      "sha256": "efd0829f4e8544f7c1258cabd59b15c4b11ddd13c27500d04449add73ed12394",
+      "fingerprint_sha256": "477b6771d1e5fbe42e34aa509ee865a71453adb1a43cc19fe92ec2d70f76ea5a"
+    },
+    {
+      "file": "04 Andrew Chalk - The Flight of Stars.flac",
+      "duration_seconds": 877,
+      "sha256": "b2d9f006a1154ac043c5dd627b59522df0925b19eb98a0985ff433efef7cda65",
+      "fingerprint_sha256": "f7ee9eb5dc8fd353ae2b768c7acd7947934523251d3b2d36d16e74da62a1d6c8"
+    }
+  ],
+  "archived_at": "2027-01-01T23:05:38Z",
+  "metadata": {
+    "title": "Painted Screens",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1673,
+    "duration_human": "00:27:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Bird of Paradise",
+      "02 Andrew Chalk - Lucia and Dante",
+      "03 Andrew Chalk - Nocturne St. Matthew",
+      "04 Andrew Chalk - The Flight of Stars"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8fr1z0u8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/painted-screens_ed5e1672da2a"
+    }
+  }
+}
