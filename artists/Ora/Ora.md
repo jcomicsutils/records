@@ -4,6 +4,7 @@
 |-------|------|-------|----------|-------|
 | [Daac](daac_729115708c62/daac_729115708c62.md) | 1992 | MP3 | 00:16:50 | [Pomf](https://pomf2.lain.la/f/ay21e47l.tar) [IA](https://archive.org/details/daac_729115708c62) |
 | [Isle](isle_33e01c32149d/isle_33e01c32149d.md) | 1994 | MP3 | 00:35:05 | [Pomf](https://pomf2.lain.la/f/hacp6x5o.tar) [IA](https://archive.org/details/isle_33e01c32149d) |
+| [Rosea](rosea_cec282919bbd/rosea_cec282919bbd.md) | 1996 | FLAC | 00:59:22 | [Pomf](https://pomf2.lain.la/f/zvoafzmj.tar) [IA](https://archive.org/details/rosea_cec282919bbd) |
 | [Live](live_6173418b7034/live_6173418b7034.md) | 1998 | MP3 | 00:53:56 | [Pomf](https://pomf2.lain.la/f/gfmwn5wc.tar) [IA](https://archive.org/details/live_6173418b7034) |
 | [Distances](distances_e111b6257f10/distances_e111b6257f10.md) | 1999 | MP3 | 00:56:21 | [Pomf](https://pomf2.lain.la/f/56f9861m.tar) [IA](https://archive.org/details/distances_e111b6257f10) |
 | [Radio Daze](radio-daze_b6e83ef90788/radio-daze_b6e83ef90788.md) | 1999 | MP3 | 00:39:10 | [Pomf](https://pomf2.lain.la/f/9js6qth9.tar) [IA](https://archive.org/details/radio-daze_b6e83ef90788) |

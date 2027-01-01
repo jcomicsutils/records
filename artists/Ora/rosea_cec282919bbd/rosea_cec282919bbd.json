@@ -1,0 +1,67 @@
+{
+  "id": "rosea_cec282919bbd",
+  "fingerprint": "cec282919bbdd8d29f0574328b7d3cfbbdbfcd1aef2c313f306524f8cf24a71a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Golden Hemisphere.flac",
+      "duration_seconds": 758,
+      "sha256": "9e474ba3567ebf5b33ce0c07c6ff85cf42462253f946183d69fcb270363910ee",
+      "fingerprint_sha256": "196a4b6077d8e86df501ca111f9277f2455fefc90b91dbf4172d61cfb2d60d59"
+    },
+    {
+      "file": "02 Ora - Sadness of Beauty.flac",
+      "duration_seconds": 672,
+      "sha256": "51418be449f63e079e6b9ec58192fc298b1770513ad0630dd36623110705a194",
+      "fingerprint_sha256": "10ea24931737f334790e722b847a67458914116432d2522cebfc3de792b16d8e"
+    },
+    {
+      "file": "03 Ora - The Forgotten Well.flac",
+      "duration_seconds": 639,
+      "sha256": "b5ef2f844b65ad6e7b1803ac6a4cb27483d316bf22a9add8e71d897ecc8dccc3",
+      "fingerprint_sha256": "89fb9ebecd518604a950de3a6f9ca9a5a1890cf6aa30060ba5d3613274aba139"
+    },
+    {
+      "file": "04 Ora - Rosea.flac",
+      "duration_seconds": 530,
+      "sha256": "aa584a9efdfa8d021cfb3a928133b05c143e1c840c700eb7f8a330fed3db1a9d",
+      "fingerprint_sha256": "967cd3f4b73701e5d55bebb37232c2ba8420130a76be260ee0cd2873e80e48bc"
+    },
+    {
+      "file": "05 Ora - Flowers of Tan.flac",
+      "duration_seconds": 965,
+      "sha256": "3562aeb0298ae4b87b9dbd9bb092e16169ebb694093268a1b031718de558bbb7",
+      "fingerprint_sha256": "ca04d27edafa3b948c3cf1ceb5f5037eee7d88f4c7352ce852f002c191b35465"
+    }
+  ],
+  "archived_at": "2027-01-01T15:50:17Z",
+  "metadata": {
+    "title": "Rosea",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1996",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3562,
+    "duration_human": "00:59:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ora - Golden Hemisphere",
+      "02 Ora - Sadness of Beauty",
+      "03 Ora - The Forgotten Well",
+      "04 Ora - Rosea",
+      "05 Ora - Flowers of Tan"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zvoafzmj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/rosea_cec282919bbd"
+    }
+  }
+}
