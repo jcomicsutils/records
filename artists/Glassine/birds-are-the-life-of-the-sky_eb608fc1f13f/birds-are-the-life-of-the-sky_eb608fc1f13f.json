@@ -1,0 +1,92 @@
+{
+  "id": "birds-are-the-life-of-the-sky_eb608fc1f13f",
+  "fingerprint": "eb608fc1f13f1b978ea01d508ee8624582fc3da63984931e4a93734c4b5805fd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Glassine - Lyca.mp3",
+      "duration_seconds": 44,
+      "sha256": "b7d13673508854a32d2e5a1e3036616e10c11a00ec4825a9704181806e77ff88",
+      "fingerprint_sha256": "24f170fb5b94c1998acd5f7f062f03f927698b3829928d24016afc1f95254a94"
+    },
+    {
+      "file": "02 Glassine - Above the Wing Is Heaven.mp3",
+      "duration_seconds": 191,
+      "sha256": "e6e438ccc5f7da97c1fb25679f252d733bf6d5dabd63613a19044dfd2d96cfaf",
+      "fingerprint_sha256": "ffd671f9f67083e5a7b22df67cbdff0ade4350f59e5f631a443edcd4d03f30d8"
+    },
+    {
+      "file": "03 Glassine - Orchard.mp3",
+      "duration_seconds": 161,
+      "sha256": "6bf7d3e3f955b034b3fbaf599bcec21e7f2deba1987dd4f4156ac480a4969393",
+      "fingerprint_sha256": "da2a579f46f389215dad3ad6072e1e906abba91e3b01835dcb2d87142f7ab2b2"
+    },
+    {
+      "file": "04 Glassine - Birds Are the Life of the Sky.mp3",
+      "duration_seconds": 113,
+      "sha256": "2fdbc3f10109b0d97e75d561ffb204b4af50dd8121bc512a1d45c9f75e111aee",
+      "fingerprint_sha256": "bba0d65a018eb61187d3518bff20a164dfb8d76ce2ae28a487ff6a162ad29767"
+    },
+    {
+      "file": "05 Glassine - Kingfisher.mp3",
+      "duration_seconds": 97,
+      "sha256": "9be6868ee7d0e6e5b73cdf621c3e82facb5d5d5c02767dc090b656529d9ec630",
+      "fingerprint_sha256": "c61e4cdfc5ac404bb39a3435027de8930786aaa727facfac59a4704b96673fb1"
+    },
+    {
+      "file": "06 Glassine - Dust Is Falling.mp3",
+      "duration_seconds": 104,
+      "sha256": "3ff82419962141486e4e1e1d32ff163c067f6baba07be8618d4e0f687505a493",
+      "fingerprint_sha256": "43e78ed7c47d0ccd3802f7c6214e46eb5398f9e85cd2f1357418ee17d5410f67"
+    },
+    {
+      "file": "07 Glassine - White Sands.mp3",
+      "duration_seconds": 126,
+      "sha256": "5ecf11a4217aa19dc9ee34547c185a454c29d5b02ea2b305a3f663acb30e1597",
+      "fingerprint_sha256": "219a92a87163b6882e2bd7c418447ec7bed7f3479ef3726b0417b0587750df67"
+    },
+    {
+      "file": "08 Glassine - Blight.mp3",
+      "duration_seconds": 117,
+      "sha256": "a3d935f2bd8a1d6c8510908c039347dba1c7823795f8db6d008211de1546a69e",
+      "fingerprint_sha256": "fa1b9ebde7093b1773d815391736f55a67527b7d42f06d607ca970c0605dae86"
+    },
+    {
+      "file": "09 Glassine - Doorways.mp3",
+      "duration_seconds": 167,
+      "sha256": "22707062be4f31960d0d8c4484893830f5a08af5d65acefa8b1033641bc61882",
+      "fingerprint_sha256": "2e809bf1fe8cdaa1efdadde3670361ec071dccb17e8b84037464ae2772a08e44"
+    }
+  ],
+  "archived_at": "2027-01-01T01:57:36Z",
+  "metadata": {
+    "title": "Birds Are the Life of the Sky",
+    "artist": "Glassine",
+    "creators": [
+      "Glassine"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 9,
+    "duration_seconds": 1119,
+    "duration_human": "00:18:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Glassine - Lyca",
+      "02 Glassine - Above the Wing Is Heaven",
+      "03 Glassine - Orchard",
+      "04 Glassine - Birds Are the Life of the Sky",
+      "05 Glassine - Kingfisher",
+      "06 Glassine - Dust Is Falling",
+      "07 Glassine - White Sands",
+      "08 Glassine - Blight",
+      "09 Glassine - Doorways"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/i48u5456.tar"
+    }
+  }
+}
