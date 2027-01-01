@@ -1,0 +1,46 @@
+{
+  "id": "some-days-it-rains-all-night_1314dd98cd6a",
+  "fingerprint": "1314dd98cd6ac4ca9b1aa07794da4e8becf00a23e61e50b359c63a91468000b8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Some Days It Rains All Night - Part 1.flac",
+      "duration_seconds": 1278,
+      "sha256": "029774475c5e75079714721ac41ac12ab61dc890d1653a165b2dec42e38f146f",
+      "fingerprint_sha256": "b605fdd5900874f71ff0e86ba114aa5f5d06901c242f9c5f7060a4d15848d58a"
+    },
+    {
+      "file": "02 Mirror - Some Days It Rains All Night - Part 2.flac",
+      "duration_seconds": 1158,
+      "sha256": "1b072444bcf26bc06928e5d73dda3269763af9c2c6e95dc8f0c8e45d4f54565b",
+      "fingerprint_sha256": "c460230ca57d251015e57980478b7f0c436218d5760214149514928c2c4b9825"
+    }
+  ],
+  "archived_at": "2027-01-01T04:57:44Z",
+  "metadata": {
+    "title": "Some Days It Rains All Night",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2435,
+    "duration_human": "00:40:35",
+    "sampling_rate": "48kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Mirror - Some Days It Rains All Night - Part 1",
+      "02 Mirror - Some Days It Rains All Night - Part 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/j4lii9up.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/some-days-it-rains-all-night_1314dd98cd6a"
+    }
+  }
+}
