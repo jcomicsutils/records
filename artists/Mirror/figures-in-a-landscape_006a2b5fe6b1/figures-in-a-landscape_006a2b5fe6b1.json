@@ -1,0 +1,60 @@
+{
+  "id": "figures-in-a-landscape_006a2b5fe6b1",
+  "fingerprint": "006a2b5fe6b176b0d0a10d2bb7fef9a44cfa6f58b51b0eac3150359e99db5b29",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].mp3",
+      "duration_seconds": 1424,
+      "sha256": "ce3d3dc9fd4f2f342bb2d75af531364dd8956592df842a082135eb36d3da6677",
+      "fingerprint_sha256": "6bdb51d6b1a6eac18b5d221424a83f1465c44fd1e7a5a6146650d038f48fbad9"
+    },
+    {
+      "file": "02 Mirror - [untitled].mp3",
+      "duration_seconds": 1406,
+      "sha256": "2c964604ee1941cd8192d7969c794ba9cb7c7883393c57d523b352773806cdd4",
+      "fingerprint_sha256": "8ad0aa716c53d233c284faff9ad6cc74d827df9bca6d964a142498c3026a6be9"
+    },
+    {
+      "file": "03 Mirror - [untitled].mp3",
+      "duration_seconds": 1404,
+      "sha256": "77960c80e18a0b02245010613783b3ac5d7538d9d70863e35b2aa97ff8c4f392",
+      "fingerprint_sha256": "9e094af214bbec85ebc05f5b0c58b3d9643b93acd0f34107c423e30367393407"
+    },
+    {
+      "file": "04 Mirror - [untitled].mp3",
+      "duration_seconds": 1337,
+      "sha256": "7f278c297f369c535b7cbbe671b0a7e2a5ebb2c0eff9468859f263c9559d0a45",
+      "fingerprint_sha256": "8882d81c68102a959dcf11ea9bd9714f1c2635ca8daf6dd8fe310d5aac6fa11a"
+    }
+  ],
+  "archived_at": "2027-01-01T03:03:17Z",
+  "metadata": {
+    "title": "Figures in a Landscape",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 5570,
+    "duration_human": "01:32:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]",
+      "04 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7uccus3v.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/figures-in-a-landscape_006a2b5fe6b1"
+    }
+  }
+}
