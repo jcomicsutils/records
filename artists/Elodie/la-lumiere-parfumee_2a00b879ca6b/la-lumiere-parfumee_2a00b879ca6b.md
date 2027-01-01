@@ -1,5 +1,7 @@
 # Elodie — La lumiere parfumee (2011)
 
+![Cover](https://archive.org/download/la-lumiere-parfumee_2a00b879ca6b/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/7ig0ozsu.tar)
+- [Archive.org](https://archive.org/details/la-lumiere-parfumee_2a00b879ca6b)
 
 ## Tracklist
 

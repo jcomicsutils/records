@@ -80,6 +80,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/7ig0ozsu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/la-lumiere-parfumee_2a00b879ca6b"
     }
   }
 }

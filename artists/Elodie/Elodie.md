@@ -2,7 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
-| [La lumiere parfumee](la-lumiere-parfumee_2a00b879ca6b/la-lumiere-parfumee_2a00b879ca6b.md) | 2011 | FLAC | 00:40:41 | [Pomf](https://pomf2.lain.la/f/7ig0ozsu.tar) |
+| [La lumiere parfumee](la-lumiere-parfumee_2a00b879ca6b/la-lumiere-parfumee_2a00b879ca6b.md) | 2011 | FLAC | 00:40:41 | [Pomf](https://pomf2.lain.la/f/7ig0ozsu.tar) [IA](https://archive.org/details/la-lumiere-parfumee_2a00b879ca6b) |
 | [Echos pastoraux](echos-pastoraux_54bb437ae80a/echos-pastoraux_54bb437ae80a.md) | 2011 | FLAC | 00:39:22 | [Pomf](https://pomf2.lain.la/f/vn3ke5zo.tar) [IA](https://archive.org/details/echos-pastoraux_54bb437ae80a) |
 | [Eglise Saint Merri](eglise-saint-merri_6d11982b3c1a/eglise-saint-merri_6d11982b3c1a.md) | 2012 | FLAC | 00:33:40 | [Pomf](https://pomf2.lain.la/f/5g0u2qgt.tar) [IA](https://archive.org/details/eglise-saint-merri_6d11982b3c1a) |
 | [Miniatures persanes](miniatures-persanes_78abbd5afbeb/miniatures-persanes_78abbd5afbeb.md) | 2014 | ALAC | 00:42:37 | [Pomf](https://pomf2.lain.la/f/vddbn0c4.tar) [IA](https://archive.org/details/miniatures-persanes_78abbd5afbeb) |
