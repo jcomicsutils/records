@@ -1,0 +1,74 @@
+{
+  "id": "islands_a9fa411e7910",
+  "fingerprint": "a9fa411e7910285d6eea27536b45f9eb40abea5be58362266c9e75a0f3dff613",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Mirror - Islands, Part I.flac",
+      "duration_seconds": 340,
+      "sha256": "6bdab5fb4405d17236158e80a9f8c3f6f96ed96e32266f5998d13104c7ba5d6b",
+      "fingerprint_sha256": "3639cf8eca4239866f4fb22a3c6027e1ea19bd18e7d12e61859b91587b98b69d"
+    },
+    {
+      "file": "1-02 Mirror - Islands, Part II.flac",
+      "duration_seconds": 860,
+      "sha256": "cb8a56d2cd237291a0136eb45817967ac698a40c5946f5bd119639f5a7af0a3d",
+      "fingerprint_sha256": "5a6f516cb4351861ae189d5d10796d74164af6c2bee3cd244cb4e87fc43f03c3"
+    },
+    {
+      "file": "1-03 Mirror - Islands, Part III.flac",
+      "duration_seconds": 523,
+      "sha256": "26eec31a8bd302fb1fefef9b00deff8bcf793771d3d919c09fbf7394ea0c8426",
+      "fingerprint_sha256": "797a5b11ff30c82badfea2a66ddfb9b5236dfe5d6807a3a3ed5b240d10db7748"
+    },
+    {
+      "file": "1-04 Mirror - Islands, Part IV.flac",
+      "duration_seconds": 375,
+      "sha256": "1166ecd87cd5635310d9e9a537d79047899ab6748fe4869361b80c78c2cb306c",
+      "fingerprint_sha256": "4bb58ec9747fbffac7b70105e47a7c4a5dd247e219a857bc9aebd7eb2e7c4a67"
+    },
+    {
+      "file": "2-01 Mirror - Recorded in Concert Austin, Texas, Part I.flac",
+      "duration_seconds": 1171,
+      "sha256": "7a6d37af5d7ce820a5681daa8f0aa243ea0a72b7e7136442e3bc01c3c64004b0",
+      "fingerprint_sha256": "680892621c487437abf63c1f2e3bc14597ed7e00d5e57120b7c9c0feedaa807a"
+    },
+    {
+      "file": "2-02 Mirror - Recorded in Concert Austin, Texas, Part II.flac",
+      "duration_seconds": 1062,
+      "sha256": "f49cfb013ebf9a3553c4a41eb33eab457e75117c4d6de42eeaa6603af6960a30",
+      "fingerprint_sha256": "d9ade618beec69c65384cafadd1074d727984d514dc21ec4524578a14025b44b"
+    }
+  ],
+  "archived_at": "2027-01-01T03:25:05Z",
+  "metadata": {
+    "title": "Islands",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 4331,
+    "duration_human": "01:12:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Mirror - Islands, Part I",
+      "1-02 Mirror - Islands, Part II",
+      "1-03 Mirror - Islands, Part III",
+      "1-04 Mirror - Islands, Part IV",
+      "2-01 Mirror - Recorded in Concert Austin, Texas, Part I",
+      "2-02 Mirror - Recorded in Concert Austin, Texas, Part II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r2eu4l1l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/islands_a9fa411e7910"
+    }
+  }
+}
