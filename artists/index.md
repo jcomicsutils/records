@@ -446,6 +446,7 @@
 - [Loren Connors](Loren-Connors/Loren-Connors.md)
 - [Los Thuthanaka](Los-Thuthanaka/Los-Thuthanaka.md)
 - [Lost Salt Blood Purges](Lost-Salt-Blood-Purges/Lost-Salt-Blood-Purges.md)
+- [Lost Shadow](Lost-Shadow/Lost-Shadow.md)
 - [Lotus Eaters](Lotus-Eaters/Lotus-Eaters.md)
 - [Louis Andriessen](Louis-Andriessen/Louis-Andriessen.md)
 - [Love's Holiday Orchestra](Love's-Holiday-Orchestra/Love's-Holiday-Orchestra.md)
