@@ -4,3 +4,4 @@
 |-------|------|-------|----------|-------|
 | [Die Spiegelmanufaktur](die-spiegelmanufaktur_7b3a4f0f7b36/die-spiegelmanufaktur_7b3a4f0f7b36.md) | 2003 | FLAC | 00:57:57 | [Pomf](https://pomf2.lain.la/f/0lnxicor.tar) [IA](https://archive.org/details/die-spiegelmanufaktur_7b3a4f0f7b36) |
 | [A Pilgrim's Solace](a-pilgrims-solace_ae95e7fc3e2c/a-pilgrims-solace_ae95e7fc3e2c.md) | 2003 | MP3 | 00:32:03 | [Pomf](https://pomf2.lain.la/f/095aic71.tar) [IA](https://archive.org/details/a-pilgrims-solace_ae95e7fc3e2c) |
+| [Eye of the Storm](eye-of-the-storm_a520906fcbf3/eye-of-the-storm_a520906fcbf3.md) | 2003 | FLAC | 00:42:59 | [Pomf](https://pomf2.lain.la/f/7fywfmn4.tar) [IA](https://archive.org/details/eye-of-the-storm_a520906fcbf3) |

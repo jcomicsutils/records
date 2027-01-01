@@ -1,0 +1,39 @@
+{
+  "id": "eye-of-the-storm_a520906fcbf3",
+  "fingerprint": "a520906fcbf315a2d710f33f9e7c473c013405467b35fc511f7a0d2c8f033fce",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Eye of the Storm.flac",
+      "duration_seconds": 2579,
+      "sha256": "00a863a07e69bae8f7f679cd24e913d1576bc40268601a3f8ef12860f6ffe9d7",
+      "fingerprint_sha256": "a520906fcbf315a2d710f33f9e7c473c013405467b35fc511f7a0d2c8f033fce"
+    }
+  ],
+  "archived_at": "2027-01-01T03:01:00Z",
+  "metadata": {
+    "title": "Eye of the Storm",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2579,
+    "duration_human": "00:42:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - Eye of the Storm"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7fywfmn4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/eye-of-the-storm_a520906fcbf3"
+    }
+  }
+}
