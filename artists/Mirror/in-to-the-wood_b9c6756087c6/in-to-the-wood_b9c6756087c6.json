@@ -1,0 +1,39 @@
+{
+  "id": "in-to-the-wood_b9c6756087c6",
+  "fingerprint": "b9c6756087c6839e9849737a4102f8faf92a83a7db0b05aa07d48b4186a58bb8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - In to the Wood.flac",
+      "duration_seconds": 4309,
+      "sha256": "43225e3abe4d2f04d8d742f4a171a0d86eee005454cd709ba07166dea8404b57",
+      "fingerprint_sha256": "b9c6756087c6839e9849737a4102f8faf92a83a7db0b05aa07d48b4186a58bb8"
+    }
+  ],
+  "archived_at": "2027-01-01T03:21:36Z",
+  "metadata": {
+    "title": "In to the Wood",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2002",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 4308,
+    "duration_human": "01:11:48",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - In to the Wood"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/i6cz02k0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/in-to-the-wood_b9c6756087c6"
+    }
+  }
+}
