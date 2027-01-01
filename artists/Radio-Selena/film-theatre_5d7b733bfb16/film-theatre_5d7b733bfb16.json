@@ -1,0 +1,96 @@
+{
+  "id": "film-theatre_5d7b733bfb16",
+  "fingerprint": "5d7b733bfb161d2c229631196d84b1556ee52de9ace46a83c326e2dc25ab6ba5",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Radio Selena - Fair Thee Well.mp3",
+      "duration_seconds": 326,
+      "sha256": "1e2a265137679a2840b8d9b51c467e08ffc3ab45feec439bb9674d44ea9b503e",
+      "fingerprint_sha256": "83eb74f43edc311a410bd5762f35881aff04aa672f2b0618a26340328baa50a8"
+    },
+    {
+      "file": "02 Radio Selena - Starry Night.mp3",
+      "duration_seconds": 165,
+      "sha256": "864e983bd2bf3355e22b753d3a27db9f95282281e62080a8a83a1e5295d3c07a",
+      "fingerprint_sha256": "3ffad70a47c1d03ed8cdf37fc18e4dc5edd03c0ad829f75766e82e9c4a4cc836"
+    },
+    {
+      "file": "03 Radio Selena - Now the Wind's Breathing.mp3",
+      "duration_seconds": 186,
+      "sha256": "4858b78deb917bebd358fb0475bdb4dcb41d96b8e868418e131f82f72e3a938f",
+      "fingerprint_sha256": "4c4295a94649a4f6cb707cde316e2702f2d1f2880015b0a69b39aa49961b67c2"
+    },
+    {
+      "file": "04 Radio Selena - Golden Sands.mp3",
+      "duration_seconds": 103,
+      "sha256": "68b9b55bf72eb052ba1f045de734fa64f84015ac02ef72b69a21db9419ef24a8",
+      "fingerprint_sha256": "0768a1467fa0001b32ef5d6bc3d39c9d04df3a84ab41caf68102a485a85ab77f"
+    },
+    {
+      "file": "05 Radio Selena - The Far Away.mp3",
+      "duration_seconds": 282,
+      "sha256": "4121391ccafe6e4be9fc6816fee0db2a692fa526407c48b0c69035c526274d9b",
+      "fingerprint_sha256": "5fc0cb4c00de3aeefaf4620af1bd3908c8eedf3415bd78c8191f51a3b1c40d57"
+    },
+    {
+      "file": "06 Radio Selena - In the Moonlit Shadow.mp3",
+      "duration_seconds": 241,
+      "sha256": "044687d932fce680213e4d983099d586116c872118d39e6de9dc510ab584ef8e",
+      "fingerprint_sha256": "defa425271ed33646c1c2a8c9c4117460bbd088d30351253a2cf2bc34a3331c5"
+    },
+    {
+      "file": "07 Radio Selena - Along Vales and Hills.mp3",
+      "duration_seconds": 366,
+      "sha256": "07612898c2427e8a52917188bfeb6535ecfacc79a7368fd84341c44cd12785a1",
+      "fingerprint_sha256": "e8537639aa946c9535b1bbf111148752d7d56897f31beec2cd67bbddf661dd02"
+    },
+    {
+      "file": "08 Radio Selena - The Fog Is Fire.mp3",
+      "duration_seconds": 319,
+      "sha256": "4dff86c5a7180196ea4b472bd619df55afc1e6ebc250998f87509cefb64b11c4",
+      "fingerprint_sha256": "0d2d364b1034afa0b8b2fed0cf5435ad8364124d37a3d9f366ccb4bf4d047ce5"
+    },
+    {
+      "file": "09 Radio Selena - Farewell Epilogue.mp3",
+      "duration_seconds": 271,
+      "sha256": "31cde6d54e37813721a244e51be7827d55e6753b0e21a307548da3eca4ebb915",
+      "fingerprint_sha256": "a01688146d59169d52bb3eb1ba7f973e937cdd2d88a3f8834534cd3d1fceb135"
+    }
+  ],
+  "archived_at": "2027-01-01T21:36:34Z",
+  "metadata": {
+    "title": "Film Theatre",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Radio Selena"
+    ],
+    "year": "2026",
+    "codec": "MP3",
+    "num_tracks": 9,
+    "duration_seconds": 2260,
+    "duration_human": "00:37:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Radio Selena - Fair Thee Well",
+      "02 Radio Selena - Starry Night",
+      "03 Radio Selena - Now the Wind's Breathing",
+      "04 Radio Selena - Golden Sands",
+      "05 Radio Selena - The Far Away",
+      "06 Radio Selena - In the Moonlit Shadow",
+      "07 Radio Selena - Along Vales and Hills",
+      "08 Radio Selena - The Fog Is Fire",
+      "09 Radio Selena - Farewell Epilogue"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/srwx59rp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/film-theatre_5d7b733bfb16"
+    }
+  }
+}

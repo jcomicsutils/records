@@ -14,3 +14,4 @@
 | [Dreams](dreams_9b007c2915b7/dreams_9b007c2915b7.md) | 2022 | FLAC | 00:57:49 | [Pomf](https://pomf2.lain.la/f/cjaa2uv1.tar) [IA](https://archive.org/details/dreams_9b007c2915b7) |
 | [Drifting *(with Daisuke Suzuki)*](drifting_c751e1e7a34f/drifting_c751e1e7a34f.md) | 2023 | FLAC | 00:26:59 | [Pomf](https://pomf2.lain.la/f/l07a7ydj.tar) [IA](https://archive.org/details/drifting_c751e1e7a34f) |
 | [Apple](apple_49374a242345/apple_49374a242345.md) | 2025 | FLAC | 00:37:05 | [Pomf](https://pomf2.lain.la/f/x37jngv2.tar) [IA](https://archive.org/details/apple_49374a242345) |
+| [Film Theatre *(with Radio Selena)*](film-theatre_5d7b733bfb16/film-theatre_5d7b733bfb16.md) | 2026 | MP3 | 00:37:40 | [Pomf](https://pomf2.lain.la/f/srwx59rp.tar) [IA](https://archive.org/details/film-theatre_5d7b733bfb16) |
