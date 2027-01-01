@@ -1,0 +1,123 @@
+{
+  "id": "musique-en-scene_77754c842b10",
+  "fingerprint": "77754c842b109769470eb052cbed39fa61c8ebde8ffdf25f8c66247d98b30783",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - [Untitled].mp3",
+      "duration_seconds": 207,
+      "sha256": "3a0c5729ec7288f337abf968e780e21b903155dc3333726f3a7b3105b65b00f0",
+      "fingerprint_sha256": "8961043ff576882a645a498822bfe1e33de7724f198cf3ae3c31fdde8efcc376"
+    },
+    {
+      "file": "02 Elodie - [Untitled].mp3",
+      "duration_seconds": 194,
+      "sha256": "0812ed4da245867984fed3b3829db0e8d2f8f152aa4b1c96fe6fbf06b9a41bc9",
+      "fingerprint_sha256": "81308878f7bd3564c28b03ed168346dd0ec7209a77c02a732aeee5e231875fc2"
+    },
+    {
+      "file": "03 Elodie - [Untitled].mp3",
+      "duration_seconds": 177,
+      "sha256": "8b62eb33a2825344e4ba3d0cf59f66f432558b7b5f9ef788b4f160a249f12611",
+      "fingerprint_sha256": "548550be2da4ae0145091617894a7372d985b16b5d8084b961054329828c8270"
+    },
+    {
+      "file": "04 Elodie - [Untitled].mp3",
+      "duration_seconds": 86,
+      "sha256": "d25b9daef9a91cfd98c0ad7bb742860573f99f9cc8378ea981d9e8a5bac6605a",
+      "fingerprint_sha256": "0c7f303fdf9f4fdedf93047c971c4fab3bb4af76e59ff2268b61def7039f4da0"
+    },
+    {
+      "file": "05 Elodie - [Untitled].mp3",
+      "duration_seconds": 97,
+      "sha256": "6f324d7c7dab18967b2c3c66e1f127119005df9572e1f608e8881427587cfd26",
+      "fingerprint_sha256": "056c64d9331632af3f3a75b82c3983f50be7f63ba9c623042937e38680ab65e5"
+    },
+    {
+      "file": "06 Elodie - [Untitled].mp3",
+      "duration_seconds": 101,
+      "sha256": "7c0e4171b2c9371f40b2d66d8ad4255ba73005ebdb2b989202b2a7c7b823f4c3",
+      "fingerprint_sha256": "bec487d6d4d2decabc17c911fcf0e750ea6a7ca68f406038fc0373cf1ded6fb4"
+    },
+    {
+      "file": "07 Elodie - [Untitled].mp3",
+      "duration_seconds": 69,
+      "sha256": "5277a987303557699ef2bc72de6f40b37ad1c9530449b1cc7ea8dec2279bad48",
+      "fingerprint_sha256": "0643baee9e5873afee7e5a8d8515219cd39f95678252b81b4b50623b1d261484"
+    },
+    {
+      "file": "08 Elodie - [Untitled].mp3",
+      "duration_seconds": 191,
+      "sha256": "023227fb1b1ab7d7e47256d4e65da466d9f25f7d92e3700703340ae121f57577",
+      "fingerprint_sha256": "9bdae5c507b90cc13937a302cbc344aaaa9eabd35e6e7ffaa3add898ab3451cd"
+    },
+    {
+      "file": "09 Elodie - [Untitled].mp3",
+      "duration_seconds": 170,
+      "sha256": "e1ded2bd0b0dcc65ca8fe932a37dc0a2b94a604fa4d361db9e82cb8678258ec8",
+      "fingerprint_sha256": "8ebb75ece1ecc2afc40a389fa1ab61336f05a7f007ad403591a5b3f29fc34ce2"
+    },
+    {
+      "file": "10 Elodie - [Untitled].mp3",
+      "duration_seconds": 177,
+      "sha256": "73a092c482d10bcce1f2a1e86b295a2054841cfe32aa95d635d34e210ca061b9",
+      "fingerprint_sha256": "02386096ced0591bd0a6cef66c18fb9922b5fe6dea97362b50fcf220ce677da7"
+    },
+    {
+      "file": "11 Elodie - [Untitled].mp3",
+      "duration_seconds": 84,
+      "sha256": "8a172adbb851f4b486732e87a85460c9bf25cde3246fdfad08cac17fa9125e9f",
+      "fingerprint_sha256": "8ca99a26a8354f561fc0bbcd1d9c6d61d9b4853b2b4f5f91f557c711d1861a29"
+    },
+    {
+      "file": "12 Elodie - [Untitled].mp3",
+      "duration_seconds": 57,
+      "sha256": "05312cbfe4ae22e90cfe4f7b2c63d7db17966bbe26b0df0b861671d8568519cc",
+      "fingerprint_sha256": "f8558429f4c9c3efe774a755eeb55e42ea1949534877c1609ad12753967b0c0a"
+    },
+    {
+      "file": "13 Elodie - [Untitled].mp3",
+      "duration_seconds": 76,
+      "sha256": "b9dfca29ed9f27689ded11a9c985a70f295c9d1cec5cb0261616a54f90f03ab9",
+      "fingerprint_sha256": "2504507a2026761869152ccbdd99078645dcc285f50a8f7d97b4784fb380bb7e"
+    }
+  ],
+  "archived_at": "2027-01-01T00:34:22Z",
+  "metadata": {
+    "title": "Musique en scène",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2015",
+    "codec": "MP3",
+    "num_tracks": 13,
+    "duration_seconds": 1685,
+    "duration_human": "00:28:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Elodie - [Untitled]",
+      "02 Elodie - [Untitled]",
+      "03 Elodie - [Untitled]",
+      "04 Elodie - [Untitled]",
+      "05 Elodie - [Untitled]",
+      "06 Elodie - [Untitled]",
+      "07 Elodie - [Untitled]",
+      "08 Elodie - [Untitled]",
+      "09 Elodie - [Untitled]",
+      "10 Elodie - [Untitled]",
+      "11 Elodie - [Untitled]",
+      "12 Elodie - [Untitled]",
+      "13 Elodie - [Untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o1n7qawd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/musique-en-scene_77754c842b10"
+    }
+  }
+}
