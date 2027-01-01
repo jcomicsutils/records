@@ -1,0 +1,88 @@
+{
+  "id": "vieux-silence_d8134a694823",
+  "fingerprint": "d8134a694823bbe7ec4baa4e5401b34a17240755136a079839d6f5785787f260",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - La vallée du sommeil.flac",
+      "duration_seconds": 176,
+      "sha256": "34df75ce21e50781e77c697d92251589267562288b6da41f7ca10ee2eff4cb00",
+      "fingerprint_sha256": "b4efab409a8ba46473952563bcbd8ab70f18b30dd8b274887b4550d3586a7c66"
+    },
+    {
+      "file": "02 Elodie - Corridor.flac",
+      "duration_seconds": 65,
+      "sha256": "d6252bb67b698f7fed0cca2af6af16702b8c7a6da743f7d683edc3aaf7d6e5b3",
+      "fingerprint_sha256": "7facd0ecce4d9fb8f88454d0d9c6fd8e25ddbea5454954e5f9f543c4c61dc17d"
+    },
+    {
+      "file": "03 Elodie - Vieux silence.flac",
+      "duration_seconds": 426,
+      "sha256": "87d9dc24d1a30da096f1693c353b32467706b1a52cd26b6dbe44f61a3039e830",
+      "fingerprint_sha256": "740d81992bb247c7696452e38e01ed3862547d057ac861e11c0efeaac5640b4e"
+    },
+    {
+      "file": "04 Elodie - La nuit voilée.flac",
+      "duration_seconds": 595,
+      "sha256": "92456c375a91579d78bfde61c1106288dae440dc00cc9742ebbb4d9236085a3d",
+      "fingerprint_sha256": "936b15dce5add05a6eed657a682d961fbd6e7e815e79df958a620ec46d025ba6"
+    },
+    {
+      "file": "05 Elodie - Au point du jour.flac",
+      "duration_seconds": 534,
+      "sha256": "0839cf370946fb5ca691cbf291f544c60328f532359a363a98ae811916f37213",
+      "fingerprint_sha256": "389dd14b69cd7f7c20fc0c1d70a613ebd0ed0848799dd4db9db5d775e32149dd"
+    },
+    {
+      "file": "06 Elodie - Le temps d'antan.flac",
+      "duration_seconds": 266,
+      "sha256": "3776c52b3ca5c617b97c0d898b8dda0b097ab55b4cd6ac68f4f5c95825933bf8",
+      "fingerprint_sha256": "e5c5a202fc16920aa60a0463ca3ceb32eb0ebda0f8b5d520b519b0e4679906f7"
+    },
+    {
+      "file": "07 Elodie - Entre deux mondes.flac",
+      "duration_seconds": 73,
+      "sha256": "090619277009b096b030aeb34630d69c3fc99b6366d3cd093a6a5b60c2dddc35",
+      "fingerprint_sha256": "e07ac8c73cd8debe5fdb98ac5eb5cabd1f872710e7e1093acc8db5293e7f73d4"
+    },
+    {
+      "file": "08 Elodie - La saison blanche.flac",
+      "duration_seconds": 318,
+      "sha256": "de2db8796b7b107a817150a74bd79d49b76ddfd1b8722ee59eb4669cd400eeac",
+      "fingerprint_sha256": "936fe7f92f77421f1d1caeab836061ea2dc4bb761740a5a9b59473ea5c013d8b"
+    }
+  ],
+  "archived_at": "2027-01-01T01:06:08Z",
+  "metadata": {
+    "title": "Vieux silence",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2452,
+    "duration_human": "00:40:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - La vallée du sommeil",
+      "02 Elodie - Corridor",
+      "03 Elodie - Vieux silence",
+      "04 Elodie - La nuit voilée",
+      "05 Elodie - Au point du jour",
+      "06 Elodie - Le temps d'antan",
+      "07 Elodie - Entre deux mondes",
+      "08 Elodie - La saison blanche"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vvc7xc6m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/vieux-silence_d8134a694823"
+    }
+  }
+}
