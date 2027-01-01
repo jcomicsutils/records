@@ -1,0 +1,67 @@
+{
+  "id": "distances_e111b6257f10",
+  "fingerprint": "e111b6257f102b36afe27babf3d9ad6847cc694bacfb59af24135899bfea6e09",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - [untitled].mp3",
+      "duration_seconds": 590,
+      "sha256": "1ba7e3fddc78dc70e11edc6121ed7080f5b5920320ae7662e9446442afffa65c",
+      "fingerprint_sha256": "92fc5b0ef1639a64da4d4843e5c40cf78e2b824ad6dc13e452a755495eb75132"
+    },
+    {
+      "file": "02 Ora - [untitled].mp3",
+      "duration_seconds": 1306,
+      "sha256": "37e1da7e11ea5c0443473ed798fde9fc629813ada74290b37d92528de761a3cf",
+      "fingerprint_sha256": "b902730b94ac9492f0ceb8cbeec529c7332999c9f59dc3f9c70a848264bea8cd"
+    },
+    {
+      "file": "03 Ora - [untitled].mp3",
+      "duration_seconds": 474,
+      "sha256": "3c75382179204d4a584efd95d06a18da4583431b5c2fccfaaa52cef1fa4c1dec",
+      "fingerprint_sha256": "279ff033c7b0024a17673d0251096b6a39290c403d1415dea340ffe24e385e2d"
+    },
+    {
+      "file": "04 Ora - [untitled].mp3",
+      "duration_seconds": 577,
+      "sha256": "effa45051e70603a5d294dd1e5a8b037274058fbe6bdb606274b16bfe8732978",
+      "fingerprint_sha256": "55a679fec83476cb8d8eaffa7bd4c4436d8d1d6a19ef56b83637b3db3f010d89"
+    },
+    {
+      "file": "05 Ora - [untitled].mp3",
+      "duration_seconds": 435,
+      "sha256": "205f0010df69be03d662b5675fce3b2dbdfd1ebb66b0536e7ed20b38db2cff79",
+      "fingerprint_sha256": "5a29c11ae2a2239f8c410f4a56f13592a0e4e5636bf7524939eb6cb2214264cf"
+    }
+  ],
+  "archived_at": "2027-01-01T15:26:58Z",
+  "metadata": {
+    "title": "Distances",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 3381,
+    "duration_human": "00:56:21",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - [untitled]",
+      "02 Ora - [untitled]",
+      "03 Ora - [untitled]",
+      "04 Ora - [untitled]",
+      "05 Ora - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/56f9861m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/distances_e111b6257f10"
+    }
+  }
+}
