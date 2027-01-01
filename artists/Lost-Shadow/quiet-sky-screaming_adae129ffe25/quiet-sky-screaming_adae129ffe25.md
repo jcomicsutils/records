@@ -1,5 +1,7 @@
 # Lost Shadow — Quiet Sky Screaming (1997)
 
+![Cover](https://archive.org/download/quiet-sky-screaming_adae129ffe25/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | AAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/ylf2ctqv.tar)
+- [Archive.org](https://archive.org/details/quiet-sky-screaming_adae129ffe25)
 
 ## Tracklist
 
