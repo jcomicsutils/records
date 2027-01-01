@@ -1,0 +1,89 @@
+{
+  "id": "in-a-silent-night_d0864ea02e08",
+  "fingerprint": "d0864ea02e08145f2b715b40f01035df4c1f8f314c36dd5abb42c797e9bd2139",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Radio Selena - Take My Hand.flac",
+      "duration_seconds": 250,
+      "sha256": "040921d1c6f603ce461ea02787c1a1b155588f6e077351eb6f9f89a1e4a5e902",
+      "fingerprint_sha256": "91f45552a5b587613de491301159f60ce13f3e0726893c93d7976e6c3a303c06"
+    },
+    {
+      "file": "02 Radio Selena - La Poetista De Plata.flac",
+      "duration_seconds": 394,
+      "sha256": "2238371ef096865acdc907fc9aceea8d87eba61c2ca5fe0ef7b5090ba9d451c3",
+      "fingerprint_sha256": "54292fc3f3fcd02365ded7d695490a072e0f0b105eff19e4fc4ee81d15b6f6aa"
+    },
+    {
+      "file": "03 Radio Selena - I'll Take You to the Sea.flac",
+      "duration_seconds": 369,
+      "sha256": "1dbdee2f55836655203e5ae36894a472626d68ea42f0b2b1c7c76b7967dce968",
+      "fingerprint_sha256": "3d6bbdd934872755ed97e742664893df38a38be4b3c448e328e894f3d4afdd10"
+    },
+    {
+      "file": "04 Radio Selena - In a Silent Night.flac",
+      "duration_seconds": 253,
+      "sha256": "c6cfce084f00ea5a96095f7efb3502547605b2792e27b2efe5ea901773dd5bdd",
+      "fingerprint_sha256": "bf1d6dde89b2c024451732687165650f509ab04f7b0b4378c0f319266e58530f"
+    },
+    {
+      "file": "05 Radio Selena - Mirage.flac",
+      "duration_seconds": 189,
+      "sha256": "ca6cb90c0421208bc0a10312b83b6a8be65c62afd612f180d427a36fc4a132ff",
+      "fingerprint_sha256": "7058516fb49a5664b93c75804440ee6777161394b187da01cb9c1a4f73295cb3"
+    },
+    {
+      "file": "06 Radio Selena - Eternal Steps.flac",
+      "duration_seconds": 186,
+      "sha256": "a6c09c6c4272aa519c8c629e3f95192a97001aab404ddb937d420ba51bc5fa60",
+      "fingerprint_sha256": "bb36d4bde0ef997cddb07aa10a50d98421bf68894bb8feb068507bee9ee9b7a3"
+    },
+    {
+      "file": "07 Radio Selena - Blind Sun.flac",
+      "duration_seconds": 234,
+      "sha256": "f8f1406ecf330373e215fd3fcd0ce4c966c0805dfc78ec0b43df5bd41e6bf6a9",
+      "fingerprint_sha256": "cfb562b6788ab3f08617fa61eaaf01eb6748827d280f861be8c6d5bb60dbe383"
+    },
+    {
+      "file": "08 Radio Selena - Midnight Radio.flac",
+      "duration_seconds": 569,
+      "sha256": "c3191378b27abe7a3ccc8c5e0ee39ff60327858f4ace1acf13950f3836ebfa2b",
+      "fingerprint_sha256": "ceb34b30d0c850ff7c4c1381cd88589edfdec52dfa22ed6a79c3c6298a923cad"
+    }
+  ],
+  "archived_at": "2027-01-01T21:44:39Z",
+  "metadata": {
+    "title": "In a Silent Night",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Radio Selena"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2444,
+    "duration_human": "00:40:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Radio Selena - Take My Hand",
+      "02 Radio Selena - La Poetista De Plata",
+      "03 Radio Selena - I'll Take You to the Sea",
+      "04 Radio Selena - In a Silent Night",
+      "05 Radio Selena - Mirage",
+      "06 Radio Selena - Eternal Steps",
+      "07 Radio Selena - Blind Sun",
+      "08 Radio Selena - Midnight Radio"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xdr7942z.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/in-a-silent-night_d0864ea02e08"
+    }
+  }
+}
