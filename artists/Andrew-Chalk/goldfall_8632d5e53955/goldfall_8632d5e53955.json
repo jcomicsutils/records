@@ -1,0 +1,46 @@
+{
+  "id": "goldfall_8632d5e53955",
+  "fingerprint": "8632d5e53955e1cd7ac00afb0a0c9007a4b99295c179af44ffcc1a355382a8c4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Goldfall Part 1.flac",
+      "duration_seconds": 1370,
+      "sha256": "7d13db139aa196c27aba3e89520c48208c5aba894ac1a4cef246a2021f2a17f1",
+      "fingerprint_sha256": "6e1cba8edd089b0c113645b9651faa4974cdd8aec0329c835c28979486ee94b3"
+    },
+    {
+      "file": "02 Andrew Chalk - Goldfall Part 2.flac",
+      "duration_seconds": 1349,
+      "sha256": "7bc2b05e442548a87de8f16b7955677005942859bb07ac0d7303be5f0262e10d",
+      "fingerprint_sha256": "02b0c0cf83ae41cf01f8afad05b7df20b15a8107ecd47d1eb18e430b71b8b689"
+    }
+  ],
+  "archived_at": "2027-01-01T21:42:44Z",
+  "metadata": {
+    "title": "Goldfall",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2718,
+    "duration_human": "00:45:18",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Goldfall Part 1",
+      "02 Andrew Chalk - Goldfall Part 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mn0thr51.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/goldfall_8632d5e53955"
+    }
+  }
+}
