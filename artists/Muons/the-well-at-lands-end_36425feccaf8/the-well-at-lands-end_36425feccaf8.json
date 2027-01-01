@@ -1,0 +1,67 @@
+{
+  "id": "the-well-at-lands-end_36425feccaf8",
+  "fingerprint": "36425feccaf8ef56becf558baab21fa26cbd0308b93e538f62c8f940fe348632",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Muons - Green Man.mp3",
+      "duration_seconds": 244,
+      "sha256": "a379af24fac3080d01ad5c127376a7aa2a6876ee38ee7f0edf7d22253d671e12",
+      "fingerprint_sha256": "4c26d384ce2997b6937892e9d9c668dd24239e3926c9eeb8c09b6832f407c914"
+    },
+    {
+      "file": "02 Muons - Space Man.mp3",
+      "duration_seconds": 262,
+      "sha256": "b2aa8e359e7ecac8c418042cfae51b3940b8a554843421bdc30bf35c90ed7c3e",
+      "fingerprint_sha256": "44c6d4264b26616daf49880f50fc2984b4479ddd9d63fcc3b3f46e1ebb8799ad"
+    },
+    {
+      "file": "03 Muons - Flowers.mp3",
+      "duration_seconds": 214,
+      "sha256": "dab84c56039d7f4a5e55124d776493b2e7fcb8953fa421982480f83cb11686ab",
+      "fingerprint_sha256": "7a7d46dc65868fe063ac5cd3fa15353be12915c5ceac843fb3188a443696d6f3"
+    },
+    {
+      "file": "04 Muons - Land's End.mp3",
+      "duration_seconds": 332,
+      "sha256": "bc1692dfc56ef26ec17ff6e72b29d1b3f7643debd3d775329560699604048582",
+      "fingerprint_sha256": "e836db05f54c570bc09fb8062dfcfe2643786976a1432ce3d79632b99c18a318"
+    },
+    {
+      "file": "05 Muons - Fishes.mp3",
+      "duration_seconds": 134,
+      "sha256": "be92749d7f34906fb3b45fa393143c56eee14e18203bdd892ff4da8846671efe",
+      "fingerprint_sha256": "3a1a2c0dd43ea72f122df44775102712af5e1109dd082c98b2288fae579425d8"
+    }
+  ],
+  "archived_at": "2027-01-01T05:28:22Z",
+  "metadata": {
+    "title": "The Well at Land's End",
+    "artist": "Muons",
+    "creators": [
+      "Muons"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 1186,
+    "duration_human": "00:19:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Muons - Green Man",
+      "02 Muons - Space Man",
+      "03 Muons - Flowers",
+      "04 Muons - Land's End",
+      "05 Muons - Fishes"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/anjn520n.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-well-at-lands-end_36425feccaf8"
+    }
+  }
+}
