@@ -1,0 +1,67 @@
+{
+  "id": "nightwalkers_9f3f05d38c50",
+  "fingerprint": "9f3f05d38c50a952c2e6d27e1d59e9947bd4fec2eae54baa9afdd2af90f422c0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 701,
+      "sha256": "584e1f4d7fa78c53aaf69636385bd5a78b491c542418219403371ecd33fecf59",
+      "fingerprint_sha256": "a079f5319f3daa94c83cdcd90f79b7624922f5f53aa321f01fd0952fd5ebbfe3"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 171,
+      "sha256": "21384b81f3ed4a348a0916cca8a43de2f9444c9b5947011663d5d3fca83fa10e",
+      "fingerprint_sha256": "22a347ab337fd7e7fcf088d5dcb3585f2261937a6bf3c04aab8fe9efb72ddbc2"
+    },
+    {
+      "file": "03 Mirror - [untitled].flac",
+      "duration_seconds": 355,
+      "sha256": "7bb0ffdb4393de00ad432b94c06c6f076dfd7d2708c8d439f33f6e0853dc4ab7",
+      "fingerprint_sha256": "54d17ce4786dc80466b15759d4f6f2b3f7e6e71ef7849f1660f050e021a115f8"
+    },
+    {
+      "file": "04 Mirror - [untitled].flac",
+      "duration_seconds": 242,
+      "sha256": "123d1b44258cf8d960b1b661e6735f4274fc9e07b4a9dd3f6b9abc26e88c9d33",
+      "fingerprint_sha256": "accd59dc27335fcdb48c0cc28136838927147f88867abc0f905778e843e435b2"
+    },
+    {
+      "file": "05 Mirror - [untitled].flac",
+      "duration_seconds": 1510,
+      "sha256": "cbbd467504a8e67a922f07c28b3c7429ca7aecf46eb342f2ea63886cdeffd433",
+      "fingerprint_sha256": "3c5ebe5dec53728d2d2f8b31690416c6c7aba598683e46e236d28e83c4edc1b6"
+    }
+  ],
+  "archived_at": "2027-01-01T04:17:24Z",
+  "metadata": {
+    "title": "Nightwalkers",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2980,
+    "duration_human": "00:49:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]",
+      "04 Mirror - [untitled]",
+      "05 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bqsndmml.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nightwalkers_9f3f05d38c50"
+    }
+  }
+}
