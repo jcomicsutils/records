@@ -1,0 +1,53 @@
+{
+  "id": "daac_729115708c62",
+  "fingerprint": "729115708c627137c29d1655281965745c0d2cf6a49c654e61f17be79a591778",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Hollym.mp3",
+      "duration_seconds": 203,
+      "sha256": "eaf4b30aefa3a309b1af2b55a2ac798c900db225b1caaa7df7ccdff2f19fa407",
+      "fingerprint_sha256": "ce2d074b9dee76e8b3079aec603f624226ca25701f70569c49925ec3a25881d5"
+    },
+    {
+      "file": "02 Ora - Turais.mp3",
+      "duration_seconds": 265,
+      "sha256": "1078d78aab36666b83f9533890ff8431d458bb2d8a3f335de2b8f14f88765b4c",
+      "fingerprint_sha256": "420abea1ea1dcffec0eed595882094d3e9c151e6537253c829d227ea57d6a5d9"
+    },
+    {
+      "file": "03 Ora - Sadalsuud.mp3",
+      "duration_seconds": 543,
+      "sha256": "5a0577a1bf55d97ea983fec399f9b0322f426deb636312c4b565fb5d5f3a9b0c",
+      "fingerprint_sha256": "26264f93a41c6f2991267184983794ff14d6d13b9aeebcafc2f8621115b081d5"
+    }
+  ],
+  "archived_at": "2027-01-01T15:25:23Z",
+  "metadata": {
+    "title": "Daac",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1992",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 1010,
+    "duration_human": "00:16:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - Hollym",
+      "02 Ora - Turais",
+      "03 Ora - Sadalsuud"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ay21e47l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/daac_729115708c62"
+    }
+  }
+}
