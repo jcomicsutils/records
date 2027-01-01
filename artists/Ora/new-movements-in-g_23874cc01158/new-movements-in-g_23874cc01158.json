@@ -1,0 +1,67 @@
+{
+  "id": "new-movements-in-g_23874cc01158",
+  "fingerprint": "23874cc011582c5c3e92208d65dc6a4e5b4c46fd49f70eef7d8274a96bb5f2ae",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Performance.flac",
+      "duration_seconds": 814,
+      "sha256": "4832ce3ef3c742122dae4df0846ab5331f800bb21250c8bdc390620c8ffc7632",
+      "fingerprint_sha256": "b2c6897ef5776923df6d8bd8131ae6ae1ff84f7e6c9e05e525c111e34a248e31"
+    },
+    {
+      "file": "02 Ora - Sun Sheds It's Golden Tear.flac",
+      "duration_seconds": 654,
+      "sha256": "26481cb314babbfff6993117414c7946a901de38af349b220ad15a778ce6dbfb",
+      "fingerprint_sha256": "6a45827c0cfbcb962666746a7dbba42f4418009b2e044ff275fd97684a6e6868"
+    },
+    {
+      "file": "03 Ora - Sadalsudd.flac",
+      "duration_seconds": 537,
+      "sha256": "7f5938653823d016038c3d9125b34b94c45439e3c095ac29d8f93e3f220be733",
+      "fingerprint_sha256": "3ab20c094fef69b5b4c4ae270d9437282c423897bc928b0ce525e7b591205d84"
+    },
+    {
+      "file": "04 Ora - New Movements in G.flac",
+      "duration_seconds": 761,
+      "sha256": "4dd2340039706c1d4083605e93b6c89bc96a292cc9c200b29a47c45831423cf1",
+      "fingerprint_sha256": "6a7125de6f361911e98cd829d9193b4a2d3ea1f65db78efb8cc27911f698fee0"
+    },
+    {
+      "file": "05 Ora - The Impregnable.flac",
+      "duration_seconds": 668,
+      "sha256": "aa6b5399e96a1f0cd0ab5c798fe2825e1e79c5cb5f5d8aa9e1af1d0b9717effe",
+      "fingerprint_sha256": "12aa6691aa9942e014f0b44381722afe955176959baae577e9aafa1904ed8aba"
+    }
+  ],
+  "archived_at": "2027-01-01T15:43:54Z",
+  "metadata": {
+    "title": "New Movements in G",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1999",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 3434,
+    "duration_human": "00:57:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ora - Performance",
+      "02 Ora - Sun Sheds It's Golden Tear",
+      "03 Ora - Sadalsudd",
+      "04 Ora - New Movements in G",
+      "05 Ora - The Impregnable"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xjasnezz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/new-movements-in-g_23874cc01158"
+    }
+  }
+}
