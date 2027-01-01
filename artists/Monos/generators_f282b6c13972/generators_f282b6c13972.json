@@ -1,0 +1,67 @@
+{
+  "id": "generators_f282b6c13972",
+  "fingerprint": "f282b6c139727a612d8d41849ec2752fd652bd9bde748e958316f601d2919f29",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Monos - Sleep.flac",
+      "duration_seconds": 1387,
+      "sha256": "8d9dfea0111ab0c95895cc0c5b739e2885fd17df28cac6f9276bd1758023e3b2",
+      "fingerprint_sha256": "69289690fca99e86688cb3347b9ae369a44db11e6c76ae671856e9862f1db34c"
+    },
+    {
+      "file": "1-02 Monos - Generators.flac",
+      "duration_seconds": 1310,
+      "sha256": "f938fa95f4e0ed7f38a64ddab272954bf77538df520cce27d07da6d471e483b9",
+      "fingerprint_sha256": "eb53ac49645de0752991b58a2ebc5f1f56849ba3b8190a59fab3159cd458cf83"
+    },
+    {
+      "file": "1-03 Monos - Slowly Fading.flac",
+      "duration_seconds": 1585,
+      "sha256": "b30cfc2d99d29b3c4b284bd759a7e510d0c74b86f83b3765d8d0acdafa871385",
+      "fingerprint_sha256": "1072ebb75457b486f3f3f4f9bd425498f81f3f90a69eced347bc71fea425e600"
+    },
+    {
+      "file": "2-01 Monos - The Black Sea.flac",
+      "duration_seconds": 2881,
+      "sha256": "b476ba3afff0ecd2fe3909bdb5d28ce4f16d07e5a1ecd6cb8dfd5373e346d71e",
+      "fingerprint_sha256": "1c8f009d26ffc89628c1d2ef790d29255aa70aefd484467ec5ed6bed7c71ccc7"
+    },
+    {
+      "file": "3-01 Monos - Generating a Black Sea.flac",
+      "duration_seconds": 2750,
+      "sha256": "d9a6993add8bcbf4940d6b8df82ab2e24106a2704455ae6a3452b5cc4d034aff",
+      "fingerprint_sha256": "0818eeb394e2cb42b52e47fbcbb32896e6d9f6098c53fbadf441559c82b44161"
+    }
+  ],
+  "archived_at": "2027-01-01T19:48:57Z",
+  "metadata": {
+    "title": "Generators",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 9913,
+    "duration_human": "02:45:13",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Monos - Sleep",
+      "1-02 Monos - Generators",
+      "1-03 Monos - Slowly Fading",
+      "2-01 Monos - The Black Sea",
+      "3-01 Monos - Generating a Black Sea"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5ef89wmt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/generators_f282b6c13972"
+    }
+  }
+}
