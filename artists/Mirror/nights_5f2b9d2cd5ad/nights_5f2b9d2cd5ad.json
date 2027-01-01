@@ -1,0 +1,53 @@
+{
+  "id": "nights_5f2b9d2cd5ad",
+  "fingerprint": "5f2b9d2cd5ad0d963568cac11b429fd1365e0b02b1bcabeb907e7fc04324c6c4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 996,
+      "sha256": "ee60f8f07642a873ee10cd9e5046c4f46dc1f82f14c7e61225031b929c3083ea",
+      "fingerprint_sha256": "e91126af1d11061a0bab80369ae1e368661d748e265aa46146b9f33faf9143a0"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 130,
+      "sha256": "170444ac6e22de8735c7d8532b54509c12c8d831789750d4cfb93165de86abc2",
+      "fingerprint_sha256": "b582b143e5846e72b40118d371378f2a56961615346a4fd7313dcd87038c7333"
+    },
+    {
+      "file": "03 Mirror - [untitled].flac",
+      "duration_seconds": 1067,
+      "sha256": "135cb6fbcfb1ef82473d465008d8cdc4835db2ae67040bfd43369697e0ea4de3",
+      "fingerprint_sha256": "0f3e3e34e33176746e29b542b7730870fd7954faba6be2c115db158952d097a5"
+    }
+  ],
+  "archived_at": "2027-01-01T04:13:50Z",
+  "metadata": {
+    "title": "Nights",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2002",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2192,
+    "duration_human": "00:36:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ztrdv24w.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nights_5f2b9d2cd5ad"
+    }
+  }
+}

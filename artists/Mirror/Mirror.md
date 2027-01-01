@@ -7,6 +7,7 @@
 | [Islands](islands_a9fa411e7910/islands_a9fa411e7910.md) | 2001 | FLAC | 01:12:11 | [Pomf](https://pomf2.lain.la/f/r2eu4l1l.tar) [IA](https://archive.org/details/islands_a9fa411e7910) |
 | [I Paint for Love of Color](i-paint-for-love-of-color_6b0643bbdff9/i-paint-for-love-of-color_6b0643bbdff9.md) | 2001 | FLAC | 00:47:28 | [Pomf](https://pomf2.lain.la/f/zjm4pkr1.tar) [IA](https://archive.org/details/i-paint-for-love-of-color_6b0643bbdff9) |
 | [In to the Wood](in-to-the-wood_b9c6756087c6/in-to-the-wood_b9c6756087c6.md) | 2002 | FLAC | 01:11:48 | [Pomf](https://pomf2.lain.la/f/i6cz02k0.tar) [IA](https://archive.org/details/in-to-the-wood_b9c6756087c6) |
+| [Nights](nights_5f2b9d2cd5ad/nights_5f2b9d2cd5ad.md) | 2002 | FLAC | 00:36:32 | [Pomf](https://pomf2.lain.la/f/ztrdv24w.tar) [IA](https://archive.org/details/nights_5f2b9d2cd5ad) |
 | [Die Spiegelmanufaktur](die-spiegelmanufaktur_7b3a4f0f7b36/die-spiegelmanufaktur_7b3a4f0f7b36.md) | 2003 | FLAC | 00:57:57 | [Pomf](https://pomf2.lain.la/f/0lnxicor.tar) [IA](https://archive.org/details/die-spiegelmanufaktur_7b3a4f0f7b36) |
 | [A Pilgrim's Solace](a-pilgrims-solace_ae95e7fc3e2c/a-pilgrims-solace_ae95e7fc3e2c.md) | 2003 | MP3 | 00:32:03 | [Pomf](https://pomf2.lain.la/f/095aic71.tar) [IA](https://archive.org/details/a-pilgrims-solace_ae95e7fc3e2c) |
 | [Eye of the Storm](eye-of-the-storm_a520906fcbf3/eye-of-the-storm_a520906fcbf3.md) | 2003 | FLAC | 00:42:59 | [Pomf](https://pomf2.lain.la/f/7fywfmn4.tar) [IA](https://archive.org/details/eye-of-the-storm_a520906fcbf3) |
