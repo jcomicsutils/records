@@ -3,3 +3,4 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Dead at Slug's](dead-at-slugs_b61757155ee6/dead-at-slugs_b61757155ee6.md) | 2000 | MP3 | 00:26:49 | [Pomf](https://pomf2.lain.la/f/ronx9j0l.tar) [IA](https://archive.org/details/dead-at-slugs_b61757155ee6) |
+| [Glass Walking](glass-walking_f76ddbca20f5/glass-walking_f76ddbca20f5.md) | 2026 | MP3 | 00:31:41 | [Pomf](https://pomf2.lain.la/f/16xgaqft.tar) [IA](https://archive.org/details/glass-walking_f76ddbca20f5) |

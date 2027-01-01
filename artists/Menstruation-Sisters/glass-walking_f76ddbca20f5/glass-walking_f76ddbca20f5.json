@@ -1,0 +1,88 @@
+{
+  "id": "glass-walking_f76ddbca20f5",
+  "fingerprint": "f76ddbca20f546a7c74bcb1516555fbda6739ec98aff6aef07211a9e59c04312",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Give Blood.mp3",
+      "duration_seconds": 297,
+      "sha256": "25322c16aed4c4849d7c7bd056e3dfe82e805a0a06a794f971727405506d04e5",
+      "fingerprint_sha256": "17c0c3b01d4d0d06a85f76bb4bc8d0ad9c869b030620b92ed1e783660bf55760"
+    },
+    {
+      "file": "02 Menstruation Sisters - Camouflage.mp3",
+      "duration_seconds": 126,
+      "sha256": "ca3e3240c0e9eef1be91c5a73cf9681500d3d2d78c8ef5b548ea52db94843aaa",
+      "fingerprint_sha256": "4b3772149a77bd652bf6f2b13db212ee89948a3f11a8bf216dbc92aef91338aa"
+    },
+    {
+      "file": "03 Menstruation Sisters - Facial Error.mp3",
+      "duration_seconds": 108,
+      "sha256": "570db4c0089409c69043e04289d969ad5ceff6622f2c833c7a7d017e92c8c74f",
+      "fingerprint_sha256": "44d4ba053a405aeed604191c662a054d4704aadfca4c81a2223710e7cd36ad7b"
+    },
+    {
+      "file": "04 Menstruation Sisters - Top Gun.mp3",
+      "duration_seconds": 11,
+      "sha256": "08b2f037a60cb2b48f19b73a5e07c89bd1b6123f06a3635aef4dbb6d7304b61e",
+      "fingerprint_sha256": "85a03d796c850fdfe08e7621adb326aeaaf3f1cc9563ce6562b65ba7be207b08"
+    },
+    {
+      "file": "05 Menstruation Sisters - Don't Fuck.mp3",
+      "duration_seconds": 200,
+      "sha256": "46d7501aadce75c7926bcf916604c0eaabd2226860d24a7d6c3cc03a426ccc7c",
+      "fingerprint_sha256": "7f2fd1c25a232fa02fa734089a2aad1537b2c61f6e443537575915f75ce90230"
+    },
+    {
+      "file": "06 Menstruation Sisters - Default.mp3",
+      "duration_seconds": 220,
+      "sha256": "703c909750cb0446b1f113acfa84d9185fb741bd80cccac85f47aa3d90135a1a",
+      "fingerprint_sha256": "05052f7d61f0d21c522363a5496f74b7b4b174ec95a6c51250b993106317fe64"
+    },
+    {
+      "file": "07 Menstruation Sisters - Tourism.mp3",
+      "duration_seconds": 353,
+      "sha256": "ebddc7e71b1148de5a87b146432aa7fcf021fc6a01b2bc6c842f2267a954c47e",
+      "fingerprint_sha256": "1b1fe3c513b2d320287afb85cf13181e03b20d01a28f4d9e549c4d2a76360cc1"
+    },
+    {
+      "file": "08 Menstruation Sisters - Dead @ Mu-Meson.mp3",
+      "duration_seconds": 587,
+      "sha256": "9fcd286caefb9d11f27c918078ee51d11e10a97afd645b11e4800b156be08f63",
+      "fingerprint_sha256": "ce45b75d091692b0b54f87473f7e919bce32202c00538e199178e17b81c47d37"
+    }
+  ],
+  "archived_at": "2027-01-01T16:38:58Z",
+  "metadata": {
+    "title": "Glass Walking",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2026",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 1901,
+    "duration_human": "00:31:41",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Give Blood",
+      "02 Menstruation Sisters - Camouflage",
+      "03 Menstruation Sisters - Facial Error",
+      "04 Menstruation Sisters - Top Gun",
+      "05 Menstruation Sisters - Don't Fuck",
+      "06 Menstruation Sisters - Default",
+      "07 Menstruation Sisters - Tourism",
+      "08 Menstruation Sisters - Dead @ Mu-Meson"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/16xgaqft.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/glass-walking_f76ddbca20f5"
+    }
+  }
+}
