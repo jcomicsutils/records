@@ -1,0 +1,46 @@
+{
+  "id": "east-of-the-sun_782e4fa6bef0",
+  "fingerprint": "782e4fa6bef0173f9ed039de933e2458ab03077f5f86968cadfd453d5476ea08",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Winter Arc.flac",
+      "duration_seconds": 1796,
+      "sha256": "c991ba60c4ce94b217ece1355f800cd2d07727782401b44ea0eaebc16346e9ca",
+      "fingerprint_sha256": "7dda710dace3379670cc034262f575f31417658c977778d95058eb5986caa19a"
+    },
+    {
+      "file": "02 Andrew Chalk - High Water.flac",
+      "duration_seconds": 1720,
+      "sha256": "108b29be54d49161c6d1df05a26de698b1ec51a2c45ff4c37f9492a3ef265fcd",
+      "fingerprint_sha256": "ab048b3e6500310d6b3ea0aa1e5d063d46541fefa67ef1bba5a1cf0f4ee0ad27"
+    }
+  ],
+  "archived_at": "2027-01-01T22:17:26Z",
+  "metadata": {
+    "title": "East of the Sun",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3516,
+    "duration_human": "00:58:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Winter Arc",
+      "02 Andrew Chalk - High Water"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ueamm5zm.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/east-of-the-sun_782e4fa6bef0"
+    }
+  }
+}
