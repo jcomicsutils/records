@@ -1,0 +1,43 @@
+{
+  "id": "three-sunsets-over-marsfield_5df49aed2fed",
+  "fingerprint": "5df49aed2fedc7f36b51e2510d2a31f6e5fa0e2f6da12dccad9eba618b71414a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Marsfield - Part One.mp3",
+      "duration_seconds": 1131,
+      "sha256": "2de5e05b369627a3e7996424573c60f1b1019ca330785ef0c6e967407c291e7b",
+      "fingerprint_sha256": "787b0b29f7b4d3c6700c8fcd19c4912bc6a15bf37b4f707391031e90bc3b26f9"
+    },
+    {
+      "file": "02 Marsfield - Part Two.mp3",
+      "duration_seconds": 1243,
+      "sha256": "23a1cf62960640873a48ce446aa28a66e226457677ecf86ab8290bbb6ff160ed",
+      "fingerprint_sha256": "e1d431c8829481c9bc5328c3d1d82fba7c821a30fbf46b4ffb08e2ce652e6e53"
+    }
+  ],
+  "archived_at": "2027-01-01T02:47:05Z",
+  "metadata": {
+    "title": "Three Sunsets Over Marsfield",
+    "artist": "Marsfield",
+    "creators": [
+      "Marsfield"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2374,
+    "duration_human": "00:39:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Marsfield - Part One",
+      "02 Marsfield - Part Two"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2rg5488p.tar"
+    }
+  }
+}
