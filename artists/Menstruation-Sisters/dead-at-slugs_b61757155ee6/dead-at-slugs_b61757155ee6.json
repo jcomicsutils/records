@@ -1,0 +1,102 @@
+{
+  "id": "dead-at-slugs_b61757155ee6",
+  "fingerprint": "b61757155ee6a8153db850efc01278fbfa814225de2d90d4f8bb076963e1ccc5",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Footprint.mp3",
+      "duration_seconds": 147,
+      "sha256": "3c20c9b986374de48b35ef54a94b1a376ba76a06b9ac596abd6e7d34134b4833",
+      "fingerprint_sha256": "493bed6bfc51f8590ea81ba5ece681666a023411364336576be6fa962bae79f6"
+    },
+    {
+      "file": "02 Menstruation Sisters - Bang Boong.mp3",
+      "duration_seconds": 135,
+      "sha256": "46d66b3d3b15c8ebbf250d2bb3445d084bb8275b70998c7ccf9069c8eca746e5",
+      "fingerprint_sha256": "8a158cb335e3e732b4120bb192d23de7b568c537b3dedc8c44829a522a0357ec"
+    },
+    {
+      "file": "03 Menstruation Sisters - Clitoris Hypnotist.mp3",
+      "duration_seconds": 349,
+      "sha256": "5c9fca90df959e7b4f408243bba497ea60e025ee54306f75dfcd656a2a64e643",
+      "fingerprint_sha256": "f2efa67f9da3465589eb00cc2f32c09f5d649507e35c7ccf887917ca763e3811"
+    },
+    {
+      "file": "04 Menstruation Sisters - The Horse Is Off to Gallop.mp3",
+      "duration_seconds": 154,
+      "sha256": "b66f86ea14b108264d9c4f783e8ef15d4240a45f793a719426665b35c60267d5",
+      "fingerprint_sha256": "31c3f4e054b6429c0ce9730f261b226274e3f6e43c87020ec443671b3d996d0f"
+    },
+    {
+      "file": "05 Menstruation Sisters - Silver Spring.mp3",
+      "duration_seconds": 136,
+      "sha256": "b2b3dfec7b5acfd45d7b90d087a7ce053859389dd2c6a264eb41399e29d1b7e5",
+      "fingerprint_sha256": "80c98ef84a92f2925421c7c2395bff7606957c2dadce095ee9e478b944881364"
+    },
+    {
+      "file": "06 Menstruation Sisters - Me Malongo.mp3",
+      "duration_seconds": 63,
+      "sha256": "8b228f91bfa8a8b2778ec1e9a693a799f4d63cf63b83f09fda73f01edeccc257",
+      "fingerprint_sha256": "7dab8f2af581f52e9cb8425063cb09389972d2eb6b5992e2d7593ff936807cbd"
+    },
+    {
+      "file": "07 Menstruation Sisters - Me From Congo.mp3",
+      "duration_seconds": 146,
+      "sha256": "a3300ea9b1fd48b9ad5f93674ac71e4eb0c81825595ac718fc59e5b50c9167fa",
+      "fingerprint_sha256": "7921bac7cc271f7ece23606b46590233687741b8efeca442ec67621928e52c35"
+    },
+    {
+      "file": "08 Menstruation Sisters - This Morning I Kill Lion.mp3",
+      "duration_seconds": 88,
+      "sha256": "71ba7543b7b63c1e96a13af3836f9f2f0e39f4b519238e21f55bbd812255aaf6",
+      "fingerprint_sha256": "bddf42fb66e27282deb82b909d183689623034963990f0661a90e2b8f965c5f3"
+    },
+    {
+      "file": "09 Menstruation Sisters - Me Eat It Lunch.mp3",
+      "duration_seconds": 65,
+      "sha256": "2c11750f88f32d333f3a4529c6bc1be9cfa537f4ddc28d1749a9278e989e2e3e",
+      "fingerprint_sha256": "eb743b727840b8b5c07ae17e08a81d02d0e326b022019c9bd0d97f7cd252757d"
+    },
+    {
+      "file": "10 Menstruation Sisters - Sucking on a Polack.mp3",
+      "duration_seconds": 328,
+      "sha256": "499130e841b6843ce5d36b233399d5a542a5cfbbf3e7620f4ba5779d222d5e99",
+      "fingerprint_sha256": "5a41d300c3d4eb4213f51128241506b8a209b2584889fc86d19380d6fa0aa487"
+    }
+  ],
+  "archived_at": "2027-01-01T16:35:28Z",
+  "metadata": {
+    "title": "Dead at Slug's",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 1609,
+    "duration_human": "00:26:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Footprint",
+      "02 Menstruation Sisters - Bang Boong",
+      "03 Menstruation Sisters - Clitoris Hypnotist",
+      "04 Menstruation Sisters - The Horse Is Off to Gallop",
+      "05 Menstruation Sisters - Silver Spring",
+      "06 Menstruation Sisters - Me Malongo",
+      "07 Menstruation Sisters - Me From Congo",
+      "08 Menstruation Sisters - This Morning I Kill Lion",
+      "09 Menstruation Sisters - Me Eat It Lunch",
+      "10 Menstruation Sisters - Sucking on a Polack"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ronx9j0l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dead-at-slugs_b61757155ee6"
+    }
+  }
+}

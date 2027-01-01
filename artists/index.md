@@ -495,6 +495,7 @@
 - [Meira Asher](Meira-Asher/Meira-Asher.md)
 - [Meitei](Meitei/Meitei.md)
 - [MEKETA Power Electronics](MEKETA-Power-Electronics/MEKETA-Power-Electronics.md)
+- [Menstruation Sisters](Menstruation-Sisters/Menstruation-Sisters.md)
 - [Merzbow](Merzbow/Merzbow.md)
 - [Metal Machine Ascension](Metal-Machine-Ascension/Metal-Machine-Ascension.md)
 - [Metal Rouge](Metal-Rouge/Metal-Rouge.md)
