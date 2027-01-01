@@ -1,0 +1,46 @@
+{
+  "id": "viking-burial-for-a-french-car_2001524b4a7e",
+  "fingerprint": "2001524b4a7e828ef47191a3299b426be87e6b4168a2ad97138d752f66b86af7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 64,
+      "sha256": "d11a3885cdeb15b1c247fd6cdf0d847fbce7d6f80d50e36fd5df8730bb474f02",
+      "fingerprint_sha256": "00af7cda0933c58426064d01277ea26486ec8785865cf468be431bf9017b73a7"
+    },
+    {
+      "file": "02 Mirror - Viking Burial for a French Car.flac",
+      "duration_seconds": 2322,
+      "sha256": "7c7c71e4846a3863575a8c928a45cf5d2748139c3771d31439e0bdffc9e19eeb",
+      "fingerprint_sha256": "befe0da90a628ddbf2b2f7be5935de78b08239469d5e154ca4db9e81c18e0ea5"
+    }
+  ],
+  "archived_at": "2027-01-01T05:21:18Z",
+  "metadata": {
+    "title": "Viking Burial for a French Car",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2385,
+    "duration_human": "00:39:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - Viking Burial for a French Car"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/sawuted9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/viking-burial-for-a-french-car_2001524b4a7e"
+    }
+  }
+}
