@@ -1,0 +1,46 @@
+{
+  "id": "places-of-light_269dd06cc79d",
+  "fingerprint": "269dd06cc79d0e6394fdcddb43af1dfa02f215f2f69307e04f2a052361bd9e00",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].mp3",
+      "duration_seconds": 1296,
+      "sha256": "385039e4170f9b3d2237a3a6c30e66217f7192fb6b3f60d2cf7270eb8655607f",
+      "fingerprint_sha256": "4b6d38ee5ca3fb220bffb26df98b08defc39b942abbc380fa2965f647825d786"
+    },
+    {
+      "file": "02 Mirror - [untitled].mp3",
+      "duration_seconds": 1244,
+      "sha256": "83f0c4918844d23cecb96cd63fb21ec9ed0055751408d231416ff863665958b4",
+      "fingerprint_sha256": "5db23c42e3877724c5876cda6ceed80db6e495dbf2d528d7a39f740eab581bdc"
+    }
+  ],
+  "archived_at": "2027-01-01T04:25:45Z",
+  "metadata": {
+    "title": "Places of Light",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2540,
+    "duration_human": "00:42:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xiah09tz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/places-of-light_269dd06cc79d"
+    }
+  }
+}
