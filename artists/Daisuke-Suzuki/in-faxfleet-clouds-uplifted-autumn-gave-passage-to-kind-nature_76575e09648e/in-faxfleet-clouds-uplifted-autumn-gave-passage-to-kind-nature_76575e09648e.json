@@ -1,0 +1,54 @@
+{
+  "id": "in-faxfleet-clouds-uplifted-autumn-gave-passage-to-kind-nature_76575e09648e",
+  "fingerprint": "76575e09648e526f9e24c48845fbdf74664842593bc8861f8613c41b6bdd90f4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Daisuke Suzuki - Queen of Heaven.flac",
+      "duration_seconds": 832,
+      "sha256": "082c917076042a0c6ea9f1a357d27fa38b6559e8b68ae6cf72c023f9a22f2e31",
+      "fingerprint_sha256": "4c9aef1e94b0f108f0f38a945cb35858ee7a789714da8634ff9ecd86a95f54ce"
+    },
+    {
+      "file": "02 Andrew Chalk & Daisuke Suzuki - Of Beauty Reminiscing.flac",
+      "duration_seconds": 443,
+      "sha256": "cb811b329cf4674997e1d31e7926e3a8f38fda53679b4268372d7b0aeb7d8a9d",
+      "fingerprint_sha256": "923dbce1fb375ddf96005164ea08e023c7430572e60bb1079d48d4b01514d071"
+    },
+    {
+      "file": "03 Andrew Chalk & Daisuke Suzuki - The Water Clock.flac",
+      "duration_seconds": 184,
+      "sha256": "efcf5faab6d3908a81463ea6bd8734bc2d1da944dd6e555372d906ef83ae650b",
+      "fingerprint_sha256": "5ef04365c93b189bb64decb533aa04a984352bae224fe4e8547dc10f36f5288b"
+    }
+  ],
+  "archived_at": "2027-01-01T21:50:28Z",
+  "metadata": {
+    "title": "In Faxfleet Clouds Uplifted Autumn Gave Passage to Kind Nature",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Daisuke Suzuki"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1459,
+    "duration_human": "00:24:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Daisuke Suzuki - Queen of Heaven",
+      "02 Andrew Chalk & Daisuke Suzuki - Of Beauty Reminiscing",
+      "03 Andrew Chalk & Daisuke Suzuki - The Water Clock"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3gr347ts.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/in-faxfleet-clouds-uplifted-autumn-gave-passage-to-kind-nature_76575e09648e"
+    }
+  }
+}

@@ -3,4 +3,5 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Aftertaste *(with Brendan Walls)*](aftertaste_0a310373dce9/aftertaste_0a310373dce9.md) | 2003 | MP3 | 00:32:05 | [Pomf](https://pomf2.lain.la/f/nf7ziqe7.tar) [IA](https://archive.org/details/aftertaste_0a310373dce9) |
+| [In Faxfleet Clouds Uplifted Autumn Gave Passage to Kind Nature *(with Andrew Chalk)*](in-faxfleet-clouds-uplifted-autumn-gave-passage-to-kind-nature_76575e09648e/in-faxfleet-clouds-uplifted-autumn-gave-passage-to-kind-nature_76575e09648e.md) | 2010 | FLAC | 00:24:19 | [Pomf](https://pomf2.lain.la/f/3gr347ts.tar) [IA](https://archive.org/details/in-faxfleet-clouds-uplifted-autumn-gave-passage-to-kind-nature_76575e09648e) |
 | [Drifting *(with Andrew Chalk)*](drifting_c751e1e7a34f/drifting_c751e1e7a34f.md) | 2023 | FLAC | 00:26:59 | [Pomf](https://pomf2.lain.la/f/l07a7ydj.tar) [IA](https://archive.org/details/drifting_c751e1e7a34f) |
