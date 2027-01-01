@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Crescent](crescent_b17774e38988/crescent_b17774e38988.md) | 2000 | FLAC | 00:44:20 | [Pomf](https://pomf2.lain.la/f/68nc73e5.tar) [IA](https://archive.org/details/crescent_b17774e38988) |
 | [Cassia Fistula *(with Christoph Heemann)*](cassia-fistula_4cafa90ec00f/cassia-fistula_4cafa90ec00f.md) | 2002 | MP3 | 00:06:49 | [Pomf](https://pomf2.lain.la/f/p8300ehy.tar) [IA](https://archive.org/details/cassia-fistula_4cafa90ec00f) |
 | [Blue Eyes of the March](blue-eyes-of-the-march_e259b2f70dd1/blue-eyes-of-the-march_e259b2f70dd1.md) | 2006 | FLAC | 00:51:04 | [Pomf](https://pomf2.lain.la/f/es96p3yp.tar) [IA](https://archive.org/details/blue-eyes-of-the-march_e259b2f70dd1) |
 | [A Paper Doll's Whisper of Spring *(with Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly)*](a-paper-dolls-whisper-of-spring_a2e23625fffb/a-paper-dolls-whisper-of-spring_a2e23625fffb.md) | 2013 | FLAC | 00:42:52 | [Pomf](https://pomf2.lain.la/f/jsn7vlxw.tar) [IA](https://archive.org/details/a-paper-dolls-whisper-of-spring_a2e23625fffb) |

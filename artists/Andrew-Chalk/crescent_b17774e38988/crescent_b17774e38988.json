@@ -1,0 +1,81 @@
+{
+  "id": "crescent_b17774e38988",
+  "fingerprint": "b17774e38988048f91ee2b5fdf30cb4377b785ee8695cfdd5f5e0bf72700b197",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Crescent.flac",
+      "duration_seconds": 199,
+      "sha256": "6ed210ee5f6dd29cceb6f9eb73764d0153913db5708343bc9da1158d647eeb5b",
+      "fingerprint_sha256": "d0696cbed61546cd26b96fafb66678ecc12075d7464b5ae2f03380f27b8aaa69"
+    },
+    {
+      "file": "02 Andrew Chalk - Old Hive.flac",
+      "duration_seconds": 364,
+      "sha256": "8d4c5cc8873f20040655b5dccc6997e74cdfa3e99cc00f2ce4c3fbc2fc8bc3fd",
+      "fingerprint_sha256": "291d3802e2ba3e9f1c014876a14d10fa8b7e79cbb90af76f77678684ed5bcca7"
+    },
+    {
+      "file": "03 Andrew Chalk - Wharf.flac",
+      "duration_seconds": 327,
+      "sha256": "b6f0c947c238aa335b03a0f98d2b42a46e17f903a355ad6aa7ff43402b609a74",
+      "fingerprint_sha256": "41f2bd8d4b10b8eb5e11ddb9bc39a7a51dfecb7aaf3b0a0b6bdaaaeebf271354"
+    },
+    {
+      "file": "04 Andrew Chalk - Harvest.flac",
+      "duration_seconds": 492,
+      "sha256": "e2cf0a3b106075ef50ae0fef6719d5918283e6a581ccdea0ec2fde9a48eda5f9",
+      "fingerprint_sha256": "632d8f28611fc7967caf0b3e24b824d84f86f46b7738c68b203e5787180f8ff7"
+    },
+    {
+      "file": "05 Andrew Chalk - Again Morning.flac",
+      "duration_seconds": 667,
+      "sha256": "011b23122ebe6e1438dbaf48e3db102f8b65f72d8e66d864df2dd03b9cc1f808",
+      "fingerprint_sha256": "5534ae3d948874623f1c7d2fe0e08b06debaf5a8aab50844ee06fd4eb454cd02"
+    },
+    {
+      "file": "06 Andrew Chalk - Turais.flac",
+      "duration_seconds": 177,
+      "sha256": "de73398a0459a642a1200ffddf68607bc05532f4f92b96af7a3ebb07c45da10e",
+      "fingerprint_sha256": "ed2bbd49dfad384b0cbee48f2b39740343c7312ed35673ee3dd59b9cc80dff10"
+    },
+    {
+      "file": "07 Andrew Chalk - Lost Voices.flac",
+      "duration_seconds": 435,
+      "sha256": "4ead9613c49ca55372b4aa2c1b7ca333702746ed3d71b70046273eab8a02129f",
+      "fingerprint_sha256": "e87bd3d40f0efd0bfc0afbe5e173475438688cd4e21bdc0116eb3839649268e0"
+    }
+  ],
+  "archived_at": "2027-01-01T21:07:41Z",
+  "metadata": {
+    "title": "Crescent",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2660,
+    "duration_human": "00:44:20",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Crescent",
+      "02 Andrew Chalk - Old Hive",
+      "03 Andrew Chalk - Wharf",
+      "04 Andrew Chalk - Harvest",
+      "05 Andrew Chalk - Again Morning",
+      "06 Andrew Chalk - Turais",
+      "07 Andrew Chalk - Lost Voices"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/68nc73e5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/crescent_b17774e38988"
+    }
+  }
+}
