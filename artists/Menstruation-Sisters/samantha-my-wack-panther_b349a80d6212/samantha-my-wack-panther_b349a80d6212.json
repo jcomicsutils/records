@@ -94,6 +94,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/y1hoizll.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/samantha-my-wack-panther_b349a80d6212"
     }
   }
 }
