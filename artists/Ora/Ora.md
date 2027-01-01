@@ -6,6 +6,7 @@
 | [Isle](isle_33e01c32149d/isle_33e01c32149d.md) | 1994 | MP3 | 00:35:05 | [Pomf](https://pomf2.lain.la/f/hacp6x5o.tar) [IA](https://archive.org/details/isle_33e01c32149d) |
 | [Live](live_6173418b7034/live_6173418b7034.md) | 1998 | MP3 | 00:53:56 | [Pomf](https://pomf2.lain.la/f/gfmwn5wc.tar) [IA](https://archive.org/details/live_6173418b7034) |
 | [Distances](distances_e111b6257f10/distances_e111b6257f10.md) | 1999 | MP3 | 00:56:21 | [Pomf](https://pomf2.lain.la/f/56f9861m.tar) [IA](https://archive.org/details/distances_e111b6257f10) |
+| [Radio Daze](radio-daze_b6e83ef90788/radio-daze_b6e83ef90788.md) | 1999 | MP3 | 00:39:10 | [Pomf](https://pomf2.lain.la/f/9js6qth9.tar) [IA](https://archive.org/details/radio-daze_b6e83ef90788) |
 | [New Movements in G](new-movements-in-g_23874cc01158/new-movements-in-g_23874cc01158.md) | 1999 | FLAC | 00:57:14 | [Pomf](https://pomf2.lain.la/f/xjasnezz.tar) [IA](https://archive.org/details/new-movements-in-g_23874cc01158) |
 | [Aureum](aureum_deb5a07365c3/aureum_deb5a07365c3.md) | 2000 | MP3 | 01:19:32 | [Pomf](https://pomf2.lain.la/f/q5py5xj8.tar) [IA](https://archive.org/details/aureum_deb5a07365c3) |
 | [Amalgam](amalgam_8a9bef2fd78b/amalgam_8a9bef2fd78b.md) | 2000 | FLAC | 01:17:52 | [Pomf ×2](amalgam_8a9bef2fd78b/amalgam_8a9bef2fd78b.md) [IA](https://archive.org/details/amalgam_8a9bef2fd78b) |

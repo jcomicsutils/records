@@ -1,0 +1,53 @@
+{
+  "id": "radio-daze_b6e83ef90788",
+  "fingerprint": "b6e83ef90788c13e50fb722867f7e9135d12b483897c12fe9fbbca50665ee77c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Gamelan.mp3",
+      "duration_seconds": 679,
+      "sha256": "0b63fee6a42dee7084f80624468b95969863ab20b37719e22f6703f5429ad3c5",
+      "fingerprint_sha256": "725da0459471255680549c9f6b468cf543a7d8bc32633ac50bbb64e3f6f14278"
+    },
+    {
+      "file": "02 Ora - Radio Daze.mp3",
+      "duration_seconds": 796,
+      "sha256": "1aa8a249da229e8acb25f1e540609510ef882d81bf507025810e1fb018432d53",
+      "fingerprint_sha256": "96e8825a66fd50835d50dd505b002517f18add5680ec59d3e2ed53e2167c3262"
+    },
+    {
+      "file": "03 Ora - Stillness.mp3",
+      "duration_seconds": 876,
+      "sha256": "64aedb2613e89f4795977f590e1bb3f4891c0952957151c9245f76bb1d304c21",
+      "fingerprint_sha256": "b5bf3da4728846a6ce37e70769022c372ba6bfc9f684e728ae43642b9e414895"
+    }
+  ],
+  "archived_at": "2027-01-01T15:46:52Z",
+  "metadata": {
+    "title": "Radio Daze",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2350,
+    "duration_human": "00:39:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - Gamelan",
+      "02 Ora - Radio Daze",
+      "03 Ora - Stillness"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9js6qth9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/radio-daze_b6e83ef90788"
+    }
+  }
+}
