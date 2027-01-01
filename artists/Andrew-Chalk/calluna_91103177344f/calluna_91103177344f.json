@@ -1,0 +1,96 @@
+{
+  "id": "calluna_91103177344f",
+  "fingerprint": "91103177344f96e144dda876fc6d9d3c7e6e8b8aa631c1cf211c87556e219463",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Tom James Scott - High Tor.flac",
+      "duration_seconds": 154,
+      "sha256": "1c87d438f2a5425ad5d9edf8985e3360e094bafa8fa3f0451350c5445ece4ab8",
+      "fingerprint_sha256": "4d2677c1a35f877babb8db1600c28f4844aca344504e41a5c73cfa6aca6dce3c"
+    },
+    {
+      "file": "02 Andrew Chalk & Tom James Scott - Watermill.flac",
+      "duration_seconds": 198,
+      "sha256": "f3f0bdd6d8e52cdca830aeb73546e920780f4ef00ceca2e27583d328770c2a6b",
+      "fingerprint_sha256": "103b27d6ba92a7c167cecab94a4a39d5dedd7f57d473d343dd49a639edca71b0"
+    },
+    {
+      "file": "03 Andrew Chalk & Tom James Scott - Calluna.flac",
+      "duration_seconds": 192,
+      "sha256": "e806be441440f810a0f0fa63b04257e09b52d950f33637f7c3d3b910af25a0a0",
+      "fingerprint_sha256": "5be8a2c794aff64d33aad6b57fc00ea1743e1346c02d624108069d415d67b911"
+    },
+    {
+      "file": "04 Andrew Chalk & Tom James Scott - Maze.flac",
+      "duration_seconds": 132,
+      "sha256": "fc1fa91ffcc9b17b6a893d877fbe1090bc6f7e25dce06c2e15b040a1706b4a35",
+      "fingerprint_sha256": "e632eee0e7dc0429b78d5058598a9bca107a3f6695817d814197dce8fd5ae9a3"
+    },
+    {
+      "file": "05 Andrew Chalk & Tom James Scott - Colonnades.flac",
+      "duration_seconds": 207,
+      "sha256": "13bcfde6befa0c4bb48cc82c42f2d4c421da7fd1839588a7ecc4d8fb137502f5",
+      "fingerprint_sha256": "6bf62497c83626a3df77535a0547f7c2b65e65e37aa261fb6d9d64503b55d373"
+    },
+    {
+      "file": "06 Andrew Chalk & Tom James Scott - Caprice.flac",
+      "duration_seconds": 133,
+      "sha256": "8ff840f3aa69e626063075c6b74d541d4e62dd5f3a52526912df6812ab2876aa",
+      "fingerprint_sha256": "237726f7e73447a5debdc7aa3ad88ab9b70d05f663fd839558c9df29e0fe9c9a"
+    },
+    {
+      "file": "07 Andrew Chalk & Tom James Scott - Isola Bella.flac",
+      "duration_seconds": 114,
+      "sha256": "52321ad03058c79386c69ed6a881f890f37800e7f58ae56802892ab9d5e078e0",
+      "fingerprint_sha256": "6fd355a5650fed70a7b362c50c4e3d4f5a9d2347026eb8584b3ee64b953d2cd6"
+    },
+    {
+      "file": "08 Andrew Chalk & Tom James Scott - Close of Day.flac",
+      "duration_seconds": 129,
+      "sha256": "8d13f8a95f8d5d1f0a3fba114c5f595ae2ad1adc17ef19df9022a9cedc79373f",
+      "fingerprint_sha256": "204dc938fc24e9dd5354d99d93efc73ff74f539f2cf59d20c067428e532ffb2f"
+    },
+    {
+      "file": "09 Andrew Chalk & Tom James Scott - Scirocco Sunset.flac",
+      "duration_seconds": 91,
+      "sha256": "90610fb7c7ca621a7c94ffe866fb9ae06af35729ca9b8905743ba05c1a47b298",
+      "fingerprint_sha256": "11b2581aeef9133b25c1bfea68371818eb21e2902f4b04e042b884bc573b8628"
+    }
+  ],
+  "archived_at": "2027-01-01T21:03:49Z",
+  "metadata": {
+    "title": "Calluna",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Tom James Scott"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 1349,
+    "duration_human": "00:22:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Tom James Scott - High Tor",
+      "02 Andrew Chalk & Tom James Scott - Watermill",
+      "03 Andrew Chalk & Tom James Scott - Calluna",
+      "04 Andrew Chalk & Tom James Scott - Maze",
+      "05 Andrew Chalk & Tom James Scott - Colonnades",
+      "06 Andrew Chalk & Tom James Scott - Caprice",
+      "07 Andrew Chalk & Tom James Scott - Isola Bella",
+      "08 Andrew Chalk & Tom James Scott - Close of Day",
+      "09 Andrew Chalk & Tom James Scott - Scirocco Sunset"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/b07u7vlg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/calluna_91103177344f"
+    }
+  }
+}

@@ -808,6 +808,7 @@
 - [Tofu Terror](Tofu-Terror/Tofu-Terror.md)
 - [Together to the Stars](Together-to-the-Stars/Together-to-the-Stars.md)
 - [Tokyo 77](Tokyo-77/Tokyo-77.md)
+- [Tom James Scott](Tom-James-Scott/Tom-James-Scott.md)
 - [Tomes](Tomes/Tomes.md)
 - [tONY cURTIS](tONY-cURTIS/tONY-cURTIS.md)
 - [TrailOfGhosts](TrailOfGhosts/TrailOfGhosts.md)
