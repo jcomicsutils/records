@@ -514,6 +514,7 @@
 - [Modest Mouse](Modest-Mouse/Modest-Mouse.md)
 - [MON/KU](MONKU/MONKU.md)
 - [monk illuminating a manuscript](monk-illuminating-a-manuscript/monk-illuminating-a-manuscript.md)
+- [Monos](Monos/Monos.md)
 - [Moral Revulsion](Moral-Revulsion/Moral-Revulsion.md)
 - [Morbid Beauty](Morbid-Beauty/Morbid-Beauty.md)
 - [MOYOGASH](MOYOGASH/MOYOGASH.md)

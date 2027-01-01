@@ -1,0 +1,53 @@
+{
+  "id": "360o_8672b6b37f0a",
+  "fingerprint": "8672b6b37f0a51367ff9f9e4b4553e8101df0dcc3409b6e91737b2042b596061",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - Landscape.flac",
+      "duration_seconds": 1375,
+      "sha256": "85772faee5141f377871b607c6c165a0d0fbd0391522f18aff16022b9a5f16d1",
+      "fingerprint_sha256": "a4f9baa3f563541679adccde5877918a92f5056a465cd7f3c8317ca4333e0bfc"
+    },
+    {
+      "file": "02 Monos - Nasturtium Fairy.flac",
+      "duration_seconds": 171,
+      "sha256": "3be6326ee08d2688a5da2a962f5cc4aedfe835aeee66116d399b9955226e4968",
+      "fingerprint_sha256": "afdf289650c0f8fa2c2566782c0e29c05c7661282d38490027a35f2319e654eb"
+    },
+    {
+      "file": "03 Monos - Clouds.flac",
+      "duration_seconds": 1308,
+      "sha256": "f86588d51f4c6d3577306576735bcd51a6d372392b9c9d8dce1d139269ee4d9b",
+      "fingerprint_sha256": "96809129ea32a190a941179fa9b403a071e3382313441f62505dd4f9031b0344"
+    }
+  ],
+  "archived_at": "2027-01-01T19:30:23Z",
+  "metadata": {
+    "title": "360º",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2001",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2854,
+    "duration_human": "00:47:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Monos - Landscape",
+      "02 Monos - Nasturtium Fairy",
+      "03 Monos - Clouds"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3c4m7mrn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/360o_8672b6b37f0a"
+    }
+  }
+}
