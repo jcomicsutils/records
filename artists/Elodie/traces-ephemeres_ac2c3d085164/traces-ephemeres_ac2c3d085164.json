@@ -1,0 +1,158 @@
+{
+  "id": "traces-ephemeres_ac2c3d085164",
+  "fingerprint": "ac2c3d0851646038b5d795abc7bf2738490101b037764d3cf4a2e462f3ad3965",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Le sort candide.mp3",
+      "duration_seconds": 226,
+      "sha256": "26e3919f929d7273b4d1bd1f9d10b392114f078eed174498b74845f5594a47f3",
+      "fingerprint_sha256": "a526b440b33e57b9ae9ed764748ac453dfc89cb6709c217eeadaa7ef26af9496"
+    },
+    {
+      "file": "02 Elodie - Vestiges silencieux.mp3",
+      "duration_seconds": 219,
+      "sha256": "2a0cb2f48b6b04356b0abd0a35e5fc0c69c19cc1661ddf07c5f37210d3f4bdfc",
+      "fingerprint_sha256": "d08d16497f414b00aa9e20911889fbd42cd4846df37c7b403c1f26794aa3d656"
+    },
+    {
+      "file": "03 Elodie - Aspiré.mp3",
+      "duration_seconds": 58,
+      "sha256": "7601f971691cbad002425f3aa64a9610561880863ba33ff1e1aa53a09b668271",
+      "fingerprint_sha256": "f8d7de78e01891479309f5cdd6bba2a7c94287701e6f5fcb3be8de17ad23a75d"
+    },
+    {
+      "file": "04 Elodie - Contours du vent.mp3",
+      "duration_seconds": 108,
+      "sha256": "ff0abbba1b26cf25ec7c034cb6bac4a28f84db703693de6d5b64ad2af70200a7",
+      "fingerprint_sha256": "158779703adaaa103e62730689fb386c423812cb9f22aea2b6ae081937786528"
+    },
+    {
+      "file": "05 Elodie - Le départ soudain.mp3",
+      "duration_seconds": 169,
+      "sha256": "2a903a65f487046078d97f11c4fbd1be048c22d8b953be32fdc21194f22ae136",
+      "fingerprint_sha256": "5ba630fe9ae15c3d96a6d9a9b64f5e838549b2ffc7a303ee0180e49f3139dd5d"
+    },
+    {
+      "file": "06 Elodie - L'age du temps.mp3",
+      "duration_seconds": 198,
+      "sha256": "90112fec486615f7c03d676ee90fd8c9e5e939d6e8887477c2d5a67a67d8f0c1",
+      "fingerprint_sha256": "de67e07b3f48c70a5cc1b23bf632501f0ef2c7692436f8d8b96b682f8c318b2e"
+    },
+    {
+      "file": "07 Elodie - Beaumont.mp3",
+      "duration_seconds": 225,
+      "sha256": "948dcdac7ec54f6e5ae5eb1a66058d479822f6b1469a1cda3dfbbc91391abfa2",
+      "fingerprint_sha256": "c87852a9987f8293359736c09bd2093943bc0eacedcb888a470b341ee19ab894"
+    },
+    {
+      "file": "08 Elodie - Guidé par la rosée.mp3",
+      "duration_seconds": 163,
+      "sha256": "9b1b8b1f3ea927f94b2a9e74fa4518ead98cba5d46e7db3fc820f567132d6535",
+      "fingerprint_sha256": "ddca39281c13f6fb26c950f6fec90ba144f84aae64eed170d518b758c67242f2"
+    },
+    {
+      "file": "09 Elodie - Ruisseau vierge.mp3",
+      "duration_seconds": 129,
+      "sha256": "fc06d6ae9c2ec49f602e120cb815bce87d886b58ab5797f5272bcd531e3f786a",
+      "fingerprint_sha256": "29dd8e826c7f2dffd24635879d55a0eae722f8368294fc78afa8812968147951"
+    },
+    {
+      "file": "10 Elodie - La prédiction.mp3",
+      "duration_seconds": 75,
+      "sha256": "afb5204c4f821ad9cde2cc3a6bb13cb54762db71805a52b54da7b3b75eafd130",
+      "fingerprint_sha256": "5744e7c67a29885f47a5cc30e000d2d54cc040bc5fbcf3cf0a8dd76e6caadaec"
+    },
+    {
+      "file": "11 Elodie - Lanternes de l'histoire.mp3",
+      "duration_seconds": 282,
+      "sha256": "2c9171a23850c2db8ee695d9de2f1a2d248a3db2b1d1776725b6250d24d08c63",
+      "fingerprint_sha256": "1c7c07458b57e72ae7c32c76dfffb83c4f0829d61606ba90c3b0393a0b3a4ec2"
+    },
+    {
+      "file": "12 Elodie - Rencontres imprévue.mp3",
+      "duration_seconds": 127,
+      "sha256": "b956804240ff2bea74332ce515f39f7b52e43d6258a66393929cc6ce928df75e",
+      "fingerprint_sha256": "d25e2935e7a3fe70988d65895b86c5323e95c783d747191d8ca3df0522c200c1"
+    },
+    {
+      "file": "13 Elodie - Masques d'air.mp3",
+      "duration_seconds": 144,
+      "sha256": "85c6b6a6d9853e537c28637018d9d6278d1cdac56a89716f365cdac2c8f581c2",
+      "fingerprint_sha256": "6f8de0339c5d867a6db7c70972f076ca5f48b236c224e210f1a5541a4d01f812"
+    },
+    {
+      "file": "14 Elodie - Deux pendules.mp3",
+      "duration_seconds": 87,
+      "sha256": "b4a69133a7798b352aa6d8383e6a44a95d788927ae7cb6beea4e6995fa884291",
+      "fingerprint_sha256": "bcbf2fd4f8e9eb41b346bacda5fd9b982ddb872fc596d77ee0a8e815c32c9a0c"
+    },
+    {
+      "file": "15 Elodie - La fortune.mp3",
+      "duration_seconds": 71,
+      "sha256": "5e7fb42c9e906d3eed2b2ce6425833d007116e191bd586ec9a1582431b22426f",
+      "fingerprint_sha256": "56d88d4f7bc8c2b861d5135ac3413d078567d7401061b1f08bce470f6a41ebf8"
+    },
+    {
+      "file": "16 Elodie - Itaque.mp3",
+      "duration_seconds": 148,
+      "sha256": "4f6fba1ec38a9842aab7a62597b82d1aabb695cd70175e2434b93e35c4473b11",
+      "fingerprint_sha256": "463bb59b0fb5c6e950056dce425310654c825a1502511a945f693ff8f8732761"
+    },
+    {
+      "file": "17 Elodie - Le retour inattendu.mp3",
+      "duration_seconds": 101,
+      "sha256": "eafcdf646336812446df2426d713038e330aa721aa38037453c7462b98c483a7",
+      "fingerprint_sha256": "29f86c4302e029d43b89e507bed486c9eb9817317ce2d256b41fef04b28a3b9d"
+    },
+    {
+      "file": "18 Elodie - Derrière le rideau.mp3",
+      "duration_seconds": 108,
+      "sha256": "a52133d6872d013c90c4dd49da2233c0333e57803ad34703c7b77d393a0be68a",
+      "fingerprint_sha256": "991fe26187646d8d59768dae6a2b2ab8c8d030103d751e0e8913b39c66228580"
+    }
+  ],
+  "archived_at": "2027-01-01T01:00:49Z",
+  "metadata": {
+    "title": "Traces ephémères",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2014",
+    "codec": "MP3",
+    "num_tracks": 18,
+    "duration_seconds": 2638,
+    "duration_human": "00:43:58",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Elodie - Le sort candide",
+      "02 Elodie - Vestiges silencieux",
+      "03 Elodie - Aspiré",
+      "04 Elodie - Contours du vent",
+      "05 Elodie - Le départ soudain",
+      "06 Elodie - L'age du temps",
+      "07 Elodie - Beaumont",
+      "08 Elodie - Guidé par la rosée",
+      "09 Elodie - Ruisseau vierge",
+      "10 Elodie - La prédiction",
+      "11 Elodie - Lanternes de l'histoire",
+      "12 Elodie - Rencontres imprévue",
+      "13 Elodie - Masques d'air",
+      "14 Elodie - Deux pendules",
+      "15 Elodie - La fortune",
+      "16 Elodie - Itaque",
+      "17 Elodie - Le retour inattendu",
+      "18 Elodie - Derrière le rideau"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/fev2y0o2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/traces-ephemeres_ac2c3d085164"
+    }
+  }
+}
