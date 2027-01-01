@@ -1,0 +1,60 @@
+{
+  "id": "fall-in-the-wake-of-a-flawless-landscape_7b82c42c976d",
+  "fingerprint": "7b82c42c976de85dc52b9e40c5e7ea6ef1038b043e1533483a370dd34e903892",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Part 1.flac",
+      "duration_seconds": 1375,
+      "sha256": "fad2dc9e7355118008179b2b3759974acf073f52d0fab8b866053e2fb8b0d83b",
+      "fingerprint_sha256": "129fbc43f527861eb00df731f48cdb0732e2a30707c9cb217e8688e4d01ff3c1"
+    },
+    {
+      "file": "02 Andrew Chalk - Part 2.flac",
+      "duration_seconds": 1279,
+      "sha256": "737be0a894fb50bd6399e594329fbb200fc6379d016e621c960bae57c9117aef",
+      "fingerprint_sha256": "b8a8171fc1fd84aa9cff02309a397971ddd20f52e36b3f31d7e5e3091a573ee7"
+    },
+    {
+      "file": "03 Andrew Chalk - Part 3.flac",
+      "duration_seconds": 1378,
+      "sha256": "722f237263dc3e6d7ddae7b8ffc658944362a3f8b7fcd85d2b08d30af70909f4",
+      "fingerprint_sha256": "e0f213419c077390434bed2606ce0e9a90dcd2acfcea72a1e6256228a076f0ab"
+    },
+    {
+      "file": "04 Andrew Chalk - Part 4.flac",
+      "duration_seconds": 1287,
+      "sha256": "73fa0c9c399f55a5e494d9b6beb459ed4aaf37d4937a8d2192b3ca9e4d93bb32",
+      "fingerprint_sha256": "46baeea412e4f8990e84c65fca1590694b86b0cf55aeb0afe5baf9719320e8a0"
+    }
+  ],
+  "archived_at": "2027-01-01T21:28:45Z",
+  "metadata": {
+    "title": "Fall in the Wake of a Flawless Landscape",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 5319,
+    "duration_human": "01:28:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Part 1",
+      "02 Andrew Chalk - Part 2",
+      "03 Andrew Chalk - Part 3",
+      "04 Andrew Chalk - Part 4"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2fj64jl4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/fall-in-the-wake-of-a-flawless-landscape_7b82c42c976d"
+    }
+  }
+}
