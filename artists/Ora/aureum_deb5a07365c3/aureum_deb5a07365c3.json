@@ -1,0 +1,60 @@
+{
+  "id": "aureum_deb5a07365c3",
+  "fingerprint": "deb5a07365c314b0d08ebee34e8afe6fdd8220c2c367ec05aafff1f06a110521",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - A Fallen Leaf.mp3",
+      "duration_seconds": 1042,
+      "sha256": "8706c259f9f045faf99f5c1e686f5c9176510a3160bca357e312d4ad8498940a",
+      "fingerprint_sha256": "97c9a968cdd54a6b25cdeb99c4e05debe79aeb23db23598f14c733e46165497c"
+    },
+    {
+      "file": "02 Ora - Trawler + Arkose.mp3",
+      "duration_seconds": 1295,
+      "sha256": "ca670569b0c4dfeb54c13e670ca6111b0268296e94c19bd1cf4afda65780b3af",
+      "fingerprint_sha256": "e83cf0489e1d3c1bec71b09fba0b07527d27a7f66460fcc712fca5a571049b9c"
+    },
+    {
+      "file": "03 Ora - Parting + Hollym.mp3",
+      "duration_seconds": 1371,
+      "sha256": "12362a6038b263c6b67dba6c08eea4196ad127b31e3fd9f9412deacbd6c0f866",
+      "fingerprint_sha256": "f61d6a26745819467559c4217801f1e9215e4ee4560ca7fe5ca5c971dd864b60"
+    },
+    {
+      "file": "04 Ora - The Toper.mp3",
+      "duration_seconds": 1065,
+      "sha256": "cb665bb5b13d49ab7477198fe897949620cc9f8740fc2551c0590d6928d7dbdc",
+      "fingerprint_sha256": "855933b065de353895cfc03fd5178a3c0f8b4b876ded41712a0b7b7634907d34"
+    }
+  ],
+  "archived_at": "2027-01-01T15:21:50Z",
+  "metadata": {
+    "title": "Aureum",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 4772,
+    "duration_human": "01:19:32",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - A Fallen Leaf",
+      "02 Ora - Trawler + Arkose",
+      "03 Ora - Parting + Hollym",
+      "04 Ora - The Toper"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/q5py5xj8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/aureum_deb5a07365c3"
+    }
+  }
+}
