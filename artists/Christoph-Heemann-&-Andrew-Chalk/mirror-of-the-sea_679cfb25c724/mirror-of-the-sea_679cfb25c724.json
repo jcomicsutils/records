@@ -1,0 +1,47 @@
+{
+  "id": "mirror-of-the-sea_679cfb25c724",
+  "fingerprint": "679cfb25c7241c47f7129276dac32ca4bb4e08f38a6db59ae5acc8fbcd461ac7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Christoph Heemann & Andrew Chalk - Mirror of the Sea Pt. 1.flac",
+      "duration_seconds": 1206,
+      "sha256": "25f9c57a4eead58dfb5b8733e5d82c1d3c0e51904770881b5efcad5f5d1395f2",
+      "fingerprint_sha256": "7a905be447faf4058347250387d24ee4f4932382b1cb69cb7673dba11912f504"
+    },
+    {
+      "file": "02 Christoph Heemann & Andrew Chalk - Mirror of the Sea Pt. 2.flac",
+      "duration_seconds": 1293,
+      "sha256": "f4d9a3950ec7c6c101961731367c2d6c1d567287d32b928f6e59cdee366063b1",
+      "fingerprint_sha256": "7b06622d1255698f455106d9aafd9403e8e12955314ac4a4d35226420d0f29f5"
+    }
+  ],
+  "archived_at": "2027-01-01T03:54:48Z",
+  "metadata": {
+    "title": "Mirror of the Sea",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror",
+      "Christoph Heemann & Andrew Chalk"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2498,
+    "duration_human": "00:41:38",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Christoph Heemann & Andrew Chalk - Mirror of the Sea Pt. 1",
+      "02 Christoph Heemann & Andrew Chalk - Mirror of the Sea Pt. 2"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/a12uxto4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mirror-of-the-sea_679cfb25c724"
+    }
+  }
+}
