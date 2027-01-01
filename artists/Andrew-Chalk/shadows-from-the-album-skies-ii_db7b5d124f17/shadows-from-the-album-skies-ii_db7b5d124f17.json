@@ -1,0 +1,39 @@
+{
+  "id": "shadows-from-the-album-skies-ii_db7b5d124f17",
+  "fingerprint": "db7b5d124f17b9da903ec56cb8a544bf50da4ae65ade7941d28733f692c92c17",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Shadows From the Album Skies II.flac",
+      "duration_seconds": 2826,
+      "sha256": "2dde9eb17862b23d4855a79f683ebf962f6f56e66ced466390a9b53136ef77d8",
+      "fingerprint_sha256": "db7b5d124f17b9da903ec56cb8a544bf50da4ae65ade7941d28733f692c92c17"
+    }
+  ],
+  "archived_at": "2027-01-01T23:13:22Z",
+  "metadata": {
+    "title": "Shadows From the Album Skies II",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2826,
+    "duration_human": "00:47:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Shadows From the Album Skies II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/aw05bzja.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shadows-from-the-album-skies-ii_db7b5d124f17"
+    }
+  }
+}
