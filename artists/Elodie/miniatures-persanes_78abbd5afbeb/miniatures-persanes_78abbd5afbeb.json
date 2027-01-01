@@ -1,0 +1,46 @@
+{
+  "id": "miniatures-persanes_78abbd5afbeb",
+  "fingerprint": "78abbd5afbeb8b7cc7252b31885c48d258205c41ee223172b819845b5eb6b7b0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Le doigt d'etonnement.m4a",
+      "duration_seconds": 1246,
+      "sha256": "f817edd0b025d5bdfd8169772229e8d1cb191708aa64ad3bf28444599f4d088f",
+      "fingerprint_sha256": "fda83c8eee1d259952b43a01ff9beaaaa8728517c73a4b76c9c4c02ef6e98d78"
+    },
+    {
+      "file": "02 Elodie - Illuminations.m4a",
+      "duration_seconds": 1311,
+      "sha256": "94ef832a62b8425a9db0c1baece5ef07c7fa0bb85408173084e5d80f71b2eba8",
+      "fingerprint_sha256": "7912bd3c1e798a680a3bf70875170ac7fafced72ef62c9f91897e22e74516d28"
+    }
+  ],
+  "archived_at": "2027-01-01T00:31:23Z",
+  "metadata": {
+    "title": "Miniatures persanes",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2014",
+    "codec": "ALAC",
+    "num_tracks": 2,
+    "duration_seconds": 2557,
+    "duration_human": "00:42:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Elodie - Le doigt d'etonnement",
+      "02 Elodie - Illuminations"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vddbn0c4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/miniatures-persanes_78abbd5afbeb"
+    }
+  }
+}
