@@ -1,0 +1,81 @@
+{
+  "id": "one-long-year_a95197360d79",
+  "fingerprint": "a95197360d79975fd03f613e396b37209186ea58932b49e9d17a85b2d6303639",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Naoko.flac",
+      "duration_seconds": 145,
+      "sha256": "91c206b62b8dc6d0a27dafb7da7ad28a42b725be64e3b6d316de1b46610270ce",
+      "fingerprint_sha256": "cbf166ff67400970612fc59ed9a0a568d08983c48793ae21ec6b3980e2909ccd"
+    },
+    {
+      "file": "02 Andrew Chalk - Archanges I.flac",
+      "duration_seconds": 286,
+      "sha256": "cc64bf742e9c7c1c123540584f822828f9c384955b32586bd013ea2c09d133a3",
+      "fingerprint_sha256": "0dd780b957cfe6fab31f42b3f486c4650d136be579acffff560fb16f5877a4fd"
+    },
+    {
+      "file": "03 Andrew Chalk - Archanges II.flac",
+      "duration_seconds": 237,
+      "sha256": "6159aa9634da6bddeb080528c4564b4dd0264140d3ba8017de86c38ff882f48b",
+      "fingerprint_sha256": "6b99f9d292093f6ad012c09bd61e8bc7a347ebc102b04d2854edf3761462f856"
+    },
+    {
+      "file": "04 Andrew Chalk - Mikhail.flac",
+      "duration_seconds": 535,
+      "sha256": "f99cfcd4aa9f739c43a0b04e566cd5e5ee825ad93393dc92033894c60e7c9d34",
+      "fingerprint_sha256": "cf5373688ad5d178632572e288993ed5ee26088eabb00ae39f715d33f9a3345f"
+    },
+    {
+      "file": "05 Andrew Chalk - Archanges III.flac",
+      "duration_seconds": 214,
+      "sha256": "97de4da9cc0714bf3d1e6b7b3f0f09fc090436305707c0a29a37344817bc6a3d",
+      "fingerprint_sha256": "3424f9f8c674ce0f792a6b6cb820a873e45e4ad43f12e8ad7a9cdeaec80c30c8"
+    },
+    {
+      "file": "06 Andrew Chalk - Archanges IV.flac",
+      "duration_seconds": 124,
+      "sha256": "0c5bc18a559dfb1b84ffc72bb6273b0189537ad18798e9114156d669873049dc",
+      "fingerprint_sha256": "5e85c1fb8274a0865dcfdeeb48ecafc971d00c40cb626d23d873ee123c394aa4"
+    },
+    {
+      "file": "07 Andrew Chalk - Catarina.flac",
+      "duration_seconds": 861,
+      "sha256": "26b3e8bae9dc1b983bd380eba7f65156397ade2dfb9280bc982b6470226c8ce5",
+      "fingerprint_sha256": "9e187fc3a0d716df9ee907c1a3c577313bfc18e214ebd203b41025122c8af5a6"
+    }
+  ],
+  "archived_at": "2027-01-01T22:55:33Z",
+  "metadata": {
+    "title": "One Long Year",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2401,
+    "duration_human": "00:40:01",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Naoko",
+      "02 Andrew Chalk - Archanges I",
+      "03 Andrew Chalk - Archanges II",
+      "04 Andrew Chalk - Mikhail",
+      "05 Andrew Chalk - Archanges III",
+      "06 Andrew Chalk - Archanges IV",
+      "07 Andrew Chalk - Catarina"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o8xtbl3t.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/one-long-year_a95197360d79"
+    }
+  }
+}
