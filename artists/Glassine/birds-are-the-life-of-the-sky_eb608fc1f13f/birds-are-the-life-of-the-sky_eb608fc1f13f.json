@@ -87,6 +87,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/i48u5456.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/birds-are-the-life-of-the-sky_eb608fc1f13f"
     }
   }
 }
