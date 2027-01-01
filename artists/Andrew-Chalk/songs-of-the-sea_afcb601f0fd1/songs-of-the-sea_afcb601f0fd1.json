@@ -1,0 +1,46 @@
+{
+  "id": "songs-of-the-sea_afcb601f0fd1",
+  "fingerprint": "afcb601f0fd1e9183db2c621a1d95aac48ebfab80f570c26fa2aeb4caca823f9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Face I.flac",
+      "duration_seconds": 1133,
+      "sha256": "1ec145e6ce018237ecef316896976e02eeddf9730a104ac92ead8e4379fea506",
+      "fingerprint_sha256": "41791d88ecdbdb6923ae63c27826853396ce6f5c6bc4ec602769e5720979085b"
+    },
+    {
+      "file": "02 Andrew Chalk - Face II.flac",
+      "duration_seconds": 1090,
+      "sha256": "b02144b2de920b623064fd6eb14b19e54577240c5832d551821a7145d64e9942",
+      "fingerprint_sha256": "ae6abeba68854ac0df705ff2436924bd02f766274b944868e67cda6b979ea9ea"
+    }
+  ],
+  "archived_at": "2027-01-01T23:29:08Z",
+  "metadata": {
+    "title": "Songs of the Sea",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2024",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2223,
+    "duration_human": "00:37:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Face I",
+      "02 Andrew Chalk - Face II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/1hc7fefb.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/songs-of-the-sea_afcb601f0fd1"
+    }
+  }
+}

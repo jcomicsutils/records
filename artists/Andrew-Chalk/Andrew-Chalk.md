@@ -30,6 +30,7 @@
 | [Light of the World](light-of-the-world_bc913f9b17ec/light-of-the-world_bc913f9b17ec.md) | 2022 | FLAC | 00:38:25 | [Pomf](https://pomf2.lain.la/f/1fy49i7j.tar) [IA](https://archive.org/details/light-of-the-world_bc913f9b17ec) |
 | [Dreams](dreams_9b007c2915b7/dreams_9b007c2915b7.md) | 2022 | FLAC | 00:57:49 | [Pomf](https://pomf2.lain.la/f/cjaa2uv1.tar) [IA](https://archive.org/details/dreams_9b007c2915b7) |
 | [Drifting *(with Daisuke Suzuki)*](drifting_c751e1e7a34f/drifting_c751e1e7a34f.md) | 2023 | FLAC | 00:26:59 | [Pomf](https://pomf2.lain.la/f/l07a7ydj.tar) [IA](https://archive.org/details/drifting_c751e1e7a34f) |
+| [Songs of the Sea](songs-of-the-sea_afcb601f0fd1/songs-of-the-sea_afcb601f0fd1.md) | 2024 | FLAC | 00:37:03 | [Pomf](https://pomf2.lain.la/f/1hc7fefb.tar) [IA](https://archive.org/details/songs-of-the-sea_afcb601f0fd1) |
 | [Small Wonder](small-wonder_d1d104c17be2/small-wonder_d1d104c17be2.md) | 2025 | FLAC | 00:36:11 | [Pomf](https://pomf2.lain.la/f/0lmtvkqc.tar) [IA](https://archive.org/details/small-wonder_d1d104c17be2) |
 | [Mosaics](mosaics_82b7717f11e4/mosaics_82b7717f11e4.md) | 2025 | FLAC | 01:29:10 | [Pomf](https://pomf2.lain.la/f/bxl7c7j3.tar) [IA](https://archive.org/details/mosaics_82b7717f11e4) |
 | [From the Poet's Dream](from-the-poets-dream_e4dc0cab6eae/from-the-poets-dream_e4dc0cab6eae.md) | 2025 | FLAC | 00:18:09 | [Pomf](https://pomf2.lain.la/f/m1g9xax5.tar) [IA](https://archive.org/details/from-the-poets-dream_e4dc0cab6eae) |
