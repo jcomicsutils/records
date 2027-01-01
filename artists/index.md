@@ -42,6 +42,7 @@
 - [Alexander Panos](Alexander-Panos/Alexander-Panos.md)
 - [Aleyuu](Aleyuu/Aleyuu.md)
 - [Algebra Suicide](Algebra-Suicide/Algebra-Suicide.md)
+- [Alio Die](Alio-Die/Alio-Die.md)
 - [Alta Silvae](Alta-Silvae/Alta-Silvae.md)
 - [Amenra](Amenra/Amenra.md)
 - [Amnesia Scanner](Amnesia-Scanner/Amnesia-Scanner.md)

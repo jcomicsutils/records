@@ -1,0 +1,82 @@
+{
+  "id": "the-door-of-possibilities_c51aeb38741d",
+  "fingerprint": "c51aeb38741da4fc6416c8834b024756fbf84f37c60e49ea458bab9282500f96",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Alio Die - Looking Forward.flac",
+      "duration_seconds": 454,
+      "sha256": "1440b39982adb580e6c96eff834b868c72fa85c8978f25038f95b9fa2f2b0ee3",
+      "fingerprint_sha256": "2874562c93a12e32deb880fe9d1dffe3d56ebc95a1bc4fceefb05c4685f5c77e"
+    },
+    {
+      "file": "02 Ora - Approach to Zero.flac",
+      "duration_seconds": 1066,
+      "sha256": "4579221e34671e062ae5fc20cf70ea051e47442b64b7df2d146ff6b4afdddc85",
+      "fingerprint_sha256": "998bb2eb71c8fb8a48b5e445e77867e703278de535ad3eefe77063bcc7c57270"
+    },
+    {
+      "file": "03 Alio Die - Bestiole Nascoste Tra Il Muschio E Le Alghe.flac",
+      "duration_seconds": 293,
+      "sha256": "c238db906e356d1057887b60ae5d2238341b240a709a53696e809c51dbe1692e",
+      "fingerprint_sha256": "6832a4b8c890671ab56025858fd5c031e79d549b82c5d40793c2e60bc998aebb"
+    },
+    {
+      "file": "04 Alio Die - The Door of Possibilities.flac",
+      "duration_seconds": 429,
+      "sha256": "afd983e511f601a24f33b822365c79880ffe6fc56ceec87b965f45c7e08c307e",
+      "fingerprint_sha256": "86c8f6290350f9dc39871714fdfab65253796d867fd499484016a8047da833b4"
+    },
+    {
+      "file": "05 Alio Die & Ora - In Shore Purl.flac",
+      "duration_seconds": 1325,
+      "sha256": "2633370e375640caa3c4183b328313f8e614ac8094e82d0383ee8cbe89b1b0b7",
+      "fingerprint_sha256": "159663ca97a16f0cc3546e81ee43d8d13f8953e2fb9bb2375abae92b016395cf"
+    },
+    {
+      "file": "06 Alio Die - Stonevoice.flac",
+      "duration_seconds": 166,
+      "sha256": "f50a2272e7bc509dff45cc5bff9ba452d72a3eea3244df87ea536572b8d32978",
+      "fingerprint_sha256": "72dd1ffb4c54463821d698804b266a6b42d9c2eea89ba120b4c1a12c777d007a"
+    },
+    {
+      "file": "07 Ora - Autumn Cove.flac",
+      "duration_seconds": 705,
+      "sha256": "d68eaae09867aeabec1f889b68990a9ee96590b50e55a3f31b65e1b9b2a5199f",
+      "fingerprint_sha256": "6f00bbc22185c5b54c3182822a3af82f4c020431b11f77c2d09f611217535958"
+    }
+  ],
+  "archived_at": "2027-01-01T15:56:24Z",
+  "metadata": {
+    "title": "The Door of Possibilities",
+    "artist": "Ora",
+    "creators": [
+      "Ora",
+      "Alio Die"
+    ],
+    "year": "1994",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 4439,
+    "duration_human": "01:13:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Alio Die - Looking Forward",
+      "02 Ora - Approach to Zero",
+      "03 Alio Die - Bestiole Nascoste Tra Il Muschio E Le Alghe",
+      "04 Alio Die - The Door of Possibilities",
+      "05 Alio Die & Ora - In Shore / Purl",
+      "06 Alio Die - Stonevoice",
+      "07 Ora - Autumn Cove"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9wqduto2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-door-of-possibilities_c51aeb38741d"
+    }
+  }
+}
