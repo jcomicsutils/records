@@ -1,0 +1,46 @@
+{
+  "id": "bright-rivers-run-shimmer-in-the-sun_8cb90e0b0455",
+  "fingerprint": "8cb90e0b0455df0e9352eb5511b12ae66be60aa74e8d3981dadad9918571de52",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Bright Rivers Run.flac",
+      "duration_seconds": 261,
+      "sha256": "7d598d352b05e1ca3e46ea2e610413acaffba51379b14fb0b92492fbfd629e1b",
+      "fingerprint_sha256": "c0ae8ba012724bb02aa3ef5b58ee60bcbd8bb11d3046fc02d7c49928f1272e2b"
+    },
+    {
+      "file": "02 Andrew Chalk - Shimmer in the Sun.flac",
+      "duration_seconds": 146,
+      "sha256": "4ac0f5cab3b4ac4f0d88c12812f82a396f8665683152c6be1928b9bdaa3b5296",
+      "fingerprint_sha256": "d618a68ffff0789887172734c94d27190ec454a626d601404ebda55e60a856b7"
+    }
+  ],
+  "archived_at": "2027-01-01T20:58:27Z",
+  "metadata": {
+    "title": "Bright Rivers Run / Shimmer in the Sun",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 406,
+    "duration_human": "00:06:46",
+    "sampling_rate": "192kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Bright Rivers Run",
+      "02 Andrew Chalk - Shimmer in the Sun"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8u11jyly.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/bright-rivers-run-shimmer-in-the-sun_8cb90e0b0455"
+    }
+  }
+}
