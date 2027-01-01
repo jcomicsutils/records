@@ -1,0 +1,39 @@
+{
+  "id": "the-view_18126040adc9",
+  "fingerprint": "18126040adc92a2a7d350ae8c39d1413a5b2af87e5bbf093cddb7ac3d230437a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - The View.flac",
+      "duration_seconds": 2452,
+      "sha256": "519d54744157cfa208e2ecf3fb0152388b0ef938b350044188a7e1c303820d51",
+      "fingerprint_sha256": "18126040adc92a2a7d350ae8c39d1413a5b2af87e5bbf093cddb7ac3d230437a"
+    }
+  ],
+  "archived_at": "2027-01-01T05:17:42Z",
+  "metadata": {
+    "title": "The View",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2452,
+    "duration_human": "00:40:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - The View"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/j5han335.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-view_18126040adc9"
+    }
+  }
+}

@@ -6,6 +6,7 @@
 | [Mirror of the Sea *(with Christoph Heemann & Andrew Chalk)*](mirror-of-the-sea_679cfb25c724/mirror-of-the-sea_679cfb25c724.md) | 2000 | FLAC | 00:41:38 | [Pomf](https://pomf2.lain.la/f/a12uxto4.tar) [IA](https://archive.org/details/mirror-of-the-sea_679cfb25c724) |
 | [Front Row Centre](front-row-centre_af4b3db595e2/front-row-centre_af4b3db595e2.md) | 2000 | FLAC | 00:57:56 | [Pomf](https://pomf2.lain.la/f/ktx5hei9.tar) [IA](https://archive.org/details/front-row-centre_af4b3db595e2) |
 | [Nightwalkers](nightwalkers_9f3f05d38c50/nightwalkers_9f3f05d38c50.md) | 2000 | FLAC | 00:49:40 | [Pomf](https://pomf2.lain.la/f/bqsndmml.tar) [IA](https://archive.org/details/nightwalkers_9f3f05d38c50) |
+| [The View](the-view_18126040adc9/the-view_18126040adc9.md) | 2000 | FLAC | 00:40:52 | [Pomf](https://pomf2.lain.la/f/j5han335.tar) [IA](https://archive.org/details/the-view_18126040adc9) |
 | [Pedestrian / Nocturne](pedestrian-nocturne_66df7fdb6bf5/pedestrian-nocturne_66df7fdb6bf5.md) | 2000 | MP3 | 00:11:27 | [Pomf](https://pomf2.lain.la/f/6sbidatl.tar) [IA](https://archive.org/details/pedestrian-nocturne_66df7fdb6bf5) |
 | [Islands](islands_a9fa411e7910/islands_a9fa411e7910.md) | 2001 | FLAC | 01:12:11 | [Pomf](https://pomf2.lain.la/f/r2eu4l1l.tar) [IA](https://archive.org/details/islands_a9fa411e7910) |
 | [I Paint for Love of Color](i-paint-for-love-of-color_6b0643bbdff9/i-paint-for-love-of-color_6b0643bbdff9.md) | 2001 | FLAC | 00:47:28 | [Pomf](https://pomf2.lain.la/f/zjm4pkr1.tar) [IA](https://archive.org/details/i-paint-for-love-of-color_6b0643bbdff9) |
