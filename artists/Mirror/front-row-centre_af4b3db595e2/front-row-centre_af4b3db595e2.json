@@ -1,0 +1,46 @@
+{
+  "id": "front-row-centre_af4b3db595e2",
+  "fingerprint": "af4b3db595e25990c5dccfb0cc28451ffe3354ae08d2924961e4852741009197",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 1700,
+      "sha256": "49086413462ac2a2c309227d2197943917771cf540d7edb175ee0dff037ac933",
+      "fingerprint_sha256": "9f854da12e9903fd2901a1ecfa1b615d90b3c48857798e7b2b38374592a3a6ce"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 1777,
+      "sha256": "91d516ad10574a25f25da0e02f92830051677df57222db13067e4357aeabaa37",
+      "fingerprint_sha256": "e935f7d5c271c0b34506683f76f1b353e815eda568c823598bab999f90dd738c"
+    }
+  ],
+  "archived_at": "2027-01-01T03:05:51Z",
+  "metadata": {
+    "title": "Front Row Centre",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3476,
+    "duration_human": "00:57:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ktx5hei9.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/front-row-centre_af4b3db595e2"
+    }
+  }
+}
