@@ -1,0 +1,53 @@
+{
+  "id": "on-waving-and-drowning_467b697197a0",
+  "fingerprint": "467b697197a063fc90e9ac6fd774ff8ead99ff7d9fc7ddc78bd1816c668692d0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Isolde - Junior and Infant at the Gate.flac",
+      "duration_seconds": 848,
+      "sha256": "cd97e1246b283408df48b187fbdfb3e78ee697670b4e268c0267b2c6e14a19aa",
+      "fingerprint_sha256": "3429bc9b6e31cbaaae74cd2113d6130e4716bef7747bc20459c8bedb02af4391"
+    },
+    {
+      "file": "02 Isolde - The Place Where I Left You.flac",
+      "duration_seconds": 971,
+      "sha256": "c1c98a25f967c14ed7bf322bd7f345cb8c16e84cc29e8df72946c69e6c51edf8",
+      "fingerprint_sha256": "27140ea3bbbb1a191da9d50e902187ebb20be77f4a09ca886d2f0c8647bea4bb"
+    },
+    {
+      "file": "03 Isolde - At Journey's End.flac",
+      "duration_seconds": 1209,
+      "sha256": "6be6810fd21af400b04393966816c49852db544299e44194bc2d38bfe6fed624",
+      "fingerprint_sha256": "48405f5a0595390b01b9d93d0ce9ce3b5f83cb5ad1e03a61f3bf003a907118ec"
+    }
+  ],
+  "archived_at": "2027-01-01T02:22:15Z",
+  "metadata": {
+    "title": "On Waving and Drowning",
+    "artist": "Isolde",
+    "creators": [
+      "Isolde"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 3027,
+    "duration_human": "00:50:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Isolde - Junior and Infant at the Gate",
+      "02 Isolde - The Place Where I Left You",
+      "03 Isolde - At Journey's End"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/i3lxmbhy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/on-waving-and-drowning_467b697197a0"
+    }
+  }
+}
