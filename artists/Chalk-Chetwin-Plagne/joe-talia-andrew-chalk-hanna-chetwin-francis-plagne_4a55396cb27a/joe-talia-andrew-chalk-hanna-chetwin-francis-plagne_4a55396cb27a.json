@@ -1,0 +1,62 @@
+{
+  "id": "joe-talia-andrew-chalk-hanna-chetwin-francis-plagne_4a55396cb27a",
+  "fingerprint": "4a55396cb27a77ce58aaa757e86abe055ec96d966aae0ea4ebe460b2b6b4c13a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Joe Talia - 12th Exit.flac",
+      "duration_seconds": 763,
+      "sha256": "a3083ff53ec8edd0d7dacc452518b000c40a1cc43e702c69c39ea2ea1f91585f",
+      "fingerprint_sha256": "58b161d9e30dfcb83499f17cd075b56e9e2c5f9bd6cbda0f949e7eeae713f75c"
+    },
+    {
+      "file": "02 Chalk Chetwin Plagne - Some Trees, Part One.flac",
+      "duration_seconds": 373,
+      "sha256": "cde5780e5177ad984d8a9ad41abd512f8875d160acb572146363cc6390f1a851",
+      "fingerprint_sha256": "3e0bf56eb0b0badad21e7f82defbb37c9b24a21f159682dc5075b14663eb3149"
+    },
+    {
+      "file": "03 Chalk Chetwin Plagne - Some Trees, Part Two.flac",
+      "duration_seconds": 168,
+      "sha256": "b83f0ea51f836ea3e1ed7248468a17e1629a89cfd5b5f4e0ea0f29db27665b38",
+      "fingerprint_sha256": "7ca512334e05185ba3ed49d867c1496a4d4992b951d8eb69dc2653958bbd954b"
+    },
+    {
+      "file": "04 Chalk Chetwin Plagne - Some Trees, Part Three.flac",
+      "duration_seconds": 86,
+      "sha256": "8a7df5e91cbfe5c922a8f4ed77ce44a3ec9a1b409ea180b2855fedc4833797c6",
+      "fingerprint_sha256": "db9326741be0f14cc6e9389ace7927be60e2d045f6a21d4a0dd97f2fd6e60f29"
+    }
+  ],
+  "archived_at": "2027-01-01T21:54:57Z",
+  "metadata": {
+    "title": "Joe Talia / Andrew Chalk / Hanna Chetwin / Francis Plagne",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Joe Talia",
+      "Chalk / Chetwin / Plagne"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1390,
+    "duration_human": "00:23:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Joe Talia - 12th Exit",
+      "02 Chalk / Chetwin / Plagne - Some Trees, Part One",
+      "03 Chalk / Chetwin / Plagne - Some Trees, Part Two",
+      "04 Chalk / Chetwin / Plagne - Some Trees, Part Three"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r56ref65.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/joe-talia-andrew-chalk-hanna-chetwin-francis-plagne_4a55396cb27a"
+    }
+  }
+}
