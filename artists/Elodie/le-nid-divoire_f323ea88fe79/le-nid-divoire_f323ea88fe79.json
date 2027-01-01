@@ -1,0 +1,81 @@
+{
+  "id": "le-nid-divoire_f323ea88fe79",
+  "fingerprint": "f323ea88fe792ab751a4acfc81082a4aff5f407f9ebeec88bf0d8910c024cfcd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Elodie - Heure dorée.mp3",
+      "duration_seconds": 139,
+      "sha256": "7753725180a81d28c36b18d453a47b9f4f608865f1f125c84b8be978ea01de6b",
+      "fingerprint_sha256": "1639a7d02e88608878fb82e1a5d8b54bc27a356ccd015fb66462707fed22d17b"
+    },
+    {
+      "file": "02 Elodie - Fagne.mp3",
+      "duration_seconds": 420,
+      "sha256": "e39de7c5babbfde96e11b56ce67591129faa60744faee441115ce68bc78c26a2",
+      "fingerprint_sha256": "d519d0d05488906057fcae7ad8b42bd7a5c8a61ce989a04b2851221b20cc4a16"
+    },
+    {
+      "file": "03 Elodie - Carmen.mp3",
+      "duration_seconds": 124,
+      "sha256": "61ba9c302330c39d1840b68d6a987c1d9626bb932b87807b4fc0e4d5c703d573",
+      "fingerprint_sha256": "caa247e123b7dd63ddc374ceda9164a1ed3f846255f7da7d04a6f280fa7e685a"
+    },
+    {
+      "file": "04 Elodie - La rouille du temps.mp3",
+      "duration_seconds": 377,
+      "sha256": "37ee42ede5080eed5f300fa3af5063bbd9ac313e113af9bdbc9e49ba655f0732",
+      "fingerprint_sha256": "09ab80ee24a00098bb5d0fabdc6d04d7ea549ea7adc2f34099a9a2925d0ff0a0"
+    },
+    {
+      "file": "05 Elodie - Le nid d'ivoire.mp3",
+      "duration_seconds": 305,
+      "sha256": "f4566c4bbb04fd9a90f3c3b6b83943842706b20e7ee360082bd93cbc90c9b5db",
+      "fingerprint_sha256": "1df6e090ed36b32f59ea4cfa3b4b13c11a86f50d128d086c23c277256f87b47c"
+    },
+    {
+      "file": "06 Elodie - Calice et croix.mp3",
+      "duration_seconds": 252,
+      "sha256": "db5e59f64b184943f25d5fbf4c78b49ab30f299c58c4ce8fc987290afd244e26",
+      "fingerprint_sha256": "d301e26a74c47b12ab4db2d14961400e8edeb6a85f665a901e375cf218fe8178"
+    },
+    {
+      "file": "07 Elodie - Méridien.mp3",
+      "duration_seconds": 598,
+      "sha256": "365fd9611333af9c30b1314de5c49428c9c8967dea41ba2c25c618d88584799f",
+      "fingerprint_sha256": "e92e8fb6555e3a3c80d031832d8143dcebb8b30244913b8c84e2d3631a55f7cf"
+    }
+  ],
+  "archived_at": "2027-01-01T00:23:53Z",
+  "metadata": {
+    "title": "Le nid d'ivoire",
+    "artist": "Elodie",
+    "creators": [
+      "Elodie"
+    ],
+    "year": "2020",
+    "codec": "MP3",
+    "num_tracks": 7,
+    "duration_seconds": 2214,
+    "duration_human": "00:36:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Elodie - Heure dorée",
+      "02 Elodie - Fagne",
+      "03 Elodie - Carmen",
+      "04 Elodie - La rouille du temps",
+      "05 Elodie - Le nid d'ivoire",
+      "06 Elodie - Calice et croix",
+      "07 Elodie - Méridien"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ysqrmr2m.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/le-nid-divoire_f323ea88fe79"
+    }
+  }
+}
