@@ -1,0 +1,60 @@
+{
+  "id": "age-and-transformation-aged-and-transformed_a1b690c25c54",
+  "fingerprint": "a1b690c25c541b924416b89af38c1e492127acc88f7ce64218a2f8757c907349",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - [untitled].mp3",
+      "duration_seconds": 1648,
+      "sha256": "c57fbd8cc63df80f0d44cfdb8107c592b4ad83de8a783a36465e546ecdb70929",
+      "fingerprint_sha256": "68df8b0235b549e1e1462b39f623f88941150630d0d204db95bf8bbae5449488"
+    },
+    {
+      "file": "02 Monos - [untitled].mp3",
+      "duration_seconds": 2020,
+      "sha256": "1d371dc8670995fb07883cdfe026f7035e52ab11c57d75a6ffe4e1ad6793df07",
+      "fingerprint_sha256": "e2cdc9a43985f844be6ee3d23c5a9f69324a251868892886ffe4d251472e279e"
+    },
+    {
+      "file": "03 Monos - Aged.mp3",
+      "duration_seconds": 590,
+      "sha256": "96793db9e08f6fc9491bee6c2fbedbe06b158d2f141d86335b4ca638c2743e53",
+      "fingerprint_sha256": "b6a46d332a933a5f0d58b17cbefe5300acd92a5b6d63a6fc512391cd9db15976"
+    },
+    {
+      "file": "04 Monos - Transformed.mp3",
+      "duration_seconds": 2440,
+      "sha256": "af880de1f0fd5e134ed2c19d977c12237af111aea38daf921e23b316dba1d8e8",
+      "fingerprint_sha256": "a72d64db2cdeb1c3dfca6a37b18cecc8cbb3fab559eee4604f20acce25d4ab9d"
+    }
+  ],
+  "archived_at": "2027-01-01T19:42:11Z",
+  "metadata": {
+    "title": "Age and Transformation + Aged and Transformed",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 6697,
+    "duration_human": "01:51:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - [untitled]",
+      "02 Monos - [untitled]",
+      "03 Monos - Aged",
+      "04 Monos - Transformed"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qwioq2c0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/age-and-transformation-aged-and-transformed_a1b690c25c54"
+    }
+  }
+}
