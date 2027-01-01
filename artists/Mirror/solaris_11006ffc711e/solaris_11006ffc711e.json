@@ -1,0 +1,39 @@
+{
+  "id": "solaris_11006ffc711e",
+  "fingerprint": "11006ffc711e8ae6078c5151893470aefed1ac2fc0acaf7bb066eb36fc0fce22",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Solaris.flac",
+      "duration_seconds": 2491,
+      "sha256": "2a68bde59aacaf8fb1bc72cb66b01ff6e5bbbc80cd63fd4570e73c07a82fa617",
+      "fingerprint_sha256": "11006ffc711e8ae6078c5151893470aefed1ac2fc0acaf7bb066eb36fc0fce22"
+    }
+  ],
+  "archived_at": "2027-01-01T04:48:50Z",
+  "metadata": {
+    "title": "Solaris",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2002",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2491,
+    "duration_human": "00:41:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - Solaris"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/p79m70ss.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/solaris_11006ffc711e"
+    }
+  }
+}
