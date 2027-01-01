@@ -3,6 +3,7 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [360º](360o_8672b6b37f0a/360o_8672b6b37f0a.md) | 2001 | FLAC | 00:47:34 | [Pomf](https://pomf2.lain.la/f/3c4m7mrn.tar) [IA](https://archive.org/details/360o_8672b6b37f0a) |
+| [Nightfall Sunshine](nightfall-sunshine_da5bbc9ed6db/nightfall-sunshine_da5bbc9ed6db.md) | 2002 | MP3 | 00:50:33 | [Pomf](https://pomf2.lain.la/f/ufczi1ql.tar) [IA](https://archive.org/details/nightfall-sunshine_da5bbc9ed6db) |
 | [Collage](collage_7b9bf083bd12/collage_7b9bf083bd12.md) | 2003 | MP3 | 00:47:14 | [Pomf](https://pomf2.lain.la/f/jzsma9xo.tar) [IA](https://archive.org/details/collage_7b9bf083bd12) |
 | [Landscapes](landscapes_a2f2f9ad8734/landscapes_a2f2f9ad8734.md) | 2004 | MP3 | 00:56:35 | [Pomf](https://pomf2.lain.la/f/56mmx10v.tar) [IA](https://archive.org/details/landscapes_a2f2f9ad8734) |
 | [Generators](generators_f282b6c13972/generators_f282b6c13972.md) | 2005 | FLAC | 02:45:13 | [Pomf](https://pomf2.lain.la/f/5ef89wmt.tar) [IA](https://archive.org/details/generators_f282b6c13972) |

@@ -1,0 +1,67 @@
+{
+  "id": "nightfall-sunshine_da5bbc9ed6db",
+  "fingerprint": "da5bbc9ed6db8aed2619992fe33662beca1ffe5bfaa7ff051f2d323a97f26189",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - Intro.mp3",
+      "duration_seconds": 448,
+      "sha256": "91b067ec242460a26301be018d75818ef2ab395a8f21900cfb4c505d50c6a67b",
+      "fingerprint_sha256": "87eb7c15688f45ebbcd4a01de335b173ea31da37d5e2f09aed4b408deb15fd99"
+    },
+    {
+      "file": "02 Monos - Moon Environment.mp3",
+      "duration_seconds": 795,
+      "sha256": "22c8ceff22deed74ea8da966f7b5d7dbde5aeb42fb419a2b6d09eb8cbc358667",
+      "fingerprint_sha256": "b7a3ed472c4050336430a36852d5eeeacda7ffd30d89b913a84d7231837beaed"
+    },
+    {
+      "file": "03 Monos - Brittle.mp3",
+      "duration_seconds": 541,
+      "sha256": "c30eed5d257ac875cc9f362b2cc2c8805838e6bc97b52327deb96d159c2fcffc",
+      "fingerprint_sha256": "6f59c5d817cb7583ef7fa5f802f2637deb60d43c5c8ba5aa9dd9f6f3454fcd70"
+    },
+    {
+      "file": "04 Monos - In the Wood.mp3",
+      "duration_seconds": 648,
+      "sha256": "2ad979a6085f80ff20a99f42c06030883d135ac7450ec665cd0ba7ebc7eb8243",
+      "fingerprint_sha256": "b3cde941488e5972905829d7ec7709822a51c65ac4cdf68f71f9896781fe6b22"
+    },
+    {
+      "file": "05 Monos - Sunrise.mp3",
+      "duration_seconds": 601,
+      "sha256": "b38747c27513100ab0258fda00b67ff8ab791e439e7b93830c9e3c40d0f7c28a",
+      "fingerprint_sha256": "058bb4164d4cc2a148be2319b89feb8fad9043fe6d0a1f0e915668cdba9d34aa"
+    }
+  ],
+  "archived_at": "2027-01-01T19:58:14Z",
+  "metadata": {
+    "title": "Nightfall Sunshine",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2002",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 3033,
+    "duration_human": "00:50:33",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - Intro",
+      "02 Monos - Moon Environment",
+      "03 Monos - Brittle",
+      "04 Monos - In the Wood",
+      "05 Monos - Sunrise"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ufczi1ql.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nightfall-sunshine_da5bbc9ed6db"
+    }
+  }
+}
