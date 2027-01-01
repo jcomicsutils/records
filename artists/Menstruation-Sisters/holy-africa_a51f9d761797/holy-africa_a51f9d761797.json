@@ -1,0 +1,53 @@
+{
+  "id": "holy-africa_a51f9d761797",
+  "fingerprint": "a51f9d7617972c483260930610bdfd4b4e2809baf572ad7e824b9319af382e9a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Rwanda.mp3",
+      "duration_seconds": 220,
+      "sha256": "fea3125cdec6d9050851d759771df07d111bdeee27dd16882e7910b5bbb1c946",
+      "fingerprint_sha256": "7aa9f4caac35157f0f1f30d8982f57afceeb988f65c5f4fc70dd216fa29a7c4d"
+    },
+    {
+      "file": "02 Menstruation Sisters - Down for the Count.mp3",
+      "duration_seconds": 86,
+      "sha256": "aaff5960dd094ee0a9128786c64736c6c21ae4a82a970e8470307666b5cbce91",
+      "fingerprint_sha256": "ecaab8ef65e8859b95b501897cccf4c70d0ca0d6253db12188743863efa54bb9"
+    },
+    {
+      "file": "03 Menstruation Sisters - Sistersucker.mp3",
+      "duration_seconds": 108,
+      "sha256": "f73782a33f3faee16cf0d9542df9d0c21af8efb4632137fd714e9b61e7e94654",
+      "fingerprint_sha256": "54868228dd3bc8adb4357d2d6e9e4bb11468251ca9f1438d9e2d96681a8caf1e"
+    }
+  ],
+  "archived_at": "2027-01-01T16:43:38Z",
+  "metadata": {
+    "title": "Holy Africa",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 414,
+    "duration_human": "00:06:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Rwanda",
+      "02 Menstruation Sisters - Down for the Count",
+      "03 Menstruation Sisters - Sistersucker"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m3ndz2m5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/holy-africa_a51f9d761797"
+    }
+  }
+}
