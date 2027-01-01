@@ -1,5 +1,7 @@
 # Elodie — Le manteau d'étoiles (2016)
 
+![Cover](https://archive.org/download/le-manteau-detoiles_179b723593ad/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | ALAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/olrqckap.tar)
+- [Archive.org](https://archive.org/details/le-manteau-detoiles_179b723593ad)
 
 ## Tracklist
 

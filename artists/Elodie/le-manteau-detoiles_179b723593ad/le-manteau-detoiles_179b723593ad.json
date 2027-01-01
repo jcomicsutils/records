@@ -94,6 +94,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/olrqckap.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/le-manteau-detoiles_179b723593ad"
     }
   }
 }
