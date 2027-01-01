@@ -1,5 +1,7 @@
 # Andrew Chalk — Mosaics (2025)
 
+![Cover](https://archive.org/download/mosaics_82b7717f11e4/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/bxl7c7j3.tar)
+- [Archive.org](https://archive.org/details/mosaics_82b7717f11e4)
 
 ## Tracklist
 

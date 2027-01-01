@@ -276,6 +276,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/bxl7c7j3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mosaics_82b7717f11e4"
     }
   }
 }
