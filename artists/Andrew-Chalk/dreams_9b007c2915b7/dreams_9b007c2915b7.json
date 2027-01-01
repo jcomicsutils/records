@@ -1,0 +1,46 @@
+{
+  "id": "dreams_9b007c2915b7",
+  "fingerprint": "9b007c2915b7060ef3e59d0a1e03a4b07f4c2911307b9961ef8ce35e63870edd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Scene I-VII.flac",
+      "duration_seconds": 1771,
+      "sha256": "4c9b329abf1c038048e133c9b4cd23ad59bf116e607d2e4cb022efaef01177b8",
+      "fingerprint_sha256": "17663b513f7eb45d1c5c7de6756b273d35c71fce809e9aeaa63c0ffa4fc0e692"
+    },
+    {
+      "file": "02 Andrew Chalk - Scene VIII-XV.flac",
+      "duration_seconds": 1699,
+      "sha256": "c060ba826064a2a015ca465ed0372ad4818c002495371c499c90a160630a99d3",
+      "fingerprint_sha256": "340907aabbb2839b35efe27c144e0a581c2084677897992a06b3a9b1e7bf34d6"
+    }
+  ],
+  "archived_at": "2027-01-01T21:11:51Z",
+  "metadata": {
+    "title": "Dreams",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3469,
+    "duration_human": "00:57:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Scene I-VII",
+      "02 Andrew Chalk - Scene VIII-XV"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cjaa2uv1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/dreams_9b007c2915b7"
+    }
+  }
+}
