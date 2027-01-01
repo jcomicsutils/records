@@ -1,0 +1,40 @@
+{
+  "id": "drifting_c751e1e7a34f",
+  "fingerprint": "c751e1e7a34f95f2d57227cc65e460dac76119db740f4f01676bc148679d2584",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Daisuke Suzuki - Drifting.flac",
+      "duration_seconds": 1620,
+      "sha256": "1b0560ffa7ba4942a4c399ba92427d87fc835269063ef47efb4e50bcce5bed99",
+      "fingerprint_sha256": "c751e1e7a34f95f2d57227cc65e460dac76119db740f4f01676bc148679d2584"
+    }
+  ],
+  "archived_at": "2027-01-01T21:17:24Z",
+  "metadata": {
+    "title": "Drifting",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Daisuke Suzuki"
+    ],
+    "year": "2023",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1619,
+    "duration_human": "00:26:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Daisuke Suzuki - Drifting"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/l07a7ydj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/drifting_c751e1e7a34f"
+    }
+  }
+}

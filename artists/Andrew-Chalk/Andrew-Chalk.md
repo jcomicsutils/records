@@ -10,4 +10,5 @@
 | [Bright Rivers Run / Shimmer in the Sun](bright-rivers-run-shimmer-in-the-sun_8cb90e0b0455/bright-rivers-run-shimmer-in-the-sun_8cb90e0b0455.md) | 2015 | FLAC | 00:06:46 | [Pomf](https://pomf2.lain.la/f/8u11jyly.tar) [IA](https://archive.org/details/bright-rivers-run-shimmer-in-the-sun_8cb90e0b0455) |
 | [Calluna *(with Tom James Scott)*](calluna_91103177344f/calluna_91103177344f.md) | 2015 | FLAC | 00:22:29 | [Pomf](https://pomf2.lain.la/f/b07u7vlg.tar) [IA](https://archive.org/details/calluna_91103177344f) |
 | [Dreams](dreams_9b007c2915b7/dreams_9b007c2915b7.md) | 2022 | FLAC | 00:57:49 | [Pomf](https://pomf2.lain.la/f/cjaa2uv1.tar) [IA](https://archive.org/details/dreams_9b007c2915b7) |
+| [Drifting *(with Daisuke Suzuki)*](drifting_c751e1e7a34f/drifting_c751e1e7a34f.md) | 2023 | FLAC | 00:26:59 | [Pomf](https://pomf2.lain.la/f/l07a7ydj.tar) [IA](https://archive.org/details/drifting_c751e1e7a34f) |
 | [Apple](apple_49374a242345/apple_49374a242345.md) | 2025 | FLAC | 00:37:05 | [Pomf](https://pomf2.lain.la/f/x37jngv2.tar) [IA](https://archive.org/details/apple_49374a242345) |
