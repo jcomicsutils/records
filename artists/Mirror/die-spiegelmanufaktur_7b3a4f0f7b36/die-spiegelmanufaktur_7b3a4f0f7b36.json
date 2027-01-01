@@ -1,0 +1,53 @@
+{
+  "id": "die-spiegelmanufaktur_7b3a4f0f7b36",
+  "fingerprint": "7b3a4f0f7b360356b2ae8607ed9123401e8bc813e7f03d46c7cd49817dcb2b49",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 1187,
+      "sha256": "242c17e5f651d56dafc4719e96e4df102c27635d23af8c63ae07b2209b648b6f",
+      "fingerprint_sha256": "fb87f9034b2744021e26d172ca131636b29f63ddd31b87f7aecd3eeecad2ba79"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 1198,
+      "sha256": "e7bc92b60b329619576b8f0f213b8e01e9a21dbc6eaacf086fbf6c3a348a7062",
+      "fingerprint_sha256": "d35afab6e0a857c5fe990ada1d18be7cbd46ac9e7d9454d4ac6377a592998b5f"
+    },
+    {
+      "file": "03 Mirror - [untitled].flac",
+      "duration_seconds": 1092,
+      "sha256": "c5e92d7875ad75508c8222652df7cea9c357b6cc03c0c32cd06629c1497a3dcd",
+      "fingerprint_sha256": "3f2a1c98eece183235bd86e7edcf995cfefa37be40b75603ae14c84af4758813"
+    }
+  ],
+  "archived_at": "2027-01-01T02:55:53Z",
+  "metadata": {
+    "title": "Die Spiegelmanufaktur",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2003",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 3477,
+    "duration_human": "00:57:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0lnxicor.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/die-spiegelmanufaktur_7b3a4f0f7b36"
+    }
+  }
+}
