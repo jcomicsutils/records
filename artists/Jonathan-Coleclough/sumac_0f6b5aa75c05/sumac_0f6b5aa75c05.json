@@ -1,0 +1,40 @@
+{
+  "id": "sumac_0f6b5aa75c05",
+  "fingerprint": "0f6b5aa75c051387edea3928a19c824e1eae29f24d82ad527e5d4d73e267406e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Jonathan Coleclough & Andrew Chalk - Sumac.flac",
+      "duration_seconds": 4267,
+      "sha256": "d3ce0d8004e13c94d5bce3d01214409b54d5f1afdef712ff4dc5edccacc4aa73",
+      "fingerprint_sha256": "0f6b5aa75c051387edea3928a19c824e1eae29f24d82ad527e5d4d73e267406e"
+    }
+  ],
+  "archived_at": "2027-01-01T23:32:51Z",
+  "metadata": {
+    "title": "Sumac",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Jonathan Coleclough"
+    ],
+    "year": "1999",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 4266,
+    "duration_human": "01:11:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Jonathan Coleclough & Andrew Chalk - Sumac"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/utirp3em.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/sumac_0f6b5aa75c05"
+    }
+  }
+}
