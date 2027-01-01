@@ -1,5 +1,7 @@
 # Ferial Confine — Meiosis (2013)
 
+![Cover](https://archive.org/download/meiosis_1596c5438db8/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/bxs83uge.tar)
+- [Archive.org](https://archive.org/details/meiosis_1596c5438db8)
 
 ## Tracklist
 

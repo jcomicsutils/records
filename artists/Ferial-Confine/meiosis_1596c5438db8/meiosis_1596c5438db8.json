@@ -101,6 +101,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/bxs83uge.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/meiosis_1596c5438db8"
     }
   }
 }
