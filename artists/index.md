@@ -348,6 +348,7 @@
 - [Hive Destruction](Hive-Destruction/Hive-Destruction.md)
 - [Hladna](Hladna/Hladna.md)
 - [Holy Hermit Humming](Holy-Hermit-Humming/Holy-Hermit-Humming.md)
+- [Horticultural Compass](Horticultural-Compass/Horticultural-Compass.md)
 - [Hototogisu](Hototogisu/Hototogisu.md)
 - [House of Low Culture](House-of-Low-Culture/House-of-Low-Culture.md)
 - [How I met Lauren](How-I-met-Lauren/How-I-met-Lauren.md)
