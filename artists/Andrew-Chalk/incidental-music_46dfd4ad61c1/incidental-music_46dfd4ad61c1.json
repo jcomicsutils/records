@@ -1,0 +1,95 @@
+{
+  "id": "incidental-music_46dfd4ad61c1",
+  "fingerprint": "46dfd4ad61c1c5ecfcc7a09037098ef0fda9a3f7376688eb0412f9f4f8c88bb3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Fallen Angel.flac",
+      "duration_seconds": 401,
+      "sha256": "eaf56e56bd83b3990f8298dd1ad9db54636b6ce471954f9a40dbafa9edbeeca4",
+      "fingerprint_sha256": "66c7d04a95548323781f75585a6349b7382f583301001a102ffde99dfcfa278d"
+    },
+    {
+      "file": "02 Andrew Chalk - Words and Sighs.flac",
+      "duration_seconds": 417,
+      "sha256": "a166ba54096624281eda393e372bb7b1271bb97752a64fc1745dd846f4ee7686",
+      "fingerprint_sha256": "839ea48d9ed8e4d51de2603612e702165068cd4a04fb7c69556abb35f23ff699"
+    },
+    {
+      "file": "03 Andrew Chalk - A Fair Light.flac",
+      "duration_seconds": 326,
+      "sha256": "ea37d822ce19567396247aad6b96b711ef1d72ef31ddfe81e4489f213f70e2a5",
+      "fingerprint_sha256": "2a19e357f67fedc2e387d1e2de31fe40b640b81c785889c7fc4a273ec76cc8bc"
+    },
+    {
+      "file": "04 Andrew Chalk - The Soft Air.flac",
+      "duration_seconds": 308,
+      "sha256": "aa90daf985226280d7e5ec11e83a3cf6ef74b299c4a8bdeef5b54d88898d0d26",
+      "fingerprint_sha256": "23db9cfaefa316266c13749161a31113929c4e34007e7a00358c7e7378fff542"
+    },
+    {
+      "file": "05 Andrew Chalk - Sparkled in My Eyes.flac",
+      "duration_seconds": 211,
+      "sha256": "c9143d0a419d71baa813d832ec3da8a41b22f1f06da84d05a4f9f4c3588e6af6",
+      "fingerprint_sha256": "1a4406cde4eddccd1688cdc9f0fc7b05daabc8068573bd3a10510cb4024db54d"
+    },
+    {
+      "file": "06 Andrew Chalk - From Mountain Tops the Dusky Clouds.flac",
+      "duration_seconds": 317,
+      "sha256": "72723e53e37e839d4ed5261d371a4ae1a9a076c29310d9c944cbf2e1f7829e3a",
+      "fingerprint_sha256": "20ba5457f287d50273016343980ac60934de7491eea481d462b813d58ed75a88"
+    },
+    {
+      "file": "07 Andrew Chalk - Upon the Wing.flac",
+      "duration_seconds": 256,
+      "sha256": "3d1baa98d8b345e647cd1e6333c016e9fe08a0adf185b16ee762e0b06536a4da",
+      "fingerprint_sha256": "6defc70374450620800811ca4dd2e58fb2dd8f748e4d32c49f18463d646f8279"
+    },
+    {
+      "file": "08 Andrew Chalk - Sollas.flac",
+      "duration_seconds": 305,
+      "sha256": "ddf52f342a18bf03e8ee00da6ff78a87037ea75257e0e1743da327ef30492d47",
+      "fingerprint_sha256": "e0ac49582649e60141a349a300151d15dc023abb686d18d1bd2622521a68d22c"
+    },
+    {
+      "file": "09 Andrew Chalk - To Many a Harp.flac",
+      "duration_seconds": 355,
+      "sha256": "32ea114425e6386570e0119f0f0c988cd6fe6989586195e3daa0e2170a3ecc19",
+      "fingerprint_sha256": "a0d33f14df56a1cf45fde171b79d38e32b45936164ade45f92849fdd84a742b1"
+    }
+  ],
+  "archived_at": "2027-01-01T21:52:19Z",
+  "metadata": {
+    "title": "Incidental Music",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2895,
+    "duration_human": "00:48:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Fallen Angel",
+      "02 Andrew Chalk - Words and Sighs",
+      "03 Andrew Chalk - A Fair Light",
+      "04 Andrew Chalk - The Soft Air",
+      "05 Andrew Chalk - Sparkled in My Eyes",
+      "06 Andrew Chalk - From Mountain Tops the Dusky Clouds",
+      "07 Andrew Chalk - Upon the Wing",
+      "08 Andrew Chalk - Sollas",
+      "09 Andrew Chalk - To Many a Harp"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y27lb7jv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/incidental-music_46dfd4ad61c1"
+    }
+  }
+}
