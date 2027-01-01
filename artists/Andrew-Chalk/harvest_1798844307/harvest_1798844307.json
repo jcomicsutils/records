@@ -1,0 +1,30 @@
+{
+  "id": "harvest_1798844307",
+  "archived_at": "2027-01-01T22:58:34Z",
+  "metadata": {
+    "title": "Harvest",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "1988",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1119,
+    "duration_human": "00:18:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/cx7wx7xd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/harvest_1798844307"
+    }
+  }
+}
