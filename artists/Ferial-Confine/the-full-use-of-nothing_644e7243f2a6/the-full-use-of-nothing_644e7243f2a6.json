@@ -1,0 +1,81 @@
+{
+  "id": "the-full-use-of-nothing_644e7243f2a6",
+  "fingerprint": "644e7243f2a6e1c013ea1814bd0b5c4be519ec49bad0bad26c8dca0f4a8a3085",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ferial Confine - Introduction.flac",
+      "duration_seconds": 195,
+      "sha256": "8cce3082563717d5c7ded6e40c24efd6abe5c5bd8aff7ea3a4cb34da76083ff9",
+      "fingerprint_sha256": "bb7ef62e4fcfec26978a2ecc55f9feb8f13502e9961bc68bbc2111ce3935dc2c"
+    },
+    {
+      "file": "02 Ferial Confine - Part One.flac",
+      "duration_seconds": 218,
+      "sha256": "f353c534151e2fcac4fda7b3b0cfdee9d00372326fd3a2fd585a005de5653717",
+      "fingerprint_sha256": "6ff3bd52162184af890f744a8c031f58ba12958389b3e5b71e3c79efd8a1ddeb"
+    },
+    {
+      "file": "03 Ferial Confine - Part Two.flac",
+      "duration_seconds": 202,
+      "sha256": "5fd0c5b7904b36adb1dda5377a88c1cedf969120bb41f3e591ebce65e980dd13",
+      "fingerprint_sha256": "5e6a8e33b50f9c423c7c4a17a4a0fa49239841f8b8d65bbc9592576a8dfb880f"
+    },
+    {
+      "file": "04 Ferial Confine - Part Three.flac",
+      "duration_seconds": 217,
+      "sha256": "d580e5a0117626f7b636aa2cf49c73a01a54853965e3263556d83a08b1e8e418",
+      "fingerprint_sha256": "38a511c1ec47d014ea51c21e0913832295057327cb0748836acb412db2d2edb7"
+    },
+    {
+      "file": "05 Ferial Confine - Part Four.flac",
+      "duration_seconds": 390,
+      "sha256": "18a98d6a7dcd0f06aafabffc6f5852a839e1ee54fcdd5dbbd7c2fe772e60bf67",
+      "fingerprint_sha256": "fb4e4b275ce9cdce5556375b56018b8d3a8587ca05fdfecb29b3f713face3539"
+    },
+    {
+      "file": "06 Ferial Confine - Part Five.flac",
+      "duration_seconds": 697,
+      "sha256": "a4bda3cf2ffe45f69d99667baf95d0b3b1ab7fe406bfba79e6396e8ff68b9242",
+      "fingerprint_sha256": "835542f36e37e31097c13c0c2aa5870e3d9c661792e47f4f0ef4dedd57702757"
+    },
+    {
+      "file": "07 Ferial Confine - Part Six.flac",
+      "duration_seconds": 413,
+      "sha256": "73cb65d9926cdaab466d697dbe97864f2166e15d01ea2eeed40f7cdc3ad1d4e3",
+      "fingerprint_sha256": "e4031ad7e139536636964cc4510a1c8c2a10d2878afc273ec2c4dc20b29723fc"
+    }
+  ],
+  "archived_at": "2027-01-01T01:34:05Z",
+  "metadata": {
+    "title": "The Full Use of Nothing",
+    "artist": "Ferial Confine",
+    "creators": [
+      "Ferial Confine"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2332,
+    "duration_human": "00:38:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ferial Confine - Introduction",
+      "02 Ferial Confine - Part One",
+      "03 Ferial Confine - Part Two",
+      "04 Ferial Confine - Part Three",
+      "05 Ferial Confine - Part Four",
+      "06 Ferial Confine - Part Five",
+      "07 Ferial Confine - Part Six"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/fedo40tf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-full-use-of-nothing_644e7243f2a6"
+    }
+  }
+}
