@@ -1,0 +1,46 @@
+{
+  "id": "paradise-lost_360942a24f43",
+  "fingerprint": "360942a24f4303af963b7fad0418a62ea0a7d9662dafa8af7b7306971ccee7d0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1074,
+      "sha256": "e215605b3d5bd2d7ea0973840d847fd678417d1e6254bf70b5efa2b8e0bd5f8c",
+      "fingerprint_sha256": "c3e19cddda99157eebb57569e5bae98a198f42aa67b7558c8c811f1efb117cf4"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1075,
+      "sha256": "6b89661efff3f30858308166656291e53e3a35866a50c2efa3d9cae3216c57ed",
+      "fingerprint_sha256": "85135bb3588b43aa5885a2c0976c23aa25684ebda2190752b9297333477ffba0"
+    }
+  ],
+  "archived_at": "2027-01-01T23:07:29Z",
+  "metadata": {
+    "title": "Paradise Lost",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2149,
+    "duration_human": "00:35:49",
+    "sampling_rate": "48kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/otoe0ukl.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/paradise-lost_360942a24f43"
+    }
+  }
+}
