@@ -1,0 +1,46 @@
+{
+  "id": "east-of-the-sun_5ce7d3adab60",
+  "fingerprint": "5ce7d3adab60f21649aa1c52a67b1e212596e547ba2acd0f392c4d91c2efabf3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Winter Arc.flac",
+      "duration_seconds": 2952,
+      "sha256": "6f1ebae86089b07b8c0fb518fd1fcfe20a7c3ef6e980013cb484c5d923170ef3",
+      "fingerprint_sha256": "ee3d195839067de27089d01d63a841468236270660016c2d810f029338945135"
+    },
+    {
+      "file": "02 Andrew Chalk - The Plain.flac",
+      "duration_seconds": 823,
+      "sha256": "ff3b01e3fa24adc1adccfaeda25b9bb8d0c04a40c88ea230f2e39379b8762d54",
+      "fingerprint_sha256": "2266ba3fee8873e24d88cc6e02435daed38516357cbe8719de234313fbe91faa"
+    }
+  ],
+  "archived_at": "2027-01-01T21:22:42Z",
+  "metadata": {
+    "title": "East of the Sun",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "1997",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3775,
+    "duration_human": "01:02:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Winter Arc",
+      "02 Andrew Chalk - The Plain"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/z8w89aft.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/east-of-the-sun_5ce7d3adab60"
+    }
+  }
+}
