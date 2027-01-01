@@ -1,0 +1,74 @@
+{
+  "id": "the-cable-house_4165ef3c98b1",
+  "fingerprint": "4165ef3c98b1345b5120b87b1302cf77a51c5b7cee80b1e89c549f3c1c2c5e91",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Mgachi.flac",
+      "duration_seconds": 296,
+      "sha256": "64d33379cd0d735bdaec8b07465bcd058874c48b367ac55cf9960be3e7d26ee6",
+      "fingerprint_sha256": "69d48b0a39b92803bcd9b7aefec912d1156e201f04ab573b7f6eecb560b41b4f"
+    },
+    {
+      "file": "02 Andrew Chalk - The Arkay Stream.flac",
+      "duration_seconds": 235,
+      "sha256": "eb3523ebf806cc8b7bee0f225b84d5090503c8906845861bc3a56931532222c1",
+      "fingerprint_sha256": "56a2b043d3ecd0607027ace7b77e3a52a2b6dd5aa0fb6db1f7dec25276c70051"
+    },
+    {
+      "file": "03 Andrew Chalk - Golden Hand.flac",
+      "duration_seconds": 276,
+      "sha256": "8284e8f825ae6c5501310dc35139ee7d2d8b4e4af964c28898a11f1cb604c090",
+      "fingerprint_sha256": "0f8cf6b76f8da22f04828c8703111e9f18682c84c22bd48dea65c0790490462d"
+    },
+    {
+      "file": "04 Andrew Chalk - Flux.flac",
+      "duration_seconds": 234,
+      "sha256": "ecb61077c9a69f67f5ae2c773ffb3a843c3faa8925e48a6ec31358b300e2911d",
+      "fingerprint_sha256": "218a5d30b4ad9bce2cad88b59b459e264bcd7c011697bbfbae4d516f4b92c62e"
+    },
+    {
+      "file": "05 Andrew Chalk - The Snow Goose.flac",
+      "duration_seconds": 152,
+      "sha256": "daa66f697d4bcc09a1d85df5294871f21def83a03575f7465bea8d185f07a69d",
+      "fingerprint_sha256": "ff0417bf612ed5aa1c0d52ad3f3e55643471b3ba10ce7aa882b9c8410ea024eb"
+    },
+    {
+      "file": "06 Andrew Chalk - Naybuchi.flac",
+      "duration_seconds": 1244,
+      "sha256": "75036c23b3dd98f63423f6936924504e7ab186463bbbfff8bf3359d0ec244feb",
+      "fingerprint_sha256": "c67cac94793f037f0d21fcb40537150095522866afcfad118fca0210dc35c53c"
+    }
+  ],
+  "archived_at": "2027-01-01T23:35:32Z",
+  "metadata": {
+    "title": "The Cable House",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 6,
+    "duration_seconds": 2439,
+    "duration_human": "00:40:39",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Mgachi",
+      "02 Andrew Chalk - The Arkay Stream",
+      "03 Andrew Chalk - Golden Hand",
+      "04 Andrew Chalk - Flux",
+      "05 Andrew Chalk - The Snow Goose",
+      "06 Andrew Chalk - Naybuchi"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/5wkqiioj.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-cable-house_4165ef3c98b1"
+    }
+  }
+}
