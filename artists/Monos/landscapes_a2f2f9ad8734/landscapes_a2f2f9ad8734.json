@@ -1,0 +1,46 @@
+{
+  "id": "landscapes_a2f2f9ad8734",
+  "fingerprint": "a2f2f9ad87349ef0bfcb0f9fb6091641a2b6ebbafc6dd6639ec92fbc867341fe",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - Entering.mp3",
+      "duration_seconds": 2069,
+      "sha256": "7aaeafd7c48bb686823bb9eda96200110b61e6f5d36f9a6dd87c7cfc3f7cf9bb",
+      "fingerprint_sha256": "95bb4fd552dd6ec08473bc6bc312e8ae2870726c7273ce82cad879fae814ea47"
+    },
+    {
+      "file": "02 Monos - Surface Form.mp3",
+      "duration_seconds": 1326,
+      "sha256": "849830a6bfc407390d78deda22770e4b0907342c4e74b60f2ba42355a0d87d41",
+      "fingerprint_sha256": "49b76fd4f37793f83752942a1c11b6f7e2d08044366ce97a8fc1bb85ccbae823"
+    }
+  ],
+  "archived_at": "2027-01-01T19:55:34Z",
+  "metadata": {
+    "title": "Landscapes",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3395,
+    "duration_human": "00:56:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - Entering",
+      "02 Monos - Surface Form"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/56mmx10v.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/landscapes_a2f2f9ad8734"
+    }
+  }
+}
