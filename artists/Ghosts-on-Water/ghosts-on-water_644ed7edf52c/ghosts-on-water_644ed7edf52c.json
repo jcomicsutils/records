@@ -1,0 +1,67 @@
+{
+  "id": "ghosts-on-water_644ed7edf52c",
+  "fingerprint": "644ed7edf52c7a24e0e5b7a2721786872a069910740b7f5f18cabebb9323c130",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ghosts on Water - Pale Shadow.flac",
+      "duration_seconds": 267,
+      "sha256": "7e7b4d796870a0918891eb239c16efe0f1c0942cadd573e2cadc2a1c7093439b",
+      "fingerprint_sha256": "11e189f067290d2c5c35f4d7cfec0cc229df16a6bb5b4225abc9935ce2115957"
+    },
+    {
+      "file": "02 Ghosts on Water - Fall and Flow.flac",
+      "duration_seconds": 224,
+      "sha256": "982887258ffa033fc69666aaf5a57fba8d792625b76c182e77aa219465c09393",
+      "fingerprint_sha256": "4509b8060c3b808769ed26d6759b6591e993d0716fcc78e83d8ee4579009efa7"
+    },
+    {
+      "file": "03 Ghosts on Water - In October Skies.flac",
+      "duration_seconds": 188,
+      "sha256": "02d24154561db4d4416e80197e6bb603194c36cff70efebf79d165473a01b67a",
+      "fingerprint_sha256": "77d6beac3ae6aa7c028ab495a4acaf127bc9d070e76d9d73d367fcd77b601328"
+    },
+    {
+      "file": "04 Ghosts on Water - Snowy Fields Sparkle Aglow.flac",
+      "duration_seconds": 299,
+      "sha256": "508e49da8d04425cc0e94df75e1fb851875e45bfd5529478e723a62333c94361",
+      "fingerprint_sha256": "3c1cc68595e19e90881637163f650c32bfa28f64c09d75449750756b74960b04"
+    },
+    {
+      "file": "05 Ghosts on Water - Wings of Day.flac",
+      "duration_seconds": 189,
+      "sha256": "4509721a37a7372939e2e471f85668f3611d0f669b17c3b4b8cb16bf085487e9",
+      "fingerprint_sha256": "71935bd3f1eedf2d4db2d31fdeb09630b464efa79ddee9be11beb4f1b204f5f5"
+    }
+  ],
+  "archived_at": "2027-01-01T01:42:56Z",
+  "metadata": {
+    "title": "Ghosts on Water",
+    "artist": "Ghosts on Water",
+    "creators": [
+      "Ghosts on Water"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 1167,
+    "duration_human": "00:19:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ghosts on Water - Pale Shadow",
+      "02 Ghosts on Water - Fall and Flow",
+      "03 Ghosts on Water - In October Skies",
+      "04 Ghosts on Water - Snowy Fields Sparkle Aglow",
+      "05 Ghosts on Water - Wings of Day"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vr3wduro.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ghosts-on-water_644ed7edf52c"
+    }
+  }
+}
