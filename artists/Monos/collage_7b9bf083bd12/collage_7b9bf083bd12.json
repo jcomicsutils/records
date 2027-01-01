@@ -1,0 +1,39 @@
+{
+  "id": "collage_7b9bf083bd12",
+  "fingerprint": "7b9bf083bd12829b3f6487fec99399cc823390c4ea8ade65146fd46530dddfb7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - Collage.mp3",
+      "duration_seconds": 2834,
+      "sha256": "80cf4f0481583709e824ad11abea1429efb1296fb92ea6715b82c560e74ef1f5",
+      "fingerprint_sha256": "7b9bf083bd12829b3f6487fec99399cc823390c4ea8ade65146fd46530dddfb7"
+    }
+  ],
+  "archived_at": "2027-01-01T19:45:32Z",
+  "metadata": {
+    "title": "Collage",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2834,
+    "duration_human": "00:47:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos - Collage"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jzsma9xo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/collage_7b9bf083bd12"
+    }
+  }
+}
