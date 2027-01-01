@@ -1,0 +1,46 @@
+{
+  "id": "apple_49374a242345",
+  "fingerprint": "49374a24234553630290f45bfd008fb67b19c3e80d5f04c948e92014dbbdab2a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - I.flac",
+      "duration_seconds": 1097,
+      "sha256": "b0dd5f7cedfc0c18ef97c12c807adbcc5dcd7b436dab5a7b6a429cd6c04ab536",
+      "fingerprint_sha256": "fed443ee1dac6e19b38a513b84c0832342f09c1453832a1cee42287bf4a7bb13"
+    },
+    {
+      "file": "02 Andrew Chalk - II.flac",
+      "duration_seconds": 1128,
+      "sha256": "5c3544026edc444c6796cc604d2f4792f5e1f4b075570d42ce718b86d35b9d16",
+      "fingerprint_sha256": "98559b4cc841a9602f082f521fdde4a2f8837e838d95a4b251f378b331a6e3bb"
+    }
+  ],
+  "archived_at": "2027-01-01T20:53:30Z",
+  "metadata": {
+    "title": "Apple",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2225,
+    "duration_human": "00:37:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - I",
+      "02 Andrew Chalk - II"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/x37jngv2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/apple_49374a242345"
+    }
+  }
+}
