@@ -1,0 +1,88 @@
+{
+  "id": "final_a4dca6a60f75",
+  "fingerprint": "a4dca6a60f754bb41f813c2d5ab9062e3c9ff0b298506d9123864992670a8909",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Distances.mp3",
+      "duration_seconds": 476,
+      "sha256": "38d17ea09d7c21d119afa8e279afcfc6398964600f3cbdbc91365d23741e114c",
+      "fingerprint_sha256": "82078a075be9a2cae8fbc463b0e7de18bf12187af4c6711642931dffc9323c21"
+    },
+    {
+      "file": "02 Ora - New Movements in G.mp3",
+      "duration_seconds": 766,
+      "sha256": "3daa17a8cf288f44dc037c57d697ae21a96136c6fec109d781ff7af85e6371be",
+      "fingerprint_sha256": "51bd116a9a32cc57f1c611e50b7b8ba39716f2326554d1377aa19e7bc71ed49c"
+    },
+    {
+      "file": "03 Ora - Things Shall Fall.mp3",
+      "duration_seconds": 586,
+      "sha256": "42b74751cf704c20fa166e0ec05321ed74f302861578b023cc3468e1c16f7c9c",
+      "fingerprint_sha256": "2230017e48b31cb343f7932d84c0462018ca1e16d78da2e8de54656a120b1070"
+    },
+    {
+      "file": "04 Ora - Gamelan.mp3",
+      "duration_seconds": 684,
+      "sha256": "38d60e77a853a78755dcf43a423f663c66b89188f4832a27febbe29427634250",
+      "fingerprint_sha256": "f39882be5d0575deb79fcd0c555773f357ffeb830b5eb821636666faedbe2693"
+    },
+    {
+      "file": "05 Ora - Inkwell.mp3",
+      "duration_seconds": 511,
+      "sha256": "0bfa536ed0b9acb1d781437d944565edf0bfa513553fd2a388878f09cab1ac37",
+      "fingerprint_sha256": "035c2b5e0f1dca6bf5401c29d45ca2c36fee6f307a77207503d9a04f3872a19d"
+    },
+    {
+      "file": "06 Ora - Abstraction.mp3",
+      "duration_seconds": 575,
+      "sha256": "2caa6aaaf664a00103746151be3a9285de3f58ec6d0ca4fc304fce1db7e1f7ec",
+      "fingerprint_sha256": "30e904558f883ee10bf6afb9b71e9ebbf3ee9ebcae2b6c1a4567b16b429efab2"
+    },
+    {
+      "file": "07 Ora - Roses.mp3",
+      "duration_seconds": 487,
+      "sha256": "e04d10f13183dc7a56714d95784729425d9ae0044ac10ef17147732643a312a1",
+      "fingerprint_sha256": "5f33f5ce342a744176aa05e7d308a0ff1680bc151417972cf4532a3171a2ca95"
+    },
+    {
+      "file": "08 Ora - Across.mp3",
+      "duration_seconds": 289,
+      "sha256": "ff135f0ef9a75369f057d4aa45522355d7cdb425c5499d5d886bf7bb1f7953fa",
+      "fingerprint_sha256": "428219a556bb07fe2d8c10ecff70b6722f81478ada677b1046de78b636969c2f"
+    }
+  ],
+  "archived_at": "2027-01-01T15:29:34Z",
+  "metadata": {
+    "title": "Final",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 8,
+    "duration_seconds": 4373,
+    "duration_human": "01:12:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - Distances",
+      "02 Ora - New Movements in G",
+      "03 Ora - Things Shall Fall",
+      "04 Ora - Gamelan",
+      "05 Ora - Inkwell",
+      "06 Ora - Abstraction",
+      "07 Ora - Roses?",
+      "08 Ora - Across"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/c5bxue16.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/final_a4dca6a60f75"
+    }
+  }
+}
