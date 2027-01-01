@@ -1,0 +1,53 @@
+{
+  "id": "light-of-the-world_bc913f9b17ec",
+  "fingerprint": "bc913f9b17ece2f6e25517f943be8f226599baec66365abdefe6451b7713fb9e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Light of the World.flac",
+      "duration_seconds": 1249,
+      "sha256": "8880624bea6a33e04480f500c659964401439daf24921c1c1c8e1408db90f447",
+      "fingerprint_sha256": "0a95003f654baf2b220924de4904d79d085bcee2e3306da0d5ee48da559e5bc6"
+    },
+    {
+      "file": "02 Andrew Chalk - The Mystic of Siena.flac",
+      "duration_seconds": 330,
+      "sha256": "60425a202b83d356df12843337b94d4f76e81cbb8097caf2b036bc1e895c12c7",
+      "fingerprint_sha256": "d9de3698bb0adb740ff2d9822b2fd4ef6b92fc1e139cd28eadc654fabfac772f"
+    },
+    {
+      "file": "03 Andrew Chalk - Full Circle.flac",
+      "duration_seconds": 727,
+      "sha256": "7a8703c165514fc8eca0e4088f80792f4d15ae46441af1009320578474fea5d2",
+      "fingerprint_sha256": "f69351001bd9c0675a979a4caac19455fcfeaeb0e92cfb22cc91622732bc2e7d"
+    }
+  ],
+  "archived_at": "2027-01-01T22:00:28Z",
+  "metadata": {
+    "title": "Light of the World",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2305,
+    "duration_human": "00:38:25",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Light of the World",
+      "02 Andrew Chalk - The Mystic of Siena",
+      "03 Andrew Chalk - Full Circle"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/1fy49i7j.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/light-of-the-world_bc913f9b17ec"
+    }
+  }
+}
