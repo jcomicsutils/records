@@ -1,0 +1,46 @@
+{
+  "id": "blue-eyes-of-the-march_e259b2f70dd1",
+  "fingerprint": "e259b2f70dd1c5f04697260904321bd6b92f51d13170a1b68bd2ecd900f5751a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1202,
+      "sha256": "c87669dc8ef2ebf0fb585cb16d1de73a940562a23609c9dc0b3d7927fd7d96a4",
+      "fingerprint_sha256": "4ecc91ee0017f77923db09de54c8ca80768420b78f42fc68ce27d79ea746471f"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1863,
+      "sha256": "7d961f6a4d65c11ea004b061d59e63d714c77cece97262c9c51a65b7f71e1f78",
+      "fingerprint_sha256": "8ae15e232ca28e931c11b93450563159c729351e539b974c258ab2019893e4b0"
+    }
+  ],
+  "archived_at": "2027-01-01T20:55:19Z",
+  "metadata": {
+    "title": "Blue Eyes of the March",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3064,
+    "duration_human": "00:51:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/es96p3yp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/blue-eyes-of-the-march_e259b2f70dd1"
+    }
+  }
+}
