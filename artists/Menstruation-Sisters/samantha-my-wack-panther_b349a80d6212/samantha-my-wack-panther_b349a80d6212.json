@@ -1,0 +1,99 @@
+{
+  "id": "samantha-my-wack-panther_b349a80d6212",
+  "fingerprint": "b349a80d621242be62952abb4e1eaca30bc0fb14ad2e9af380b76cddb1acd2b8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Panama Cigar.mp3",
+      "duration_seconds": 52,
+      "sha256": "47ab756d304175457cd0e513b41edb8c5fe20e98ee9646379ef75af366359d1c",
+      "fingerprint_sha256": "1b9c8c45b0f99b85df4e8cf7a0e67b8d0621637b70e04da1194b035bee53c40b"
+    },
+    {
+      "file": "02 Menstruation Sisters - Slap.mp3",
+      "duration_seconds": 164,
+      "sha256": "5c09e93caeb0cd96489f5cd39aa9f16b43bb01c4666ca6727ee1b81a4ffd430b",
+      "fingerprint_sha256": "08adb7c1ac62444eadd66d8bb53183f8e7fe31aaf953c195e7851920431475c9"
+    },
+    {
+      "file": "03 Menstruation Sisters - Sickback.mp3",
+      "duration_seconds": 195,
+      "sha256": "6303f1445da1a2e69ffc7c4ad73a2f11cbe17bfa4b94d8ce006c15b9f5f5251c",
+      "fingerprint_sha256": "dfe5c0282958d0c6b00ce1571896212255cf460293c7dcba3ee0a168cf9c3575"
+    },
+    {
+      "file": "04 Menstruation Sisters - Samantha (My Wet Panther).mp3",
+      "duration_seconds": 196,
+      "sha256": "51dc50b435c5539fe5c0059e93233b0540ed714ead1f44627273f475760103da",
+      "fingerprint_sha256": "37673341f9c32081a860803b14978b40aea01cdf0dc65d9fc63280bc3b8ee287"
+    },
+    {
+      "file": "05 Menstruation Sisters - Gunning the Mutt.mp3",
+      "duration_seconds": 79,
+      "sha256": "5c90c8cfddd5aabf231540e92c5a77b83cd3a8375fa23cc6472413ac4e1adf77",
+      "fingerprint_sha256": "b10a65a25f8d3515483441781780151c554a01705480d20e9f25b18a960dfff8"
+    },
+    {
+      "file": "06 Menstruation Sisters - No Orange.mp3",
+      "duration_seconds": 81,
+      "sha256": "44a1c35f5b994b6b59596cfee358fc5f03e443f2abe9515e5abc2d7c44a0ada1",
+      "fingerprint_sha256": "127f3fc8eaf2ddf7dc94e549e0f5a8c47c3ca33619960566b3c124fb2c472a75"
+    },
+    {
+      "file": "07 Menstruation Sisters - Lions, Leopards, Tigers and Cheetahs.mp3",
+      "duration_seconds": 167,
+      "sha256": "f065dd8ac8a7ed9c1084c5767ab1a64fb9df24aeb5c4ac4f538e30c48384a727",
+      "fingerprint_sha256": "859915e231fe28c304232295cc55fb553f9c950e5aab4044378f97e4905759d1"
+    },
+    {
+      "file": "08 Menstruation Sisters - Samantha (My Dead Panther).mp3",
+      "duration_seconds": 269,
+      "sha256": "afdaf86358093c4000f7eb49fea89003a55c8db4fb0fb046043845ae649b715b",
+      "fingerprint_sha256": "5bda120b937f7278c29332c3145010cfe58eac8d9afd2b5e0623c42705838505"
+    },
+    {
+      "file": "09 Menstruation Sisters - What You See.mp3",
+      "duration_seconds": 147,
+      "sha256": "a4e8eb480ab0961b46705c0d73add3aadf1fda0dd7b1d020d67dbb2760400ac5",
+      "fingerprint_sha256": "d7e2a37b9ae6d171cb6ae33668ed4d4ebc7a6b93ea21fd2639b6483d2f82c637"
+    },
+    {
+      "file": "10 Menstruation Sisters - Blew.mp3",
+      "duration_seconds": 217,
+      "sha256": "2720ad1a7600762719b7e75f9780f5a1966c3a586be6ea1199c67fa893a3b8c4",
+      "fingerprint_sha256": "1e74ec8d803f650b1537a91d0890d8103a77bf3e63320158394f70dca489026b"
+    }
+  ],
+  "archived_at": "2027-01-01T16:53:02Z",
+  "metadata": {
+    "title": "Samantha, My Wack Panther",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 10,
+    "duration_seconds": 1566,
+    "duration_human": "00:26:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Panama Cigar",
+      "02 Menstruation Sisters - Slap",
+      "03 Menstruation Sisters - Sickback",
+      "04 Menstruation Sisters - Samantha (My Wet Panther)",
+      "05 Menstruation Sisters - Gunning the Mutt",
+      "06 Menstruation Sisters - No Orange",
+      "07 Menstruation Sisters - Lions, Leopards, Tigers and Cheetahs",
+      "08 Menstruation Sisters - Samantha (My Dead Panther)",
+      "09 Menstruation Sisters - What You See?",
+      "10 Menstruation Sisters - Blew"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y1hoizll.tar"
+    }
+  }
+}
