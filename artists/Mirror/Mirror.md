@@ -16,4 +16,5 @@
 | [Eye of the Storm](eye-of-the-storm_a520906fcbf3/eye-of-the-storm_a520906fcbf3.md) | 2003 | FLAC | 00:42:59 | [Pomf](https://pomf2.lain.la/f/7fywfmn4.tar) [IA](https://archive.org/details/eye-of-the-storm_a520906fcbf3) |
 | [Live in Bern](live-in-bern_0ddf82243572/live-in-bern_0ddf82243572.md) | 2003 | MP3 | 00:47:13 | [Pomf](https://pomf2.lain.la/f/st63jieh.tar) [IA](https://archive.org/details/live-in-bern_0ddf82243572) |
 | [Figures in a Landscape](figures-in-a-landscape_006a2b5fe6b1/figures-in-a-landscape_006a2b5fe6b1.md) | 2004 | MP3 | 01:32:50 | [Pomf](https://pomf2.lain.la/f/7uccus3v.tar) [IA](https://archive.org/details/figures-in-a-landscape_006a2b5fe6b1) |
+| [Shadows](shadows_70aa7dac2612/shadows_70aa7dac2612.md) | 2004 | FLAC | 00:44:04 | [Pomf](https://pomf2.lain.la/f/oazx23fn.tar) [IA](https://archive.org/details/shadows_70aa7dac2612) |
 | [Places of Light](places-of-light_269dd06cc79d/places-of-light_269dd06cc79d.md) | 2004 | MP3 | 00:42:20 | [Pomf](https://pomf2.lain.la/f/xiah09tz.tar) [IA](https://archive.org/details/places-of-light_269dd06cc79d) |

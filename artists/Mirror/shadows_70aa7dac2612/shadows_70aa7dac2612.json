@@ -1,0 +1,39 @@
+{
+  "id": "shadows_70aa7dac2612",
+  "fingerprint": "70aa7dac261216a5e61f52b1ff4edddd4b736f8a9afa5387c5c5cfd10c2181a6",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Shadows.flac",
+      "duration_seconds": 2644,
+      "sha256": "80c2f1002cc4ee78cd24a4bd419efbdd5bd443173c0b7f07ee394651c3741971",
+      "fingerprint_sha256": "70aa7dac261216a5e61f52b1ff4edddd4b736f8a9afa5387c5c5cfd10c2181a6"
+    }
+  ],
+  "archived_at": "2027-01-01T04:35:35Z",
+  "metadata": {
+    "title": "Shadows",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2644,
+    "duration_human": "00:44:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - Shadows"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/oazx23fn.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shadows_70aa7dac2612"
+    }
+  }
+}
