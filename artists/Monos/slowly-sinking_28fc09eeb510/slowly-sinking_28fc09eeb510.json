@@ -1,0 +1,40 @@
+{
+  "id": "slowly-sinking_28fc09eeb510",
+  "fingerprint": "28fc09eeb51003fcfca0945a00464a4028b3dbe6453c305c295143bb535040bd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos & Jonathan Coleclough - Slowly Sinking.mp3",
+      "duration_seconds": 3656,
+      "sha256": "e02994db312dc3f30a8b15bf04a4d79c8d14482c9de33ad65fc3056eb2e86291",
+      "fingerprint_sha256": "28fc09eeb51003fcfca0945a00464a4028b3dbe6453c305c295143bb535040bd"
+    }
+  ],
+  "archived_at": "2027-01-01T20:02:35Z",
+  "metadata": {
+    "title": "Slowly Sinking",
+    "artist": "Monos",
+    "creators": [
+      "Monos",
+      "Jonathan Coleclough"
+    ],
+    "year": "2009",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 3655,
+    "duration_human": "01:00:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Monos & Jonathan Coleclough - Slowly Sinking"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/wgwy7437.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/slowly-sinking_28fc09eeb510"
+    }
+  }
+}
