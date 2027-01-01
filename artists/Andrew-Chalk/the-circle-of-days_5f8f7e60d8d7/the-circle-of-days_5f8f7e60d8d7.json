@@ -1,0 +1,130 @@
+{
+  "id": "the-circle-of-days_5f8f7e60d8d7",
+  "fingerprint": "5f8f7e60d8d75e4c8be5652019774556f0613ee24b5dce81e6728e5719506c7e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - The Strange Hours.flac",
+      "duration_seconds": 35,
+      "sha256": "938201a769a298d1313e73a819bd5f930fc6c6d73c12d84802fbe4558f17ebdc",
+      "fingerprint_sha256": "16e39a06914b460509fcd6f4ca22a03f1531498be4cef00781a4efec17446ca0"
+    },
+    {
+      "file": "02 Andrew Chalk - Crescent Shapes.flac",
+      "duration_seconds": 144,
+      "sha256": "00d78f9e8d359852c8b4330945909cd8370496de224b3c228d5f243ea9d01a24",
+      "fingerprint_sha256": "c6fd36cf451c7112ed78673efe21d6065a24fc3acf7b867f86e1597acd3a2dd0"
+    },
+    {
+      "file": "03 Andrew Chalk - Illumination.flac",
+      "duration_seconds": 98,
+      "sha256": "d545f9f29b998fb8752715099b62fca7dd14139a7fe8b3f8771d79b3f4a86bf3",
+      "fingerprint_sha256": "bd95c38caebec5d986118f92fdae3101d2243a52aeba65b7565507a20963dce9"
+    },
+    {
+      "file": "04 Andrew Chalk - Lost in the Forest.flac",
+      "duration_seconds": 276,
+      "sha256": "0a0af078a273c7c16c779bf97ac9954e3de6e3065a64ab0daed1e950de3dd325",
+      "fingerprint_sha256": "58c91a9f5b36daabf29ef50f74d2caac5a109641cc7a105c55a7c00123821fe8"
+    },
+    {
+      "file": "05 Andrew Chalk - Improvidence.flac",
+      "duration_seconds": 91,
+      "sha256": "9d0b527d4facb4646b65bb211dad2e873c92f5580a76641ce5cd7e0a8237d733",
+      "fingerprint_sha256": "34b312b158ed645560b0f3612e4566ef367bea0df75c270fb787c07f047977df"
+    },
+    {
+      "file": "06 Andrew Chalk - The Silver Cross.flac",
+      "duration_seconds": 118,
+      "sha256": "5d98984f4ca6413b4ddc35c3dd94a328a9fda3813a99d8b74b162dbffca26737",
+      "fingerprint_sha256": "94b79c36fa098f6263687fe5d44dd015d20c30e17edb3624987f0706f018f704"
+    },
+    {
+      "file": "07 Andrew Chalk - Double Windows.flac",
+      "duration_seconds": 348,
+      "sha256": "d8dd33dd41854d376a35d4f037b148b24398e5fc2f8227b25e3d1ba17c7c76c0",
+      "fingerprint_sha256": "d519355e139a57fd482159bbcbfb424bcd54bfddf7a2a584a3742c124de2f653"
+    },
+    {
+      "file": "08 Andrew Chalk - The Path to March.flac",
+      "duration_seconds": 97,
+      "sha256": "a51d782f90db57656b214a0cbd0302b50d194c274ecba330e9ecd387594a089b",
+      "fingerprint_sha256": "48bb0440c65b7e1590ce4052bb1332bb76db521fed8739547c12f3627f129455"
+    },
+    {
+      "file": "09 Andrew Chalk - In Summer Aspect.flac",
+      "duration_seconds": 95,
+      "sha256": "63a5bcbb9e373206a3a3c62bc325a8477e1b47dd353477dcfe55c79996f5d5b0",
+      "fingerprint_sha256": "9e1a3650475526cf1caa1c4f322611f889fc0dad934eb40c2112953e26baa738"
+    },
+    {
+      "file": "10 Andrew Chalk - Land on the Horizon.flac",
+      "duration_seconds": 160,
+      "sha256": "2833ffe026bcf0ab17eb658ba4c74b2c6f6a61105652120402e1eabefb026258",
+      "fingerprint_sha256": "e366b42310fc3c23eb9c42909d025be3e25b5f48f06c659480a73be19dbb74fd"
+    },
+    {
+      "file": "11 Andrew Chalk - A Fallen Idol.flac",
+      "duration_seconds": 215,
+      "sha256": "1ec214e81afa7733e8d9e127757075cf0e400df1ec0088177be9afca3b0a2514",
+      "fingerprint_sha256": "cd423ddf3f0c21a15d79481abd216955740353f90e94e57ef3360dac27235ca6"
+    },
+    {
+      "file": "12 Andrew Chalk - On the Shore.flac",
+      "duration_seconds": 332,
+      "sha256": "2313f4e708d5c860d6ebe83ffadf659400bb5ce5c7c28122574e299ea06023cc",
+      "fingerprint_sha256": "cb9deac5e3a58d5e405d79159ef5a4378fc0802cd203d8e4cf93e6a477a99269"
+    },
+    {
+      "file": "13 Andrew Chalk - Second Visit.flac",
+      "duration_seconds": 156,
+      "sha256": "15417c576bcff8a4b768ee45a32d08dca534405ea5d5551985b3b8728a0745b2",
+      "fingerprint_sha256": "3255939fd8c2e3da9bca88f8ebe0b2cc8814f458e8f0445087821f543df32acd"
+    },
+    {
+      "file": "14 Andrew Chalk - Threading the Labyrinth.flac",
+      "duration_seconds": 84,
+      "sha256": "9967addf2397a676faed310d7b51e78639b6a56aea195ca09ce674a5caa52ba5",
+      "fingerprint_sha256": "7740c61d0a6ca4fb20d9b3ad7cef32dc185649a916d90f2d678fb37d70d05b84"
+    }
+  ],
+  "archived_at": "2027-01-01T23:39:51Z",
+  "metadata": {
+    "title": "The Circle of Days",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2014",
+    "codec": "FLAC",
+    "num_tracks": 14,
+    "duration_seconds": 2250,
+    "duration_human": "00:37:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - The Strange Hours",
+      "02 Andrew Chalk - Crescent Shapes",
+      "03 Andrew Chalk - Illumination",
+      "04 Andrew Chalk - Lost in the Forest",
+      "05 Andrew Chalk - Improvidence",
+      "06 Andrew Chalk - The Silver Cross",
+      "07 Andrew Chalk - Double Windows",
+      "08 Andrew Chalk - The Path to March",
+      "09 Andrew Chalk - In Summer Aspect",
+      "10 Andrew Chalk - Land on the Horizon",
+      "11 Andrew Chalk - A Fallen Idol",
+      "12 Andrew Chalk - On the Shore",
+      "13 Andrew Chalk - Second Visit",
+      "14 Andrew Chalk - Threading the Labyrinth"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/0s3y4uyf.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-circle-of-days_5f8f7e60d8d7"
+    }
+  }
+}
