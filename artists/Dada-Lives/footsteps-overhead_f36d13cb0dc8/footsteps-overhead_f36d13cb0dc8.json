@@ -31,6 +31,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/mvlg9mla.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/footsteps-overhead_f36d13cb0dc8"
     }
   }
 }
