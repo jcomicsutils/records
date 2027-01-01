@@ -1,0 +1,74 @@
+{
+  "id": "should-sisters-suck_35e40ee16c45",
+  "fingerprint": "35e40ee16c458abb8748973a2d2a882df3b805a2fbdbe671b2f3948f882dc350",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 121,
+      "sha256": "d6519cca25008324b722e73e41f9317af8e87c138fcb3f8611e92b5d30d55ce9",
+      "fingerprint_sha256": "763b87e8ad0e4e026b1de8f6c41218d5413e0234590d8519a6cbce23c2a00d5d"
+    },
+    {
+      "file": "02 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 153,
+      "sha256": "b53186b2c7c07d5696702ee1bff1fc3d0294c467a1449c19dc6d266699d5191f",
+      "fingerprint_sha256": "2c38d762298519880b7421029e92550a0016b6c10614d06d742dced4c2c28650"
+    },
+    {
+      "file": "03 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 201,
+      "sha256": "91c060397fab19126fa3234182da8364c6dbf41e5bf260291f376068d6a78555",
+      "fingerprint_sha256": "a15b29e2191c9bfe16b96ca1f6e7fe44f2f634328ee796b644e9870df4877a30"
+    },
+    {
+      "file": "04 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 112,
+      "sha256": "ff2d90349358099a799687a688fd0acbd2aa82fbfbf135b8aa96644be1b1d753",
+      "fingerprint_sha256": "4512cd3241849388f800f11aa4b8b29bc66edd191515ae72287f2b881d034f61"
+    },
+    {
+      "file": "05 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 298,
+      "sha256": "e53a3691efbd25a5d9aee208e64c2dc8a9cecd1351f15f1eba356d807f7977b7",
+      "fingerprint_sha256": "621e02aee8437ea18bf8817645905abe1afa2f607c56447276fa70ee70e828d9"
+    },
+    {
+      "file": "06 Menstruation Sisters - [untitled].mp3",
+      "duration_seconds": 300,
+      "sha256": "82a5c54dc5fdd1ac690272fc4912c8ab4134528bf4d8b6336dfc0334ce83d3ff",
+      "fingerprint_sha256": "65bd8ca3a20745b02ddebeef7639e99b4389c03f168746c0c0e7b8003da96d94"
+    }
+  ],
+  "archived_at": "2027-01-01T16:55:39Z",
+  "metadata": {
+    "title": "Should Sisters Suck?",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2008",
+    "codec": "MP3",
+    "num_tracks": 6,
+    "duration_seconds": 1186,
+    "duration_human": "00:19:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - [untitled]",
+      "02 Menstruation Sisters - [untitled]",
+      "03 Menstruation Sisters - [untitled]",
+      "04 Menstruation Sisters - [untitled]",
+      "05 Menstruation Sisters - [untitled]",
+      "06 Menstruation Sisters - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/lyvoka6i.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/should-sisters-suck_35e40ee16c45"
+    }
+  }
+}
