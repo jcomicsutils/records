@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Ringstones](ringstones_9da2e14500a0/ringstones_9da2e14500a0.md) | 1999 | MP3 | 00:51:55 | [Pomf](https://pomf2.lain.la/f/2ijpjsdr.tar) [IA](https://archive.org/details/ringstones_9da2e14500a0) |
 | [Mirror of the Sea *(with Christoph Heemann & Andrew Chalk)*](mirror-of-the-sea_679cfb25c724/mirror-of-the-sea_679cfb25c724.md) | 2000 | FLAC | 00:41:38 | [Pomf](https://pomf2.lain.la/f/a12uxto4.tar) [IA](https://archive.org/details/mirror-of-the-sea_679cfb25c724) |
 | [Front Row Centre](front-row-centre_af4b3db595e2/front-row-centre_af4b3db595e2.md) | 2000 | FLAC | 00:57:56 | [Pomf](https://pomf2.lain.la/f/ktx5hei9.tar) [IA](https://archive.org/details/front-row-centre_af4b3db595e2) |
 | [Nightwalkers](nightwalkers_9f3f05d38c50/nightwalkers_9f3f05d38c50.md) | 2000 | FLAC | 00:49:40 | [Pomf](https://pomf2.lain.la/f/bqsndmml.tar) [IA](https://archive.org/details/nightwalkers_9f3f05d38c50) |

@@ -1,0 +1,46 @@
+{
+  "id": "ringstones_9da2e14500a0",
+  "fingerprint": "9da2e14500a03691493fd65484c9b26a6abbe38040936ccb89991327344edc15",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].mp3",
+      "duration_seconds": 1585,
+      "sha256": "c2cf85adee026e0508583cab4cb7b0ce0deb94ee2351e6434667937e5c9e8945",
+      "fingerprint_sha256": "6713c6bd0e03d139d6da62b2f2c9313d8a19d416e075a38b8ccac66c979d1c3a"
+    },
+    {
+      "file": "02 Mirror - [untitled].mp3",
+      "duration_seconds": 1531,
+      "sha256": "ec7fb6c6a4d9b48c44bda62f27f441dc8c0a991301f6da59e359a9a12d207e2e",
+      "fingerprint_sha256": "d511ebe0ad2c11be6048c7d54670bc4a48922497968b525c098d32f4552e77fa"
+    }
+  ],
+  "archived_at": "2027-01-01T04:33:23Z",
+  "metadata": {
+    "title": "Ringstones",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "1999",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3115,
+    "duration_human": "00:51:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2ijpjsdr.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ringstones_9da2e14500a0"
+    }
+  }
+}
