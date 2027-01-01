@@ -1,0 +1,53 @@
+{
+  "id": "senshu_fd4ecd6e394d",
+  "fingerprint": "fd4ecd6e394dc5f59fd16714ad451a9d5e12255e5ae56a877a2c4e25b3a37568",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ghosts on Water - Ukigiri.flac",
+      "duration_seconds": 1280,
+      "sha256": "a6fa30bb03a75d50aac8644d9eec11f5c299b4c852bedc3c9be4c5b19ff942a3",
+      "fingerprint_sha256": "dccaa661aa6590c361f6f3f0c384b848bb133c6aa6d56dd18f096135c4968c22"
+    },
+    {
+      "file": "02 Ghosts on Water - Koyurugi.flac",
+      "duration_seconds": 374,
+      "sha256": "c13bff4abd91cdc254d2105ce3dc8faee56c46c221052bf187ce564d7fd08ac4",
+      "fingerprint_sha256": "67c370da6f4e8c0f2d4e567136ca112a2b449a9f4d81f6c579bde96b8d188f1d"
+    },
+    {
+      "file": "03 Ghosts on Water - Untan.flac",
+      "duration_seconds": 763,
+      "sha256": "38291ccfc791b4dc62023d1f0e51b7aca72dd88691fe2eb282ea5728567d1349",
+      "fingerprint_sha256": "e5f5d92ac40ad2ed17522270eabb691121751a9c743245c4ed95a435f1640fdd"
+    }
+  ],
+  "archived_at": "2027-01-01T01:48:41Z",
+  "metadata": {
+    "title": "Senshu",
+    "artist": "Ghosts on Water",
+    "creators": [
+      "Ghosts on Water"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2417,
+    "duration_human": "00:40:17",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Ghosts on Water - Ukigiri",
+      "02 Ghosts on Water - Koyurugi",
+      "03 Ghosts on Water - Untan"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/07ksjqr0.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/senshu_fd4ecd6e394d"
+    }
+  }
+}
