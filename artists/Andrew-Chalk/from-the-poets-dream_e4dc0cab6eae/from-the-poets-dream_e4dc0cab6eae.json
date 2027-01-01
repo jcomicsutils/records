@@ -1,0 +1,39 @@
+{
+  "id": "from-the-poets-dream_e4dc0cab6eae",
+  "fingerprint": "e4dc0cab6eae9411c78ef65bc036f0eaf7fc0c4d8efb9c2b043815e19047c5fd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - From the Poet's Dream.flac",
+      "duration_seconds": 1090,
+      "sha256": "275b3dfaa3095fc59445d8f32d856768ec89449a3c8f6594710148fef245246c",
+      "fingerprint_sha256": "e4dc0cab6eae9411c78ef65bc036f0eaf7fc0c4d8efb9c2b043815e19047c5fd"
+    }
+  ],
+  "archived_at": "2027-01-01T21:39:36Z",
+  "metadata": {
+    "title": "From the Poet's Dream",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2025",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1089,
+    "duration_human": "00:18:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - From the Poet's Dream"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m1g9xax5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/from-the-poets-dream_e4dc0cab6eae"
+    }
+  }
+}
