@@ -1,0 +1,39 @@
+{
+  "id": "a-light-at-the-edge-of-the-world_069469bb881c",
+  "fingerprint": "069469bb881cc7919b7123e6fcefc9464f0966ef17f4fb9d60f7558d6454a965",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - A Light at the Edge of the World.flac",
+      "duration_seconds": 2443,
+      "sha256": "c54f4dc5da5108359bdf5fcfa772f78c688c9784d4f344adcb29d2ebb83db55a",
+      "fingerprint_sha256": "069469bb881cc7919b7123e6fcefc9464f0966ef17f4fb9d60f7558d6454a965"
+    }
+  ],
+  "archived_at": "2027-01-01T20:43:36Z",
+  "metadata": {
+    "title": "A Light at the Edge of the World",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2443,
+    "duration_human": "00:40:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - A Light at the Edge of the World"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/igl4elxd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/a-light-at-the-edge-of-the-world_069469bb881c"
+    }
+  }
+}
