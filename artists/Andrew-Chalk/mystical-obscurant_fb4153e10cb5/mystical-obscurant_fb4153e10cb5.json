@@ -1,0 +1,82 @@
+{
+  "id": "mystical-obscurant_fb4153e10cb5",
+  "fingerprint": "fb4153e10cb51648c72b483862086816d31ec3c270b67f0214ddb43eda1948b7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - The Seed of Sorrow.flac",
+      "duration_seconds": 278,
+      "sha256": "8f7b4ac7267895875e1242fddbce64134ee0f6e34d1de7efbdbe2896ceb598ad",
+      "fingerprint_sha256": "c70b03e3ad4a45001b456043134aa71c11510da5adaa3948a8fc2211b050bf19"
+    },
+    {
+      "file": "02 Andrew Chalk - Against the Tide.flac",
+      "duration_seconds": 306,
+      "sha256": "96de5215901cfecffa7f23486a4cf48a40f051aed10b2d7144f4862e6ebe1df9",
+      "fingerprint_sha256": "e496484fd95e847e86b3959de4754376ebae5097c426cdaa4e66f7d0072de227"
+    },
+    {
+      "file": "03 Andrew Chalk - Oratorio.flac",
+      "duration_seconds": 733,
+      "sha256": "bdef0a9601c13b3651bcb69bf9552b64560189e028d4af30a7e206cf5e4453fc",
+      "fingerprint_sha256": "f624c01c628eb563ba76ae87661e801f40e859b8f1d9d0a58a1eb40f02c071d1"
+    },
+    {
+      "file": "04 Andrew Chalk - Peacemaker.flac",
+      "duration_seconds": 183,
+      "sha256": "a530db10489e2242ec60e2799dec9a209a10567c1b9d965e558aef5e5676ca97",
+      "fingerprint_sha256": "d732d45bc1e8e4bbe3ebecfe790ed3194a93610985013b9516b6b3f23ce02545"
+    },
+    {
+      "file": "05 Andrew Chalk - Divine Light.flac",
+      "duration_seconds": 409,
+      "sha256": "1f5601dba5c5f0bb827b5340d991d2d8c40c92e86e06b0b2258e5b0b801e8682",
+      "fingerprint_sha256": "3d142c12731d845ab701d0c01fb98fc8f4113415697122f38bd7aff14e6da1b0"
+    },
+    {
+      "file": "06 Andrew Chalk - Threads of a Dream.flac",
+      "duration_seconds": 247,
+      "sha256": "dc2a218fdae0e2365e1c77d4e43102703bd0ce3f6afa8aad9a5d7eef644989aa",
+      "fingerprint_sha256": "f9d9bf2dbb56892a865a726a063938caf476c4343500a3541963fdee1472a2c8"
+    },
+    {
+      "file": "07 Andrew Chalk, Daisuke Suzuki & Naoko Suzuki - Higher Love.flac",
+      "duration_seconds": 459,
+      "sha256": "86f1efd97ae69e69799f30380fb3e28a850f5c40f9c657f2e9250011ef3ec270",
+      "fingerprint_sha256": "342ad4a0796f07f39adad0a8496b4d21be001b3f30d12222a608b0aab33292b7"
+    }
+  ],
+  "archived_at": "2027-01-01T22:36:54Z",
+  "metadata": {
+    "title": "Mystical Obscurant",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Daisuke Suzuki & Naoko Suzuki"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2615,
+    "duration_human": "00:43:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - The Seed of Sorrow",
+      "02 Andrew Chalk - Against the Tide",
+      "03 Andrew Chalk - Oratorio",
+      "04 Andrew Chalk - Peacemaker",
+      "05 Andrew Chalk - Divine Light",
+      "06 Andrew Chalk - Threads of a Dream",
+      "07 Andrew Chalk, Daisuke Suzuki & Naoko Suzuki - Higher Love"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bgtq2h4b.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/mystical-obscurant_fb4153e10cb5"
+    }
+  }
+}
