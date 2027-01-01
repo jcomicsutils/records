@@ -1,0 +1,95 @@
+{
+  "id": "goog_78d1f2b1a392",
+  "fingerprint": "78d1f2b1a39261a86a4d38520d3ea7c5582b8897de618f294cf90d0e701565e8",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Menstruation Sisters - Asalal.opus",
+      "duration_seconds": 91,
+      "sha256": "fcc97744f8cf8af0d0c96d3143a5a136092ea63abf26df63c044c9693234dd4f",
+      "fingerprint_sha256": "803cb57f954cc93d847f80426ba995a4f3a7b48d3f025849612223e4a49d302b"
+    },
+    {
+      "file": "02 Menstruation Sisters - Goog.opus",
+      "duration_seconds": 96,
+      "sha256": "8f5c631fb935594675bb2893d9acd24ffa119c7674a972686b0a3f1a5884cf92",
+      "fingerprint_sha256": "f26a698ed07c99ae98d258cd8a1d67c30c7f5a011e93909aff6704640ce8395e"
+    },
+    {
+      "file": "03 Menstruation Sisters - Jijiskli.opus",
+      "duration_seconds": 76,
+      "sha256": "a3d76083fcb75a72fa026b167c0ae14eaa3122ebdbeee496a3734ccd0b9badff",
+      "fingerprint_sha256": "69f01719b81216880d826f6af39ac661463b5ecdff925f3435b869bba897c8a2"
+    },
+    {
+      "file": "04 Menstruation Sisters - Op.opus",
+      "duration_seconds": 106,
+      "sha256": "dd52ae202220a7a5f171ec06f8dfba838e53239b9eadd962f78a4c06a912e988",
+      "fingerprint_sha256": "97646780bb7aa82f07b21d578824d28b3c5f1a8a474b0852c3fb5623b3ea100d"
+    },
+    {
+      "file": "05 Menstruation Sisters - Ahlmim Il Im.opus",
+      "duration_seconds": 71,
+      "sha256": "99b41618a48311ba00a3caf160fd95a2342c3ea561704fd63089f35876c04b7f",
+      "fingerprint_sha256": "372e5cb913b6e497dc19df3d14e52e09b654303da70592aca831d56b96402afe"
+    },
+    {
+      "file": "06 Menstruation Sisters - Fla.opus",
+      "duration_seconds": 97,
+      "sha256": "445dcdd043bce32bf9b2ddf180467652178e090ac20cdb721ed6590294f04058",
+      "fingerprint_sha256": "03284e925fbff3c271ed146c7b99ff65014e2bc2004f76e7e560d3a039c53099"
+    },
+    {
+      "file": "07 Menstruation Sisters - Hlez.opus",
+      "duration_seconds": 153,
+      "sha256": "cfd0491d523504acf7b6ab93dfb2ca9ed64e500313505824c1cbe579e9b0f406",
+      "fingerprint_sha256": "ea4be179016c6c1b440ad66bf89cd3143558e8b5bba148af5f59a62a7fe9cdc8"
+    },
+    {
+      "file": "08 Menstruation Sisters - Ho So.opus",
+      "duration_seconds": 103,
+      "sha256": "d6aac94d7447ba4b6fce86068f782830e4afdbdf48ee4328e8a047bf3ee7ddd3",
+      "fingerprint_sha256": "a444345340d61b481d138879dd631b16ff1a077a48b405c450415b81ab85cd16"
+    },
+    {
+      "file": "09 Menstruation Sisters - E O.opus",
+      "duration_seconds": 138,
+      "sha256": "d932c0dd8444053d770ad127511c7c8ab06f78551e0a2776c553973f72d42fcc",
+      "fingerprint_sha256": "12e209f92b05c1b9e6d3209061557366b2dba295de1cf9c56e6eca601b8447dd"
+    }
+  ],
+  "archived_at": "2027-01-01T16:41:16Z",
+  "metadata": {
+    "title": "Goog",
+    "artist": "Menstruation Sisters",
+    "creators": [
+      "Menstruation Sisters"
+    ],
+    "year": "2001",
+    "codec": "Opus",
+    "num_tracks": 9,
+    "duration_seconds": 930,
+    "duration_human": "00:15:30",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Menstruation Sisters - Asalal",
+      "02 Menstruation Sisters - Goog",
+      "03 Menstruation Sisters - Jijiskli",
+      "04 Menstruation Sisters - Op",
+      "05 Menstruation Sisters - Ahlmim Il Im",
+      "06 Menstruation Sisters - Fla",
+      "07 Menstruation Sisters - Hlez",
+      "08 Menstruation Sisters - Ho So",
+      "09 Menstruation Sisters - E O"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/o3mbljfd.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/goog_78d1f2b1a392"
+    }
+  }
+}
