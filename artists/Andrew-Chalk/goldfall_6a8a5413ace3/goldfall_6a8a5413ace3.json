@@ -1,0 +1,46 @@
+{
+  "id": "goldfall_6a8a5413ace3",
+  "fingerprint": "6a8a5413ace3d2cd684869629c78d515605d71e67bd2a25d2e6fd292da454ad6",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].mp3",
+      "duration_seconds": 1032,
+      "sha256": "67d52f77a4554186ce1847e4ef047f3f8a93d65a8cbd29b82366432740ee1f21",
+      "fingerprint_sha256": "9d84dce26274588f2f4ee85cc3976407ab0ab242df65b45cffe91d91644fd4ed"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].mp3",
+      "duration_seconds": 1015,
+      "sha256": "3f9e1933dd934e8529e5a55c68cb8ca4d6df738455dbf5a316521c25412e24b5",
+      "fingerprint_sha256": "5096a6cd59677c61e692024cf2df657a586a67e3bc6ea81ac658179e55a21cb5"
+    }
+  ],
+  "archived_at": "2027-01-01T21:41:10Z",
+  "metadata": {
+    "title": "Goldfall",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2046,
+    "duration_human": "00:34:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ja94qjvz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/goldfall_6a8a5413ace3"
+    }
+  }
+}
