@@ -1,0 +1,109 @@
+{
+  "id": "the-circle-of-days-2_d4a30cc23702",
+  "fingerprint": "d4a30cc23702edd95c7edfe70d4cee48ead0eb890a8bd6754e63705f4dd86997",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - The Meteorological Station.flac",
+      "duration_seconds": 302,
+      "sha256": "a55faa9ebfdae148524c650e44d95ea9223a7f2ceda86eb675189702a9d53062",
+      "fingerprint_sha256": "789607c2c36a290ed800ab8b29a789d43d11e486fc010ad9b5c32aba3aab85e9"
+    },
+    {
+      "file": "02 Andrew Chalk - Summit.flac",
+      "duration_seconds": 258,
+      "sha256": "7cfb570b9a54b15c0b9156ede94433c07005b3a8b122d8a534f1636f0b8c9ef0",
+      "fingerprint_sha256": "3341b590df04d098a08eac808b0dd37bd7d1c1e63ae1a71a500e9303e21fc682"
+    },
+    {
+      "file": "03 Andrew Chalk - East of the Moon.flac",
+      "duration_seconds": 118,
+      "sha256": "d32b9fdcdf4753601ef3f12fbeb53c68d9cab88a634222440aa01ba9af88eddf",
+      "fingerprint_sha256": "2741eb98c0bfa57c31041a0c7f5e8bbe2a38c2664101bfe3a72114dc2698fd8c"
+    },
+    {
+      "file": "04 Andrew Chalk - The Golden Road.flac",
+      "duration_seconds": 324,
+      "sha256": "573fd93976fb960543635d4460a56a02b578528c036a4fd83164c7accebf5ab1",
+      "fingerprint_sha256": "ea65a959a8e2fdc211403bcb21f8cf34e8d765336274c12e8039d1d50fb9db79"
+    },
+    {
+      "file": "05 Andrew Chalk - Sollas.flac",
+      "duration_seconds": 236,
+      "sha256": "5d8ea5e645d4109dbf6d7547f3ef734e7a9f4412466c3a619097aa8aca811d50",
+      "fingerprint_sha256": "aad738869411564d3339292deb77a8f3d7db4485b25b7c2f0f421e65da2f9ce8"
+    },
+    {
+      "file": "06 Andrew Chalk - Starrosta Coda in Nakano.flac",
+      "duration_seconds": 414,
+      "sha256": "73f5ce9a1a2ce689554be9583c6d1b61ec2e32dad3fc51cf70ca0978bc240380",
+      "fingerprint_sha256": "ed83079191387b6b49dac22f029aeb58c0e5d77b8b51b79450eb3c3e5291a52a"
+    },
+    {
+      "file": "07 Andrew Chalk - Winding Roads.flac",
+      "duration_seconds": 236,
+      "sha256": "b0d7370318e114399377832e9517d4428f3a37c8585a6e807a692151189b138b",
+      "fingerprint_sha256": "0fef9b4dce5ecc68564b27055f088a3c54b0b9aa0e7ddde88f75416cc2d9bd44"
+    },
+    {
+      "file": "08 Andrew Chalk - Footprints Along the Coast.flac",
+      "duration_seconds": 156,
+      "sha256": "e29594c5cbd1962856e43ec79602994568958fe7b79cff6f97df3e84178026a6",
+      "fingerprint_sha256": "cedcaabe0e9e0b4a9949e971bdaa8fb8877d78748fa7482870fb44cb426687c2"
+    },
+    {
+      "file": "09 Andrew Chalk - Islands in the Delta.flac",
+      "duration_seconds": 98,
+      "sha256": "df70263c4ea5611ba068edb780e44a84f367dd3180016a18213036be4cfa3372",
+      "fingerprint_sha256": "8755ef1e14444154a75237a8668a5fcc85d44ec073e2871e87088595e84b7c1f"
+    },
+    {
+      "file": "10 Andrew Chalk - Waiting for Spring.flac",
+      "duration_seconds": 123,
+      "sha256": "e531487dfc72df564201e9516e4f03df9e0cae397067a7c3a8882c7574752c5a",
+      "fingerprint_sha256": "7030bce758000cdb4555325e70725b0cb5dfa6223d77a055b3352198aa2e921a"
+    },
+    {
+      "file": "11 Andrew Chalk - Susui.flac",
+      "duration_seconds": 276,
+      "sha256": "50dfa63795b5463abccfae2b457948ae4f00ddbb859eae2ed75ec9976b317ad8",
+      "fingerprint_sha256": "7a03e45b3771ecc7a0b8d74ba5084746db9b9ef4bf3868a1c67bff7a0d63ef41"
+    }
+  ],
+  "archived_at": "2027-01-01T23:42:33Z",
+  "metadata": {
+    "title": "The Circle of Days 2",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2018",
+    "codec": "FLAC",
+    "num_tracks": 11,
+    "duration_seconds": 2540,
+    "duration_human": "00:42:20",
+    "sampling_rate": "48kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - The Meteorological Station",
+      "02 Andrew Chalk - Summit",
+      "03 Andrew Chalk - East of the Moon",
+      "04 Andrew Chalk - The Golden Road",
+      "05 Andrew Chalk - Sollas",
+      "06 Andrew Chalk - Starrosta / Coda in Nakano",
+      "07 Andrew Chalk - Winding Roads",
+      "08 Andrew Chalk - Footprints Along the Coast",
+      "09 Andrew Chalk - Islands in the Delta",
+      "10 Andrew Chalk - Waiting for Spring",
+      "11 Andrew Chalk - Susui"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/s6i0w58c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-circle-of-days-2_d4a30cc23702"
+    }
+  }
+}
