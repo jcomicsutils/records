@@ -1,0 +1,46 @@
+{
+  "id": "pedestrian-nocturne_66df7fdb6bf5",
+  "fingerprint": "66df7fdb6bf5a549581e0b415a8b218b48091f3bf6a59cb759abe6a07f221b5b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Pedestrian.mp3",
+      "duration_seconds": 292,
+      "sha256": "bd8769f409391631394d9e8e78f247bf4f5361e1abfb826532099f2ce039e53f",
+      "fingerprint_sha256": "7160911e431ddae201ad26a685102f627b829b13c41d9f904b84399b72f14bdc"
+    },
+    {
+      "file": "02 Mirror - Nocturne.mp3",
+      "duration_seconds": 395,
+      "sha256": "7bdfc7e3edc15cae1a4c7af5d55caab44068f5ffed6f3a89e65aa0c520396dd1",
+      "fingerprint_sha256": "ac95515420c4f9793c090a8cb9195805385a740c04f8f7936d1eec801a6d2b11"
+    }
+  ],
+  "archived_at": "2027-01-01T04:24:40Z",
+  "metadata": {
+    "title": "Pedestrian / Nocturne",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2000",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 687,
+    "duration_human": "00:11:27",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - Pedestrian",
+      "02 Mirror - Nocturne"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6sbidatl.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/pedestrian-nocturne_66df7fdb6bf5"
+    }
+  }
+}
