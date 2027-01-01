@@ -1,0 +1,43 @@
+{
+  "id": "the-innocents_77a3cf2c54bd",
+  "fingerprint": "77a3cf2c54bdce947b746aa4a35d337d549babe78a9646247001a3288673f76a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Marsfield - Viae Memoriae.flac",
+      "duration_seconds": 1157,
+      "sha256": "4c4bf9a98dbf8b5a777a0bbe0f2c8f25404cc2455edf9a1ca54d3adb01a60beb",
+      "fingerprint_sha256": "1ad8567b4d34c4c33e6d1dd6fbe00dfa0fe452ef44fb0efbf43a9eb5c2e58ab8"
+    },
+    {
+      "file": "02 Marsfield - A Inocencia.flac",
+      "duration_seconds": 1176,
+      "sha256": "2a3ce2d087d3e3b9ae1386bfff167c21c57df4012b4c1dbb320de54382b52276",
+      "fingerprint_sha256": "3a6d7c458d1ff6c9026c64d976c86e90c512cdee48dd3f873b7c1aee08a11878"
+    }
+  ],
+  "archived_at": "2027-01-01T02:43:32Z",
+  "metadata": {
+    "title": "The Innocents",
+    "artist": "Marsfield",
+    "creators": [
+      "Marsfield"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2333,
+    "duration_human": "00:38:53",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Marsfield - Viae Memoriae",
+      "02 Marsfield - A Inocencia"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4skr4woh.tar"
+    }
+  }
+}
