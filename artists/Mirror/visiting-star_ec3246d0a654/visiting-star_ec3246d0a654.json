@@ -1,0 +1,67 @@
+{
+  "id": "visiting-star_ec3246d0a654",
+  "fingerprint": "ec3246d0a6540b9ca099561717b21bafbed9df408254b672789f80fa4030b8fb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].flac",
+      "duration_seconds": 203,
+      "sha256": "e1b881a81afa7029d4668261b1b969aec9b5118cb722eeb5f58f4172436eb45d",
+      "fingerprint_sha256": "66582bd9d026ff436256e3950dfef0a14efc6c2e92e406d790785e45b9882bb0"
+    },
+    {
+      "file": "02 Mirror - [untitled].flac",
+      "duration_seconds": 257,
+      "sha256": "b39ddaf2ec6d02674bcbf2295450ebe06e8754612ed27d80c76708c8b430419b",
+      "fingerprint_sha256": "e95fcabf21288359b964a2bc139282b01f22732a18a5b8f961bb0c5d0b122dbd"
+    },
+    {
+      "file": "03 Mirror - [untitled].flac",
+      "duration_seconds": 444,
+      "sha256": "4147f4aa8e2bd59bef2a0f56144a2ce67d04592aee7d030eedea9a0be47a1cb1",
+      "fingerprint_sha256": "cf1bc8e4f409275995e358af52b4e4a8b5651a4ed57379077d27b5a9bf7d0372"
+    },
+    {
+      "file": "04 Mirror - [untitled].flac",
+      "duration_seconds": 331,
+      "sha256": "ab9ac2e2fea4da82da9be79b2c885b1d69e588055779f2eda2137f0de7f69f0a",
+      "fingerprint_sha256": "f3aa4e656a8ca027268ea038fc3d1c59e47e3af5e84b63de7fab97fd757ab00c"
+    },
+    {
+      "file": "05 Mirror - [untitled].flac",
+      "duration_seconds": 1226,
+      "sha256": "f14dd65238ceca74a8ddd1c1e1aa6e37456c646370fef09f4f6b313b57e04e3c",
+      "fingerprint_sha256": "6023ad89ee6db9284eee3c039a1161eef95540869633f19a1d551d78e012cef3"
+    }
+  ],
+  "archived_at": "2027-01-01T05:24:13Z",
+  "metadata": {
+    "title": "Visiting Star",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2000",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2460,
+    "duration_human": "00:41:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]",
+      "04 Mirror - [untitled]",
+      "05 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zs99rtow.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/visiting-star_ec3246d0a654"
+    }
+  }
+}
