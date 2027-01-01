@@ -372,6 +372,7 @@
 - [INYAN](INYAN/INYAN.md)
 - [Iosef Ignatovich](Iosef-Ignatovich/Iosef-Ignatovich.md)
 - [Irena & Vojtěch Havlovi](Irena-&-Vojtěch-Havlovi/Irena-&-Vojtěch-Havlovi.md)
+- [Isolde](Isolde/Isolde.md)
 - [Item](item/item.md)
 - [Ithildin](Ithildin/Ithildin.md)
 - [Ivan Reash](Ivan-Reash/Ivan-Reash.md)

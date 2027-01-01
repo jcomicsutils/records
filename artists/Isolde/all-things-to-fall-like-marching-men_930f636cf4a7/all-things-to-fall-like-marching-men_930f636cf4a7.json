@@ -1,0 +1,60 @@
+{
+  "id": "all-things-to-fall-like-marching-men_930f636cf4a7",
+  "fingerprint": "930f636cf4a759c6e1d9f8962b01139a2b7dff22635e2684f2235252dd7e75fd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Isolde - Inferred Melody.m4a",
+      "duration_seconds": 696,
+      "sha256": "86b95995d80aca3d45f0832a2db6c51e510603ea6271039ce0a51841fa48160c",
+      "fingerprint_sha256": "a1c22de84bea72d6f984962145c49ab9c681cc454d5fcfea125e201d982651df"
+    },
+    {
+      "file": "02 Isolde - For Crusoe.m4a",
+      "duration_seconds": 581,
+      "sha256": "30df2d12b661331247f8cf1dc150574ab3797a6b485ed51ca7d065826803a42b",
+      "fingerprint_sha256": "61a4628840d0f624f525324cf950549f0b45ba1f6189eabe9f0d873215ff02f1"
+    },
+    {
+      "file": "03 Isolde - Walkabout.m4a",
+      "duration_seconds": 544,
+      "sha256": "36cf35a840cdc7dc8fa7c82b5079e97c970023b955aa15910925402ab0aefa16",
+      "fingerprint_sha256": "fa8d04bf20906b26a7fecbb80769ddfcc67b8161b0be25091cc007cbec8171c7"
+    },
+    {
+      "file": "04 Isolde - Angela Acts as Hostess at a Birthday Party for Her Brother Chris Seven.m4a",
+      "duration_seconds": 383,
+      "sha256": "e388edf6cb1924c0bbc79b383fbd8c7363e7abe7479483260150340510043dad",
+      "fingerprint_sha256": "b164f25a797c13c94f87b6be69ee277e85b04f5d399c0ec57e885f0fd83c9e5e"
+    }
+  ],
+  "archived_at": "2027-01-01T02:17:08Z",
+  "metadata": {
+    "title": "All Things to Fall Like Marching Men",
+    "artist": "Isolde",
+    "creators": [
+      "Isolde"
+    ],
+    "year": "2005",
+    "codec": "ALAC",
+    "num_tracks": 4,
+    "duration_seconds": 2203,
+    "duration_human": "00:36:43",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Isolde - Inferred Melody",
+      "02 Isolde - For Crusoe",
+      "03 Isolde - Walkabout",
+      "04 Isolde - Angela Acts as Hostess at a Birthday Party for Her Brother Chris Seven"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/9ksyzssc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/all-things-to-fall-like-marching-men_930f636cf4a7"
+    }
+  }
+}
