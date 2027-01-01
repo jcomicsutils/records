@@ -1,0 +1,46 @@
+{
+  "id": "morgendammerung_1e08c82a7922",
+  "fingerprint": "1e08c82a79228e42727386413dad1fe40d182f13f62f1733384de1641c198527",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - The Sun Sheds a Golden Tear.mp3",
+      "duration_seconds": 629,
+      "sha256": "7a60f1b5d6e0df13a22a2f7b6335e449f0b7ce01f17d44450ee63074bb322840",
+      "fingerprint_sha256": "b3b2b41bce735d04e5be674abf18b5b692b742b49b946efdb13d835c8e13b3ed"
+    },
+    {
+      "file": "02 Ora - The Impregnable.mp3",
+      "duration_seconds": 659,
+      "sha256": "545e07659a936d506a8b2d809d4a447477a897e9d17bc4270019fd3c315e9607",
+      "fingerprint_sha256": "dfe6383860563ec2d7884679011b423958d547647c1566dfbb8f619798c6a808"
+    }
+  ],
+  "archived_at": "2027-01-01T15:41:35Z",
+  "metadata": {
+    "title": "Morgendämmerung",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1288,
+    "duration_human": "00:21:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - The Sun Sheds a Golden Tear",
+      "02 Ora - The Impregnable"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/iyp9h503.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/morgendammerung_1e08c82a7922"
+    }
+  }
+}

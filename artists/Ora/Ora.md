@@ -10,3 +10,4 @@
 | [Amalgam](amalgam_8a9bef2fd78b/amalgam_8a9bef2fd78b.md) | 2000 | FLAC | 01:17:52 | [Pomf ×2](amalgam_8a9bef2fd78b/amalgam_8a9bef2fd78b.md) [IA](https://archive.org/details/amalgam_8a9bef2fd78b) |
 | [Final](final_a4dca6a60f75/final_a4dca6a60f75.md) | 2001 | MP3 | 01:12:53 | [Pomf](https://pomf2.lain.la/f/c5bxue16.tar) [IA](https://archive.org/details/final_a4dca6a60f75) |
 | [After Rainfall](after-rainfall_50229d31a391/after-rainfall_50229d31a391.md) | 2003 | FLAC | 01:07:32 | [Pomf](https://pomf2.lain.la/f/jazrhr2x.tar) [IA](https://archive.org/details/after-rainfall_50229d31a391) |
+| [Morgendämmerung](morgendammerung_1e08c82a7922/morgendammerung_1e08c82a7922.md) | 2004 | MP3 | 00:21:28 | [Pomf](https://pomf2.lain.la/f/iyp9h503.tar) [IA](https://archive.org/details/morgendammerung_1e08c82a7922) |
