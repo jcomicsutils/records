@@ -1,0 +1,53 @@
+{
+  "id": "still-valley_07a561f768c5",
+  "fingerprint": "07a561f768c5874e5e676842bc75b2b185a58d2273a203c04dd20987b351841c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - Still Valley (Part One).flac",
+      "duration_seconds": 1144,
+      "sha256": "1e20071a2b3377bc32c1c7e71122b8e6ceee60bd8091a34d5c090e5a68b8732d",
+      "fingerprint_sha256": "7d4beafda440ab1d5f1a8c035f77a8f28dd04727fc911d982c359c979da215f5"
+    },
+    {
+      "file": "02 Mirror - Still Valley (Part Two).flac",
+      "duration_seconds": 564,
+      "sha256": "f887cf27be0ad4e49996382b08f460474118ff4b1debe4a1ee1eee47e6965b9c",
+      "fingerprint_sha256": "68ee24df6d6aa719dfe067d4f6c554cf0f7eb3b1bf3071f3dd4ccb2f89aead75"
+    },
+    {
+      "file": "03 Mirror - Still Valley (Part Three).flac",
+      "duration_seconds": 1164,
+      "sha256": "5a9e3da31474515a689cc6dda8eb186a6bac963b60ba4f0bc81697ed039404be",
+      "fingerprint_sha256": "92b9b29fb6cb9fc7ebe1a508291fb03441d3676e2ba1a10760d35e64807f5c11"
+    }
+  ],
+  "archived_at": "2027-01-01T05:14:22Z",
+  "metadata": {
+    "title": "Still Valley",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2872,
+    "duration_human": "00:47:52",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Mirror - Still Valley (Part One)",
+      "02 Mirror - Still Valley (Part Two)",
+      "03 Mirror - Still Valley (Part Three)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ecgul4ru.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/still-valley_07a561f768c5"
+    }
+  }
+}
