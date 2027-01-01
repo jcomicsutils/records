@@ -1,0 +1,60 @@
+{
+  "id": "under-the-sun_b22b3b817e41",
+  "fingerprint": "b22b3b817e41a6bf537dede043c1b55afb7602d16fe138752a974ce739f8ab96",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Mirror - [untitled].mp3",
+      "duration_seconds": 824,
+      "sha256": "f93492813fd5e8f8fa971570f9ae2a06a6c2dd743c641547e6b6eeffc1a2cb07",
+      "fingerprint_sha256": "f942b035c7be61a4730c2a3236738c25a7843d722ba4761e9c6b51926f652bc0"
+    },
+    {
+      "file": "02 Mirror - [untitled].mp3",
+      "duration_seconds": 660,
+      "sha256": "c6db7d81e024077d31fe0af9e9fa3d0b91bb387672f28f640b20bb3528b6c2d8",
+      "fingerprint_sha256": "8d05f74915dbb2ff8a68e7d2c35d429e2eac21890eaab137ad9a5eb08946622e"
+    },
+    {
+      "file": "03 Mirror - [untitled].mp3",
+      "duration_seconds": 662,
+      "sha256": "cddf64939ac5f78aa667fac71976d757b8cb98b92315e495a7cdb067fe1c7c5c",
+      "fingerprint_sha256": "051bb2f16ee1830f386e17907b50ddf4284b41c988cdb528c9bce4c758cb6984"
+    },
+    {
+      "file": "04 Mirror - [untitled].mp3",
+      "duration_seconds": 738,
+      "sha256": "5bb1ec6cc9283a001aa98704a86ae4d0ba694dd360b288f243cb44e5e09b8be7",
+      "fingerprint_sha256": "7089a101191e0e9025bd3968726bc4c7c22971d9e5d83b71997ddb12aaeab1c9"
+    }
+  ],
+  "archived_at": "2027-01-01T05:19:00Z",
+  "metadata": {
+    "title": "Under the Sun",
+    "artist": "Mirror",
+    "creators": [
+      "Mirror"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 2883,
+    "duration_human": "00:48:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Mirror - [untitled]",
+      "02 Mirror - [untitled]",
+      "03 Mirror - [untitled]",
+      "04 Mirror - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xy8ghaec.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/under-the-sun_b22b3b817e41"
+    }
+  }
+}
