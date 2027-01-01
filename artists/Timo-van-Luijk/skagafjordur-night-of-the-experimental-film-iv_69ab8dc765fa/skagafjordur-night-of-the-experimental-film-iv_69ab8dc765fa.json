@@ -1,0 +1,40 @@
+{
+  "id": "skagafjordur-night-of-the-experimental-film-iv_69ab8dc765fa",
+  "fingerprint": "69ab8dc765faba93d8b5a028234e5828ce6a295e308096692a9c8e3105d4b53b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Timo van Luijk - Skagafjörður.m4a",
+      "duration_seconds": 1910,
+      "sha256": "79fbd3d0d9883a4da67bcec4650d89a7050f0b78fb8365019595d227323f7ea7",
+      "fingerprint_sha256": "69ab8dc765faba93d8b5a028234e5828ce6a295e308096692a9c8e3105d4b53b"
+    }
+  ],
+  "archived_at": "2027-01-01T23:18:08Z",
+  "metadata": {
+    "title": "Skagafjörður - Night of the Experimental Film IV",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Timo van Luijk"
+    ],
+    "year": "2020",
+    "codec": "ALAC",
+    "num_tracks": 1,
+    "duration_seconds": 1909,
+    "duration_human": "00:31:49",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Timo van Luijk - Skagafjörður"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ios4pzux.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/skagafjordur-night-of-the-experimental-film-iv_69ab8dc765fa"
+    }
+  }
+}
