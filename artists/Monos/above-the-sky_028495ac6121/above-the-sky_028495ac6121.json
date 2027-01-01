@@ -1,0 +1,46 @@
+{
+  "id": "above-the-sky_028495ac6121",
+  "fingerprint": "028495ac6121b4f4536b883cec74db7ffecd7273f082edd75bb2e068ca0546b1",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Monos - A Place of Voices.flac",
+      "duration_seconds": 1843,
+      "sha256": "8f0e4ab7e4a3ab5101109865a236d8e68c8d9c77870e6fe729bdbad7d8d28800",
+      "fingerprint_sha256": "16a8185c33336484ba919028a20a2b6ef8daaf74e859372a5bf326b8603f341f"
+    },
+    {
+      "file": "02 Monos - Cloudless Day.flac",
+      "duration_seconds": 1842,
+      "sha256": "53d3491dba3cf003f48e46d50a9dc6abd76e05ad6fccddcf053151fd3a48bb18",
+      "fingerprint_sha256": "c09b85f51e9ce363c19c0bf8955c752ed26cfb9b3855f9e397ed8567851d4ec7"
+    }
+  ],
+  "archived_at": "2027-01-01T19:38:36Z",
+  "metadata": {
+    "title": "Above the Sky",
+    "artist": "Monos",
+    "creators": [
+      "Monos"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3684,
+    "duration_human": "01:01:24",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Monos - A Place of Voices",
+      "02 Monos - Cloudless Day"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vjiwexer.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/above-the-sky_028495ac6121"
+    }
+  }
+}
