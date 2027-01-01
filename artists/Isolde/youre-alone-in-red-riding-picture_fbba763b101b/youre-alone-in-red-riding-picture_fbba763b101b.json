@@ -1,0 +1,46 @@
+{
+  "id": "youre-alone-in-red-riding-picture_fbba763b101b",
+  "fingerprint": "fbba763b101b078be2a8782417cebd4cf58d6bcfdc7a0613939792abecf3fdf7",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Isolde - [untitled].mp3",
+      "duration_seconds": 308,
+      "sha256": "b1f52c8d24fff3d17b9ce9c6a9efe4874583874bf91ebaa0675f853b16597cab",
+      "fingerprint_sha256": "c83bf52928a7bbeb4195d4d25e89877bd9f9ed1fd73f1623c5b3be1ad1b40ff8"
+    },
+    {
+      "file": "02 Isolde - [untitled].mp3",
+      "duration_seconds": 306,
+      "sha256": "876fc274954d56da19e84863188784147d955342a6c588c20ba0e95ec61d2bc2",
+      "fingerprint_sha256": "5ab4502532f15573104035e56c013663b7723217ca7e20081bea4c790d813c58"
+    }
+  ],
+  "archived_at": "2027-01-01T02:39:19Z",
+  "metadata": {
+    "title": "You're Alone in Red Riding Picture",
+    "artist": "Isolde",
+    "creators": [
+      "Isolde"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 614,
+    "duration_human": "00:10:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Isolde - [untitled]",
+      "02 Isolde - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/albmicf3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/youre-alone-in-red-riding-picture_fbba763b101b"
+    }
+  }
+}
