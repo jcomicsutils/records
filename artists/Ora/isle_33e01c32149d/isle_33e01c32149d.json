@@ -1,0 +1,53 @@
+{
+  "id": "isle_33e01c32149d",
+  "fingerprint": "33e01c32149dda5ff52bc28b26e3bd444610fc83e23c14548b98fed9d877a34f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Ora - Autumn Cove.mp3",
+      "duration_seconds": 654,
+      "sha256": "7d02f742185c209bb79b4cb563cf81810fd237ee938030a9a4fd1ed721ccc9f7",
+      "fingerprint_sha256": "9c87be17f8a137e935d1c33c4b71576444877acb04b7b90a56c67c506fc27ffe"
+    },
+    {
+      "file": "02 Ora - Leere.mp3",
+      "duration_seconds": 383,
+      "sha256": "9b94319a0c560b61c6da4a5c6fb030b7518a2f14fd5cf2f7456e068fd81ec2a4",
+      "fingerprint_sha256": "29778eced7cdd750f70c960f9998c293240e9d6e2e18c63ccaa1819c67b928b0"
+    },
+    {
+      "file": "03 Ora - In Shore - Purl.mp3",
+      "duration_seconds": 1068,
+      "sha256": "e09a48c6d666808252d61a02c8e26495b55abd45e9d2be7ed581e4fe1c013f46",
+      "fingerprint_sha256": "859aa0b88db3f87a1de5fb5c1fe475da3ccc7a4c37d07e98c69a8489ed8fd182"
+    }
+  ],
+  "archived_at": "2027-01-01T15:35:25Z",
+  "metadata": {
+    "title": "Isle",
+    "artist": "Ora",
+    "creators": [
+      "Ora"
+    ],
+    "year": "1994",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2105,
+    "duration_human": "00:35:05",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Ora - Autumn Cove",
+      "02 Ora - Leere",
+      "03 Ora - In Shore - Purl"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/hacp6x5o.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/isle_33e01c32149d"
+    }
+  }
+}
