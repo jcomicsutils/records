@@ -1,0 +1,39 @@
+{
+  "id": "strange-artifact_0198cea78c60",
+  "fingerprint": "0198cea78c607faa9713d974b4e71650bd29ca07d6b3d069559d92bb7620af2a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Strange Artifact.mp3",
+      "duration_seconds": 2427,
+      "sha256": "04c5a43d5f5e231f8c036cbfe8bb1d7e5b4959ab4fe9a8f0c0c1fbd49b24fde3",
+      "fingerprint_sha256": "0198cea78c607faa9713d974b4e71650bd29ca07d6b3d069559d92bb7620af2a"
+    }
+  ],
+  "archived_at": "2027-01-02T04:08:31Z",
+  "metadata": {
+    "title": "Strange Artifact",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2001",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2426,
+    "duration_human": "00:40:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Strange Artifact"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vy1t1doc.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/strange-artifact_0198cea78c60"
+    }
+  }
+}
