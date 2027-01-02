@@ -1,5 +1,7 @@
 # Mellow Candle — Swaddling Songs Plus (2011)
 
+![Cover](https://archive.org/download/swaddling-songs-plus_cdcb717f64e3/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - Pomf: [Part 1](https://pomf2.lain.la/f/fq9yqn2u.tar) [Part 2](https://pomf2.lain.la/f/dube03bw.tar) [Part 3](https://pomf2.lain.la/f/9tul09sg.tar)
+- [Archive.org](https://archive.org/details/swaddling-songs-plus_cdcb717f64e3)
 
 ## Tracklist
 
