@@ -1,0 +1,50 @@
+{
+  "id": "small-worlds_7a17c95e5c33",
+  "fingerprint": "7a17c95e5c33be18df926f188cc080b2e00d47d3d248070f507f5bab55f2f799",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 496,
+      "sha256": "e11742590bbe96e9693d495907f97df0c6b86c5fb635b4046527a90ec8adc608",
+      "fingerprint_sha256": "b7b2aacb61c82e6943d3cdf5f6d080ce3538f5b09762120697d9572352f9420d"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 626,
+      "sha256": "12ce033f9813c0945aea7dc5fbe2483ad4ddff8ddc61d8685aad3253db996ca7",
+      "fingerprint_sha256": "06ae1d84e77673ea0fb0beaf19ddc2ec8407cff21691f3402f0272fbd5a4ff28"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1203,
+      "sha256": "9490bf0957aaf619542cd26c161e2547881490750e2dc2495f52b08392574fc8",
+      "fingerprint_sha256": "6fa82cdd9a6cdac322b0d7b91ffcfe7c67c6e842274ebea71f0c8e100b3841d6"
+    }
+  ],
+  "archived_at": "2027-01-02T17:14:21Z",
+  "metadata": {
+    "title": "Small Worlds",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2325,
+    "duration_human": "00:38:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "archive_org": {
+      "url": "https://archive.org/details/small-worlds_7a17c95e5c33"
+    }
+  }
+}
