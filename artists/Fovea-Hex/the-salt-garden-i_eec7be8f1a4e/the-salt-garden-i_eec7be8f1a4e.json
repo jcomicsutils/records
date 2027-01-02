@@ -1,0 +1,60 @@
+{
+  "id": "the-salt-garden-i_eec7be8f1a4e",
+  "fingerprint": "eec7be8f1a4ed68c7df29663ab679f4efa21e94f81804e16f54c7b4364c7684b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - The Golden Sun Rises Upon the World Again.flac",
+      "duration_seconds": 253,
+      "sha256": "53b68c973f0c361fab0a25ce94a99159d49a8f0c01d802616919ec3e9082ca80",
+      "fingerprint_sha256": "51badddaee062f405ff7095de3ba72f09398045e4640763a7205283775165e9e"
+    },
+    {
+      "file": "02 Fovea Hex - No Bright Avenue.flac",
+      "duration_seconds": 288,
+      "sha256": "2c46f987f4a62ef862b73b31486e0b1ca0851fff6a5e098517b4ff5c6b5066be",
+      "fingerprint_sha256": "811da987fcf56f343874048c9edc4e3d434d614daafd354b0e7e3f04d4e82b55"
+    },
+    {
+      "file": "03 Fovea Hex - The Undone Mother.flac",
+      "duration_seconds": 326,
+      "sha256": "1ef34eb857a2e89bc637abbda8224223d5528f4e9fa20140159a542938f6f62c",
+      "fingerprint_sha256": "7f6583594efdf2ebee6718bbfcf75aafd9e15a9863597c9c46ce1e0f89810fba"
+    },
+    {
+      "file": "04 Fovea Hex - Solace.flac",
+      "duration_seconds": 361,
+      "sha256": "a7e3d874a4ac1707d459fd465744234601db6acb18a9d59b9b7bfecd4db092b4",
+      "fingerprint_sha256": "57aff4ce5f6a188dc10b4a8e1f8de6d22d467ffd9b9c70f376d0871843f3325c"
+    }
+  ],
+  "archived_at": "2027-01-02T02:59:09Z",
+  "metadata": {
+    "title": "The Salt Garden I",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1228,
+    "duration_human": "00:20:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - The Golden Sun Rises Upon the World Again",
+      "02 Fovea Hex - No Bright Avenue",
+      "03 Fovea Hex - The Undone Mother",
+      "04 Fovea Hex - Solace"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tpdt65qe.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-salt-garden-i_eec7be8f1a4e"
+    }
+  }
+}
