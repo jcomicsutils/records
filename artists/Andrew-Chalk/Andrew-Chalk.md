@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [Harvest](harvest_1798855842/harvest_1798855842.md) | 1988 | MP3 | 00:18:39 | [Pomf](https://pomf2.lain.la/f/cx7wx7xd.tar) [IA](https://archive.org/details/harvest_1798855842) |
 | [Harvest](harvest_1798842858/harvest_1798842858.md) | 1988 | MP3 | 00:18:39 | [Pomf](https://pomf2.lain.la/f/cx7wx7xd.tar) |
 | [Harvest](harvest_1798844307/harvest_1798844307.md) | 1988 | MP3 | 00:18:39 | [Pomf](https://pomf2.lain.la/f/cx7wx7xd.tar) [IA](https://archive.org/details/harvest_1798844307) |
 | [Tahta Tarla *(with Giancarlo Toniutti)*](tahta-tarla_878d0ca80173/tahta-tarla_878d0ca80173.md) | 1993 | FLAC | 00:44:34 | [Pomf](https://pomf2.lain.la/f/pfd5qs7y.tar) [IA](https://archive.org/details/tahta-tarla_878d0ca80173) |
