@@ -1,0 +1,123 @@
+{
+  "id": "the-end-times_d14c4c94f96d",
+  "fingerprint": "d14c4c94f96dca12a3c73684fcf4dda6ad55130e695115f502d3e20c2fac9128",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - House of the Holy.flac",
+      "duration_seconds": 188,
+      "sha256": "35c850406eb93703d3cf810ac5553ccead0cb8df00b39f0331b32b84f7964023",
+      "fingerprint_sha256": "fd5b317e184e1c1c448b0087e66e52a3931eb6934e13c582db2beb2e883537a6"
+    },
+    {
+      "file": "02 Andrew Chalk - Of a Dream.flac",
+      "duration_seconds": 170,
+      "sha256": "fa8e665e76c5c0d8abe4d8a8acaf951258f6b5931c9da23ae11bcbd60e28581d",
+      "fingerprint_sha256": "facb50a58cd497328b6b0539e905c99c2c5e7afc81347c2d41c48efba404f00e"
+    },
+    {
+      "file": "03 Andrew Chalk - Swords in the Sky.flac",
+      "duration_seconds": 200,
+      "sha256": "a629fe383cc56c2f4c164727737aaed4ffddf70250324f7d6e6d9b9afd1108c5",
+      "fingerprint_sha256": "40fea6a736dde547dc5386ead478b243382da132739381f21bbb63ae9a05298f"
+    },
+    {
+      "file": "04 Andrew Chalk - War-Horns.flac",
+      "duration_seconds": 182,
+      "sha256": "6fcd2ede8a1bfa263834f45f0fc26e8ad7aa9873c3c14411821e730743ceea49",
+      "fingerprint_sha256": "ddd16b4b5fc2542606696b9832b0ff0ec82ebdf5cbde5fb5e9cc71591eb4f1f0"
+    },
+    {
+      "file": "05 Andrew Chalk - Midsummer.flac",
+      "duration_seconds": 181,
+      "sha256": "cc124d7cfdadf8e21c9bdda47f43a0227b53ba8889b330e86c157c55c5bc799a",
+      "fingerprint_sha256": "881ee436655eda85c8b3327e3cf5191dc3cee1b352d108241117f096e467c7f4"
+    },
+    {
+      "file": "06 Andrew Chalk - Frontiers.flac",
+      "duration_seconds": 209,
+      "sha256": "d886c34584f89d7a8cf9a6d3a36dd29abd7cfd4ec349cd6fef15b69336d8d00a",
+      "fingerprint_sha256": "9c50df817de113e33090b83e35fa2915185a3f6743e3870abb5a00270a7ec201"
+    },
+    {
+      "file": "07 Andrew Chalk - Changeling.flac",
+      "duration_seconds": 109,
+      "sha256": "28684c8ca05fe4e02c86da55d9b401c807bd037eeb2040713951f152d468e8a1",
+      "fingerprint_sha256": "8df5e7f5af39e668580dc2f631f5e03bb9e5659128de981da7f08f2d1dc45aef"
+    },
+    {
+      "file": "08 Andrew Chalk - The Last of the North.flac",
+      "duration_seconds": 193,
+      "sha256": "398692ee8f4251e7679502ae1e1eadfb09bcef28468bf6d0c0dcdab322303f80",
+      "fingerprint_sha256": "4f1546ddac8d30a9c263f0b7b60302fe122cbf3c0474d92b32c9a88551e619cb"
+    },
+    {
+      "file": "09 Andrew Chalk - At Sunset.flac",
+      "duration_seconds": 276,
+      "sha256": "5bbef293763e8b0b6838a8a9e30bc99861d1c2630ddfe60ea278a0ceadfcfc95",
+      "fingerprint_sha256": "e6425605f25144935addd18f0bab1b97a25b71f20a07cd82b915a5d325519131"
+    },
+    {
+      "file": "10 Andrew Chalk - Failing Light.flac",
+      "duration_seconds": 129,
+      "sha256": "2bee61a54b329230cf6de8b31a5d8cfb53e2d9b9d7d8a53b50f9014a46ff939c",
+      "fingerprint_sha256": "7f0ba34d3a64d54db27b1fbfadf566ca93b07aacfe39a4167045cc7817fd92eb"
+    },
+    {
+      "file": "11 Andrew Chalk - The End Times.flac",
+      "duration_seconds": 201,
+      "sha256": "2c8ec9866c346e20f9b8599e5c880b784dede56bca49b744235da616d0b01e06",
+      "fingerprint_sha256": "f046e7720de3086e409017cf0ae065f833f7f41b4d4a5374dbd44148c6809929"
+    },
+    {
+      "file": "12 Andrew Chalk - Threnody.flac",
+      "duration_seconds": 137,
+      "sha256": "293c41b347dc9d4328bfb8912a24f68d93a9a4a204eaee3eb9e2081dc10ca5f5",
+      "fingerprint_sha256": "696c6c88b92c518f86dd1372aefa8f935924e357a11b6cfeff472ca8df9ae60f"
+    },
+    {
+      "file": "13 Andrew Chalk - Phoebe.flac",
+      "duration_seconds": 91,
+      "sha256": "78c812e768416f2b8cf82e802f1cd93f13ebe9f415340a674541b24c1843b826",
+      "fingerprint_sha256": "80b556e4a361eb70671e90893c3bc0c63a73754ecbac85f10030e2c10dc56835"
+    }
+  ],
+  "archived_at": "2027-01-02T00:05:00Z",
+  "metadata": {
+    "title": "The End Times",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 13,
+    "duration_seconds": 2266,
+    "duration_human": "00:37:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - House of the Holy",
+      "02 Andrew Chalk - Of a Dream",
+      "03 Andrew Chalk - Swords in the Sky",
+      "04 Andrew Chalk - War-Horns",
+      "05 Andrew Chalk - Midsummer",
+      "06 Andrew Chalk - Frontiers",
+      "07 Andrew Chalk - Changeling",
+      "08 Andrew Chalk - The Last of the North",
+      "09 Andrew Chalk - At Sunset",
+      "10 Andrew Chalk - Failing Light",
+      "11 Andrew Chalk - The End Times",
+      "12 Andrew Chalk - Threnody",
+      "13 Andrew Chalk - Phoebe"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/62alyk5h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-end-times_d14c4c94f96d"
+    }
+  }
+}

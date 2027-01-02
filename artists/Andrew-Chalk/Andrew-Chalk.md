@@ -35,6 +35,7 @@
 | [The Circle of Days 4](the-circle-of-days-4_9c6725e420e0/the-circle-of-days-4_9c6725e420e0.md) | 2020 | FLAC | 00:44:19 | [Pomf](https://pomf2.lain.la/f/vh4pqlem.tar) |
 | [Incidental Music](incidental-music_46dfd4ad61c1/incidental-music_46dfd4ad61c1.md) | 2020 | FLAC | 00:48:15 | [Pomf](https://pomf2.lain.la/f/y27lb7jv.tar) [IA](https://archive.org/details/incidental-music_46dfd4ad61c1) |
 | [Light of the World](light-of-the-world_bc913f9b17ec/light-of-the-world_bc913f9b17ec.md) | 2022 | FLAC | 00:38:25 | [Pomf](https://pomf2.lain.la/f/1fy49i7j.tar) [IA](https://archive.org/details/light-of-the-world_bc913f9b17ec) |
+| [The End Times](the-end-times_d14c4c94f96d/the-end-times_d14c4c94f96d.md) | 2022 | FLAC | 00:37:46 | [Pomf](https://pomf2.lain.la/f/62alyk5h.tar) [IA](https://archive.org/details/the-end-times_d14c4c94f96d) |
 | [The Circle of Days 5](the-circle-of-days-5_bdb9a4f996e4/the-circle-of-days-5_bdb9a4f996e4.md) | 2022 | FLAC | 00:38:28 | [Pomf](https://pomf2.lain.la/f/kgsd1mo3.tar) [IA](https://archive.org/details/the-circle-of-days-5_bdb9a4f996e4) |
 | [Dreams](dreams_9b007c2915b7/dreams_9b007c2915b7.md) | 2022 | FLAC | 00:57:49 | [Pomf](https://pomf2.lain.la/f/cjaa2uv1.tar) [IA](https://archive.org/details/dreams_9b007c2915b7) |
 | [Drifting *(with Daisuke Suzuki)*](drifting_c751e1e7a34f/drifting_c751e1e7a34f.md) | 2023 | FLAC | 00:26:59 | [Pomf](https://pomf2.lain.la/f/l07a7ydj.tar) [IA](https://archive.org/details/drifting_c751e1e7a34f) |
