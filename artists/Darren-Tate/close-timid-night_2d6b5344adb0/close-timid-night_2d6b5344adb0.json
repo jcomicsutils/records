@@ -1,0 +1,39 @@
+{
+  "id": "close-timid-night_2d6b5344adb0",
+  "fingerprint": "2d6b5344adb06009b65daacb8277cb546e54de9a1e4b39e357dcc684abcf79c6",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Close Timid Night.mp3",
+      "duration_seconds": 2423,
+      "sha256": "f86fc97086d44e95053cf535a28e60f48309325bf9b257a2051484d9b189d292",
+      "fingerprint_sha256": "2d6b5344adb06009b65daacb8277cb546e54de9a1e4b39e357dcc684abcf79c6"
+    }
+  ],
+  "archived_at": "2027-01-02T03:33:05Z",
+  "metadata": {
+    "title": "Close Timid Night",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2423,
+    "duration_human": "00:40:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Close Timid Night"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6m5tvc5t.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/close-timid-night_2d6b5344adb0"
+    }
+  }
+}

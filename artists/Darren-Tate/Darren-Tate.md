@@ -6,6 +6,7 @@
 | [Drone Works #4](drone-works-4_b135d6cecc55/drone-works-4_b135d6cecc55.md) | 2004 | MP3 | 00:22:02 | [Pomf](https://pomf2.lain.la/f/y7h046q8.tar) [IA](https://archive.org/details/drone-works-4_b135d6cecc55) |
 | [By the Stream](by-the-stream_14cb542fa709/by-the-stream_14cb542fa709.md) | 2004 | MP3 | 00:36:46 | [Pomf](https://pomf2.lain.la/f/r3ls4h1w.tar) [IA](https://archive.org/details/by-the-stream_14cb542fa709) |
 | [Formation](formation_8749e70abc1c/formation_8749e70abc1c.md) | 2005 | MP3 | 00:40:09 | [Pomf](https://pomf2.lain.la/f/v8oismtm.tar) [IA](https://archive.org/details/formation_8749e70abc1c) |
+| [Close Timid Night](close-timid-night_2d6b5344adb0/close-timid-night_2d6b5344adb0.md) | 2005 | MP3 | 00:40:23 | [Pomf](https://pomf2.lain.la/f/6m5tvc5t.tar) [IA](https://archive.org/details/close-timid-night_2d6b5344adb0) |
 | [Clouds Upon Clouds](clouds-upon-clouds_f22ac83bd269/clouds-upon-clouds_f22ac83bd269.md) | 2006 | MP3 | 00:38:57 | [Pomf](https://pomf2.lain.la/f/nw8uyu7a.tar) [IA](https://archive.org/details/clouds-upon-clouds_f22ac83bd269) |
 | [Ghost Guitars](ghost-guitars_06a9289c23f7/ghost-guitars_06a9289c23f7.md) | 2006 | MP3 | 00:45:01 | [Pomf](https://pomf2.lain.la/f/pjxl0a4u.tar) [IA](https://archive.org/details/ghost-guitars_06a9289c23f7) |
 | [3/3/06](3306_f7f5edf39888/3306_f7f5edf39888.md) | 2006 | MP3 | 00:36:22 | [Pomf](https://pomf2.lain.la/f/4wm3kfnp.tar) [IA](https://archive.org/details/3306_f7f5edf39888) |
