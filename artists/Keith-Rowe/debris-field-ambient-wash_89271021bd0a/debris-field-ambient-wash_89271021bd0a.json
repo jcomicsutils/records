@@ -1,0 +1,54 @@
+{
+  "id": "debris-field-ambient-wash_89271021bd0a",
+  "fingerprint": "89271021bd0aca93aec32955772fb762cab6183f0d74845574b8e6bcef5e4db0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled].opus",
+      "duration_seconds": 1079,
+      "sha256": "e45937781dffd285447c1b4619ee6c72867a0514a7cc3effeefa1197fc922006",
+      "fingerprint_sha256": "b95ee89b7772f1660d390a14bed3ec625420f55ea786d5c5f31c0e0c5a8fe4a9"
+    },
+    {
+      "file": "02 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled].opus",
+      "duration_seconds": 1010,
+      "sha256": "e39064be00e431ce8b582f05efdebf19e802ef5141807473ad3ab704d041470a",
+      "fingerprint_sha256": "2e5b28e81bcd15c412cf0faa664ff964c511ed3c157105f2c58bf825bc8a16ee"
+    },
+    {
+      "file": "03 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled].opus",
+      "duration_seconds": 866,
+      "sha256": "f98b634541197ea1b99b1f5c50cd1728e67b802d5476f9f8870e406ed833cb5d",
+      "fingerprint_sha256": "6b2d16d17231d2d938b0a362533f1979830a76bffa4dba8c17e4cae257757633"
+    }
+  ],
+  "archived_at": "2027-01-02T04:26:12Z",
+  "metadata": {
+    "title": "Debris Field Ambient Wash",
+    "artist": "Keith Rowe",
+    "creators": [
+      "Keith Rowe",
+      "Loren Chasse, Phil Mouldycliff, Colin Potter"
+    ],
+    "year": "2006",
+    "codec": "Opus",
+    "num_tracks": 3,
+    "duration_seconds": 2955,
+    "duration_human": "00:49:15",
+    "sampling_rate": "48kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled]",
+      "02 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled]",
+      "03 Loren Chasse, Phil Mouldycliff, Colin Potter & Keith Rowe - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/jio82l4h.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/debris-field-ambient-wash_89271021bd0a"
+    }
+  }
+}
