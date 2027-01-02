@@ -1,0 +1,39 @@
+{
+  "id": "formation_8749e70abc1c",
+  "fingerprint": "8749e70abc1ca1a37f3e431b99ff4ea2d6376f0ba972244f97dae558e6150b37",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Formation.mp3",
+      "duration_seconds": 2409,
+      "sha256": "9ecba532c75572282474f23886651daaacfdb8a7641f66dd795ab0d984241468",
+      "fingerprint_sha256": "8749e70abc1ca1a37f3e431b99ff4ea2d6376f0ba972244f97dae558e6150b37"
+    }
+  ],
+  "archived_at": "2027-01-02T03:25:41Z",
+  "metadata": {
+    "title": "Formation",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2409,
+    "duration_human": "00:40:09",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Formation"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/v8oismtm.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/formation_8749e70abc1c"
+    }
+  }
+}
