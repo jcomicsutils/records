@@ -511,6 +511,7 @@
 - [Meira Asher](Meira-Asher/Meira-Asher.md)
 - [Meitei](Meitei/Meitei.md)
 - [MEKETA Power Electronics](MEKETA-Power-Electronics/MEKETA-Power-Electronics.md)
+- [Mellow Candle](Mellow-Candle/Mellow-Candle.md)
 - [Menstruation Sisters](Menstruation-Sisters/Menstruation-Sisters.md)
 - [Merzbow](Merzbow/Merzbow.md)
 - [Metal Machine Ascension](Metal-Machine-Ascension/Metal-Machine-Ascension.md)

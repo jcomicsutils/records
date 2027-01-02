@@ -1,0 +1,250 @@
+{
+  "id": "swaddling-songs-plus_cdcb717f64e3",
+  "fingerprint": "cdcb717f64e3f93d5df52b3ce59c978129a1c9a85d62997102a07bd1802ec76a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Mellow Candle - Heaven Heath.flac",
+      "duration_seconds": 181,
+      "sha256": "200aee309dcffd7f014456ea565cf405500a3927e78d727f098d93133621d756",
+      "fingerprint_sha256": "9d1bf2f60e9e7b9a33adfe8295b5eaa6e09ec656c5447fa1cefc622c504f75fc"
+    },
+    {
+      "file": "1-02 Mellow Candle - Sheep Season.flac",
+      "duration_seconds": 301,
+      "sha256": "8aad1c60c8b25292909fd242ea53b8f33b528900ce077f4ffa047aee542c7a2b",
+      "fingerprint_sha256": "479c0a7ba7043160187d27efa6abda815dee3f384cfdb283f4ec15b502e0c424"
+    },
+    {
+      "file": "1-03 Mellow Candle - Silversong.flac",
+      "duration_seconds": 271,
+      "sha256": "4ef128397a8fa282a73b743492705d576dbab3861161f742e3669b281a8d7b8f",
+      "fingerprint_sha256": "2ff819d4b557e2f9d330cb7f9a58d811abf361166422cb3a67ac760436db0c47"
+    },
+    {
+      "file": "1-04 Mellow Candle - The Poet and the Witch.flac",
+      "duration_seconds": 169,
+      "sha256": "4b9cd6e750b2e87c144467a8f42755d0519db6592596fb0f421c419039593640",
+      "fingerprint_sha256": "20dd1a2285bbc5bdb7cfb771a11ae033f14699f695a51acdac8813d259111677"
+    },
+    {
+      "file": "1-05 Mellow Candle - Messenger Birds.flac",
+      "duration_seconds": 218,
+      "sha256": "1307abf3851720742f2e0b5445b334586aeded60664f5e592dfce56b7e09b94d",
+      "fingerprint_sha256": "3717711d45b094bab1107e2db97f45f40c18d4271e7a0109944f182a0ea55d24"
+    },
+    {
+      "file": "1-06 Mellow Candle - Dan the Wing.flac",
+      "duration_seconds": 174,
+      "sha256": "bebd62325d310c6bed2952cc660fd7e14a43afee67cd20f52afcfb532a29c344",
+      "fingerprint_sha256": "46f3a377bb612f9730c25d350a1d3752099bf4f1fb416513f67b6b3dc83f9c3f"
+    },
+    {
+      "file": "1-07 Mellow Candle - Reverend Sisters.flac",
+      "duration_seconds": 258,
+      "sha256": "81db70c2fb176ef79c20697446d90656a30ee7aa856bf3516b610b943976495b",
+      "fingerprint_sha256": "3aec2ea38482108adf02c28d23ab0c6174a60fef8f69d2bb68b5da90a23f7dff"
+    },
+    {
+      "file": "1-08 Mellow Candle - Break Your Token.flac",
+      "duration_seconds": 147,
+      "sha256": "298023043b7fafbd24943a5a7794e6eb0b1662b5074a112fb8015919eeacc6f4",
+      "fingerprint_sha256": "176502c1038b7d6147fc73b7f057144b62272cfbfbd8b9165b4589922a6c0b24"
+    },
+    {
+      "file": "1-09 Mellow Candle - Buy or Beware.flac",
+      "duration_seconds": 184,
+      "sha256": "c3363c6a8f1ad69824b317c4ac878fa67e18667cce7b4a6000c21a43e780533c",
+      "fingerprint_sha256": "c3b6eb74cf3c8bc4db028122c6fa00eaecbc27bd4bcad18171750449d48fc8a9"
+    },
+    {
+      "file": "1-10 Mellow Candle - Vile Excesses.flac",
+      "duration_seconds": 193,
+      "sha256": "b0326b12ee869e6f3c02768c1c319870e80f2b3067596c138bd4f0d722b89edd",
+      "fingerprint_sha256": "e6dfca7d989caf47ce291fbac8f29abe487aca42ad0bd1913556db9ab9613316"
+    },
+    {
+      "file": "1-11 Mellow Candle - Lonely Man.flac",
+      "duration_seconds": 269,
+      "sha256": "4639ed8b04492f58b2d95263514e8c6b7dbd0cf9eac258ea8f9c57f8f64535d5",
+      "fingerprint_sha256": "0444b2b90cd41803dfaa416aec7db1cc182eaeb9c76b5878c34b1305000c0e6e"
+    },
+    {
+      "file": "1-12 Mellow Candle - Boulders on My Grave.flac",
+      "duration_seconds": 217,
+      "sha256": "f8d4a0735e64c1f75a075560f9c797e299622335b23e5c62a399c3dd9f73b89e",
+      "fingerprint_sha256": "8bc49f0bb1b88f17a4b6cfb16fcc238221648ebc7b509a516f6d0719598819ba"
+    },
+    {
+      "file": "2-01 Mellow Candle - Dan the Wing.flac",
+      "duration_seconds": 153,
+      "sha256": "fcd462ff83e92f2b63546de8853d9c2bf727f9a3c957ba4a75e9c4a2da79cea7",
+      "fingerprint_sha256": "095efaef5308da6366ee0721bcf441ad8f2733f0fb3e10d9978236ebc96f4f16"
+    },
+    {
+      "file": "2-02 Mellow Candle - Waterman Weatherman.flac",
+      "duration_seconds": 239,
+      "sha256": "ea63e7d8aa628a0bf0ce933bc6a27debabcd9a6f8046c3a16d6209090ce06971",
+      "fingerprint_sha256": "6acab6681cabf0c2ec65477ee9670cb14f4a085609547f36a1722860926c7cb9"
+    },
+    {
+      "file": "2-03 Mellow Candle - Buy or Beware.flac",
+      "duration_seconds": 169,
+      "sha256": "c394047c357250adea2b486e75a2150cb2413cbc18376622a7650e4a6c8812de",
+      "fingerprint_sha256": "08c0dd4c9818b9b5726def6b5e18f9ebe2fbf1df669676ba9b8cfef16d29be5b"
+    },
+    {
+      "file": "2-04 Mellow Candle - Heaven Heath.flac",
+      "duration_seconds": 154,
+      "sha256": "6d608b8021be2801298fa5a50e1c1db888c839bd02f964bf7b6eb4b6d5d4fe99",
+      "fingerprint_sha256": "2bf6af94eea30c95999211eae2376cdb72c4f5355ae00ffb99a87c45e7585e40"
+    },
+    {
+      "file": "2-05 Mellow Candle - Sheep Season.flac",
+      "duration_seconds": 216,
+      "sha256": "3ca32e339efcb62f0078f3141f3edfb705c6bf5ae3d8fce1c700fcecb8d71ad3",
+      "fingerprint_sha256": "9c24527f4b897f8ce22e62aa059ec36f8ba8502b2b60e2c8ce733edc5fe5fd6d"
+    },
+    {
+      "file": "2-06 Mellow Candle - Break Your Token.flac",
+      "duration_seconds": 150,
+      "sha256": "704f227e2723ea9aac8154d1ee30ea18e9428a537ee673cf758552bf870f9660",
+      "fingerprint_sha256": "820da0c656eeaf9c0c8992eaef8ef5ea23a3fd43c4785fb3d9526ab96f3f594d"
+    },
+    {
+      "file": "2-07 Mellow Candle - Lonely Man.flac",
+      "duration_seconds": 220,
+      "sha256": "d69f9588773008fc3c4f1c548a0f0461b0aec935643bf362bffc38d44f37686c",
+      "fingerprint_sha256": "f4ff778380efed20a8267dae09e012f4b151d15cfd6b0ff0ebd8906247b2ad18"
+    },
+    {
+      "file": "2-08 Mellow Candle - Silver Song.flac",
+      "duration_seconds": 248,
+      "sha256": "eb0535fcfee18d0ec5edd19011a0172f141654d4e2006bff113acabd50f436e0",
+      "fingerprint_sha256": "5c1184d3a0c93c494a47fd60ce57c1e8c89adfa3ef18202d01d16e7f33611188"
+    },
+    {
+      "file": "2-09 Mellow Candle - Poet & the Witch.flac",
+      "duration_seconds": 141,
+      "sha256": "1034b5e7e60a40583733ddf8553c7d48476bec6795b0cf0ae75f9fe65d77b9d3",
+      "fingerprint_sha256": "3ade543bfcf2e1d417a3bcf1d0810b63764d0727a96766ebdd416f4507f80037"
+    },
+    {
+      "file": "2-10 Mellow Candle - Boulders on My Grave.flac",
+      "duration_seconds": 163,
+      "sha256": "b7626c50140910973ab9a8ad5e71cc40a2a9cac7341f27dfc3e87de4fc9d85a9",
+      "fingerprint_sha256": "2a2d5188055803fbb956f30054801451a00d9b58f611e7bbcfb67b1817449cd3"
+    },
+    {
+      "file": "2-11 Mellow Candle - Crabtree.flac",
+      "duration_seconds": 222,
+      "sha256": "eacf36df79f4a4965f77f8435cd59ffd96385a63245b6500d1ad1c4e18876959",
+      "fingerprint_sha256": "bff8c37b5ab68e088530f85364fb2a9275a416e24c4e43f082c68f50ffa955a9"
+    },
+    {
+      "file": "2-12 Mellow Candle - Pretty Polly.flac",
+      "duration_seconds": 326,
+      "sha256": "1b3e15552ed986d3ce2eecdd899057af1104e8f9af83fc13736922c589470ef8",
+      "fingerprint_sha256": "46d9f59ec9f308e9653ee39fa758b3d08b0a2eacdf1cfc344606d7c6ebb7e1c0"
+    },
+    {
+      "file": "2-13 Mellow Candle - Faustus 1.flac",
+      "duration_seconds": 242,
+      "sha256": "a0e11823f08ce09c208366f23ccae3595aa0281029dd3fd821af4c7be8058c6f",
+      "fingerprint_sha256": "4fdd073b16bfa1e0645729b79290d28502c35a31264ff95cfd057e79467bd6d3"
+    },
+    {
+      "file": "2-14 Mellow Candle - Mobile Line.flac",
+      "duration_seconds": 130,
+      "sha256": "f1c08153c52e5e756b636b3f56c8b08aa16d1d9c9e230545d000ab0c94eb88f2",
+      "fingerprint_sha256": "45ac980de96a150cd7e22f43c50ccd785d614904b166f27af71b9d6548dab689"
+    },
+    {
+      "file": "3-01 Mellow Candle - Feeling High.flac",
+      "duration_seconds": 145,
+      "sha256": "dd1e6df87e1e78f0da43d7e24a3fabcc5ab7dbb5230def9a511c89cc7f637d1f",
+      "fingerprint_sha256": "1a2ba01528e2384c791dc768606ca9d469cf3065ae1b1bb83ee0c1e7a0499df5"
+    },
+    {
+      "file": "3-02 Mellow Candle - Tea With the Sun.flac",
+      "duration_seconds": 200,
+      "sha256": "553180876992dddd50ecd4179263953b65fcfed0f2cdb4057020d6ead40a896b",
+      "fingerprint_sha256": "20b94113e990abe859f653a7f028856607188b07cb13ad5b3cb9bbd70f96f17e"
+    },
+    {
+      "file": "4-01 Mellow Candle - Dan the Wing.flac",
+      "duration_seconds": 165,
+      "sha256": "d7c1e1161044690a9257a24b614f34e02a5e251a1e3662553d7033f54524976e",
+      "fingerprint_sha256": "2af29a5ba3c2d4817c493610dc2ecabe18188b8477d423ad68443a29c2bb0ae2"
+    },
+    {
+      "file": "4-02 Mellow Candle - Silver Song.flac",
+      "duration_seconds": 270,
+      "sha256": "9073c0d7b8c607501050c72861eeea88d5a7b8a45cf002a81b24f093d5d4c86e",
+      "fingerprint_sha256": "b3d405e8bf5e9520ea761c5343a90ac61543c13144e048b6486985134ac16aef"
+    }
+  ],
+  "archived_at": "2027-01-02T15:01:13Z",
+  "metadata": {
+    "title": "Swaddling Songs Plus",
+    "artist": "Mellow Candle",
+    "creators": [
+      "Mellow Candle"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 30,
+    "duration_seconds": 6137,
+    "duration_human": "01:42:17",
+    "sampling_rate": "96kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "1-01 Mellow Candle - Heaven Heath",
+      "1-02 Mellow Candle - Sheep Season",
+      "1-03 Mellow Candle - Silversong",
+      "1-04 Mellow Candle - The Poet and the Witch",
+      "1-05 Mellow Candle - Messenger Birds",
+      "1-06 Mellow Candle - Dan the Wing",
+      "1-07 Mellow Candle - Reverend Sisters",
+      "1-08 Mellow Candle - Break Your Token",
+      "1-09 Mellow Candle - Buy or Beware",
+      "1-10 Mellow Candle - Vile Excesses",
+      "1-11 Mellow Candle - Lonely Man",
+      "1-12 Mellow Candle - Boulders on My Grave",
+      "2-01 Mellow Candle - Dan the Wing",
+      "2-02 Mellow Candle - Waterman Weatherman",
+      "2-03 Mellow Candle - Buy or Beware",
+      "2-04 Mellow Candle - Heaven Heath",
+      "2-05 Mellow Candle - Sheep Season",
+      "2-06 Mellow Candle - Break Your Token",
+      "2-07 Mellow Candle - Lonely Man",
+      "2-08 Mellow Candle - Silver Song",
+      "2-09 Mellow Candle - Poet & the Witch",
+      "2-10 Mellow Candle - Boulders on My Grave",
+      "2-11 Mellow Candle - Crabtree",
+      "2-12 Mellow Candle - Pretty Polly",
+      "2-13 Mellow Candle - Faustus 1",
+      "2-14 Mellow Candle - Mobile Line",
+      "3-01 Mellow Candle - Feeling High",
+      "3-02 Mellow Candle - Tea With the Sun",
+      "4-01 Mellow Candle - Dan the Wing",
+      "4-02 Mellow Candle - Silver Song"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "type": "split_archive",
+      "parts": [
+        {
+          "url": "https://pomf2.lain.la/f/fq9yqn2u.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/dube03bw.tar"
+        },
+        {
+          "url": "https://pomf2.lain.la/f/9tul09sg.tar"
+        }
+      ]
+    }
+  }
+}
