@@ -1,0 +1,39 @@
+{
+  "id": "we-dream-all-the-dark-away_58e473f3b0ef",
+  "fingerprint": "58e473f3b0ef85154bc987af0023512308ff5ee8e0cdccdbff3ed918c623b486",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - We Dream All the Dark Away.flac",
+      "duration_seconds": 1259,
+      "sha256": "5f33e17ed95bbef796292cfb2bb254c06f9b4de8e2576ce7e3044ddecae5e241",
+      "fingerprint_sha256": "58e473f3b0ef85154bc987af0023512308ff5ee8e0cdccdbff3ed918c623b486"
+    }
+  ],
+  "archived_at": "2027-01-02T03:11:30Z",
+  "metadata": {
+    "title": "We Dream All the Dark Away",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1259,
+    "duration_human": "00:20:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - We Dream All the Dark Away"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/isgui2ma.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/we-dream-all-the-dark-away_58e473f3b0ef"
+    }
+  }
+}
