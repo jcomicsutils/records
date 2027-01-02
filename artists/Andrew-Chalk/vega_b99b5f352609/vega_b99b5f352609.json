@@ -1,0 +1,53 @@
+{
+  "id": "vega_b99b5f352609",
+  "fingerprint": "b99b5f352609fbd8f6456f794a9f5cbe97619dd6368162039e54a17640fd10ac",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - I.flac",
+      "duration_seconds": 1492,
+      "sha256": "efa081e9045e6cbdeabc26d240c5dccc38332c8839aa280546b6995e7d601fd5",
+      "fingerprint_sha256": "6f00a6bcce021194bbc2f7e25cb47d8af9df9f080285cdac2f55fe90767ba18f"
+    },
+    {
+      "file": "02 Andrew Chalk - II.flac",
+      "duration_seconds": 799,
+      "sha256": "9b5362dfdee3cd28817de8b5412cb206b67d3d327deeb5c1451330a5b9f0bb02",
+      "fingerprint_sha256": "5ef1cd275ecf27999e411236da977f270b58f6f39c671533013b0555720d1ebf"
+    },
+    {
+      "file": "03 Andrew Chalk - III.flac",
+      "duration_seconds": 621,
+      "sha256": "e550253bb1f891918645e66cd878684ad0fe1a69379b8dccd1bc03c9eeab7ea2",
+      "fingerprint_sha256": "87d50cbe33ec53ab1e6024e62fe940014987ab4f8005b23c429c2f8d4470ae22"
+    }
+  ],
+  "archived_at": "2027-01-02T00:44:32Z",
+  "metadata": {
+    "title": "Vega",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 2911,
+    "duration_human": "00:48:31",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - I",
+      "02 Andrew Chalk - II",
+      "03 Andrew Chalk - III"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pakdjpum.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/vega_b99b5f352609"
+    }
+  }
+}
