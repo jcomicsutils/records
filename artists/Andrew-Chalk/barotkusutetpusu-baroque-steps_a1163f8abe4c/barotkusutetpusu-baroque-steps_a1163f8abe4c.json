@@ -1,0 +1,46 @@
+{
+  "id": "barotkusutetpusu-baroque-steps_a1163f8abe4c",
+  "fingerprint": "a1163f8abe4c69847f360451ad2119d3bcd83321fe22e2f2d9a3da4aab3b1209",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1140,
+      "sha256": "a4b5e59184a58e9aefa6f0bfc7b560ce7f30e77561fb7155123721200dbebf22",
+      "fingerprint_sha256": "2485e3044ede4082501a6107d1c12bd3013004189df08585950da28318eeac3e"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1166,
+      "sha256": "8ec65a3d17b4ce03517d3cec4cd8372ed6af1660db73dd66be5ca9134c42b141",
+      "fingerprint_sha256": "3ed9bc7797e670394ca739e059905c30da3c67cc18618c9ee58c93a942f066d1"
+    }
+  ],
+  "archived_at": "2027-01-02T01:04:03Z",
+  "metadata": {
+    "title": "バロックステップス [Baroque Steps]",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2018",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2306,
+    "duration_human": "00:38:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nniqqhw1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/barotkusutetpusu-baroque-steps_a1163f8abe4c"
+    }
+  }
+}
