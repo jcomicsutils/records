@@ -1,0 +1,46 @@
+{
+  "id": "the-salt-garden-landscaped_09d5c6be8161",
+  "fingerprint": "09d5c6be81615d8c81aee1d716bc60817b2bd88feed24d08c97124a339b4560b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - Solace (Steven Wilson Remix).flac",
+      "duration_seconds": 1376,
+      "sha256": "7b23ad70ffd16bd26b42e5e0246924a501a570626f51773d17f5f2f712f57c43",
+      "fingerprint_sha256": "72d3fcffa0c384eafe5c7b2f57765067a7f095c1e73d360bc053ca74357160fc"
+    },
+    {
+      "file": "02 Fovea Hex - Is Lanza Light & Given.flac",
+      "duration_seconds": 1290,
+      "sha256": "206c4a868e74819e78ea8c352cec20ea2c36138045f5cc0f829e8bacb43d6081",
+      "fingerprint_sha256": "e5497f3fa4da05d6a666ed425d3d7c1604ee93030730d725a823448e088ebd37"
+    }
+  ],
+  "archived_at": "2027-01-02T02:54:31Z",
+  "metadata": {
+    "title": "The Salt Garden (Landscaped)",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2021",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2666,
+    "duration_human": "00:44:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - Solace (Steven Wilson Remix)",
+      "02 Fovea Hex - Is Lanza Light & Given"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/juyv27b6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-salt-garden-landscaped_09d5c6be8161"
+    }
+  }
+}
