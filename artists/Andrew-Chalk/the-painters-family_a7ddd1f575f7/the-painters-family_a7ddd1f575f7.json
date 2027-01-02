@@ -1,0 +1,47 @@
+{
+  "id": "the-painters-family_a7ddd1f575f7",
+  "fingerprint": "a7ddd1f575f787aef6e589af2e21e87fb2f31e0447301e18028e9aeba75910b3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Francis Plagne & Andrew Chalk - From a Narrow Window Low in the Sky Lying Open Tamarind.flac",
+      "duration_seconds": 1099,
+      "sha256": "e957f7d10138f80482e7689c600a62416279956a6f8a134f799ac2d3de8a8e8b",
+      "fingerprint_sha256": "fb816506aea25da585247dba47d295fcfc89203e644643d8403c2a305b822316"
+    },
+    {
+      "file": "02 Francis Plagne & Andrew Chalk - On the Lagoon Spilled Breeze A Pair of Badgers From the Roman Steps.flac",
+      "duration_seconds": 1101,
+      "sha256": "86c5effa078bb1a00dcd335b751d57be72c0637dc36528aea87407aaa6a8f764",
+      "fingerprint_sha256": "75c1ec711f3e7ba76a43e198cfbffd595ea5b8a9f956c46c624279be9ce689cc"
+    }
+  ],
+  "archived_at": "2027-01-02T00:11:57Z",
+  "metadata": {
+    "title": "The Painter's Family",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Francis Plagne"
+    ],
+    "year": "2020",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2200,
+    "duration_human": "00:36:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Francis Plagne & Andrew Chalk - From a Narrow Window / Low in the Sky / Lying Open / Tamarind",
+      "02 Francis Plagne & Andrew Chalk - On the Lagoon / Spilled Breeze / A Pair of Badgers / From the Roman Steps"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/mss5mmqy.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-painters-family_a7ddd1f575f7"
+    }
+  }
+}
