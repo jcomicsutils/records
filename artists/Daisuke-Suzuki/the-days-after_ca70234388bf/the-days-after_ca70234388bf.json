@@ -1,0 +1,47 @@
+{
+  "id": "the-days-after_ca70234388bf",
+  "fingerprint": "ca70234388bf25bdfccb2377b4222fef777433b117db00988d642c5bb8bc4c43",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Daisuke Suzuki - Kasuri.flac",
+      "duration_seconds": 1545,
+      "sha256": "9e1c9e229b4998a5779479167de8a43e109855a72306d045e01ec059f9bd97d3",
+      "fingerprint_sha256": "a08ca51daee2d2d55b39bbe3da86773aace056e09d93abdda1937d71ae68e343"
+    },
+    {
+      "file": "02 Andrew Chalk & Daisuke Suzuki - Flaxen.flac",
+      "duration_seconds": 1459,
+      "sha256": "9559e02a899bc7255ceda87efc58dc75a9159df0adf0bb118c69479cd437bb73",
+      "fingerprint_sha256": "48e3fc0152e3ee7dbf2c22476a22d780c0bc00efbe92ca5502de59523c77e874"
+    }
+  ],
+  "archived_at": "2027-01-02T00:02:27Z",
+  "metadata": {
+    "title": "The Days After",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Daisuke Suzuki"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 3003,
+    "duration_human": "00:50:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Daisuke Suzuki - Kasuri",
+      "02 Andrew Chalk & Daisuke Suzuki - Flaxen"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/wgv9k7br.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-days-after_ca70234388bf"
+    }
+  }
+}
