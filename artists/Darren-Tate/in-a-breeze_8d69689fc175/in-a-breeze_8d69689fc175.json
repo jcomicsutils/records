@@ -1,0 +1,60 @@
+{
+  "id": "in-a-breeze_8d69689fc175",
+  "fingerprint": "8d69689fc1753f41aa1d471df7c563f8ac2f77d34c345b6d1a4bd58d3649765a",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 610,
+      "sha256": "5bde654cca034363499ebba65f2b4c34f0ca6c4e659d417ac114c13fc25bc464",
+      "fingerprint_sha256": "d419d4d63af716dff8db56f4d74105cf3a8a13798aa2c77f18d0524d81fcf120"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 682,
+      "sha256": "9053e36fa2db5f54fe3b7738bf102a25fdd912f42107c88279d27b69d14f0f35",
+      "fingerprint_sha256": "a7f61db9897880bd600895c2773c570ea6dc77ab84894bed8d67ac8d7c2385cc"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 612,
+      "sha256": "8a6ba860fc3c6c127549b487622724caf97667be356a648eaed0edd833266ca8",
+      "fingerprint_sha256": "3afd996d5c73d75aa8d69e5922b35fdac757de71552d91604d7a59084406ca67"
+    },
+    {
+      "file": "04 Darren Tate - [untitled].mp3",
+      "duration_seconds": 510,
+      "sha256": "a88c4d3cb2b409e6c2830930c1efdc8b61c41eba9698d5f354562fd0272e46a6",
+      "fingerprint_sha256": "2b8c9c4b4cdcdbd055f135a267582f3f13aaf64d4e6b22aaaaf1267c7bc4a0fb"
+    }
+  ],
+  "archived_at": "2027-01-02T03:38:16Z",
+  "metadata": {
+    "title": "In a Breeze",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 2415,
+    "duration_human": "00:40:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]",
+      "04 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y7at0wi4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/in-a-breeze_8d69689fc175"
+    }
+  }
+}
