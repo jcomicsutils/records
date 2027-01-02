@@ -1,0 +1,61 @@
+{
+  "id": "wild-flowers_4caee4d68844",
+  "fingerprint": "4caee4d68844b5f73595a969da096fb09dbd8a8e4eedaa1ffe2183831634b16b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Tom James Scott - Speaking to the Rose.flac",
+      "duration_seconds": 1149,
+      "sha256": "4f0b455d9afe34677a9622d44f26d2f91cf2a40d345b7f871aaacad2cb65a36d",
+      "fingerprint_sha256": "a282ae1c85212b0e7bbf4ef0eeb2c54f07ea1a33df2843faf6c83d8c54d9f391"
+    },
+    {
+      "file": "02 Andrew Chalk & Tom James Scott - Mayfly.flac",
+      "duration_seconds": 191,
+      "sha256": "1070cdfa4713a62ca7892a603f81ebbc06b9ed8251d74cdaecd1c917ff990a3d",
+      "fingerprint_sha256": "9fef8ae3a75145b54c180e70f9c045e80d36d5d9efb7a73218219d625a74d0f5"
+    },
+    {
+      "file": "03 Andrew Chalk & Tom James Scott - Hornbeam.flac",
+      "duration_seconds": 908,
+      "sha256": "c5f48e81d3e472ff2bb85b09ffea51f00dc354871cd154edbfec8b9740ee6ae2",
+      "fingerprint_sha256": "3659d05806fa1a64d18e61713fc67664813d060a5dac8ddc99499f7f9a450935"
+    },
+    {
+      "file": "04 Andrew Chalk & Tom James Scott - Illumine.flac",
+      "duration_seconds": 67,
+      "sha256": "3d3eb7febe86ffa7614eae12fe986f7bf385e018f565ea93603994d8b83d6c55",
+      "fingerprint_sha256": "1f572461d7dabc9e366eb7deb6374c464651bfb4a404e38939e085ccf36300e1"
+    }
+  ],
+  "archived_at": "2027-01-02T00:48:44Z",
+  "metadata": {
+    "title": "Wild Flowers",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Tom James Scott"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 2315,
+    "duration_human": "00:38:35",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Tom James Scott - Speaking to the Rose",
+      "02 Andrew Chalk & Tom James Scott - Mayfly",
+      "03 Andrew Chalk & Tom James Scott - Hornbeam",
+      "04 Andrew Chalk & Tom James Scott - Illumine"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ujpwwy2c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/wild-flowers_4caee4d68844"
+    }
+  }
+}
