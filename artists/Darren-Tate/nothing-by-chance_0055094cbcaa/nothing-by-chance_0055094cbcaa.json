@@ -1,0 +1,46 @@
+{
+  "id": "nothing-by-chance_0055094cbcaa",
+  "fingerprint": "0055094cbcaa6442a1f58f69bdc5d72a481198f03158e0afe2ac5a9379183e8f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Pool.mp3",
+      "duration_seconds": 1199,
+      "sha256": "c5f3c578654fa9997c79abe68bd52fd638e463bb47c6db81d8f20ff08212ebdf",
+      "fingerprint_sha256": "fb848518fbceb81c4336cc0496b87ed20e30e1b55246f4119ae93823bfd833bb"
+    },
+    {
+      "file": "02 Darren Tate - Rain During Summer.mp3",
+      "duration_seconds": 2548,
+      "sha256": "dea711ae17bd43254300a496988eb13d1fd4136c40fda54097fc8c5f4ddb3e43",
+      "fingerprint_sha256": "ba186e90c811a752b38345553954ce557ecab1f1e728230ba09c726d8371d609"
+    }
+  ],
+  "archived_at": "2027-01-02T03:56:46Z",
+  "metadata": {
+    "title": "Nothing by Chance",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3746,
+    "duration_human": "01:02:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Pool",
+      "02 Darren Tate - Rain During Summer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ivh3bmxz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nothing-by-chance_0055094cbcaa"
+    }
+  }
+}
