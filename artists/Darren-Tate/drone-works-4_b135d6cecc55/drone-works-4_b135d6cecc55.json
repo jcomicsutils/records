@@ -1,0 +1,39 @@
+{
+  "id": "drone-works-4_b135d6cecc55",
+  "fingerprint": "b135d6cecc55b629e08a52c86d2e50c95eb0153f959fe7491f314119262a5650",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1322,
+      "sha256": "fdc7ecd6c71bc5ea89b6d04dce27151c3db9c222e9f30c006e2a4c41b567bec4",
+      "fingerprint_sha256": "b135d6cecc55b629e08a52c86d2e50c95eb0153f959fe7491f314119262a5650"
+    }
+  ],
+  "archived_at": "2027-01-02T03:24:30Z",
+  "metadata": {
+    "title": "Drone Works #4",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1322,
+    "duration_human": "00:22:02",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/y7h046q8.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/drone-works-4_b135d6cecc55"
+    }
+  }
+}
