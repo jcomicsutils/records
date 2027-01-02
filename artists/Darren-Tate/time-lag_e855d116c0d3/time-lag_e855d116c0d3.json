@@ -1,0 +1,46 @@
+{
+  "id": "time-lag_e855d116c0d3",
+  "fingerprint": "e855d116c0d35bc0ab18556a10eb47728d92767ba473128fa07a65d015027306",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1543,
+      "sha256": "7943fc5066a2b1b9164c173c04cc786d0b063c4647de408989bc96cfd12e8270",
+      "fingerprint_sha256": "858774e0273c2660422f333e0451e8db4c344fb2cb47d512b72b3d5568dc4a15"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 166,
+      "sha256": "8332a02ffbe4bda11f89aa5ffc910118998724fc6b33363b33476298292e19d1",
+      "fingerprint_sha256": "9c07caa93993bba4d4fcd9b4cf1700edb915bef3df59c5a79389f5f763b5412a"
+    }
+  ],
+  "archived_at": "2027-01-02T04:18:17Z",
+  "metadata": {
+    "title": "Time Lag",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 1709,
+    "duration_human": "00:28:29",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ocl4rgiz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/time-lag_e855d116c0d3"
+    }
+  }
+}
