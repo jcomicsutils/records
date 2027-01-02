@@ -1,0 +1,40 @@
+{
+  "id": "the-discussion_354542b4731d",
+  "fingerprint": "354542b4731de914e5a3033ce77a9dac884dd0db3a4605b1a260143ea7da8431",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex The Hafler Trio - The Discussion.flac",
+      "duration_seconds": 1318,
+      "sha256": "3f37a070c8dd0eea2fe41f02974c23882dfb4304edc297a73df792e76a5977b5",
+      "fingerprint_sha256": "354542b4731de914e5a3033ce77a9dac884dd0db3a4605b1a260143ea7da8431"
+    }
+  ],
+  "archived_at": "2027-01-02T02:49:07Z",
+  "metadata": {
+    "title": "The Discussion",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex",
+      "The Hafler Trio"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1318,
+    "duration_human": "00:21:58",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex / The Hafler Trio - The Discussion"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e0qyvntz.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-discussion_354542b4731d"
+    }
+  }
+}
