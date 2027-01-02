@@ -1,0 +1,39 @@
+{
+  "id": "remains_6199b6670805",
+  "fingerprint": "6199b667080594390ef87d6a51ccb44e680448d21b87c25413d5e20563c23a82",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Remains.mp3",
+      "duration_seconds": 3378,
+      "sha256": "80cafe56a6479e2ca92e4fdd14f0821e9e143fa347d12b2dc430afbfeb5113d4",
+      "fingerprint_sha256": "6199b667080594390ef87d6a51ccb44e680448d21b87c25413d5e20563c23a82"
+    }
+  ],
+  "archived_at": "2027-01-02T04:14:42Z",
+  "metadata": {
+    "title": "Remains",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 3378,
+    "duration_human": "00:56:18",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Remains"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4h6jeesv.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/remains_6199b6670805"
+    }
+  }
+}
