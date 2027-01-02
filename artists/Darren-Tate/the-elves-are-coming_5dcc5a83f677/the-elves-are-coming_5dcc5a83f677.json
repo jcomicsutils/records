@@ -1,0 +1,46 @@
+{
+  "id": "the-elves-are-coming_5dcc5a83f677",
+  "fingerprint": "5dcc5a83f677ab3e690ba1c17aa32e8d15f1407c85b6104c68c6badb30625b37",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Chapter One.mp3",
+      "duration_seconds": 1765,
+      "sha256": "a0489a2e4a27d2ce21b59000093bbc098c6e67a875a4c7d3b38ab516b6c299d0",
+      "fingerprint_sha256": "0984724708c37ae0ed05c749317ca3c16f326bc5c4e6cc5a628a2371195a87ea"
+    },
+    {
+      "file": "02 Darren Tate - Chapter Two.mp3",
+      "duration_seconds": 692,
+      "sha256": "d37e457575de0ebcfb09ac8cbfc31902796955517af0db252ab0668d38cbbb20",
+      "fingerprint_sha256": "03d72f0b609c0d2d7ce4ea482f44822b55a6237a03899a564e8e2a7f88c8a423"
+    }
+  ],
+  "archived_at": "2027-01-02T04:12:04Z",
+  "metadata": {
+    "title": "The Elves Are Coming",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2456,
+    "duration_human": "00:40:56",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Chapter One",
+      "02 Darren Tate - Chapter Two"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/bk4xnqu6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-elves-are-coming_5dcc5a83f677"
+    }
+  }
+}
