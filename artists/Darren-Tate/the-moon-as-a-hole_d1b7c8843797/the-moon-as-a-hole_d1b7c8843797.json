@@ -1,0 +1,60 @@
+{
+  "id": "the-moon-as-a-hole_d1b7c8843797",
+  "fingerprint": "d1b7c8843797d577db8fee40f90e0e50318987603f7bb4492ec6d3f96d1a07f0",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1181,
+      "sha256": "d5f38fef05afc95d3bfd0d8f1d4b00a8a2ae61dcaf473b9d6fe58238b4beb661",
+      "fingerprint_sha256": "bd9ea0f5a75a4bde51e9046b2c584e69a27e55f00e01552ce7c8e991796625f9"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1113,
+      "sha256": "166724a719019fe18fc1849eba6fde2eec12055c45918e9c1ed67b88d9b38495",
+      "fingerprint_sha256": "148ce8c6d5df6314cf9cbf94483fc9ed84b1e73b527555e8c32d6f5c0c9bce28"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 449,
+      "sha256": "706d3a25ec6b96d1f81b1190a2691aa59f062ff74e024487e4cd034ca26ca829",
+      "fingerprint_sha256": "50006f5ae8797fad87a3816c3c60c1058da172b5b8adce05dceb5d041c9d4b2e"
+    },
+    {
+      "file": "04 Darren Tate - [untitled].mp3",
+      "duration_seconds": 714,
+      "sha256": "ae4382c5ffe342a30c4939f31eaf3c258af986a4674d940ea09c57ce7a4898b6",
+      "fingerprint_sha256": "02ba97649c5b3b47012387fe56cf06b78a4d539e6041528d96c5f245613eda0a"
+    }
+  ],
+  "archived_at": "2027-01-02T04:15:46Z",
+  "metadata": {
+    "title": "The Moon as a Hole",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2007",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 3456,
+    "duration_human": "00:57:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]",
+      "04 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7kjhn1u1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-moon-as-a-hole_d1b7c8843797"
+    }
+  }
+}
