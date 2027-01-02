@@ -1,0 +1,39 @@
+{
+  "id": "the-golden-road_15162d4c7745",
+  "fingerprint": "15162d4c7745bd233c39475169cac7ec0030e8b27491c8ea4a28683011ca7fdb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - The Golden Road.mp3",
+      "duration_seconds": 1985,
+      "sha256": "735f7df3b74ffee147d5b82c95032ea5e583cc5c71a6e93c139bbb74502c9f3d",
+      "fingerprint_sha256": "15162d4c7745bd233c39475169cac7ec0030e8b27491c8ea4a28683011ca7fdb"
+    }
+  ],
+  "archived_at": "2027-01-02T00:09:15Z",
+  "metadata": {
+    "title": "The Golden Road",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2022",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 1984,
+    "duration_human": "00:33:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Andrew Chalk - The Golden Road"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xcqerg1l.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-golden-road_15162d4c7745"
+    }
+  }
+}
