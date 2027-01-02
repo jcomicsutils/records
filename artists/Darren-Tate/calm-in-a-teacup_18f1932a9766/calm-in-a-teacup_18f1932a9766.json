@@ -1,0 +1,53 @@
+{
+  "id": "calm-in-a-teacup_18f1932a9766",
+  "fingerprint": "18f1932a976616f1d6779b83720d845b615a0b8ac3d8c222aead7df7f7fe0f42",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 2333,
+      "sha256": "28ecfe9878d2e115145f0a69fa091ba6117fb13e8136f40339a47a803eaec602",
+      "fingerprint_sha256": "5fc13a3cf1175fc9aafb88e8d5f7041b7e017fafdafcd6b6140b88a4bb53be7f"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 483,
+      "sha256": "030ea660ae43a536c8850a6788a54bb75bfda2ef47744cd2f562ee4b1f302903",
+      "fingerprint_sha256": "7957a72221f0475fbd42ea34465d0e2494416bc744aa08437eb07ab207a7c636"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1877,
+      "sha256": "027b198d2e74590eb9842caa37d6a45d6c8272b7f8e12acf917a32f2660e1d05",
+      "fingerprint_sha256": "3bf659de8366679b28d9cbd90875a1ef55afe3d76c607101dab4e47c8ba10b80"
+    }
+  ],
+  "archived_at": "2027-01-02T03:20:30Z",
+  "metadata": {
+    "title": "Calm in a Teacup",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 4693,
+    "duration_human": "01:18:13",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/fxroqlm5.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/calm-in-a-teacup_18f1932a9766"
+    }
+  }
+}
