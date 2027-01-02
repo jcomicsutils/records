@@ -592,6 +592,7 @@
 - [palest blue](palest-blue/palest-blue.md)
 - [Panicsville](Panicsville/Panicsville.md)
 - [Parish Sacred Cathouse](Parish-Sacred-Cathouse/Parish-Sacred-Cathouse.md)
+- [Paul Bradley](Paul-Bradley/Paul-Bradley.md)
 - [Peace & Freedom](Peace-&-Freedom/Peace-&-Freedom.md)
 - [Pedestrian Deposit](Pedestrian-Deposit/Pedestrian-Deposit.md)
 - [Pekko Kappi](Pekko-Kappi/Pekko-Kappi.md)

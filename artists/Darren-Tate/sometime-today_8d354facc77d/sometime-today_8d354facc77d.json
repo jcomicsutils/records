@@ -1,0 +1,40 @@
+{
+  "id": "sometime-today_8d354facc77d",
+  "fingerprint": "8d354facc77d5b82cbcf7f1634e157acff351354a35015f292836a815aae4314",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate & Paul Bradley - Sometime Today.mp3",
+      "duration_seconds": 2325,
+      "sha256": "917e30d2587b33b917e2beae6714c5653cd6a257920530a731eb665bbf83f935",
+      "fingerprint_sha256": "8d354facc77d5b82cbcf7f1634e157acff351354a35015f292836a815aae4314"
+    }
+  ],
+  "archived_at": "2027-01-02T04:06:29Z",
+  "metadata": {
+    "title": "Sometime Today",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate",
+      "Paul Bradley"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2324,
+    "duration_human": "00:38:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate & Paul Bradley - Sometime Today"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xik7zo92.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/sometime-today_8d354facc77d"
+    }
+  }
+}
