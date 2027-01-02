@@ -1,0 +1,40 @@
+{
+  "id": "an-answer_7de5bed221ed",
+  "fingerprint": "7de5bed221edbf239259ed1a50021f851c8972f42b295a049f724d843d561399",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex The Hafler Trio - An Answer.flac",
+      "duration_seconds": 3600,
+      "sha256": "e67635e7ad43697f0d23f00c01a759f75d15b192a0eebf5028d5719d775a0c98",
+      "fingerprint_sha256": "7de5bed221edbf239259ed1a50021f851c8972f42b295a049f724d843d561399"
+    }
+  ],
+  "archived_at": "2027-01-02T02:31:29Z",
+  "metadata": {
+    "title": "An Answer",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex",
+      "The Hafler Trio"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 3600,
+    "duration_human": "01:00:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex / The Hafler Trio - An Answer"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/gxlldd1p.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/an-answer_7de5bed221ed"
+    }
+  }
+}
