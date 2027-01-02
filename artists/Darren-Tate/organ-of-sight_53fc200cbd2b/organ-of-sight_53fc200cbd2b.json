@@ -1,0 +1,53 @@
+{
+  "id": "organ-of-sight_53fc200cbd2b",
+  "fingerprint": "53fc200cbd2b59867ee7adfb6aad139ce2ac2f817e78c48ced9fcb5e62b7fb3e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 418,
+      "sha256": "c61e7cba271d583f8ddc77a9c1ffdd730f62aa3603c0c430b579a666fda9b1da",
+      "fingerprint_sha256": "8b52b6f19569f1d0e891eb7e9f9d23717c47967846551dc8a12a948407c38d6c"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].MP3",
+      "duration_seconds": 1968,
+      "sha256": "e074b33c46a21a0c724470156d5fa666a65a1b81d0a1177f8440228db9e60cde",
+      "fingerprint_sha256": "043b350d84fc373a5a0faf85a58a56903ff690a1b499771817c6e28320a4a583"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 719,
+      "sha256": "d1de100d8ceedbbdf6ef9b26f36e35d17e93fe44c77ccbaacf3b389636d7bf2d",
+      "fingerprint_sha256": "c427094c30d2eb72fb568fdbdf7f69a3f6882a105e6f2949debb541f683e5adb"
+    }
+  ],
+  "archived_at": "2027-01-02T03:59:58Z",
+  "metadata": {
+    "title": "Organ of Sight",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 3105,
+    "duration_human": "00:51:45",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qbh9i1b6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/organ-of-sight_53fc200cbd2b"
+    }
+  }
+}

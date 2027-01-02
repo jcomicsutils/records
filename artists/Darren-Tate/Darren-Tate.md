@@ -3,6 +3,7 @@
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
 | [Age & Transformation](age-transformation_0d2af6515634/age-transformation_0d2af6515634.md) |  | MP3 | 01:01:02 | [Pomf](https://pomf2.lain.la/f/ztyw3f6b.tar) [IA](https://archive.org/details/age-transformation_0d2af6515634) |
+| [Organ of Sight](organ-of-sight_53fc200cbd2b/organ-of-sight_53fc200cbd2b.md) |  | MP3 | 00:51:45 | [Pomf](https://pomf2.lain.la/f/qbh9i1b6.tar) [IA](https://archive.org/details/organ-of-sight_53fc200cbd2b) |
 | [Nothing by Chance](nothing-by-chance_0055094cbcaa/nothing-by-chance_0055094cbcaa.md) | 2003 | MP3 | 01:02:26 | [Pomf](https://pomf2.lain.la/f/ivh3bmxz.tar) [IA](https://archive.org/details/nothing-by-chance_0055094cbcaa) |
 | [Nonsense for the Cat](nonsense-for-the-cat_38698c388f8c/nonsense-for-the-cat_38698c388f8c.md) | 2003 | MP3 | 00:45:59 | [Pomf](https://pomf2.lain.la/f/m1m548k2.tar) [IA](https://archive.org/details/nonsense-for-the-cat_38698c388f8c) |
 | [Drone Works #4](drone-works-4_b135d6cecc55/drone-works-4_b135d6cecc55.md) | 2004 | MP3 | 00:22:02 | [Pomf](https://pomf2.lain.la/f/y7h046q8.tar) [IA](https://archive.org/details/drone-works-4_b135d6cecc55) |
