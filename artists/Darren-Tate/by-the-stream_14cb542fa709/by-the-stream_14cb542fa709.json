@@ -1,0 +1,46 @@
+{
+  "id": "by-the-stream_14cb542fa709",
+  "fingerprint": "14cb542fa7097ce1ce34a378b5457f94f9057107e2f6945f6433b51d753696a9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Light Water.mp3",
+      "duration_seconds": 1185,
+      "sha256": "21cf7f0997fcf3a8b1b9bb8cfbb6f295805ddd6fd424f3fa1b0b1f8c1f4d0eea",
+      "fingerprint_sha256": "3d6bd7ace7e5840417aee36b24df1125099cb1afac2dfe3c35845487fceb81a3"
+    },
+    {
+      "file": "02 Darren Tate - Dark Water.mp3",
+      "duration_seconds": 1021,
+      "sha256": "a61fcf947f023a64c88ab5284cb757c32728ca94ea58b711fc43ea0110bcf7b4",
+      "fingerprint_sha256": "fa77c65d3b9f740a43813c647a23a8cd2d13edb851169ee55c3e2678d9167eac"
+    }
+  ],
+  "archived_at": "2027-01-02T03:18:33Z",
+  "metadata": {
+    "title": "By the Stream",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2004",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2206,
+    "duration_human": "00:36:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Light Water",
+      "02 Darren Tate - Dark Water"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r3ls4h1w.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/by-the-stream_14cb542fa709"
+    }
+  }
+}
