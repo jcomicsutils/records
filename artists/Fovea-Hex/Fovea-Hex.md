@@ -6,4 +6,5 @@
 | [Allure](allure_eeaf1f104ac2/allure_eeaf1f104ac2.md) | 2007 | FLAC | 00:25:23 | [Pomf](https://pomf2.lain.la/f/3mmgnxgw.tar) [IA](https://archive.org/details/allure_eeaf1f104ac2) |
 | [An Answer *(with The Hafler Trio)*](an-answer_7de5bed221ed/an-answer_7de5bed221ed.md) | 2007 | FLAC | 01:00:00 | [Pomf](https://pomf2.lain.la/f/gxlldd1p.tar) [IA](https://archive.org/details/an-answer_7de5bed221ed) |
 | [Gone Every Evening *(with Andrew Liles)*](gone-every-evening_ea05c01c19cb/gone-every-evening_ea05c01c19cb.md) | 2008 | FLAC | 00:08:00 | [Pomf](https://pomf2.lain.la/f/zaxc2dot.tar) [IA](https://archive.org/details/gone-every-evening_ea05c01c19cb) |
+| [Here Is Where We Used to Sing](here-is-where-we-used-to-sing_caa847fee54f/here-is-where-we-used-to-sing_caa847fee54f.md) | 2011 | FLAC | 01:11:00 | [Pomf](https://pomf2.lain.la/f/z4f76l01.tar) [IA](https://archive.org/details/here-is-where-we-used-to-sing_caa847fee54f) |
 | [Hail Hope!](hail-hope_6e9a2d00b97d/hail-hope_6e9a2d00b97d.md) | 2012 | MP3 | 00:08:36 | [Pomf](https://pomf2.lain.la/f/u3xfkm19.tar) [IA](https://archive.org/details/hail-hope_6e9a2d00b97d) |

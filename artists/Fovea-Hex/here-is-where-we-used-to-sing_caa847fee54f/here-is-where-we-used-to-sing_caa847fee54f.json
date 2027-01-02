@@ -1,0 +1,130 @@
+{
+  "id": "here-is-where-we-used-to-sing_caa847fee54f",
+  "fingerprint": "caa847fee54f87a6e46e667b11f21d9142e7630caba86666af5c727c57cbdc86",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "1-01 Fovea Hex - Far From Here.flac",
+      "duration_seconds": 241,
+      "sha256": "aac8605a9420aece50a1aaacd97bcd6122599dc650497bb61a7de2a0442a42d3",
+      "fingerprint_sha256": "53ac408ab24aef3a0f37acd87ed00489f5ca81122697682fd06d4a8fd8ac884d"
+    },
+    {
+      "file": "1-02 Fovea Hex - Play Another.flac",
+      "duration_seconds": 263,
+      "sha256": "38103135950edd89e0a5d62332397d456aa4e4b2993a00a427e43714471a7f73",
+      "fingerprint_sha256": "3cb36158256e1d8eddca8686d97ba44d7d44c8c4dd470d564496868ba502bb70"
+    },
+    {
+      "file": "1-03 Fovea Hex - Falling Things (Where Does a Girl Begin).flac",
+      "duration_seconds": 315,
+      "sha256": "5ca8d6478296aaf446211a8cf0f0bcf4f81da523c8b6bfd3e4b2d7e27c4728c4",
+      "fingerprint_sha256": "a41cf909f41c405fe3ab1020ae11df1046f350af7e6c7ae48b59eecd98aa9727"
+    },
+    {
+      "file": "1-04 Fovea Hex - Every Evening.flac",
+      "duration_seconds": 241,
+      "sha256": "ede8e944f52069707b41a3d1ecc37aad9838c8606f0c3a38d3934eca9ce2d229",
+      "fingerprint_sha256": "f9ff3d058d51aff4932d2a2deeb51970935941925072b754a832d33b6f92f05a"
+    },
+    {
+      "file": "1-05 Fovea Hex - Brisance, My Baby.flac",
+      "duration_seconds": 127,
+      "sha256": "464af4ebacad7dccd961878137a3be5cb6bfa72490852c357ef42da2e66f8d42",
+      "fingerprint_sha256": "799697d36839a990f8d11d869976a6bb90c6cdeeea09cb98b63eb5e836564fd4"
+    },
+    {
+      "file": "1-06 Fovea Hex - A Hymn to Sulphur.flac",
+      "duration_seconds": 365,
+      "sha256": "9b4a866646468c475639ac95fb1f456fb824e1f410ce51e03d553d76a690a7e4",
+      "fingerprint_sha256": "a6bf42617db01b22d4a03521fd7f20a18bb54f6b73179e63b834f276cce92f53"
+    },
+    {
+      "file": "1-07 Fovea Hex - Love for the Uncertain.flac",
+      "duration_seconds": 141,
+      "sha256": "aaef4c94f8cda2ad3118adb270f207c86364a0434ae4f403179a156f999e15eb",
+      "fingerprint_sha256": "6b721aee86461281723b3cc1a78662f38455c104a8ff45577af78af5d0b0dfc9"
+    },
+    {
+      "file": "1-08 Fovea Hex - Jewelled Eyes.flac",
+      "duration_seconds": 120,
+      "sha256": "78a035ee14f9fc4263a65367643929fc8a6ffc59d7ed747e5b84dcec0bb98093",
+      "fingerprint_sha256": "b3ce5357c74603d95ee2ccda7a5cff3bf1bc81758e860feb763f772cae331b0d"
+    },
+    {
+      "file": "1-09 Fovea Hex - The Diamonds.flac",
+      "duration_seconds": 207,
+      "sha256": "bf62ae311ab90d9e4bf6e9dbedf14847ea627673f6ab37b4a81a2c076e9d12a0",
+      "fingerprint_sha256": "7aef59d611a4617b391e3ccc229e36af52d7804e02ae47ec013dfdf64330793f"
+    },
+    {
+      "file": "1-10 Fovea Hex - Celandine.flac",
+      "duration_seconds": 103,
+      "sha256": "4dbcdd3dfbd550414969a07cb55c16c1b6a5dbfc348abc046b266679a83c2bb5",
+      "fingerprint_sha256": "309d6292501c1cb2251898c1965ee9ad335f56d85d9cc57b0e730362d6d6ce15"
+    },
+    {
+      "file": "1-11 Fovea Hex - Still Unseen.flac",
+      "duration_seconds": 249,
+      "sha256": "36268e818c45edfac3dee6b73bf56bd8ecceb809f1e388d872f2c1939766e676",
+      "fingerprint_sha256": "a1f8c3ec13de6d5e004d388a70fa48fd60b3e7a3e73def19951ba1183c0ac27c"
+    },
+    {
+      "file": "2-01 Fovea Hex - Fall Calling.flac",
+      "duration_seconds": 538,
+      "sha256": "4e6014bbbaa752c1908af3c61318bef09e5f234405d1f2575ef63f74a76be7db",
+      "fingerprint_sha256": "16ac895db3909d3529f5140d934fa4c5b839c3650dec29c18242c0121ce240d3"
+    },
+    {
+      "file": "2-02 Fovea Hex - Cup of Joy.flac",
+      "duration_seconds": 800,
+      "sha256": "fc3dba5421bef1e33c52c4e12d6c65cdbc6e6a2930b9f2ee6f6a72cf7aee2b04",
+      "fingerprint_sha256": "5bad1fe520bd488c03c7d1fd5a6b5b19d98e8ddca1fdd4678e0970e5e71f2231"
+    },
+    {
+      "file": "2-03 Fovea Hex - Glaze.flac",
+      "duration_seconds": 550,
+      "sha256": "99cf2338410450566cde45f2d1a1c4f9a81b62c46b171613d7973edd9b3228f0",
+      "fingerprint_sha256": "06df9516ca1e44aceac8af3d3e1845a57564915a81f79a20a6bb7f397557af21"
+    }
+  ],
+  "archived_at": "2027-01-02T02:42:06Z",
+  "metadata": {
+    "title": "Here Is Where We Used to Sing",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 14,
+    "duration_seconds": 4260,
+    "duration_human": "01:11:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "1-01 Fovea Hex - Far From Here",
+      "1-02 Fovea Hex - Play Another",
+      "1-03 Fovea Hex - Falling Things (Where Does a Girl Begin?)",
+      "1-04 Fovea Hex - Every Evening",
+      "1-05 Fovea Hex - Brisance, My Baby",
+      "1-06 Fovea Hex - A Hymn to Sulphur",
+      "1-07 Fovea Hex - Love for the Uncertain",
+      "1-08 Fovea Hex - Jewelled Eyes",
+      "1-09 Fovea Hex - The Diamonds",
+      "1-10 Fovea Hex - Celandine",
+      "1-11 Fovea Hex - Still Unseen",
+      "2-01 Fovea Hex - Fall Calling",
+      "2-02 Fovea Hex - Cup of Joy",
+      "2-03 Fovea Hex - Glaze"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/z4f76l01.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/here-is-where-we-used-to-sing_caa847fee54f"
+    }
+  }
+}
