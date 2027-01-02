@@ -14,4 +14,5 @@
 | [Hail Hope!](hail-hope_6e9a2d00b97d/hail-hope_6e9a2d00b97d.md) | 2012 | MP3 | 00:08:36 | [Pomf](https://pomf2.lain.la/f/u3xfkm19.tar) [IA](https://archive.org/details/hail-hope_6e9a2d00b97d) |
 | [The Salt Garden I](the-salt-garden-i_eec7be8f1a4e/the-salt-garden-i_eec7be8f1a4e.md) | 2016 | FLAC | 00:20:28 | [Pomf](https://pomf2.lain.la/f/tpdt65qe.tar) [IA](https://archive.org/details/the-salt-garden-i_eec7be8f1a4e) |
 | [The Salt Garden II](the-salt-garden-ii_81c8021a8ee9/the-salt-garden-ii_81c8021a8ee9.md) | 2017 | FLAC | 00:20:18 | [Pomf](https://pomf2.lain.la/f/6rqvfg9g.tar) [IA](https://archive.org/details/the-salt-garden-ii_81c8021a8ee9) |
+| [The Salt Garden III](the-salt-garden-iii_5fb2998b70a2/the-salt-garden-iii_5fb2998b70a2.md) | 2019 | FLAC | 00:21:40 | [Pomf](https://pomf2.lain.la/f/pn3z52uo.tar) [IA](https://archive.org/details/the-salt-garden-iii_5fb2998b70a2) |
 | [The Salt Garden \(Landscaped\)](the-salt-garden-landscaped_09d5c6be8161/the-salt-garden-landscaped_09d5c6be8161.md) | 2021 | FLAC | 00:44:26 | [Pomf](https://pomf2.lain.la/f/juyv27b6.tar) [IA](https://archive.org/details/the-salt-garden-landscaped_09d5c6be8161) |

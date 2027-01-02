@@ -1,0 +1,60 @@
+{
+  "id": "the-salt-garden-iii_5fb2998b70a2",
+  "fingerprint": "5fb2998b70a22810628b698e3920fc879e749640144251c949405fd8528339d9",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - The Lands Alight.flac",
+      "duration_seconds": 392,
+      "sha256": "b1c67ffdd093e453114701699d69aa1abd7118b815e7dcbd92f64c3d1d9fce34",
+      "fingerprint_sha256": "530ce4d6f4ba075dbe0613969d6870030ba405ee7d2404ce4527ad5bbc171a68"
+    },
+    {
+      "file": "02 Fovea Hex - Trisamma.flac",
+      "duration_seconds": 236,
+      "sha256": "91d0f4d74f37ec93477345203b34ddd2a8b6dae9b0b33581c5214f0852d8f8bb",
+      "fingerprint_sha256": "435f34de1621ca57fbcce5f56b2127273386f72e7f8dff35aeb8a9e5f680b405"
+    },
+    {
+      "file": "03 Fovea Hex - A Million Fires.flac",
+      "duration_seconds": 340,
+      "sha256": "8170761602a2ec62ec7cd7fcd46300c924013de64d1cfa1cf2430fc5d4a12106",
+      "fingerprint_sha256": "f93033c969fb6236ba5f109f7499ec5f4b9a38ad95d65e4997db7eb7a3a6589d"
+    },
+    {
+      "file": "04 Fovea Hex - The Given Heat.flac",
+      "duration_seconds": 332,
+      "sha256": "cd8fa93960f74cf67aa36b06268c5888c5f70dd3678a2c6b6eb5496ba787c038",
+      "fingerprint_sha256": "98f8e5a39aec693120015a37ca358b4cc12b090290d0df622313f09c077ffcb7"
+    }
+  ],
+  "archived_at": "2027-01-02T03:03:45Z",
+  "metadata": {
+    "title": "The Salt Garden III",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2019",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1300,
+    "duration_human": "00:21:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "24-bit",
+    "tracklist": [
+      "01 Fovea Hex - The Lands Alight",
+      "02 Fovea Hex - Trisamma",
+      "03 Fovea Hex - A Million Fires",
+      "04 Fovea Hex - The Given Heat"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pn3z52uo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-salt-garden-iii_5fb2998b70a2"
+    }
+  }
+}
