@@ -1,0 +1,46 @@
+{
+  "id": "bian-beishikipeifen_d625f0eeaa00",
+  "fingerprint": "d625f0eeaa0012c0f241009dec5051dd35fced235e198e952caf418f37cb174f",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - 彼岸.flac",
+      "duration_seconds": 1110,
+      "sha256": "c515c7431046e777234cafced12f8cb5976d47d6cb2cfc38d4a21fed70f5eb0f",
+      "fingerprint_sha256": "ebc506cbf29fbcc84561e0492338b38db2ed3024fe17de273e029032a0656d7d"
+    },
+    {
+      "file": "02 Andrew Chalk - 悲しき配分.flac",
+      "duration_seconds": 1077,
+      "sha256": "2486a81b51e878bcb1cfd98fe8bde0c8d7f5b3a499ea5a7997749449091b75c4",
+      "fingerprint_sha256": "adf394fb6c1fa90c811eaad5092a94c083c67df99fb8ce20827d6aea2d10e3dd"
+    }
+  ],
+  "archived_at": "2027-01-02T01:33:39Z",
+  "metadata": {
+    "title": "彼岸 / 悲しき配分",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2016",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2186,
+    "duration_human": "00:36:26",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - 彼岸",
+      "02 Andrew Chalk - 悲しき配分"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/tuvh6z4z.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/bian-beishikipeifen_d625f0eeaa00"
+    }
+  }
+}
