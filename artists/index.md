@@ -619,6 +619,8 @@
 - [Rabit](Rabit/Rabit.md)
 - [Radio Selena](Radio-Selena/Radio-Selena.md)
 - [Raketkanon](Raketkanon/Raketkanon.md)
+- [Ralf Wehowsky](Ralf-Wehowsky/Ralf-Wehowsky.md)
+- [Ralf Wehowsky & Eric Lanzillotta](Ralf-Wehowsky-&-Eric-Lanzillotta/Ralf-Wehowsky-&-Eric-Lanzillotta.md)
 - [Rave Exorcist](Rave-Exorcist/Rave-Exorcist.md)
 - [Raw Sun Of Endless Dust Valley](Raw-Sun-Of-Endless-Dust-Valley/Raw-Sun-Of-Endless-Dust-Valley.md)
 - [RDKPL](RDKPL/RDKPL.md)

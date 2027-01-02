@@ -6,6 +6,7 @@
 | [Harvest](harvest_1798844307/harvest_1798844307.md) | 1988 | MP3 | 00:18:39 | [Pomf](https://pomf2.lain.la/f/cx7wx7xd.tar) [IA](https://archive.org/details/harvest_1798844307) |
 | [Tahta Tarla *(with Giancarlo Toniutti)*](tahta-tarla_878d0ca80173/tahta-tarla_878d0ca80173.md) | 1993 | FLAC | 00:44:34 | [Pomf](https://pomf2.lain.la/f/pfd5qs7y.tar) [IA](https://archive.org/details/tahta-tarla_878d0ca80173) |
 | [East of the Sun](east-of-the-sun_5ce7d3adab60/east-of-the-sun_5ce7d3adab60.md) | 1997 | FLAC | 01:02:55 | [Pomf](https://pomf2.lain.la/f/z8w89aft.tar) [IA](https://archive.org/details/east-of-the-sun_5ce7d3adab60) |
+| [Yang-Tul *(with Ralf Wehowsky, Ralf Wehowsky & Eric Lanzillotta)*](yang-tul_af05b20cf3a9/yang-tul_af05b20cf3a9.md) | 1998 | FLAC | 00:39:44 | [Pomf](https://pomf2.lain.la/f/r0fa96x6.tar) [IA](https://archive.org/details/yang-tul_af05b20cf3a9) |
 | [Sumac *(with Jonathan Coleclough)*](sumac_0f6b5aa75c05/sumac_0f6b5aa75c05.md) | 1999 | FLAC | 01:11:06 | [Pomf](https://pomf2.lain.la/f/utirp3em.tar) [IA](https://archive.org/details/sumac_0f6b5aa75c05) |
 | [Crescent](crescent_b17774e38988/crescent_b17774e38988.md) | 2000 | FLAC | 00:44:20 | [Pomf](https://pomf2.lain.la/f/68nc73e5.tar) [IA](https://archive.org/details/crescent_b17774e38988) |
 | [Cassia Fistula *(with Christoph Heemann)*](cassia-fistula_4cafa90ec00f/cassia-fistula_4cafa90ec00f.md) | 2002 | MP3 | 00:06:49 | [Pomf](https://pomf2.lain.la/f/p8300ehy.tar) [IA](https://archive.org/details/cassia-fistula_4cafa90ec00f) |

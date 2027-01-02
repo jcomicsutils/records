@@ -1,0 +1,48 @@
+{
+  "id": "yang-tul_af05b20cf3a9",
+  "fingerprint": "af05b20cf3a9462e2310a450e71bc5c4c31c7fc418fc5e3120ad6afadb2e004d",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Ralf Wehowsky - Wycha.flac",
+      "duration_seconds": 1300,
+      "sha256": "0bed4b792c051356d810c55f9da67e2783fe71c5b9eff1ab1d4f323a2d7c8041",
+      "fingerprint_sha256": "562f4f312ec03ff21b16ca9db0268fa9d8ba840d9823565cf67643b46044fa48"
+    },
+    {
+      "file": "02 Andrew Chalk, Ralf Wehowsky & Eric Lanzillotta - Chalawy.flac",
+      "duration_seconds": 1085,
+      "sha256": "17f058dba6830d1fd27682c111f91ee46482f457aa4d9dc923315ac1878bcd99",
+      "fingerprint_sha256": "f877a0e39f94831288468997c052797f21aeffba9ae463b2988834bd4ba4fb27"
+    }
+  ],
+  "archived_at": "2027-01-02T00:52:17Z",
+  "metadata": {
+    "title": "Yang-Tul",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Ralf Wehowsky",
+      "Ralf Wehowsky & Eric Lanzillotta"
+    ],
+    "year": "1998",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2384,
+    "duration_human": "00:39:44",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Ralf Wehowsky - Wycha",
+      "02 Andrew Chalk, Ralf Wehowsky & Eric Lanzillotta - Chalawy"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/r0fa96x6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/yang-tul_af05b20cf3a9"
+    }
+  }
+}
