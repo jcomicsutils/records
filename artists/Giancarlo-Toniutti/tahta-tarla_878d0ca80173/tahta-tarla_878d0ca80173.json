@@ -1,0 +1,47 @@
+{
+  "id": "tahta-tarla_878d0ca80173",
+  "fingerprint": "878d0ca80173cef6822d03f623447a97e230a2e0d39576dc3b38a87feabe23bc",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Giancarlo Toniutti & Andrew Chalk - Tienalauami.flac",
+      "duration_seconds": 1475,
+      "sha256": "a0d4bab3ea212c01760e42cd65bc0122d5f96cea0759407633549768062aa04e",
+      "fingerprint_sha256": "50ab7527ba56f48b86ff9ca221d761c018bdaafc9eb0cc143299ad95555a34b8"
+    },
+    {
+      "file": "02 Giancarlo Toniutti & Andrew Chalk - Warkswood.flac",
+      "duration_seconds": 1199,
+      "sha256": "afe76f0a83c382eba729443e920842fd6c4d9faba0934d94ef349fad89916a22",
+      "fingerprint_sha256": "8dd8402dab111bb5d13200d2f1dcfba39fe2427c59c3b2f2098a903adb0e6c4e"
+    }
+  ],
+  "archived_at": "2027-01-02T00:47:18Z",
+  "metadata": {
+    "title": "Tahta Tarla",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Giancarlo Toniutti"
+    ],
+    "year": "1993",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2674,
+    "duration_human": "00:44:34",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Giancarlo Toniutti & Andrew Chalk - Tienalauami",
+      "02 Giancarlo Toniutti & Andrew Chalk - Warkswood"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pfd5qs7y.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/tahta-tarla_878d0ca80173"
+    }
+  }
+}
