@@ -1,0 +1,53 @@
+{
+  "id": "huge_434dcfaec949",
+  "fingerprint": "434dcfaec9493246b50963804dc0ad7cb7c07f82807c45400cef0ebb76c23c03",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - Huge (The Joy of Trouble).flac",
+      "duration_seconds": 420,
+      "sha256": "d3a4234d8d216c5595e8285b084c3512d90230cd2ae8651bd770b8d9f5df19bd",
+      "fingerprint_sha256": "39bb28ab59eaf72b9d05e3b2983f5594591a70e17499e3d67ce18b3d8e71e626"
+    },
+    {
+      "file": "02 Fovea Hex - A Song for Magda.flac",
+      "duration_seconds": 270,
+      "sha256": "aab02082c840a7051c70dbf6283ae77e70b29a782038ca3605d02fa1c48373d7",
+      "fingerprint_sha256": "26de9c48a31d64ca5695930ff93dbe9eb7095d80087b19bb89eb00a7d15dd79d"
+    },
+    {
+      "file": "03 Fovea Hex - While You're Away.flac",
+      "duration_seconds": 469,
+      "sha256": "d691cba96cebd6ec1250e35232b0150871053919fe784d948d7cda1d5277d9c5",
+      "fingerprint_sha256": "53baddf56e0087edd7067ed88418f791341a1ab46b7d163b77aed50988b3ab23"
+    }
+  ],
+  "archived_at": "2027-01-02T02:46:03Z",
+  "metadata": {
+    "title": "Huge",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2006",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1159,
+    "duration_human": "00:19:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - Huge (The Joy of Trouble)",
+      "02 Fovea Hex - A Song for Magda",
+      "03 Fovea Hex - While You're Away"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/b3q7ao0k.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/huge_434dcfaec949"
+    }
+  }
+}
