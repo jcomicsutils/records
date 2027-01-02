@@ -1,0 +1,53 @@
+{
+  "id": "allure_eeaf1f104ac2",
+  "fingerprint": "eeaf1f104ac257091512bbd2fef42b7b100b83ba63234c65b25336697088729e",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - Allure.flac",
+      "duration_seconds": 654,
+      "sha256": "8653ceac45679cd05ad1b78340e7e641ff611b61638a2b765912e2572cf0351a",
+      "fingerprint_sha256": "83bb33d0e90ae64190908ccb3c1d2bf9c0fc7670a05fcbaccc763008dcac06bd"
+    },
+    {
+      "file": "02 Fovea Hex - Long Distance.flac",
+      "duration_seconds": 463,
+      "sha256": "fe79306316fc0506c48e0ad047d60ecff94ed424909061ee6fe37af330a242c7",
+      "fingerprint_sha256": "847075e671af79182c17a827e5e34efe27078ee5ba4dff5f67fbab13b8f689c0"
+    },
+    {
+      "file": "03 Fovea Hex - Neither Speak Nor Remain Silent.flac",
+      "duration_seconds": 407,
+      "sha256": "bfbb5dfaa379e32717e09e571611674817782b284e5bf497041deb1a2df1747b",
+      "fingerprint_sha256": "f4dfc554fdff552e0d8cda7bd718c36ae449b0f9cd05a3b174989417d23514ab"
+    }
+  ],
+  "archived_at": "2027-01-02T02:28:56Z",
+  "metadata": {
+    "title": "Allure",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1523,
+    "duration_human": "00:25:23",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - Allure",
+      "02 Fovea Hex - Long Distance",
+      "03 Fovea Hex - Neither Speak Nor Remain Silent"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/3mmgnxgw.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/allure_eeaf1f104ac2"
+    }
+  }
+}
