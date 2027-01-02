@@ -1,0 +1,82 @@
+{
+  "id": "tsilla_196047d01afb",
+  "fingerprint": "196047d01afb281c853ceaf95130c6f5d8826a865531d25eb6cd58e9bca04cf1",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Jean-Nöel Rebilly & Andrew Chalk - Pliskiné.flac",
+      "duration_seconds": 324,
+      "sha256": "42b838a30c09619fe7da2f277b051dbf10d495f377c83825179a345c7abf614e",
+      "fingerprint_sha256": "a8672e7cae8f0ece73bd79c047457ac715a49d633fc600bc31026245d7153a4b"
+    },
+    {
+      "file": "02 Jean-Nöel Rebilly & Andrew Chalk - Visages d'espagne.flac",
+      "duration_seconds": 159,
+      "sha256": "909467cc785c98e10c071b0eb189922d273c1b45371a08a8e98bea3fc77531d3",
+      "fingerprint_sha256": "b6d3b90dca0a2f25b093d624bc0fe235bd87e0187d69bc38788e8b3f86994035"
+    },
+    {
+      "file": "03 Jean-Nöel Rebilly & Andrew Chalk - Hauteville.flac",
+      "duration_seconds": 411,
+      "sha256": "5896e714d9133fe61f00951f36052b5301d6fb0d82c271c4bb537f24a7cf7245",
+      "fingerprint_sha256": "fefd907fa6c3ec9c71b66b27bcc87247be7efeb0ab18a3240ffbf2ac3c066d19"
+    },
+    {
+      "file": "04 Jean-Nöel Rebilly & Andrew Chalk - Cf deux.flac",
+      "duration_seconds": 248,
+      "sha256": "cc706dba713c8d8727d756fa50db7bdbcc3b7564bca63872a463ec79dcbc7c76",
+      "fingerprint_sha256": "905808b86dd88a5005a1ea4406b3ea4846bfd2027279e5648e1c23d4174580d0"
+    },
+    {
+      "file": "05 Jean-Nöel Rebilly & Andrew Chalk - L'exil des roches.flac",
+      "duration_seconds": 105,
+      "sha256": "189d35fcde305114a6156e1e37559a995cc219753701b7dd7854744611f5aee3",
+      "fingerprint_sha256": "d6c8c0cb278a6b514a2369bc693bbbbf1c66fb0c2cc392284db55f7b64a8f4ad"
+    },
+    {
+      "file": "06 Jean-Nöel Rebilly & Andrew Chalk - L'embouchure du temps.flac",
+      "duration_seconds": 544,
+      "sha256": "1c22e3689ab0460bd7fc52d0c5e7f145e36176b7f9bcb447cd29055b8dd64c02",
+      "fingerprint_sha256": "659fad96c4339db3f4c993c90341c73b034763ace961b9db3c3af5b9d9c90b4a"
+    },
+    {
+      "file": "07 Jean-Nöel Rebilly & Andrew Chalk - Retour à kibarty.flac",
+      "duration_seconds": 407,
+      "sha256": "cee7cf1f14cd2b5c128581287e27c8c390e887841e625aadde61321b2f075e8e",
+      "fingerprint_sha256": "036efa253ee3f4c857c79a029f9f7df93ab1bee59873eebcd8ed9b15571a0d30"
+    }
+  ],
+  "archived_at": "2027-01-02T00:39:20Z",
+  "metadata": {
+    "title": "Tsilla",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Jean-Nöel Rebilly"
+    ],
+    "year": "2023",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2197,
+    "duration_human": "00:36:37",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Jean-Nöel Rebilly & Andrew Chalk - Pliskiné",
+      "02 Jean-Nöel Rebilly & Andrew Chalk - Visages d'espagne",
+      "03 Jean-Nöel Rebilly & Andrew Chalk - Hauteville",
+      "04 Jean-Nöel Rebilly & Andrew Chalk - Cf deux",
+      "05 Jean-Nöel Rebilly & Andrew Chalk - L'exil des roches",
+      "06 Jean-Nöel Rebilly & Andrew Chalk - L'embouchure du temps",
+      "07 Jean-Nöel Rebilly & Andrew Chalk - Retour à kibarty"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ugi9i039.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/tsilla_196047d01afb"
+    }
+  }
+}
