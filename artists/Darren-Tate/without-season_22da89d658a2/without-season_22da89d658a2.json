@@ -1,0 +1,68 @@
+{
+  "id": "without-season_22da89d658a2",
+  "fingerprint": "22da89d658a2c4239ec3e8726983a2ede99bb9cb6ff50a92f0b5a9198b7beefb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate & Andrew Liles - Part I.mp3",
+      "duration_seconds": 894,
+      "sha256": "a9814cef45428520a145ec9bd25b208af655f4a201f00f1a4a0fe07e778a5647",
+      "fingerprint_sha256": "053032845c85d28000ae540e1976e3aa9b7520c7b574849f5bd58ee5c2be681e"
+    },
+    {
+      "file": "02 Darren Tate & Andrew Liles - Part II.mp3",
+      "duration_seconds": 317,
+      "sha256": "e03c68c2c709b71c98c64c443c95d206643e066a856498b2035a5ca8f2447ab4",
+      "fingerprint_sha256": "edacfa36c10a0d13abce5a8259c76949dea548534659f261fa1908cdcfecfc7a"
+    },
+    {
+      "file": "03 Darren Tate & Andrew Liles - Part III.mp3",
+      "duration_seconds": 536,
+      "sha256": "40530c7c126bea6466e231ad64a489ddfa3d4f821d7067d75e87b6cd9cf3dd43",
+      "fingerprint_sha256": "03ef9cec0540aef79114a8cd65f9102b1ed70dfa6246ecccfe8e8651a84cc153"
+    },
+    {
+      "file": "04 Darren Tate & Andrew Liles - Part IV.mp3",
+      "duration_seconds": 421,
+      "sha256": "ec2ad0f61a64f53b4115e0e7151c64adb72a307e58a3dfc0f97efbf2c7530998",
+      "fingerprint_sha256": "0d92e0ce88a85431fe25dc503f60ecf88207a9e6f6c1e9ffee696a54242cb955"
+    },
+    {
+      "file": "05 Darren Tate & Andrew Liles - Part V.mp3",
+      "duration_seconds": 272,
+      "sha256": "0343b4d9a3317d645987e78ff447c445df4d76012ec5219ad5366dcaf3c18bb1",
+      "fingerprint_sha256": "8a086c822ecd746cd35c33a9ac0d651253f5124dc26c539043b4cf6bc2fe3bc7"
+    }
+  ],
+  "archived_at": "2027-01-02T04:22:18Z",
+  "metadata": {
+    "title": "Without Season",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate",
+      "Andrew Liles"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 2440,
+    "duration_human": "00:40:40",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate & Andrew Liles - Part I",
+      "02 Darren Tate & Andrew Liles - Part II",
+      "03 Darren Tate & Andrew Liles - Part III",
+      "04 Darren Tate & Andrew Liles - Part IV",
+      "05 Darren Tate & Andrew Liles - Part V"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/2ni6fb0j.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/without-season_22da89d658a2"
+    }
+  }
+}
