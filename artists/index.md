@@ -201,6 +201,7 @@
 - [Daniel Prendiville](Daniel-Prendiville/Daniel-Prendiville.md)
 - [Danshoku Dino](Danshoku-Dino/Danshoku-Dino.md)
 - [DARDIS](DARDIS/DARDIS.md)
+- [Darren Tate](Darren-Tate/Darren-Tate.md)
 - [DATAMAFIA](DATAMAFIA/DATAMAFIA.md)
 - [Datamon](Datamon/Datamon.md)
 - [David Dellacroce](David-Dellacroce/David-Dellacroce.md)

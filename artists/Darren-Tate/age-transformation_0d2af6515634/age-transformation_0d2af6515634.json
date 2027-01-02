@@ -1,0 +1,46 @@
+{
+  "id": "age-transformation_0d2af6515634",
+  "fingerprint": "0d2af651563405a78488fd72693e024370ef850a45fff3999ade246d403e2fb2",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1644,
+      "sha256": "668214f819ee2c0a3065c98381346faab937355fc7adc5d70ed8baa950a1774d",
+      "fingerprint_sha256": "03c864773718ab606674f9edce32e171944b4dd74b84212a9f846b4d9aef73bb"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 2018,
+      "sha256": "ded9950013186a1dd61a44a8a9135826b41de0a022e1ff72d82f3a8def6e8ea7",
+      "fingerprint_sha256": "10b643549c36f2734277ea17dfaffd22c1748651e3490b7155c22e206c3ea936"
+    }
+  ],
+  "archived_at": "2027-01-02T03:16:33Z",
+  "metadata": {
+    "title": "Age & Transformation",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 3662,
+    "duration_human": "01:01:02",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ztyw3f6b.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/age-transformation_0d2af6515634"
+    }
+  }
+}
