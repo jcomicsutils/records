@@ -1,0 +1,53 @@
+{
+  "id": "bloom_d27b0007a005",
+  "fingerprint": "d27b0007a0050c6883edea0760fd743c016ce85820f4a4105de2ff9f548b1848",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - Don't These Windows Open.flac",
+      "duration_seconds": 200,
+      "sha256": "7fe5e6e5dd2dc465f67b950b18a6f9c4cdfffd197f57d2cc5e05b9623f7b51e3",
+      "fingerprint_sha256": "aae57f614c9167cdcbf51191df6f3b3cc6bb3dff8bdcb08c36a908cd34ecbe54"
+    },
+    {
+      "file": "02 Fovea Hex - We Sleep You Bloom.flac",
+      "duration_seconds": 571,
+      "sha256": "95145032e41b23d739410bd723099237abbcf7bf1796f7284b522b14209c062f",
+      "fingerprint_sha256": "79139c622e0bcb0ed24305caf1b307d171750690c148cd57c7d612cf64132654"
+    },
+    {
+      "file": "03 Fovea Hex - That River.flac",
+      "duration_seconds": 265,
+      "sha256": "dec7c2f9783c6fee12b261d4880009c0c39dbe14834650f446522f36e4821b0b",
+      "fingerprint_sha256": "cc6dc8cf6c33f470284440947f0f0fa0b73b4118eccf0c81f26a5ab633857781"
+    }
+  ],
+  "archived_at": "2027-01-02T02:36:38Z",
+  "metadata": {
+    "title": "Bloom",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1034,
+    "duration_human": "00:17:14",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - Don't These Windows Open",
+      "02 Fovea Hex - We Sleep You Bloom",
+      "03 Fovea Hex - That River"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qxfghwio.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/bloom_d27b0007a005"
+    }
+  }
+}
