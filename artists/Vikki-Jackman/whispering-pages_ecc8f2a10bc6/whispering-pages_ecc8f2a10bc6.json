@@ -1,0 +1,95 @@
+{
+  "id": "whispering-pages_ecc8f2a10bc6",
+  "fingerprint": "ecc8f2a10bc665a9b382291ee958b257dd2df1053076d2ac91fbb8cf6d5a011b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vikki Jackman - The Snow Queen.flac",
+      "duration_seconds": 339,
+      "sha256": "3af99dc39d95119c2b21656410173ec2dab0f977f6e998b7a5b7a2a25f7a7ae5",
+      "fingerprint_sha256": "e2dd9afacf0671d9e2a80e42cf17203da49d6c59a50de99c40a1560b45faf7d1"
+    },
+    {
+      "file": "02 Vikki Jackman - Empty Rooms.flac",
+      "duration_seconds": 284,
+      "sha256": "1c5ef0bc4c2920b71d419be380d72575cae816ab307ac1345093aa0e2a9715a3",
+      "fingerprint_sha256": "f4289eb17f609575cd85914bf138bdc33c5cede63249d76793dd9a25d88bfb7d"
+    },
+    {
+      "file": "03 Vikki Jackman - The Softest Blue.flac",
+      "duration_seconds": 241,
+      "sha256": "84d4f4d2cf22c83cba20447cc43e3a55f9b6fd0d37c7caf7b2a5eee4450145b9",
+      "fingerprint_sha256": "9ae054c9e24301cefcf4c6547849612bd4fb44a13657136f8101b6351d410a33"
+    },
+    {
+      "file": "04 Vikki Jackman - Nightingales.flac",
+      "duration_seconds": 373,
+      "sha256": "cebc702550d13d2bc372a661e6685ca47bb9ec13583b5b7522f5787a72502c9b",
+      "fingerprint_sha256": "0e27fba858d95204a9854b0b88a6d9188fc26b7d70f847f48fea24cede00397b"
+    },
+    {
+      "file": "05 Vikki Jackman - Never a Wave.flac",
+      "duration_seconds": 183,
+      "sha256": "7064db43e7e22e88a2d34e6bee8441e96e80d58343aed3977a8dfc03da8b12f8",
+      "fingerprint_sha256": "93acd65d2877279287d6a6ecd6f0217ced1526d0ef955352e4b9cb7a1616bea0"
+    },
+    {
+      "file": "06 Vikki Jackman - Two Clear Eyes.flac",
+      "duration_seconds": 238,
+      "sha256": "9ac689657f19210fd3f847162d9bef919e71a07fa6eee5117fb04546eaa496c6",
+      "fingerprint_sha256": "4f3ec2df44ec982a0e764e49348529d9b883d6a0e7603be221ae69d9a260db9f"
+    },
+    {
+      "file": "07 Vikki Jackman - Dreams.flac",
+      "duration_seconds": 268,
+      "sha256": "415a037e40f85449080f3c0408acd58747783dc16ab8024c6377c372dafe269a",
+      "fingerprint_sha256": "f9ce5daf35fe66a39f8799e8bae40813afd5f2c43b8d492f0fc22149105746da"
+    },
+    {
+      "file": "08 Vikki Jackman - A Summer Interlude.flac",
+      "duration_seconds": 211,
+      "sha256": "2ecfc05bb7beb2f5a9177afd48f0387ff067deb371b141d125c9f83233682435",
+      "fingerprint_sha256": "7132678aa9450babc057b68b94a7176ead0e3666481665413545419a0ab586c3"
+    },
+    {
+      "file": "09 Vikki Jackman - Sleep in the Woods Reprise.flac",
+      "duration_seconds": 331,
+      "sha256": "2360ebc77648b8fd174c887746108057b7e42913caf7c3d334ad9c5224cdc2e4",
+      "fingerprint_sha256": "339c37cf8b362c803a8e18e890ca7e30a8dc21aa1b025db5fdd351d1fa5ac1e9"
+    }
+  ],
+  "archived_at": "2027-01-02T02:17:16Z",
+  "metadata": {
+    "title": "Whispering Pages",
+    "artist": "Vikki Jackman",
+    "creators": [
+      "Vikki Jackman"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2468,
+    "duration_human": "00:41:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Vikki Jackman - The Snow Queen",
+      "02 Vikki Jackman - Empty Rooms",
+      "03 Vikki Jackman - The Softest Blue",
+      "04 Vikki Jackman - Nightingales",
+      "05 Vikki Jackman - Never a Wave",
+      "06 Vikki Jackman - Two Clear Eyes",
+      "07 Vikki Jackman - Dreams",
+      "08 Vikki Jackman - A Summer Interlude",
+      "09 Vikki Jackman - Sleep in the Woods / Reprise"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/t31vxp04.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/whispering-pages_ecc8f2a10bc6"
+    }
+  }
+}
