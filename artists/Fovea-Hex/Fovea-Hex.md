@@ -2,6 +2,7 @@
 
 | Album | Year | Codec | Duration | Hosts |
 |-------|------|-------|----------|-------|
+| [The Explanation *(with The Hafler Trio)*](the-explanation_0999f7f0e2e0/the-explanation_0999f7f0e2e0.md) | 2005 | FLAC | 00:23:28 | [Pomf](https://pomf2.lain.la/f/m1yopu8s.tar) [IA](https://archive.org/details/the-explanation_0999f7f0e2e0) |
 | [Bloom](bloom_d27b0007a005/bloom_d27b0007a005.md) | 2005 | FLAC | 00:17:14 | [Pomf](https://pomf2.lain.la/f/qxfghwio.tar) [IA](https://archive.org/details/bloom_d27b0007a005) |
 | [Huge](huge_434dcfaec949/huge_434dcfaec949.md) | 2006 | FLAC | 00:19:19 | [Pomf](https://pomf2.lain.la/f/b3q7ao0k.tar) [IA](https://archive.org/details/huge_434dcfaec949) |
 | [The Discussion *(with The Hafler Trio)*](the-discussion_354542b4731d/the-discussion_354542b4731d.md) | 2006 | FLAC | 00:21:58 | [Pomf](https://pomf2.lain.la/f/e0qyvntz.tar) [IA](https://archive.org/details/the-discussion_354542b4731d) |

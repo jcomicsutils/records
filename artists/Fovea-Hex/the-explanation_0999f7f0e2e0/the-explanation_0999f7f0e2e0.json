@@ -1,0 +1,40 @@
+{
+  "id": "the-explanation_0999f7f0e2e0",
+  "fingerprint": "0999f7f0e2e079a1f75b0a0e0e1e78cc448d1b37c4bbebbb02c9794e2b1b0d2c",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex The Hafler Trio - The Explanation.flac",
+      "duration_seconds": 1408,
+      "sha256": "0dbb80aa08adc01653a74e0f3d7b30342c57c406b72e1424f0d03b50b4177208",
+      "fingerprint_sha256": "0999f7f0e2e079a1f75b0a0e0e1e78cc448d1b37c4bbebbb02c9794e2b1b0d2c"
+    }
+  ],
+  "archived_at": "2027-01-02T02:51:17Z",
+  "metadata": {
+    "title": "The Explanation",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex",
+      "The Hafler Trio"
+    ],
+    "year": "2005",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 1408,
+    "duration_human": "00:23:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex / The Hafler Trio - The Explanation"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m1yopu8s.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-explanation_0999f7f0e2e0"
+    }
+  }
+}
