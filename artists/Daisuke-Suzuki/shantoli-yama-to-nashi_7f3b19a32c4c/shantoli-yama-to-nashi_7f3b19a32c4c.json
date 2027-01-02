@@ -1,0 +1,82 @@
+{
+  "id": "shantoli-yama-to-nashi_7f3b19a32c4c",
+  "fingerprint": "7f3b19a32c4ca511baa5ecde354ef98d22198cbda9af5e6b621781e7cc3570ff",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk & Daisuke Suzuki - 天の川の紡ぎ糸 [Threads From the Milky Way].flac",
+      "duration_seconds": 342,
+      "sha256": "e4234371126ac519eb0e7bbd3806759cb891d94cd2710923073238a60130558e",
+      "fingerprint_sha256": "d9d82d1c4434daadcd9db41d2419c1a44ea6202a9366591213cb392b79117b74"
+    },
+    {
+      "file": "02 Andrew Chalk & Daisuke Suzuki - 花すだれ [Hana Sudare].flac",
+      "duration_seconds": 120,
+      "sha256": "7db0ec330e4c3cb1f5d4b0d84148cb15849e8bea5ccea76d79e5e7784d0f901d",
+      "fingerprint_sha256": "2d9a00e431e7725ed5c78fb3b0cfc1835824c517a4c75a0eeca532f0f0bf7bc1"
+    },
+    {
+      "file": "03 Andrew Chalk & Daisuke Suzuki - 雀 [Suzume].flac",
+      "duration_seconds": 161,
+      "sha256": "27ae8cc7da91ac77f6cec3b02c94779b0cc5bfcf1f666197270a93b53c3bb6bb",
+      "fingerprint_sha256": "d381405df31ff468eebc0dd4308d8e1d9507b1f4a80ae01261b21e874ccd71f4"
+    },
+    {
+      "file": "04 Andrew Chalk & Daisuke Suzuki - 壁棚 [Shelf on Wall].flac",
+      "duration_seconds": 352,
+      "sha256": "c77ef43e828e9a7cdcc0469fc1e75ec63a5d79b5cdce944c95f50236d2cdca11",
+      "fingerprint_sha256": "66da7112ae847d1ff93e88d2b8592206370b4fbb84f03c9f0c6a0cf91b35434a"
+    },
+    {
+      "file": "05 Andrew Chalk & Daisuke Suzuki - 屋根の上の見張り番 [A Sentry on the Roof].flac",
+      "duration_seconds": 186,
+      "sha256": "c9cdd0174a3f85ba86bc344179c90ebb30d1264b3881d45ee2198d4c3cd0c281",
+      "fingerprint_sha256": "3f478dfdb57e1d0904b864a187f9a67418dcf3d85c1433b7bb74f54055747bc5"
+    },
+    {
+      "file": "06 Andrew Chalk & Daisuke Suzuki - 影法呼 [Shadow and Silhouette].flac",
+      "duration_seconds": 92,
+      "sha256": "cb2dc9cba2dbe9ffd8840f6bcb3ad736d89724bd2a3c3f03bd1eb4e73911b5de",
+      "fingerprint_sha256": "7569f9621afd50cfd8966ec337020143cba0a3474f6fbde86dbc4f15fe3ac353"
+    },
+    {
+      "file": "07 Andrew Chalk & Daisuke Suzuki - 山と梨 [Yama to Nashi].flac",
+      "duration_seconds": 1286,
+      "sha256": "cfce15f28b8a546594842012b44837af3b3a37cbe0593ff32e1d6a69d6beb3f8",
+      "fingerprint_sha256": "fa9047e93e9664d4552a92990cac1d1fb39415aba538e0dee2129b31f88c4814"
+    }
+  ],
+  "archived_at": "2027-01-02T01:30:31Z",
+  "metadata": {
+    "title": "山と梨 [Yama to Nashi]",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Daisuke Suzuki"
+    ],
+    "year": "2018",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2539,
+    "duration_human": "00:42:19",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk & Daisuke Suzuki - 天の川の紡ぎ糸 [Threads From the Milky Way]",
+      "02 Andrew Chalk & Daisuke Suzuki - 花すだれ [Hana Sudare]",
+      "03 Andrew Chalk & Daisuke Suzuki - 雀 [Suzume]",
+      "04 Andrew Chalk & Daisuke Suzuki - 壁棚 [Shelf on Wall]",
+      "05 Andrew Chalk & Daisuke Suzuki - 屋根の上の見張り番 [A Sentry on the Roof]",
+      "06 Andrew Chalk & Daisuke Suzuki - 影法呼 [Shadow and Silhouette]",
+      "07 Andrew Chalk & Daisuke Suzuki - 山と梨 [Yama to Nashi]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/e7vq3gwi.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/shantoli-yama-to-nashi_7f3b19a32c4c"
+    }
+  }
+}
