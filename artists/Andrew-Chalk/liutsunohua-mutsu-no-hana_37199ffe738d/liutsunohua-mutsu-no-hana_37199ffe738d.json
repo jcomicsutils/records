@@ -1,0 +1,53 @@
+{
+  "id": "liutsunohua-mutsu-no-hana_37199ffe738d",
+  "fingerprint": "37199ffe738dfdb5bc8eb880b03cead1756e51f894dc9a3e71cb04b3118186cd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Kaze tai gatsu.flac",
+      "duration_seconds": 717,
+      "sha256": "edb58b7cbc9295ce9f8a43f7b7d09bfd6094c291fdd879652eb901c84126b9df",
+      "fingerprint_sha256": "9b24cc3dc5b6e87be1494e83ba14aac7fcb1e666c61ad043a11c9fd668ea0373"
+    },
+    {
+      "file": "02 Andrew Chalk - Ukibashi.flac",
+      "duration_seconds": 146,
+      "sha256": "4a54d3cc6f86ff6f66b1e59ad5696412a827d47a195a500c205855fe33110721",
+      "fingerprint_sha256": "d983c42b5a428d8cebba941283ba0a3014bcea75313326dce1664392f4892cb9"
+    },
+    {
+      "file": "03 Andrew Chalk - Mutsu no hana.flac",
+      "duration_seconds": 521,
+      "sha256": "aa2cd549e6133d59b093a8dc575e36a257833e30521fe241218f3bf5dbc2f0b5",
+      "fingerprint_sha256": "56aa29a1552672d999dbb3bdff0cba5b2f825451edec2ace01b539b63ad5a660"
+    }
+  ],
+  "archived_at": "2027-01-02T01:12:54Z",
+  "metadata": {
+    "title": "六つの花 [Mutsu no hana]",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2013",
+    "codec": "FLAC",
+    "num_tracks": 3,
+    "duration_seconds": 1384,
+    "duration_human": "00:23:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Kaze tai gatsu",
+      "02 Andrew Chalk - Ukibashi",
+      "03 Andrew Chalk - Mutsu no hana"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qbci9nrt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/liutsunohua-mutsu-no-hana_37199ffe738d"
+    }
+  }
+}
