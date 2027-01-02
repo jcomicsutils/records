@@ -1,0 +1,53 @@
+{
+  "id": "clouds-upon-clouds_f22ac83bd269",
+  "fingerprint": "f22ac83bd269b8fd64bb96dbe5988c5782f8547afcc6764bf30da475a020f311",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 933,
+      "sha256": "6d7a66f9d59dd24a69960f641f660483fbbe4bbe70669f75a8a2ba35071f57e7",
+      "fingerprint_sha256": "f7861e99743e50be66caea7fb87b565c6d34fdb416f4cd8296bcce9f6b4cea53"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 599,
+      "sha256": "5a3437d5f02516011e7bbdc4e5923b5b2a35e5f28d98a54fdb4d13a699aa1631",
+      "fingerprint_sha256": "8442acc4053afb4e3d53bc645fe13f31d0f6e4d90479e64a8b3382199837c742"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 806,
+      "sha256": "3583f57d802256cf5addc50d0534e1cbaf719dd7652672dcf20f65398aa94da3",
+      "fingerprint_sha256": "f82812326a5e4636e28fed3b96312e59326632ca5ff912b994eb7da2a24fab11"
+    }
+  ],
+  "archived_at": "2027-01-02T03:22:02Z",
+  "metadata": {
+    "title": "Clouds Upon Clouds",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2337,
+    "duration_human": "00:38:57",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/nw8uyu7a.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/clouds-upon-clouds_f22ac83bd269"
+    }
+  }
+}
