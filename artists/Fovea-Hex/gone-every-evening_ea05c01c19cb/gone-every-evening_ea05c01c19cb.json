@@ -1,0 +1,47 @@
+{
+  "id": "gone-every-evening_ea05c01c19cb",
+  "fingerprint": "ea05c01c19cbb6f78c81c6f4299c974f506c284a0c7ee63f3d319c6a69826db3",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Liles & Fovea Hex - Every Evening.flac",
+      "duration_seconds": 236,
+      "sha256": "f1678e0997ad517801c6cd4f8108e3296e90d1f2f13c309dd17ab77de772f645",
+      "fingerprint_sha256": "8193778d9dcbedffef2033d488f0090852becd59af605fc64cd469dbb8108f60"
+    },
+    {
+      "file": "02 Andrew Liles & Fovea Hex - Gone.flac",
+      "duration_seconds": 244,
+      "sha256": "7e7f654358b1ba8c62365841e753cd3c9af19ba9576fa6033c2899d5db2be68a",
+      "fingerprint_sha256": "43d2e5aa44622abcedb9e25ff02bad1dd45018316cb9af9c513366046139425c"
+    }
+  ],
+  "archived_at": "2027-01-02T02:38:34Z",
+  "metadata": {
+    "title": "Gone Every Evening",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex",
+      "Andrew Liles"
+    ],
+    "year": "2008",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 480,
+    "duration_human": "00:08:00",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Liles & Fovea Hex - Every Evening",
+      "02 Andrew Liles & Fovea Hex - Gone"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/zaxc2dot.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/gone-every-evening_ea05c01c19cb"
+    }
+  }
+}
