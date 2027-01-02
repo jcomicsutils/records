@@ -1,0 +1,46 @@
+{
+  "id": "of-beauty-reminiscing_44045aa6801a",
+  "fingerprint": "44045aa6801afb39562c8cc4167ab6dc07b62d53326e9e30cc9c9bc4deefa2f2",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Vikki Jackman - Wrapped in Whitenesses.flac",
+      "duration_seconds": 1064,
+      "sha256": "cceb317a06451eaadd190cfb05cb3325a2a2c7ca7b4b4e4591039b170bd6ce5a",
+      "fingerprint_sha256": "30c730a7c039a1c2f393dbd13294e29670ee7c62578ada1cbc7f2cc1196df255"
+    },
+    {
+      "file": "02 Vikki Jackman - And Then a Blue Sky Overhead.flac",
+      "duration_seconds": 1102,
+      "sha256": "b6839ba8b1e911fdd399531550ae159c3227d44f2984839fc8d1960ed3652909",
+      "fingerprint_sha256": "169dd4f24bbeab54c53dca0839d85dc3f1de5c672ea863fe6e6022d3cd88ece2"
+    }
+  ],
+  "archived_at": "2027-01-02T02:14:26Z",
+  "metadata": {
+    "title": "Of Beauty Reminiscing",
+    "artist": "Vikki Jackman",
+    "creators": [
+      "Vikki Jackman"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2166,
+    "duration_human": "00:36:06",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Vikki Jackman - Wrapped in Whitenesses",
+      "02 Vikki Jackman - And Then a Blue Sky Overhead"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/et69qd66.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/of-beauty-reminiscing_44045aa6801a"
+    }
+  }
+}

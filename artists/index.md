@@ -856,6 +856,7 @@
 - [VERFÜHRERVERGELTER](VERFÜHRERVERGELTER/VERFÜHRERVERGELTER.md)
 - [Vesuvio](Vesuvio/Vesuvio.md)
 - [Victimes De Regime](Victimes-De-Regime/Victimes-De-Regime.md)
+- [Vikki Jackman](Vikki-Jackman/Vikki-Jackman.md)
 - [Vikki Jackman, Andrew Chalk & Jean-Nöel Rebilly](Vikki-Jackman,-Andrew-Chalk-&-Jean-Nöel-Rebilly/Vikki-Jackman,-Andrew-Chalk-&-Jean-Nöel-Rebilly.md)
 - [Violent Magic Orchestra](violent-magic-orchestra/violent-magic-orchestra.md)
 - [Virvel](Virvel/Virvel.md)
