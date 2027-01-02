@@ -143,6 +143,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/vh4pqlem.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-circle-of-days-4_9c6725e420e0"
     }
   }
 }

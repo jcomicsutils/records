@@ -1,5 +1,7 @@
 # Andrew Chalk — The Circle of Days 4 (2020)
 
+![Cover](https://archive.org/download/the-circle-of-days-4_9c6725e420e0/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Codec | FLAC |
@@ -11,6 +13,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/vh4pqlem.tar)
+- [Archive.org](https://archive.org/details/the-circle-of-days-4_9c6725e420e0)
 
 ## Tracklist
 
