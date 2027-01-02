@@ -1,0 +1,46 @@
+{
+  "id": "nonsense-for-the-cat_38698c388f8c",
+  "fingerprint": "38698c388f8c524b7bda876ebbb8672342a6430c28ca3f533d1b73c60802fddb",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 2153,
+      "sha256": "7cf32bbe1302f07445b98354317338b0350061af74e24f520a562e4c51398f71",
+      "fingerprint_sha256": "3a32c140aec3aa039c7427a74b218ea6ab5c3add8a07acd0e4a81c391e3f9949"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 607,
+      "sha256": "147cb04d3f6b05398d1a03f07d4e7d0acf231213914491e4a725b33f301a4161",
+      "fingerprint_sha256": "68d813b6b7c1582d137fdababa24168705ef11251ac023ec557d82ff0767c9f7"
+    }
+  ],
+  "archived_at": "2027-01-02T03:55:23Z",
+  "metadata": {
+    "title": "Nonsense for the Cat",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2003",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2759,
+    "duration_human": "00:45:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/m1m548k2.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nonsense-for-the-cat_38698c388f8c"
+    }
+  }
+}
