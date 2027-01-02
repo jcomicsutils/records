@@ -1,0 +1,47 @@
+{
+  "id": "this-growing-clearing_e7d148a46e20",
+  "fingerprint": "e7d148a46e2042ceedb516b6bb09b19ee5667c8634609ab529020b0f846a0523",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Brendan Walls & Andrew Chalk - [untitled].flac",
+      "duration_seconds": 1412,
+      "sha256": "94912e3e513a56bfa808949e29b44ca0e4bfbcc3416f9b92e41c8ba9215a5220",
+      "fingerprint_sha256": "d51c6e13b6e15ec61065f58188ab62e040ace7626126831e028f75a19cfeecc1"
+    },
+    {
+      "file": "02 Brendan Walls & Andrew Chalk - [untitled].flac",
+      "duration_seconds": 880,
+      "sha256": "21154daaef936068004a9cd3c57c4bc1c6b9655e324be683365fffb804f6648b",
+      "fingerprint_sha256": "0fe1b716645f5b9093db18a594abfbe0c8e94ba4c07b2818bc1180d58de814b9"
+    }
+  ],
+  "archived_at": "2027-01-02T00:32:16Z",
+  "metadata": {
+    "title": "This Growing Clearing",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Brendan Walls"
+    ],
+    "year": "2004",
+    "codec": "FLAC",
+    "num_tracks": 2,
+    "duration_seconds": 2292,
+    "duration_human": "00:38:12",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Brendan Walls & Andrew Chalk - [untitled]",
+      "02 Brendan Walls & Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/swexhnt1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/this-growing-clearing_e7d148a46e20"
+    }
+  }
+}
