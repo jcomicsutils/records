@@ -1,0 +1,39 @@
+{
+  "id": "the-night_e22bc0cbcbd7",
+  "fingerprint": "e22bc0cbcbd7acaa417ca776d88d2735ca83b95132ce050efb0d2073d0a8f721",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].flac",
+      "duration_seconds": 2289,
+      "sha256": "b805fe1a3e609f5c0cc0ae75ac48dfd46f764c3e223cdf05772c3bf4a3d81b2f",
+      "fingerprint_sha256": "e22bc0cbcbd7acaa417ca776d88d2735ca83b95132ce050efb0d2073d0a8f721"
+    }
+  ],
+  "archived_at": "2027-01-02T15:28:52Z",
+  "metadata": {
+    "title": "The Night",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2010",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 2288,
+    "duration_human": "00:38:08",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4ur5y8h1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-night_e22bc0cbcbd7"
+    }
+  }
+}
