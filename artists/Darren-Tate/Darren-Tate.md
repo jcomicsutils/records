@@ -7,4 +7,5 @@
 | [By the Stream](by-the-stream_14cb542fa709/by-the-stream_14cb542fa709.md) | 2004 | MP3 | 00:36:46 | [Pomf](https://pomf2.lain.la/f/r3ls4h1w.tar) [IA](https://archive.org/details/by-the-stream_14cb542fa709) |
 | [Formation](formation_8749e70abc1c/formation_8749e70abc1c.md) | 2005 | MP3 | 00:40:09 | [Pomf](https://pomf2.lain.la/f/v8oismtm.tar) [IA](https://archive.org/details/formation_8749e70abc1c) |
 | [Clouds Upon Clouds](clouds-upon-clouds_f22ac83bd269/clouds-upon-clouds_f22ac83bd269.md) | 2006 | MP3 | 00:38:57 | [Pomf](https://pomf2.lain.la/f/nw8uyu7a.tar) [IA](https://archive.org/details/clouds-upon-clouds_f22ac83bd269) |
+| [Ghost Guitars](ghost-guitars_06a9289c23f7/ghost-guitars_06a9289c23f7.md) | 2006 | MP3 | 00:45:01 | [Pomf](https://pomf2.lain.la/f/pjxl0a4u.tar) [IA](https://archive.org/details/ghost-guitars_06a9289c23f7) |
 | [Calm in a Teacup](calm-in-a-teacup_18f1932a9766/calm-in-a-teacup_18f1932a9766.md) | 2012 | MP3 | 01:18:13 | [Pomf](https://pomf2.lain.la/f/fxroqlm5.tar) [IA](https://archive.org/details/calm-in-a-teacup_18f1932a9766) |

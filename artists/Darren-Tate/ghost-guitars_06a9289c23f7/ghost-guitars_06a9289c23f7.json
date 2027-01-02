@@ -1,0 +1,60 @@
+{
+  "id": "ghost-guitars_06a9289c23f7",
+  "fingerprint": "06a9289c23f76b49b8e27f5fe544d0f04421c9dfdeb454500dcf8ab7c20131d1",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1133,
+      "sha256": "9706817f8c542d2fc435bd44fd5f4985495f98924956ba0dc9f6a58b576cb914",
+      "fingerprint_sha256": "e25525aa02b68b665778ee066c042a7c61c76d2f0466a66c182f27dbb7cb3e54"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 308,
+      "sha256": "afa7a40b84f7d2dbd7def3e24aa7f9705539b63b7058ae6aaec5459b85704910",
+      "fingerprint_sha256": "760315a8112260df172c0621db200ed93ca52effe4ac52a79fddc20d8c915940"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 670,
+      "sha256": "9668773bb103c7e37d343ece3398db9af808c5a7eb6c0619e6aa74d9395fa069",
+      "fingerprint_sha256": "303e656795dab130ea2185452fbca5c1936204da2d1a0afe898cdfaa470ad6b6"
+    },
+    {
+      "file": "04 Darren Tate - [untitled].mp3",
+      "duration_seconds": 590,
+      "sha256": "dc03709238875a07467ca0a3df639908b518be8a3ced58cc5a8243ee0e14d06d",
+      "fingerprint_sha256": "242778311bd8497b0ff529fcd169f6630e22e01a84d74ba5a0f3567ca178d777"
+    }
+  ],
+  "archived_at": "2027-01-02T03:27:41Z",
+  "metadata": {
+    "title": "Ghost Guitars",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 2701,
+    "duration_human": "00:45:01",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]",
+      "04 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/pjxl0a4u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/ghost-guitars_06a9289c23f7"
+    }
+  }
+}
