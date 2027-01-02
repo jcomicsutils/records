@@ -1,0 +1,53 @@
+{
+  "id": "cryptical_b1984fc897d3",
+  "fingerprint": "b1984fc897d37b86c4dfa9e8ca59b11fa83020cab3c67de03afcabe9b397f780",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1756,
+      "sha256": "dd5811c1aaa015158ec4b06d1af39125875364f903f4ab65fd8db5ccb668d95b",
+      "fingerprint_sha256": "a1526b44a4b5a4a3ced72799533364d5c357d871f49f13d1be01a844e671e371"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 974,
+      "sha256": "b326fe09ff4630d12b5e52795bf500d8febb0de02ea533b093bc71b24b8e05cf",
+      "fingerprint_sha256": "bbcd98a31928e180977c9c1ea23d2e05fd56e89f05604326588690d2e864f810"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1220,
+      "sha256": "6059c1e6b07b7a77d6556c8b914b7310e0849c47c0f80575b22e3438e1f507bd",
+      "fingerprint_sha256": "e1bacb152dfeea4774557edd99091f2eeb71fa65be4be71cf64d1ee2f5d2c106"
+    }
+  ],
+  "archived_at": "2027-01-02T03:35:08Z",
+  "metadata": {
+    "title": "Cryptical",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 3950,
+    "duration_human": "01:05:50",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ylc64w50.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/cryptical_b1984fc897d3"
+    }
+  }
+}
