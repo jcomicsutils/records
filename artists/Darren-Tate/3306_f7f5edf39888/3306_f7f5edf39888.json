@@ -1,0 +1,46 @@
+{
+  "id": "3306_f7f5edf39888",
+  "fingerprint": "f7f5edf39888f2e7248ea99a386cf84b6f1aeedd88fd071cbe9e7ab3676cf738",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1678,
+      "sha256": "56f4fe0d58e2cb10669ae7e4f0299e8814ce7ad0f952b410cc06162b49b24efc",
+      "fingerprint_sha256": "8475bddd28fb7a0cd29ab7488d2760ea23543163978a290c97eab8ddf0a90814"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 505,
+      "sha256": "b8245327413cc32c97dbf55a2dce0c94f7a74ec1991368a8a7e499946b3102cf",
+      "fingerprint_sha256": "82ca86980c4cb797d2a5257dc64392bc3297ffa722d37114dacbcf7da1535f18"
+    }
+  ],
+  "archived_at": "2027-01-02T03:29:34Z",
+  "metadata": {
+    "title": "3/3/06",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2006",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 2182,
+    "duration_human": "00:36:22",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/4wm3kfnp.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/3306_f7f5edf39888"
+    }
+  }
+}
