@@ -1,0 +1,39 @@
+{
+  "id": "no-longer-here_f6cea2253954",
+  "fingerprint": "f6cea2253954550877e6c5cf77f0e897bf4e00e06d34e3e585575a0312da3a52",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 2710,
+      "sha256": "aaaa0c9fb53032f7d77aeb4a6e0b854be94b7ea100f6993782d334c02b331106",
+      "fingerprint_sha256": "f6cea2253954550877e6c5cf77f0e897bf4e00e06d34e3e585575a0312da3a52"
+    }
+  ],
+  "archived_at": "2027-01-02T03:48:13Z",
+  "metadata": {
+    "title": "No Longer Here",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 1,
+    "duration_seconds": 2710,
+    "duration_human": "00:45:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7sxplir3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/no-longer-here_f6cea2253954"
+    }
+  }
+}
