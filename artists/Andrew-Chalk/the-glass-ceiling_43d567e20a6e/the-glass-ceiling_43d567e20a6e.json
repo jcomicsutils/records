@@ -1,0 +1,89 @@
+{
+  "id": "the-glass-ceiling_43d567e20a6e",
+  "fingerprint": "43d567e20a6e7286d8fd953addee6faa88c2c56c2cf24f130d9777929b4e20a4",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Radio Selena - Sashko.flac",
+      "duration_seconds": 131,
+      "sha256": "a5d6e6461b7271f7ff88dcd8c82b20b266c99f99932de93bf4b0c8bdb26fa1cb",
+      "fingerprint_sha256": "fb007d5e148924a9e53e330688b807edc18e1597150ce3df1b08aff7d6219aa4"
+    },
+    {
+      "file": "02 Radio Selena - Ashes of a Red Rose.flac",
+      "duration_seconds": 482,
+      "sha256": "a3fb1afc6a8400b06ac4211cb6673f543778dad7cf4384db8877feaf565085c1",
+      "fingerprint_sha256": "b3abd425f1b140c85a10b5b0f7aae44d4b05124fad034d6fce89f01aeee55ffe"
+    },
+    {
+      "file": "03 Radio Selena - Bella.flac",
+      "duration_seconds": 155,
+      "sha256": "bcd2208d81682a8d9d89cc2c611cb1ebd16fe846552321307557ed5eaa45fa71",
+      "fingerprint_sha256": "ec3da9947d3329e8cb6faf2fac1e1df585448601245a8d07a30a10fb0748058d"
+    },
+    {
+      "file": "04 Radio Selena - Bella Vista.flac",
+      "duration_seconds": 333,
+      "sha256": "31eb1533395cd1ea52d041f2894e9521c15c1124c9adf05b48a05a045a9f542b",
+      "fingerprint_sha256": "b14895c4e88c07313f5712e4ae3e55725b83f724b2f6b53b5af799dc983609e6"
+    },
+    {
+      "file": "05 Radio Selena - Crooked Angels.flac",
+      "duration_seconds": 271,
+      "sha256": "1e851c7921eafff6b1d59d1f89f2d8431b870575c10e1de721f70e41df340185",
+      "fingerprint_sha256": "738b23a6c74af738afdcb94006f497185e8fba67725f0c08b4bcd4516206f160"
+    },
+    {
+      "file": "06 Radio Selena - Drifting Balloons.flac",
+      "duration_seconds": 423,
+      "sha256": "ad6c74b08030d7d354343c0f1838fa0cdcb4d4acf256aa115f68632f660e210f",
+      "fingerprint_sha256": "1b214412d951ea755d6401a8b46bf84514e295448e39d9252822ca3e218869c0"
+    },
+    {
+      "file": "07 Radio Selena - My Mind.flac",
+      "duration_seconds": 192,
+      "sha256": "6e02365346491c11beaa93c7bc4b002e4452c1cce11085b8c18f387740aa51da",
+      "fingerprint_sha256": "33996b8992e2fdf4de728a75435e436e24e9c3089706944edc96d3223796aeda"
+    },
+    {
+      "file": "08 Radio Selena - The Glass Ceiling.flac",
+      "duration_seconds": 477,
+      "sha256": "084aa4706b8238b092c52334aff70329c93b446671667489f6d9f876dac49af3",
+      "fingerprint_sha256": "3b3a0fc9490d2bcafea49e799b6176d354667da10e16dd07a87bd91367d66b7a"
+    }
+  ],
+  "archived_at": "2027-01-02T01:55:37Z",
+  "metadata": {
+    "title": "The Glass Ceiling",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Radio Selena"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 2464,
+    "duration_human": "00:41:04",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Radio Selena - Sashko",
+      "02 Radio Selena - Ashes of a Red Rose",
+      "03 Radio Selena - Bella",
+      "04 Radio Selena - Bella Vista",
+      "05 Radio Selena - Crooked Angels",
+      "06 Radio Selena - Drifting Balloons",
+      "07 Radio Selena - My Mind",
+      "08 Radio Selena - The Glass Ceiling"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qeh6fa5u.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-glass-ceiling_43d567e20a6e"
+    }
+  }
+}
