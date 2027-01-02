@@ -1,0 +1,60 @@
+{
+  "id": "nature-in-the-city_2b349893d5a7",
+  "fingerprint": "2b349893d5a7488eee70d5b4a44ff319473f99b24e532cd0aefabe7b95eba6cd",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - [untitled].mp3",
+      "duration_seconds": 730,
+      "sha256": "33c5e18ced6d221e28550095a056d0f594749c0c7be4415a63482a0c484c00e7",
+      "fingerprint_sha256": "17fbb207a9b27289b93ebdb183a9a7cca335f412d722e90c48987c9b093a9958"
+    },
+    {
+      "file": "02 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1371,
+      "sha256": "419ad8bbfc012880dfa1604045811b7ea7e8b1d8cbda631f63ed80064dcc7914",
+      "fingerprint_sha256": "c5826b866e5f27a263fafb7aa355649df7460fb2784f78cc09944a3818cf9dc5"
+    },
+    {
+      "file": "03 Darren Tate - [untitled].mp3",
+      "duration_seconds": 639,
+      "sha256": "e68519823f1dcaac3ce503173cf261501592e6e2e94c8ff43893b508a24edaa1",
+      "fingerprint_sha256": "142a2b0afc13e7fb59ed258bf62d51de74535ca60a957e62982d5dc2d26e3ab1"
+    },
+    {
+      "file": "04 Darren Tate - [untitled].mp3",
+      "duration_seconds": 1807,
+      "sha256": "288a5a231463cc57fef0647824087816b3293f5857e14ed29af2d211ece3d58b",
+      "fingerprint_sha256": "d103624060cf02668d74c7d992d5145dd185d14452ad9d1a8a65998a993d94f4"
+    }
+  ],
+  "archived_at": "2027-01-02T03:42:47Z",
+  "metadata": {
+    "title": "Nature in the City",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "2010",
+    "codec": "MP3",
+    "num_tracks": 4,
+    "duration_seconds": 4546,
+    "duration_human": "01:15:46",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - [untitled]",
+      "02 Darren Tate - [untitled]",
+      "03 Darren Tate - [untitled]",
+      "04 Darren Tate - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/1k1gqr33.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/nature-in-the-city_2b349893d5a7"
+    }
+  }
+}
