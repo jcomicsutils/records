@@ -1,0 +1,46 @@
+{
+  "id": "the-glacial-lake_3785946c1031",
+  "fingerprint": "3785946c10317d75086de220559d3e8f0c4a5f6beaf08bbec95e24ef9aeff3ab",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - The Glacial Lake (Peter Chilvers Mix).mp3",
+      "duration_seconds": 282,
+      "sha256": "52e55496187753a90165695678bc0c0a3794331b372acdd898183a608d98da1c",
+      "fingerprint_sha256": "1e30a009353703c92ed17252cd523fd4f6f6ef8efc002961151a5b8fd1875e7f"
+    },
+    {
+      "file": "02 Fovea Hex - The Glacial Lake.mp3",
+      "duration_seconds": 229,
+      "sha256": "b1c4c40262518bdac1b393c3f48a4ce64a567b3c2aecbfc1347ab185821274c0",
+      "fingerprint_sha256": "6aaad0e941fa06543226da45300013c7f21f95abafeed9c436023eeb522dad94"
+    }
+  ],
+  "archived_at": "2027-01-02T02:52:52Z",
+  "metadata": {
+    "title": "The Glacial Lake",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 510,
+    "duration_human": "00:08:30",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Fovea Hex - The Glacial Lake (Peter Chilvers Mix)",
+      "02 Fovea Hex - The Glacial Lake"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/8d29exyo.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-glacial-lake_3785946c1031"
+    }
+  }
+}
