@@ -1,0 +1,60 @@
+{
+  "id": "the-salt-garden-ii_81c8021a8ee9",
+  "fingerprint": "81c8021a8ee9a3023b14d66a53f3d82090cd01293ca9fb6ac89545b03506c098",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - You Were There.flac",
+      "duration_seconds": 281,
+      "sha256": "b3c8a5dac5aa9ca7596dad83ad545cf7c779b9bad0d3560c206a080d56113503",
+      "fingerprint_sha256": "b0684d58cae3683ee16e0c5349cbff19ec5376df3bc9d76822493bd894710d5f"
+    },
+    {
+      "file": "02 Fovea Hex - Chained.flac",
+      "duration_seconds": 320,
+      "sha256": "c598127b895ed320465932b10ffa72d12d05ee4c6bd4e27c9b50832c49f4f839",
+      "fingerprint_sha256": "68591c60d27bb9c92b7ac8dd40247f1e5e3e31771ae7b9a25902f9276b1cb75c"
+    },
+    {
+      "file": "03 Fovea Hex - All Those Signs.flac",
+      "duration_seconds": 354,
+      "sha256": "cda16fb6685511bf5cbf1fd3f5e6ef82190771892964865bed3c373b426a20f6",
+      "fingerprint_sha256": "f6d5529da49fbd73ed803bae21fcbaafcb4f45046bd3dc161212bc178c8269ba"
+    },
+    {
+      "file": "04 Fovea Hex - Piano Fields 1.flac",
+      "duration_seconds": 264,
+      "sha256": "30332289c9666f7b4aa960ce34c64b7a4b07a292c10f39d1430a7ef3fb7da1fd",
+      "fingerprint_sha256": "f8df17fd21c3a90e332566bea3460880c36b949091ea610525093fab3ec74dec"
+    }
+  ],
+  "archived_at": "2027-01-02T03:01:38Z",
+  "metadata": {
+    "title": "The Salt Garden II",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2017",
+    "codec": "FLAC",
+    "num_tracks": 4,
+    "duration_seconds": 1218,
+    "duration_human": "00:20:18",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - You Were There",
+      "02 Fovea Hex - Chained",
+      "03 Fovea Hex - All Those Signs",
+      "04 Fovea Hex - Piano Fields 1"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/6rqvfg9g.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-salt-garden-ii_81c8021a8ee9"
+    }
+  }
+}
