@@ -1,0 +1,53 @@
+{
+  "id": "reflections-on-a-ceiling_3c217d634594",
+  "fingerprint": "3c217d63459410a3e06292cfaa30310dfad3d12acb24ca66c0d45778b9ffa6af",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate - Reflections 1.mp3",
+      "duration_seconds": 1233,
+      "sha256": "a147cb4beeb7149131305ca434106b8efd4345ee29cd8500c4cc4832c734256d",
+      "fingerprint_sha256": "933d1da8d6062c6668ce387a8e5275b7bc97e1acc06fccb8c6a0c00f59a755f9"
+    },
+    {
+      "file": "02 Darren Tate - Reflections 2.mp3",
+      "duration_seconds": 417,
+      "sha256": "98f151303b27221dc9f7e9846073659094d140501427d04c9865abc9f45d716b",
+      "fingerprint_sha256": "c85cfdef2507f2a1d723966c74b636135b2e0661b825c87c38ef85082f6519a0"
+    },
+    {
+      "file": "03 Darren Tate - Reflections 3.mp3",
+      "duration_seconds": 1121,
+      "sha256": "3f87dc42230329a7ada61c1bafe7bc98e46240743070900d3c8cdb62f316f2b0",
+      "fingerprint_sha256": "406367272b3c4344832cec3a71b927baafd2808fcef100d094e7c083e7d69386"
+    }
+  ],
+  "archived_at": "2027-01-02T04:02:06Z",
+  "metadata": {
+    "title": "Reflections on a Ceiling",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2771,
+    "duration_human": "00:46:11",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate - Reflections 1",
+      "02 Darren Tate - Reflections 2",
+      "03 Darren Tate - Reflections 3"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/ihjhw1n4.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/reflections-on-a-ceiling_3c217d634594"
+    }
+  }
+}
