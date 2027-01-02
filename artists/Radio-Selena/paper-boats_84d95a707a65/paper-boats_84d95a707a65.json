@@ -1,0 +1,82 @@
+{
+  "id": "paper-boats_84d95a707a65",
+  "fingerprint": "84d95a707a656aa5122bd75507f24cb7a1937f195bc828589c6a57e72b7e2e39",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Radio Selena - All Alone.flac",
+      "duration_seconds": 380,
+      "sha256": "199d11857130b573f2f4fb051349f8f878977a93eef26c05a22df0a0fc8b1bdf",
+      "fingerprint_sha256": "9fecffc08e8ae292b5847249b150ab227454a228085bf41e0b85dedae910418e"
+    },
+    {
+      "file": "02 Radio Selena - Anima.flac",
+      "duration_seconds": 447,
+      "sha256": "a6477851abe60e2ec2bb247a5ce44f102e33fdce54462d9774f80e7321d05416",
+      "fingerprint_sha256": "89c288a28ff28facc3bc8cc663a9e5e01f822437048747f84101c70069d82b5a"
+    },
+    {
+      "file": "03 Radio Selena - Faint Letters.flac",
+      "duration_seconds": 401,
+      "sha256": "f637470914fac3d7848d90c6a1b88b9492342efbbbf5b6cf91d961c248f3080b",
+      "fingerprint_sha256": "deb37044f3f8145351e03ff3dc03f3f9dc4b14c716edec472fd2dacb8ff61ef4"
+    },
+    {
+      "file": "04 Radio Selena - Hidden Laughter.flac",
+      "duration_seconds": 465,
+      "sha256": "871419702ce3e52d8bdd65dc9592f6c684d752cde8125e67b3259f276088bdbd",
+      "fingerprint_sha256": "3e60d394d415dccfddf02f91a82e6e3625f50dc3203a7f95c6820d0130cfb7b1"
+    },
+    {
+      "file": "05 Radio Selena - Jasmine After Rain.flac",
+      "duration_seconds": 451,
+      "sha256": "c507ca65167f4fb09ba9f97add4d0b203942008b0fc33b7722fceec883d36467",
+      "fingerprint_sha256": "eac8372863c9257cb9f8f750840b85ccba818ed988df1a935db5ea85ef2cc09c"
+    },
+    {
+      "file": "06 Radio Selena - Nothing at All.flac",
+      "duration_seconds": 303,
+      "sha256": "025d7d9eef237cee6c77fc9bbeca1e77e9f58571ba7a8fa9263f24ca2cc73385",
+      "fingerprint_sha256": "29cbe5d707b54cf5e48e9dbbf77d7f37b0c91b1d8fb10b1023f5628c55f4895d"
+    },
+    {
+      "file": "07 Radio Selena - Paper Boats.flac",
+      "duration_seconds": 132,
+      "sha256": "f34e03851ed987943a492ddf02e5735a92e2e0bf905bdb4392fe5923961e9c7c",
+      "fingerprint_sha256": "91c954c2aa5ab835dee377137353a33f7efa8fae2a46edbffdad54cb39befef5"
+    }
+  ],
+  "archived_at": "2027-01-02T01:50:10Z",
+  "metadata": {
+    "title": "Paper Boats",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Radio Selena"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 7,
+    "duration_seconds": 2579,
+    "duration_human": "00:42:59",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Radio Selena - All Alone",
+      "02 Radio Selena - Anima",
+      "03 Radio Selena - Faint Letters",
+      "04 Radio Selena - Hidden Laughter",
+      "05 Radio Selena - Jasmine After Rain",
+      "06 Radio Selena - Nothing at All",
+      "07 Radio Selena - Paper Boats"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/byo4o7lg.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/paper-boats_84d95a707a65"
+    }
+  }
+}
