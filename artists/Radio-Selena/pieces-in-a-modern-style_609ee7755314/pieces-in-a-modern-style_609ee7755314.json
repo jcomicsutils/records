@@ -1,0 +1,100 @@
+{
+  "id": "pieces-in-a-modern-style_609ee7755314",
+  "fingerprint": "609ee77553144e8c8ffc0ab2ab596930cb855d53a2c1f0ec18a5b8ca2f92de88",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Radio Selena - I.flac",
+      "duration_seconds": 220,
+      "sha256": "badd40e03d2dd5f5a7cf7b277bdf9841dcd95ad9e10bae436209b687e71ce9e1",
+      "fingerprint_sha256": "743769c2aa9ad7f68a6b20bf1a177f9b6e659b5b171edb3a22367c1958d2bc74"
+    },
+    {
+      "file": "02 Radio Selena - II.flac",
+      "duration_seconds": 220,
+      "sha256": "6ad38f65405b730e8c391dfb41bc4fe7779b80ed4a1b3b91f69bcb4d40c0a7d3",
+      "fingerprint_sha256": "732327eba5beddef8e462fef881691fa484f25b9750917acd5dc21e63e8a1d72"
+    },
+    {
+      "file": "03 Radio Selena - III.flac",
+      "duration_seconds": 142,
+      "sha256": "1b13dee8a843f86663ccc5ea5505472403e55a37c1408c9a787cd1a9f0265049",
+      "fingerprint_sha256": "08f705049d37f2fb62e9d62f631a04a5300117956c729496f4c8471a0c4e3de6"
+    },
+    {
+      "file": "04 Radio Selena - IV.flac",
+      "duration_seconds": 170,
+      "sha256": "640136339aa08346eb83135397abd7b06b22fceeb174f9202115285ce4541edb",
+      "fingerprint_sha256": "525f4e9aa11405729cbbd0269638ef34bba0761ffb9245ec4f896d0ff955be11"
+    },
+    {
+      "file": "05 Radio Selena - V.flac",
+      "duration_seconds": 160,
+      "sha256": "a5711cbb37b782e41a371f1296b53491ff2dc2b2663cec6070dfa945926f373d",
+      "fingerprint_sha256": "13fdc551e8082e28890636d8c843e103f2fff1bf47693fd7001150ec6e6172ab"
+    },
+    {
+      "file": "06 Radio Selena - VI.flac",
+      "duration_seconds": 219,
+      "sha256": "49c703f5fcac87caebdd13d8d2d7ee1842196c4fa8b03196e5614ad42ad3ee93",
+      "fingerprint_sha256": "d4a1a35903027f496d4b0971af50b6db047f656cf50e1c253ae8e040f59f2970"
+    },
+    {
+      "file": "07 Radio Selena - VII.flac",
+      "duration_seconds": 139,
+      "sha256": "bd69a9a70e7b0eccfc3471bc35bceaee31a8ebc15ba357c215ba25381de6c8ae",
+      "fingerprint_sha256": "701f7f9ef870e8ee43cddbaa48cf515577cdc04adad0add0367d5a0346d3f7e5"
+    },
+    {
+      "file": "08 Radio Selena - VIII.flac",
+      "duration_seconds": 253,
+      "sha256": "c0397947a4e516b2759f1164ce913f712d4d63902a82149bd4ad0e6a664a4d62",
+      "fingerprint_sha256": "aad45b63438141d8730ed8f43d908c6012da61f08a6ff80b5c3a82821d10bb3e"
+    },
+    {
+      "file": "09 Radio Selena - IX.flac",
+      "duration_seconds": 140,
+      "sha256": "0ed76e4fb18d7716c7c2ed3cad59095f65e23fe7f7c58907e1f1085e30feb219",
+      "fingerprint_sha256": "f6c16108febbdb3788281730df94f3634d1116aa7da4d0358d839346d7b86379"
+    },
+    {
+      "file": "10 Radio Selena - X.flac",
+      "duration_seconds": 192,
+      "sha256": "804dd41f65a3644b5b5d589f260d0c5e4d63496db9d1ef31a9233efed9c0a091",
+      "fingerprint_sha256": "67a85fa6fe0aabae77ebdf066f14958e462ce17359aa77d3da5f0ac2bb41721d"
+    }
+  ],
+  "archived_at": "2027-01-02T01:53:25Z",
+  "metadata": {
+    "title": "Pieces in a Modern Style",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk",
+      "Radio Selena"
+    ],
+    "year": "2026",
+    "codec": "FLAC",
+    "num_tracks": 10,
+    "duration_seconds": 1854,
+    "duration_human": "00:30:54",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Radio Selena - I",
+      "02 Radio Selena - II",
+      "03 Radio Selena - III",
+      "04 Radio Selena - IV",
+      "05 Radio Selena - V",
+      "06 Radio Selena - VI",
+      "07 Radio Selena - VII",
+      "08 Radio Selena - VIII",
+      "09 Radio Selena - IX",
+      "10 Radio Selena - X"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/7bnkq3cu.tar"
+    }
+  }
+}
