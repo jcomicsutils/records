@@ -1,0 +1,67 @@
+{
+  "id": "the-river-that-flows-into-the-sands-ii_b3685d097f8f",
+  "fingerprint": "b3685d097f8f97faf869634b21ee01ed0c00c83c3a42f831ba66ab7c6dec9c52",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 665,
+      "sha256": "d45acd3ce1b29f1a63f535b9b3b1f97cc3b11898af7e471889f17fd14904563b",
+      "fingerprint_sha256": "bddf326893dd9c18d3b5e7d06c2e4e56431427a633287e75e95d3f5dc197703d"
+    },
+    {
+      "file": "02 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 659,
+      "sha256": "c169d66f68ef6371bdeaf133ac0356e852fa9ee4784dedfc02de7df4fb73b290",
+      "fingerprint_sha256": "654ab6f3d8fdf24e330084bd142766619280a00441ea36f614c7f05cd3efde9c"
+    },
+    {
+      "file": "03 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 245,
+      "sha256": "0090cf0b07b10701d43c541cae9e71e4b946a5ba8ee86743f27bb12a6270fd6e",
+      "fingerprint_sha256": "72f0c84feddca711db754992dd78fe1af8dc5eb9e183e0435c25f99c73907daf"
+    },
+    {
+      "file": "04 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 567,
+      "sha256": "3dfdbf16ae4c1e3e11256fa8d2d43ec017e5d86d5f7a4bc732cdd1b312288588",
+      "fingerprint_sha256": "335579462795c75a3dd17fcb2d9ba7fdfaa706b2900cc9826a9c8b044e414136"
+    },
+    {
+      "file": "05 Andrew Chalk - [untitled].flac",
+      "duration_seconds": 274,
+      "sha256": "1c15678b39ffa87d317ad35be5da4b73a72e4eaa4179fac8592479f458969870",
+      "fingerprint_sha256": "6d04c77304f6f1645b7977c02eb22c63d572c9640a6f554b1ac26a238534a410"
+    }
+  ],
+  "archived_at": "2027-01-02T00:25:45Z",
+  "metadata": {
+    "title": "The River That Flows Into the Sands II",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 5,
+    "duration_seconds": 2410,
+    "duration_human": "00:40:10",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - [untitled]",
+      "02 Andrew Chalk - [untitled]",
+      "03 Andrew Chalk - [untitled]",
+      "04 Andrew Chalk - [untitled]",
+      "05 Andrew Chalk - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/30y7yjh1.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-river-that-flows-into-the-sands-ii_b3685d097f8f"
+    }
+  }
+}
