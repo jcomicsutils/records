@@ -95,6 +95,9 @@
   "hosts": {
     "pomf": {
       "url": "https://pomf2.lain.la/f/7bnkq3cu.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/pieces-in-a-modern-style_609ee7755314"
     }
   }
 }

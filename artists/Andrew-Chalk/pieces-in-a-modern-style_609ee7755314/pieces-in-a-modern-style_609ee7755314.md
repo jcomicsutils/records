@@ -1,5 +1,7 @@
 # Andrew Chalk, Radio Selena — Pieces in a Modern Style (2026)
 
+![Cover](https://archive.org/download/pieces-in-a-modern-style_609ee7755314/__ia_thumb.jpg)
+
 | Field | Value |
 |-------|-------|
 | Creators | Andrew Chalk, Radio Selena |
@@ -12,6 +14,7 @@
 ## Hosts
 
 - [Pomf](https://pomf2.lain.la/f/7bnkq3cu.tar)
+- [Archive.org](https://archive.org/details/pieces-in-a-modern-style_609ee7755314)
 
 ## Tracklist
 
