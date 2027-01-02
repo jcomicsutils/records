@@ -1,0 +1,88 @@
+{
+  "id": "time-of-hayfield_6f314b91cd87",
+  "fingerprint": "6f314b91cd87859ba22aae2ad535be9aa205d39bc358f24753a9800f82f83189",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Temperance.flac",
+      "duration_seconds": 326,
+      "sha256": "6c2d47c97f5162ec362bc283795a032253fb20e3610e8191b41743840d3a855f",
+      "fingerprint_sha256": "48b9bd5ba7fdb38f7c8b29cabd53f88469294f3209fe35d70991124370e33615"
+    },
+    {
+      "file": "02 Andrew Chalk - Suspended in the Air.flac",
+      "duration_seconds": 339,
+      "sha256": "1f8087cd2f7289caeb7e8566e0c4bc50cde1f930a44d035b9fdf9bfbe9509b70",
+      "fingerprint_sha256": "b67d9e4d78fa547a3dbc581b540f246f2ac77e2b9c8472545089a7f597afb79e"
+    },
+    {
+      "file": "03 Andrew Chalk - The Prophet.flac",
+      "duration_seconds": 459,
+      "sha256": "3f4aa63b880a15711fb80e23c7e06553b42954a075ab5fe6b26924e8797187ab",
+      "fingerprint_sha256": "79ea21cec4ffecf8bd2d195cdfa69c349a44dd2813a0dfbec10b0faec37cf590"
+    },
+    {
+      "file": "04 Andrew Chalk - A World Displaced.flac",
+      "duration_seconds": 382,
+      "sha256": "ad7d272d3970efa8ad6d328a580555f15415c568be2a4947f45cdc711e932792",
+      "fingerprint_sha256": "de6f6953214b3dff9e2014935c737654fc2d668d7aa58dea65fdbcc9cd7d82c7"
+    },
+    {
+      "file": "05 Andrew Chalk - Three Rivers.flac",
+      "duration_seconds": 270,
+      "sha256": "6515649a86dcd9c4a7ff3b89c0306b99b867f9ae9f4037239eae815b5ddce000",
+      "fingerprint_sha256": "edd4c8f205bb308652a4aefde8dab1a9671921dec756bad31767fa7f8d262574"
+    },
+    {
+      "file": "06 Andrew Chalk - Obscure in the Valley.flac",
+      "duration_seconds": 330,
+      "sha256": "8a4b9bbeec285502308bc492464b088fb449d39d32a6db6abced0b36a61842e7",
+      "fingerprint_sha256": "d05ebddf9ed6e2b087a535e4693800496c885e2d0cfb4e1cf3add61253fb665f"
+    },
+    {
+      "file": "07 Andrew Chalk - Last Reflections.flac",
+      "duration_seconds": 302,
+      "sha256": "a63c31e6f0aabe75dee87035ca1ecdd67a08d7995c682a813511e3dca5d72f65",
+      "fingerprint_sha256": "a55efefa7ade856e10a6450bf751a48ff4ca4610c41de3f04d0557652d0244d0"
+    },
+    {
+      "file": "08 Andrew Chalk - Seven Suns.flac",
+      "duration_seconds": 846,
+      "sha256": "1316915b0047d62cb5b86d086e1595392df8f948e07f4071c707003f829f30fd",
+      "fingerprint_sha256": "8a6b760643ea3a5b6c4d1d6a0df55ac98b516cb69bdfd458a9be4d66b32d5f0f"
+    }
+  ],
+  "archived_at": "2027-01-02T00:34:18Z",
+  "metadata": {
+    "title": "Time of Hayfield",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2007",
+    "codec": "FLAC",
+    "num_tracks": 8,
+    "duration_seconds": 3255,
+    "duration_human": "00:54:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Temperance",
+      "02 Andrew Chalk - Suspended in the Air",
+      "03 Andrew Chalk - The Prophet",
+      "04 Andrew Chalk - A World Displaced",
+      "05 Andrew Chalk - Three Rivers",
+      "06 Andrew Chalk - Obscure in the Valley",
+      "07 Andrew Chalk - Last Reflections",
+      "08 Andrew Chalk - Seven Suns"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/xjnfdb4c.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/time-of-hayfield_6f314b91cd87"
+    }
+  }
+}
