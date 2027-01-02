@@ -1,0 +1,46 @@
+{
+  "id": "hail-hope_6e9a2d00b97d",
+  "fingerprint": "6e9a2d00b97ddfd909ececbe211411534e31e952823ccf2fc95cb01a057d414b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - Carol.mp3",
+      "duration_seconds": 231,
+      "sha256": "6a414f923ec86c3ac3368d7582606d7accabc8e465cfaea1b280570b9a425ea4",
+      "fingerprint_sha256": "ead09e4b06f91ba0a2c6eefb75ad835841d261d766b61ba14b82c5c1d01547b3"
+    },
+    {
+      "file": "02 Fovea Hex - Lullaby (Debris Mix).mp3",
+      "duration_seconds": 285,
+      "sha256": "fba30310ec553456bf0a2f8f62ad871f569ab4658546e9da8f2535942c36342f",
+      "fingerprint_sha256": "bcff9afba443d83ed1c04becc0fc0ddf40aa96b4a4430642f06454a08d830b6f"
+    }
+  ],
+  "archived_at": "2027-01-02T02:40:04Z",
+  "metadata": {
+    "title": "Hail Hope!",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2012",
+    "codec": "MP3",
+    "num_tracks": 2,
+    "duration_seconds": 516,
+    "duration_human": "00:08:36",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Fovea Hex - Carol",
+      "02 Fovea Hex - Lullaby (Debris Mix)"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/u3xfkm19.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/hail-hope_6e9a2d00b97d"
+    }
+  }
+}
