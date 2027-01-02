@@ -1,0 +1,95 @@
+{
+  "id": "the-circle-of-days-5_bdb9a4f996e4",
+  "fingerprint": "bdb9a4f996e42b60e57a401546db69d74f20efccb709e088e66d00c6d7f7b92b",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - Hidden Silences.flac",
+      "duration_seconds": 593,
+      "sha256": "2e969434ab57a2b6f441093353ec32a98445a6052e2602653d179305a9eb5efb",
+      "fingerprint_sha256": "28e674b7a4ac454a581584d77a66006ba4b39abb8edf4649a0209cadfab6dec0"
+    },
+    {
+      "file": "02 Andrew Chalk - The Perfumed Light.flac",
+      "duration_seconds": 365,
+      "sha256": "468910ff9ee02449cd5d26cce7e872c04f1c1d8560b4a68cfdaa1dcda765fd13",
+      "fingerprint_sha256": "9aae5fc929bfa13267438f23d78e8eff45e5fab2e15c2c6f84263b0a7cfb0c09"
+    },
+    {
+      "file": "03 Andrew Chalk - Evanescent.flac",
+      "duration_seconds": 157,
+      "sha256": "9cdd85c949c43bc4daf3de6fee3009261e7a3b6a3b4015edc546f1b80d037df8",
+      "fingerprint_sha256": "127b92f66b55a388f58944993e3b04ab043cac624528952d562ae88fd796ad19"
+    },
+    {
+      "file": "04 Andrew Chalk - Song of the Sea.flac",
+      "duration_seconds": 355,
+      "sha256": "d012edc45690658dbdc6f29ed84941afc7bfb8e8d104f8706998c63b36c7908a",
+      "fingerprint_sha256": "59396395695432b80d9f5754de8232221ea4bce3e0d4be6901ea3e10d768caf7"
+    },
+    {
+      "file": "05 Andrew Chalk - A Christmas Lullaby.flac",
+      "duration_seconds": 252,
+      "sha256": "78b0a17c57ac406265a5fe076937e9d31e920007229a4bed14607d4432233f52",
+      "fingerprint_sha256": "b2dac00551b92d536d6c8ed7037680eead7478fcd400bcd12d6bf6d9105928e8"
+    },
+    {
+      "file": "06 Andrew Chalk - Ebb and Flow.flac",
+      "duration_seconds": 168,
+      "sha256": "0453b61a020f681530fd9939c5202b2ff090c14b23640668721c1b2569b4f7ef",
+      "fingerprint_sha256": "be1d19522bd73f28b33ef66be1c782df04cf8704db01a6d07e5c86f8a9409c72"
+    },
+    {
+      "file": "07 Andrew Chalk - Soft Harmonies.flac",
+      "duration_seconds": 79,
+      "sha256": "18ca16be7a95313abfb77c274792a5c6aef17894d93728f1500dc7caf3d96f63",
+      "fingerprint_sha256": "0b123de56a9935e22c797ae94bf7a177ce346211883bb331e15070ba950f0438"
+    },
+    {
+      "file": "08 Andrew Chalk - Riverside.flac",
+      "duration_seconds": 101,
+      "sha256": "5bf36a44a2d650060c5b59e5c3c16609f4fdba339de6be6df9f90687254dc4a7",
+      "fingerprint_sha256": "db1357c9c503f668f44250756fedf696c510624d00fb59c5ef81b19ef1131bf3"
+    },
+    {
+      "file": "09 Andrew Chalk - Travelling Home.flac",
+      "duration_seconds": 241,
+      "sha256": "235c0415d19caa010e2f28bdee3e23997d7d0132182ef316f79a67ae4a8c971b",
+      "fingerprint_sha256": "2f05ce17f22ce0dc3ff295a61c5b91ea33991ce85bc46c6100b8a312872d4388"
+    }
+  ],
+  "archived_at": "2027-01-01T23:56:37Z",
+  "metadata": {
+    "title": "The Circle of Days 5",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2022",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2308,
+    "duration_human": "00:38:28",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - Hidden Silences",
+      "02 Andrew Chalk - The Perfumed Light",
+      "03 Andrew Chalk - Evanescent",
+      "04 Andrew Chalk - Song of the Sea",
+      "05 Andrew Chalk - A Christmas Lullaby",
+      "06 Andrew Chalk - Ebb and Flow",
+      "07 Andrew Chalk - Soft Harmonies",
+      "08 Andrew Chalk - Riverside",
+      "09 Andrew Chalk - Travelling Home"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/kgsd1mo3.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-circle-of-days-5_bdb9a4f996e4"
+    }
+  }
+}
