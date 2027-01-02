@@ -83,6 +83,7 @@
 - [Autoerotichrist](Autoerotichrist/Autoerotichrist.md)
 - [AVNOUX](AVNOUX/AVNOUX.md)
 - [Banda do Casaco](Banda-do-Casaco/Banda-do-Casaco.md)
+- [Banks Bailey, Darren Tate & Ian Holloway](Banks-Bailey,-Darren-Tate-&-Ian-Holloway/Banks-Bailey,-Darren-Tate-&-Ian-Holloway.md)
 - [Bardo Todol](Bardo-Todol/Bardo-Todol.md)
 - [Bark Psychosis](Bark-Psychosis/Bark-Psychosis.md)
 - [Beholden](Beholden/Beholden.md)

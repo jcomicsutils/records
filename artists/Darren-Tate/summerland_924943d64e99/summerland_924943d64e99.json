@@ -1,0 +1,68 @@
+{
+  "id": "summerland_924943d64e99",
+  "fingerprint": "924943d64e99e56d18a9f2a14089eb52a3e8d6b3b8c9cc0185c809dc0fdbb9fe",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Banks Bailey, Darren Tate & Ian Holloway - [untitled].mp3",
+      "duration_seconds": 199,
+      "sha256": "d36dfc6517f015882cf97665c7cbf7f95af3573e2d44342e07f01475df966819",
+      "fingerprint_sha256": "31eb116bdbd9bdd0afebd93301db7762cddb1c8fa453089a2dcde04a1e5e8f3f"
+    },
+    {
+      "file": "02 Banks Bailey, Darren Tate & Ian Holloway - [untitled].mp3",
+      "duration_seconds": 364,
+      "sha256": "0ff8530b24b823f97cf18d023b2c22c3f948bb043250a5ea5c2972ffff115069",
+      "fingerprint_sha256": "909f2e2c819846e5e7c06f48f6df31266f78ed7f265929ba6cdd125e1f05941e"
+    },
+    {
+      "file": "03 Banks Bailey, Darren Tate & Ian Holloway - [untitled].mp3",
+      "duration_seconds": 908,
+      "sha256": "db33345e25b47e43d5765cbf1f8299ea965a270a9dc4d660fd62b9ae7e2b21b7",
+      "fingerprint_sha256": "be453988037a0cf91549c82d2ab327e3f625988095b529ded3b5a3e10679bd8a"
+    },
+    {
+      "file": "04 Banks Bailey, Darren Tate & Ian Holloway - [untitled].mp3",
+      "duration_seconds": 718,
+      "sha256": "8d234fe711aebea2f2bee867f4d04da7432eabf4d17f187833c2ded88c9918f6",
+      "fingerprint_sha256": "9a8a6989768df6e20f783638a4fbcc177d2ffe13511ed40e7949bd9fbda19afa"
+    },
+    {
+      "file": "05 Banks Bailey, Darren Tate & Ian Holloway - [untitled].mp3",
+      "duration_seconds": 386,
+      "sha256": "0ab960003f56fc86e12d3872d79af4e708b8342d1a8a595c312fee27b7af42d6",
+      "fingerprint_sha256": "7a75cdea5c430e150dfc635d69138590bde09d29684e1aef6180484a0ad739d5"
+    }
+  ],
+  "archived_at": "2027-01-02T04:10:26Z",
+  "metadata": {
+    "title": "Summerland",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate",
+      "Banks Bailey, Darren Tate & Ian Holloway"
+    ],
+    "year": "",
+    "codec": "MP3",
+    "num_tracks": 5,
+    "duration_seconds": 2575,
+    "duration_human": "00:42:55",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Banks Bailey, Darren Tate & Ian Holloway - [untitled]",
+      "02 Banks Bailey, Darren Tate & Ian Holloway - [untitled]",
+      "03 Banks Bailey, Darren Tate & Ian Holloway - [untitled]",
+      "04 Banks Bailey, Darren Tate & Ian Holloway - [untitled]",
+      "05 Banks Bailey, Darren Tate & Ian Holloway - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/1wg0yse6.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/summerland_924943d64e99"
+    }
+  }
+}
