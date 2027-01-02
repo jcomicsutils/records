@@ -196,6 +196,7 @@
 - [Dafake](Dafake/Dafake.md)
 - [Dagure](Dagure/Dagure.md)
 - [Daisuke Suzuki](Daisuke-Suzuki/Daisuke-Suzuki.md)
+- [Daisuke Suzuki & Kathleen Vance](Daisuke-Suzuki-&-Kathleen-Vance/Daisuke-Suzuki-&-Kathleen-Vance.md)
 - [Daisuke Suzuki & Naoko Suzuki](Daisuke-Suzuki-&-Naoko-Suzuki/Daisuke-Suzuki-&-Naoko-Suzuki.md)
 - [Damien De Coene](Damien-De-Coene/Damien-De-Coene.md)
 - [Daniel Lentz](Daniel-Lentz/Daniel-Lentz.md)

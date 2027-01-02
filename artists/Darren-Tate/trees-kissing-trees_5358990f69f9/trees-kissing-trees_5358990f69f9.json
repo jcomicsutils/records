@@ -1,0 +1,54 @@
+{
+  "id": "trees-kissing-trees_5358990f69f9",
+  "fingerprint": "5358990f69f9c8139ada00ce57379f16d05c5fd8ecedd3b3d0f0ec5d3a4087f6",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled].mp3",
+      "duration_seconds": 1142,
+      "sha256": "ab39ee72b583c34e55db1708402192d3108b148c3e7c9e3232b2c69bb6e850d1",
+      "fingerprint_sha256": "abf35c0e9aab1cb846e73d6db9955d79a680eaeac35077d7de6a8de93fd4cde8"
+    },
+    {
+      "file": "02 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled].mp3",
+      "duration_seconds": 1056,
+      "sha256": "f05d475f9642641b35b49073267c5c708d5b674b70970e55431d28d5b63fbc98",
+      "fingerprint_sha256": "59da1029776f534f5c6bbe2b2b99de4c86c2c59f26872661dc5306efd78ae862"
+    },
+    {
+      "file": "03 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled].mp3",
+      "duration_seconds": 565,
+      "sha256": "7998050f1b28c8087bf32ba8b166109710e76088bbb0b26b5bcd240cc6bde314",
+      "fingerprint_sha256": "65fb4c63d69c91a00ce5b4fa5f814164e97da3be7f375448831385ad71dad41d"
+    }
+  ],
+  "archived_at": "2027-01-02T04:19:54Z",
+  "metadata": {
+    "title": "Trees Kissing Trees",
+    "artist": "Darren Tate",
+    "creators": [
+      "Darren Tate",
+      "Daisuke Suzuki & Kathleen Vance"
+    ],
+    "year": "2005",
+    "codec": "MP3",
+    "num_tracks": 3,
+    "duration_seconds": 2763,
+    "duration_human": "00:46:03",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": null,
+    "tracklist": [
+      "01 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled]",
+      "02 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled]",
+      "03 Darren Tate, Daisuke Suzuki & Kathleen Vance - [untitled]"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/qrciwiyt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/trees-kissing-trees_5358990f69f9"
+    }
+  }
+}
