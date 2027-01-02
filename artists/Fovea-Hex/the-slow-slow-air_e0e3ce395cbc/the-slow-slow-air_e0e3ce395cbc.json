@@ -1,0 +1,39 @@
+{
+  "id": "the-slow-slow-air_e0e3ce395cbc",
+  "fingerprint": "e0e3ce395cbc5310d3995f250d2a094e96eb60d260c63dfa6053494f3e6000aa",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Fovea Hex - The Slow Slow Air.flac",
+      "duration_seconds": 288,
+      "sha256": "4977679cd5d0489e823d09dbef0786c50490af9cdc1de133283eb22ecb9d27a3",
+      "fingerprint_sha256": "e0e3ce395cbc5310d3995f250d2a094e96eb60d260c63dfa6053494f3e6000aa"
+    }
+  ],
+  "archived_at": "2027-01-02T03:08:17Z",
+  "metadata": {
+    "title": "The Slow Slow Air",
+    "artist": "Fovea Hex",
+    "creators": [
+      "Fovea Hex"
+    ],
+    "year": "2015",
+    "codec": "FLAC",
+    "num_tracks": 1,
+    "duration_seconds": 287,
+    "duration_human": "00:04:47",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Fovea Hex - The Slow Slow Air"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/vzrhzigt.tar"
+    },
+    "archive_org": {
+      "url": "https://archive.org/details/the-slow-slow-air_e0e3ce395cbc"
+    }
+  }
+}
