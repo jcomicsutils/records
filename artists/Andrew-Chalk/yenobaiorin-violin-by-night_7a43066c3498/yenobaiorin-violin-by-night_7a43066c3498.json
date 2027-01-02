@@ -1,0 +1,92 @@
+{
+  "id": "yenobaiorin-violin-by-night_7a43066c3498",
+  "fingerprint": "7a43066c3498bec2ed1174f792ab3f9f6e4970e22c02817e515a174d1de84f41",
+  "fingerprint_version": 1,
+  "tracks": [
+    {
+      "file": "01 Andrew Chalk - 新たな天.flac",
+      "duration_seconds": 257,
+      "sha256": "223fa564076d40c91781e15d8aeb7010464beb2fb91824537e59201bdc3cb71d",
+      "fingerprint_sha256": "4ca44dad645034a6b7a9c888b75705ca97148b9d36ba9df1e67f7be304a7fb39"
+    },
+    {
+      "file": "02 Andrew Chalk - 夜のバイオリン.flac",
+      "duration_seconds": 431,
+      "sha256": "af875d4f199ab1a8932fcecea7269b34e217af99dea0ff9149fba430ae9f19d2",
+      "fingerprint_sha256": "064e1784f0d8535bda81fea26392bdc5e34752f4ec0c2d631c250ce8a818f858"
+    },
+    {
+      "file": "03 Andrew Chalk - 階段の亡霊.flac",
+      "duration_seconds": 244,
+      "sha256": "0e184dbc494ff6138136ce7a8ea8d73307dc946ea86d0083e5290e2536bb1203",
+      "fingerprint_sha256": "0e1d8c58d7acf042ad66e63168e752b8c9f2f5558aeffe2e0c4d990e4c6537ba"
+    },
+    {
+      "file": "04 Andrew Chalk - 黒水.flac",
+      "duration_seconds": 179,
+      "sha256": "ea294548697c5b8ca323a623c4f5cb1630a734a35b9f8fb5c8dacac3165bbbe8",
+      "fingerprint_sha256": "d2eab76bc6c476fad8b11b5686683bb8d9b214e524889609f60e13afc9521352"
+    },
+    {
+      "file": "05 Andrew Chalk - 赤毛の馬.flac",
+      "duration_seconds": 322,
+      "sha256": "089c07197c0b05d8b2caaf4fe7fc9d583549fc8f7f96fe4694eda50a64350294",
+      "fingerprint_sha256": "47941f3086c559d7d3e6694b4f07cbfca68ac655b59477d4cbba6295b5139b12"
+    },
+    {
+      "file": "06 Andrew Chalk - あの頃、そして今.flac",
+      "duration_seconds": 173,
+      "sha256": "760852c213cac495fb28d2cfeb37b7026c084f494121956661013b69372dafae",
+      "fingerprint_sha256": "6f2b5d5cac3e837d8586ea3c521e9e968fda2be36619be8e35c7a7f3d8fce5c8"
+    },
+    {
+      "file": "07 Andrew Chalk - 堕ちる街.flac",
+      "duration_seconds": 270,
+      "sha256": "676bd110231457fa040c23e22ec17e898220a0dcfa0e0daec07f6c5ac55cfe17",
+      "fingerprint_sha256": "f0317ca5bbf4b074b7d03c49d1cfe342b0a4c99d084d48a9eff1d888eb4f18dd"
+    },
+    {
+      "file": "08 Andrew Chalk - 月光のルピナス.flac",
+      "duration_seconds": 151,
+      "sha256": "540ee2340603593c383dcc8793dbc2d4bf0a405bc7dfe477fc7d1ae95f1834aa",
+      "fingerprint_sha256": "7b16ea9fcbc71201a6cc382aaf9a4ce2488aa17c1eccc72d23cbe9cda5629c3d"
+    },
+    {
+      "file": "09 Andrew Chalk - 青い野原.flac",
+      "duration_seconds": 269,
+      "sha256": "232aff27121d9de5f8824bfb2ac615c8d24b4c19b0fb99f53c7ed43c71d2e993",
+      "fingerprint_sha256": "0a1c021562b9545b619915d4610e866e75d09dde9887eb12a987b8f8138341c5"
+    }
+  ],
+  "archived_at": "2027-01-02T01:28:07Z",
+  "metadata": {
+    "title": "夜のバイオリン [Violin by Night]",
+    "artist": "Andrew Chalk",
+    "creators": [
+      "Andrew Chalk"
+    ],
+    "year": "2011",
+    "codec": "FLAC",
+    "num_tracks": 9,
+    "duration_seconds": 2295,
+    "duration_human": "00:38:15",
+    "sampling_rate": "44.1kHz",
+    "bit_depth": "16-bit",
+    "tracklist": [
+      "01 Andrew Chalk - 新たな天",
+      "02 Andrew Chalk - 夜のバイオリン",
+      "03 Andrew Chalk - 階段の亡霊",
+      "04 Andrew Chalk - 黒水",
+      "05 Andrew Chalk - 赤毛の馬",
+      "06 Andrew Chalk - あの頃、そして今",
+      "07 Andrew Chalk - 堕ちる街",
+      "08 Andrew Chalk - 月光のルピナス",
+      "09 Andrew Chalk - 青い野原"
+    ]
+  },
+  "hosts": {
+    "pomf": {
+      "url": "https://pomf2.lain.la/f/keap47ol.tar"
+    }
+  }
+}
